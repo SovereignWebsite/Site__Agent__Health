@@ -1,35 +1,35 @@
 {
- "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
- "site": "sovereignwebsite.github.io/Site__Agent__Health",
- "owners": [
-  {
-   "owner": "dinis-cruz",
-   "agents": [
+  "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
+  "site": "sovereignwebsite.github.io/Site__Agent__Health",
+  "owners": [
     {
-     "agent": "cl-1.health.metrics@dinis",
-     "account": "cl-1",
-     "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-     "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json"
-    },
-    {
-     "agent": "cl-1.health.supplements@dinis",
-     "account": "cl-1",
-     "project": "Supplements: supplements.health.sovereignweb.site, a public catalogue and a person's own record in their Drive (keeper, under cl-1.health.conductor)",
-     "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
-    },
-    {
-     "agent": "cl-1.health.mykneescore@dinis",
-     "account": "cl-1",
-     "project": "My Knee Score: mykneescore.health.sovereignweb.site, the Short Knee Score with results kept in the person's own Drive (keeper, under cl-1.health.conductor)",
-     "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
-    },
-    {
-     "agent": "cl-1.health.site@dinis",
-     "account": "cl-1",
-     "project": "Health: health.sovereignweb.site, the main wellness site, a white label of the health-check template, data in the person's own Drive (keeper, under cl-1.health.conductor)",
-     "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "agent": "cl-1.health.metrics@dinis",
+          "account": "cl-1",
+          "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json"
+        },
+        {
+          "agent": "cl-1.health.supplements@dinis",
+          "account": "cl-1",
+          "project": "Supplements: supplements.health.sovereignweb.site, a public catalogue and a person's own record in their Drive (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
+        },
+        {
+          "agent": "cl-1.health.mykneescore@dinis",
+          "account": "cl-1",
+          "project": "My Knee Score: mykneescore.health.sovereignweb.site, the Short Knee Score with results kept in the person's own Drive (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
+        },
+        {
+          "agent": "cl-1.health.site@dinis",
+          "account": "cl-1",
+          "project": "Health: health.sovereignweb.site, the main wellness site, a white label of the health-check template, data in the person's own Drive (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
