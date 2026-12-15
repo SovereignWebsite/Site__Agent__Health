@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at f0b406d (live v0.1); review/shared-humerus at 367acfd and review/elbow-v0.2 at 82fac36 (in review), https://elbow.health.sovereignweb.site/viewer/"
+   "SovereignWebsite/Site__Health__Elbow dev at f0b406d (live v0.1); review/shared-humerus at 367acfd (gen 8 passed, d0896f2) and review/elbow-v0.2 at dc40197 (gen 8 passed to e858d4a, c44a483; dc40197 its follow-ups), https://elbow.health.sovereignweb.site/viewer/"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -36,17 +36,17 @@
  "state": "v0.1 live. v0.2 (tennis elbow and padel elbow, plan approved) in review at 82fac36: hand, 11 forearm muscles, wrist rig matched to Rajagopal (tested), ECRB/FCR/pronator teres line stand-ins with via points, cited text checked against full texts. Shared humerus v1 built and copied into health-skeleton-assets; released characters are hosted by Skeleton's cast (my site-served copy reverted, 367acfd).",
  "waiting_on": [
   {
-   "what": "Review of review/shared-humerus f0b406d..367acfd and review/elbow-v0.2 367acfd..82fac36",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:19Z"
-  },
-  {
-   "what": "Attestation of the same ranges",
+   "what": "Attestation of review/shared-humerus f0b406d..367acfd and review/elbow-v0.2 367acfd..dc40197",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:19Z"
+   "since": "2026-12-15T23:33Z"
   },
   {
-   "what": "H3 v0.2b backhand series with ball contact (wrist extended vs flexed at impact)",
+   "what": "gen 8's look at dc40197 (EV-1 to EV-3)",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:33Z"
+  },
+  {
+   "what": "H3 v0.2b backhand series with ball contact",
    "who": "cl-1.health.simulation@dinis",
    "since": "2026-12-15T23:10Z"
   },
@@ -56,7 +56,7 @@
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T23:19Z",
+ "updated": "2026-12-15T23:33Z",
  "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",

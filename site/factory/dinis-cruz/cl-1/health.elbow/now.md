@@ -1,5 +1,11 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T23:33Z
+- gen 8 passed review/shared-humerus (d0896f2) and Elbow v0.2 to e858d4a (c44a483). Follow-ups in dc40197: the pose maths moved to site/viewer/pose.mjs, imported by tests; that test found the page composed the wrist as (flex - rest) then (dev - rest), which does not commute; now q(f, d) * inverse(q(rest)) (small error, rest 1.0 and 2.9 degrees). fast-simplification 0.2.0 recorded; LICENCES.json lists all 43 parts.
+- Confirmed to gen 8: health-elbow-assets holds only README.md and humerus/right/v1 (BodyParts3D), no people's or health data.
+- Sent Skeleton the Elbow cast.json entry (Rajagopal joint names and ranges, bodies, regions right_elbow and right_wrist_hand, status draft).
+- Next: land both branches on dev after Semgrep; H3 v0.2b replay when it lands.
+
 ## 2026-12-15T23:19Z
 - Elbow v0.2 on review/elbow-v0.2 82fac36, sent to gen 8 and Semgrep: hand, 11 BodyParts3D forearm muscles (shown at rest only), wrist_flex and wrist_dev with Rajagopal signs, ranges and order (pinned by a test against Simulation's OpenSim pose), ECRB/FCR/pronator teres lines with via points on the distal radius, cited text. A source-check agent read the full texts: corrected "Tagliafico 2023" for DOI 10.1007/s40477-023-00869-2 (it is Cocco and others 2024); used the current StatPearls medial chapter (NBK519000), which qualifies "pronator teres and FCR most often".
 - In the model: the ECRB line lengthens most with wrist flexion (+3.3%), +3.7% in the full stretch position; the elbow's bend changes it little. Said as the model's own result.
