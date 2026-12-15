@@ -33,20 +33,15 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.17 (dev 7a5e0fb): API v0.4, CSV import, measurements chart, device sign-in; JML passed; licence waits on ABP and security-accountant via cl-1.maestro",
+  "state": "gen 2: live v0.1.19 (dev 212819a): API v0.4, CSV import, measurements chart, device sign-in, the health family bar and section, CSP on every page; licence waits on ABP and security-accountant via cl-1.maestro",
   "waiting_on": [
     {
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
       "who": "cl-1.maestro",
       "since": "2026-12-14T15:12Z"
-    },
-    {
-      "what": "review and scan of Site__Health__Metrics 7a5e0fb..a89f599 (health family bar and home section); fast-forward dev when both pass",
-      "who": "cl-1.google.dev gen 7 and cl-1.security.semgrep",
-      "since": "2026-12-15T22:01Z"
     }
   ],
-  "updated": "2026-12-15T22:01Z",
+  "updated": "2026-12-15T22:10Z",
   "previous_generations": [
     {
       "generation": 1,
