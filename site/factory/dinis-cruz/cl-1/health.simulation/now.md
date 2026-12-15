@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:08Z
+- Conductor 23:04Z: (b). Stage 1 built and published for review as not fit: review/h3-v0.2 47d3561 (16 cases, page and test). Knudson and Blackwell 1997 is cited unlinked with its DOI (the publisher answers 404 to the checker's HEAD request).
+- Ball parameters sourced for v0.2b (see h3-v0.2-plan.md; the padel ball figures are from a snippet only, to be read before citing).
+- cl-1.google.dev gen 7 is retired; reviews go to gen 8 (session_018yvwtR72Wed68NZgGVTK7B).
+
 ## 2026-12-15T23:03Z
 - Conductor 23:03Z: go on H3 v0.2, sanity check first. Certificate issued (cl-1.infra, HTTPS 200 at 23:00Z).
 - Sanity check (prototype): no ball means no extension moment near impact; not fit as it stands (see h3-v0.2-plan.md). Proposed v0.2b with a ball-impact force; waiting for the conductor's choice.

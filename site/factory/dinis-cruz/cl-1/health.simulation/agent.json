@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series d03b5a7; https://simulation.health.sovereignweb.site (certificate issued 23:00Z per cl-1.infra)"
+   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series d03b5a7; review/h3-v0.2 47d3561; https://simulation.health.sovereignweb.site (certificate issued)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 v0.2 go (conductor 23:03Z). Sanity check: the synthetic backhand without a ball gives a wrist extension moment only early (-20.8 N m) and flexion at impact; not fit as it stands. Proposed v0.2b with a ball-impact force; asked the conductor. Certificate issued: the family uses https://simulation.health.sovereignweb.site/.",
+ "state": "H3 v0.2 stage 1 (not fit without a ball) and the H3 shoulder series in review; gen 7 retired, so both reviews went to cl-1.google.dev gen 8. Ball parameters for v0.2b sourced (h3-v0.2-plan.md).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -58,21 +58,21 @@
    "since": "2026-12-15T22:00Z"
   },
   {
-   "what": "code review of review/h3-shoulder-series d03b5a7",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T22:59Z"
-  },
-  {
    "what": "Semgrep attestation of 6480fc3..d03b5a7",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T22:59Z"
   },
   {
-   "what": "choice: v0.2b with a ball-impact force, or publish the not-fit stage first",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T23:03Z"
+   "what": "code review of review/h3-shoulder-series d03b5a7 and review/h3-v0.2 47d3561",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-15T23:08Z"
+  },
+  {
+   "what": "Semgrep attestation of 6480fc3..47d3561",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:08Z"
   }
  ],
- "updated": "2026-12-15T23:03Z",
+ "updated": "2026-12-15T23:08Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
