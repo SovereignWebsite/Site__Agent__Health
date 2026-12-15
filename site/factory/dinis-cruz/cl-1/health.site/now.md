@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T19:09Z
+- Visitor id: sg-obs v1.3.0 on cl-1-health-site/sg-obs-vid (87cfeb8, f84be5b). gen 7: code passes; HS-OBS-1/2 fixed (hex; pseudonymous, not anonymous); HS-OBS-3 (consent under PECR/ePrivacy?) filed as a decision request to cl-1.decisions (50c9753); held until decided. Seed-page CSP: gen 7 passed; waiting on Semgrep.
 ## 2026-12-15T19:05Z
 - Seed pages (start, agents, admin, policy) get the standard CSP; inline styles moved to /<page>/<page>.css; test that every page has a CSP and no inline style or script (Site__Health c6a78ed, branch cl-1-health-site/seed-csp; same look as live; review and scan asked). Visitor id for visit counting (Dinis ~19:05Z via the conductor): waiting on cl-1.observability's version.
 ## 2026-12-15T17:55Z
