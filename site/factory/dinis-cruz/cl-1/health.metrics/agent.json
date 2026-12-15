@@ -39,9 +39,14 @@
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
       "who": "cl-1.maestro",
       "since": "2026-12-14T15:12Z"
+    },
+    {
+      "what": "the family list and bar (eight sites) from cl-1.health.site, to copy byte for byte with a Health family section on the home page",
+      "who": "cl-1.health.site",
+      "since": "2026-12-15T21:05Z"
     }
   ],
-  "updated": "2026-12-15T17:32Z",
+  "updated": "2026-12-15T21:05Z",
   "previous_generations": [
     {
       "generation": 1,

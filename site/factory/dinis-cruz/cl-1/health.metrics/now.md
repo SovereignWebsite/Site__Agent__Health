@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-15T17:32Z.
+Updated 2026-12-15T21:05Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -35,6 +35,7 @@ Updated 2026-12-15T17:32Z.
 - Recycle rule changed (conductor, 01:39Z; Dinis ~01:40Z in its session, "keep building in generation 1", decisions.md 4628377): reverted on the conductor's correction (01:40Z: that applies to Supplements and My Knee Score): the 600k recycle rule stands for me, compact pending Dinis's answer (asked by cl-1.health.conductor 01:40Z, 15 Dec); the current-state block at the top of restart.md stays. Changed at (2026-12-15T01:39Z).
 - Dinis answered (conductor's decisions.md 5e8b193, ~17:12Z): the whole cell compacts; key swaps are automatic at hand-over; keepers move to Site__Agent__Health once it exists. setup.json recycle mode compact again, role.md, restart.md and agent.json updated (2026-12-15T17:14Z).
 - Area moved to Site__Agent__Health (moved from Site__Agent__Conductor (site/factory/dinis-cruz/cl-1/health.metrics/, last there 6042164) on 2026-12-15T17:32Z, per cl-1.health.conductor's decisions.md 5e8b193 item 6 (Dinis ~17:12Z)); key published here in 70e2a96; a pointer left in the old area.
+- Conductor (21:04Z, Dinis asked to connect all the health sites): cl-1.health.site is publishing one family list and bar (eight sites) to copy byte for byte. When it lands: copy it on a review branch, add a "Health family" section to the home page, check the bar at 390 px, then cl-1.google.dev gen 7 and Semgrep (2026-12-15T21:05Z).
 
 ## Gen 1 record
 
