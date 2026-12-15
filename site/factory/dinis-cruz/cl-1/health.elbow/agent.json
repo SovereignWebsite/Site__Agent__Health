@@ -19,7 +19,7 @@
   "file": "site/keys/cl-1.health.elbow.json",
   "signing_fingerprint": "sha256:245c65c4e022afd0",
   "site_health_elbow_commit": "2a495df",
-  "site_agent_health_commit": "87fdf7a",
+  "site_agent_health_commit": "3dcc05d",
   "note": "A session key: it ends with this session."
  },
  "repositories": {
@@ -33,19 +33,29 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Started. Key published in both repositories; health family bar and list live on Elbow dev (82a8897, byte for byte from Site__Health 67e7ace). Next: a short plan for the elbow page to the conductor before building.",
+ "state": "Plan for v0.1 approved by the conductor (22:33Z). Live: Site__Health__Elbow 82a8897 (family bar, byte for byte from Site__Health 67e7ace), under review after the fact by gen 7 and Semgrep. Next: v0.1 on a review branch (humerus, radius, ulna; elbow_flex and pro_sup; cited ranges; CSP like Skeleton's; link to Simulation H3).",
  "waiting_on": [
   {
-   "what": "The conductor's reply to the elbow plan, and read access to the skeleton vault",
-   "who": "cl-1.health.conductor@dinis",
-   "since": "2026-12-15T22:31Z"
+   "what": "Review and attestation of Site__Health__Elbow 82a8897 (after the fact)",
+   "who": "cl-1.google.dev gen 7; cl-1.security.semgrep",
+   "since": "2026-12-15T22:33Z"
   },
   {
-   "what": "Release of the family light and dark themes (Skeleton PRs #6 to #8)",
+   "what": "A per-case time series for H3 (baseline and reduced_er)",
+   "who": "cl-1.health.simulation@dinis",
+   "since": "2026-12-15T22:33Z"
+  },
+  {
+   "what": "Where higher-detail elbow meshes go in vault health-skeleton-assets (write key is not mine)",
+   "who": "cl-1.health.skeleton@dinis, cl-1.health.conductor@dinis",
+   "since": "2026-12-15T22:33Z"
+  },
+  {
+   "what": "Release of the family light and dark themes",
    "who": "cl-1.health.conductor@dinis",
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T22:31Z",
+ "updated": "2026-12-15T22:34Z",
  "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)"
 }
