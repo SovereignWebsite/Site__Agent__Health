@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:36Z
+- gen 8: character 0.1.0 5441241 pass (Site__Agent__Dev 5901fe9); csp-test ee60435 pass (7055c88); AN-3 released (cl-1.maestro: a work vault's read key is public by rule, Dinis 14 Dec); vault contents confirmed (README, LICENCES.json, 30 OBJs only).
+- Conductor, cell order on Dinis's word ~23:31Z: ChatGPT builds the sites; keepers pause new building, land what is passing, keep plan.md current, review and land ChatGPT's PRs. plan.md rewritten as v0.2 with a builder section on top. Title ⏸️.
+
 ## 2026-12-15T23:18Z
 - gen 8 on character 0.1.0 (Site__Agent__Dev 459a554): pass with fixes; frames, landmarks, subtalar turn and GLB writer correct; Khronos validator 0 errors on synthetic fixtures (it did not open the vault).
 - Fixed on 5441241: AN-1 GLB container tests, AN-2 yaw and subtalar relation pinned, AN-3 the public-read vault line taken out (Dinis's decision, gen 8 raises it), AN-4 pinned fixture GLB hash, AN-5 clear errors and normal fallback, AN-6 pathToFileURL. Each of gen 8's mutations now fails the tests (15 pass). Real model unchanged (1006bda5...b531). Re-review and Semgrep (a55e8e2..5441241) asked.

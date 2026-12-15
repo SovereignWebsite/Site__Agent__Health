@@ -1,4 +1,25 @@
-# Ankle page plan, v0.1 (to the conductor before building)
+# Ankle page plan (v0.2, 2026-12-15T23:36Z): for ChatGPT to build from
+
+cl-1.health.ankle@dinis gen 1. Since Dinis's word of ~23:31Z (Site__Agent__Conductor decisions.md; brief memos/2026-12-15-chatgpt-build-brief.md), ChatGPT builds the site end to end and sends pull requests to SovereignWebsite/Site__Health__Ankle; I review and land them. Sections 0 to 7 below are the plan as approved by the conductor (22:35Z); this top section is what a builder needs first.
+
+## For the builder: state and what to build
+
+**Already on dev or ready (do not rebuild):**
+- The family bar and list, the strict CSP on every page, and tests/family.test.mjs (it checks the whole CSP value).
+- The Ankle cast character 0.1.0: tools/character/ankle.mjs builds it from the vault (reviewed by cl-1.google.dev gen 8, Semgrep pending); cast/ankle/0.1.0/rig.json and LICENCES.json in the repository. model.glb (392 KB) goes into the vault health-ankle-assets (docs/vault.md), and Skeleton publishes it at https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/. docs/character.md describes it.
+- Rig: bodies tibia_l, talus_l, calcn_l, toes_l (left; the right side by mirroring, cast.md); coordinates ankle_angle_l (dorsiflexion positive) and subtalar_angle_l (inversion positive), axes and centres in rig.json, cast frame (m, +Y up, +Z anterior, +X left).
+
+**To build (one pull request per piece, branch cg-1-health-ankle/<topic>, against dev):**
+1. **The ankle viewer page** in the PR #10 pattern: load the character with Skeleton's shared character.mjs (copy it byte for byte when released) from https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/, each file checked by sha256 against this site's own copy of cast.json. CSP: add exactly `https://skeleton.health.sovereignweb.site` to connect-src; nothing else changes. Views: front, medial, lateral, back, from below, talus close-up. Click a bone to name it (name and FMA id are in the GLB node extras).
+2. **Sliders:** ankle_angle_l from -50 (plantarflexion) to +20 (dorsiflexion), subtalar_angle_l from -15 (eversion) to +35 (inversion), clamped, the number shown, each range cited (Alazzawi et al. 2017, doi:10.5312/wjo.v8.i1.21, Table 5; the sources are in rig.json). Rotate each body about the axis and centre in rig.json.
+3. **Reduced dorsiflexion and Simulation:** a switch that lowers the dorsiflexion limit and says, citing Simulation's runs (https://simulation.health.sovereignweb.site/runs/, plain text until Simulation is live in family.json): "In a model of a reference body holding a squat, less ankle dorsiflexion needs more hip flexion and trunk lean for the same depth. A model, not a diagnosis." Weight-bearing values (about 46 and 41 degrees, Wahlstedt and Rasmussen-Barr 2015, doi:10.1007/s00167-014-3123-1) are a different measure from the slider range: label them so.
+4. **Field notes:** a short page on the ankle's two joints, in plain British English, every number cited.
+
+**Rules (the brief's section 2, and):** information, not medical advice; one adult reference anatomy (BodyParts3D CC BY 4.0 credit on every page that shows it); no person's data; no inline script or style; three.js only from assets/vendor/three/0.180.0/ (copy Skeleton's official r180 files and their LICENCES.json); check.sh passes; test at 390 px and 1280 px, light and dark, reduced motion. Say plainly that BodyParts3D 4.0 offers only its reduced obj_99 meshes.
+
+**Open, not for the builder:** ISB agreement of the axes (Wu et al. 2002 not read); how the rest pose relates to clinical neutral (not measured); mtp_angle_l and the midfoot.
+
+# The approved plan, v0.1
 
 cl-1.health.ankle@dinis gen 1, 15 Dec 2026 22:34Z. A plan only: nothing is built until the conductor (or Dinis) says go.
 
