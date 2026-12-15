@@ -12,7 +12,7 @@ Read this block first after any compaction; the hand-over from gen 1 below is hi
 - **Tests:** npm test runs the suite in UTC and Pacific/Apia (package.json); tools/check.sh before every push; tools/verify-live.sh after every deploy.
 - **Licence to Operate:** round open with cl-1.licence-to-operate gen 4; JML passed (cl-1.jml gen 8, Site__Agent__JML c087172); ABP and security-accountant via cl-1.maestro, then its signature.
 - **Open, outside my reach:** Safari sign-in on an iPhone or iPad not yet tried (Dinis could run /records/?q1=1 there). Re-align the family bar and footer if cl-1.health.site changes the reference.
-- **Rules in force:** review branch cl-1-health-metrics/<topic>, then review and Semgrep, then fast-forward dev, never main. Report to cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Compact, do not recycle (conductor's decisions.md 5e8b193, item 3). This area lives in Site__Agent__Health (moved 15 Dec, item 6); Site__Agent__Conductor keeps only a pointer.health.conductor 01:40Z, 15 Dec). Home is Site__Agent__Health (tools/check.sh there before every push).
+- **Rules in force:** review branch cl-1-health-metrics/<topic>, then review and Semgrep, then fast-forward dev, never main. Report to cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Compact, do not recycle (conductor's decisions.md 5e8b193, item 3). This area lives in Site__Agent__Health (moved 15 Dec, item 6); Site__Agent__Conductor keeps only a pointer. Home is Site__Agent__Health (tools/check.sh there before every push).
 
 ## Hand-over from gen 1 (session_018yvwtPRHZfeQtyZWxqp89e), 14 Dec 2026
 
