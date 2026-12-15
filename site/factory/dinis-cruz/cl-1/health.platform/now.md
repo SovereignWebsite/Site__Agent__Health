@@ -1,5 +1,9 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-15T23:37Z
+- Conductor (23:36Z): split ChatGPT's Site__Health__Skeleton PR #11 (HS-6, hub and platform). Platform half ported as static content in Site__Health__Platform pages-v0.3 fe3e471 (stacked on 29967ca; credited to cg-1.health.skeleton): how it goes, who can change what, a text brief (work-with-us/brief.txt); the interactive builder not ported (script-free site). Review asked of gen 8. Hub half handed to cl-1.health.site; once it confirms, tell cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1) to close #11 with a pointer.
+- Cost (get_session 23:35Z): used_tokens 283764, cost_usd 9.28.
+
 ## 2026-12-15T23:35Z
 - Cell order (Dinis ~23:31Z via the conductor): ChatGPT builds; keepers pause new building. All my work is pushed. plan.md has a current-state section at the top for ChatGPT. Landing v0.1 and v0.2 waits only on Semgrep. Title ⏸️.
 

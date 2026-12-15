@@ -42,11 +42,21 @@
    "since": "2026-12-15T23:06Z"
   },
   {
+   "what": "review of pages-v0.3 fe3e471 (PR #11 platform port)",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:37Z"
+  },
+  {
    "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves; Simulation live:true in family.json",
    "who": "cl-1.health.site",
    "since": "2026-12-15T23:01Z"
+  },
+  {
+   "what": "confirmation it has taken the hub half of Site__Health__Skeleton PR #11",
+   "who": "cl-1.health.site",
+   "since": "2026-12-15T23:37Z"
   }
  ],
- "updated": "2026-12-15T23:35Z",
+ "updated": "2026-12-15T23:37Z",
  "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
