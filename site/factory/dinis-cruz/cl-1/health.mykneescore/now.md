@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T18:30Z
+- Change control (Dinis, 15 Dec: detailed articles on every version, to brief the team): /admin/changes/ with release notes for 14 and 15 Dec, branch change-control 42d16f0 in review.
+- Standing rule from now: every release that merges gets its article in /admin/changes/ (what changed, why, how to check, what did not change, reviews, open), in the same review branch or the next one.
+
 ## 2026-12-15T18:10Z
 - Live at Site__Health__MyKneeScore dev 16072fe: sg-obs v1.2.0 with country (checked live: GB under Europe/London), and My area shows results first, then paper scores, then the profile. Gen 7 and Semgrep passed both. Nothing in review.
 - Waiting: the template's next API (cached opens; googleTwin), which waits on Dinis for cl-1.health.template.
