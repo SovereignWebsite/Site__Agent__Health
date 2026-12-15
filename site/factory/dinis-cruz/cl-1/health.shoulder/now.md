@@ -1,5 +1,11 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:20Z
+- Gen 8: review/family-csp 94d8850..530dfa7 pass (Site__Agent__Dev 7055c88), SH-1 closed. Confirmed to gen 8 from a fresh read-only pull: the vault holds 9 files (README, LICENCES.json, the 7 BP3D OBJs), no people's or health data. Waiting on Semgrep, then fast-forward to dev.
+- Step 2 started: Site__Health__Shoulder review/viewer-v0.1 f1c8d4e (work in progress, not sent for review). tools/shoulder/build.py (numpy only) writes site/assets/models/shoulder-right.json (1.16 MB; scapula 26,172 triangles, clavicle 1,146, context sternum and right ribs 1 to 3; absolute family frame) and tools/shoulder/out/landmarks-shoulder.json: humeral_head_centre by sphere fit on humerus v1, radius 22.9 mm, RMS 0.55 mm, 191 points; 23.7 mm from the nearest scapula vertex, so the head sits on the glenoid.
+- Asked the conductor how v0.1 gets the humerus before Skeleton's cast and character.mjs exist (cast.md releases model.glb): cross-origin from Skeleton with a sha256 pin, or wait. Sent Skeleton my cast.json facts and the landmarks file (not yet reviewed).
+- Cost: context about 230k tokens; no paid runs.
+
 ## 2026-12-15T23:17Z
 - EL-1 decided by the conductor (23:16Z): the public read key goes in the site's docs/vault.md, never in this area. Added: Site__Health__Shoulder review/family-csp 530dfa7 (docs/vault.md, docs only). Re-check range for gen 8 is 94d8850..530dfa7; Semgrep 8679c44..530dfa7. check.sh exit code 0.
 - Elbow agreed: landmarks-shoulder.json beside humerus v1, owned by me. Ankle fixed the same CSP test gap (Site__Health__Ankle review/csp-test ee60435).
