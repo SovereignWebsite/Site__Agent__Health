@@ -23,14 +23,35 @@
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Simulation dev (not yet created; cl-1.infra creating)"],
-  "read": ["SovereignWebsite/Site__Health__Skeleton", "SovereignWebsite/Site__Health__Elbow", "SovereignWebsite/Site__Health__Ankle", "SovereignWebsite/AgileCell__Education__Knee-VR", "SovereignWebsite/AgileCell__Service__Health"]
+  "work": [
+   "SovereignWebsite/Site__Health__Simulation dev (not yet created; cl-1.infra creating)"
+  ],
+  "read": [
+   "SovereignWebsite/Site__Health__Skeleton",
+   "SovereignWebsite/Site__Health__Elbow",
+   "SovereignWebsite/Site__Health__Ankle",
+   "SovereignWebsite/AgileCell__Education__Knee-VR",
+   "SovereignWebsite/AgileCell__Service__Health"
+  ]
  },
- "state": "Research plan written (research-plan.md) and sent to the conductor; waiting for a go before any building.",
+ "state": "Go on H1 Tier A (conductor 19:31Z). Agreeing the rig interface with cl-1.health.skeleton (rig-interface.md); licence list to cl-1.maestro. No code until Site__Health__Simulation exists.",
  "waiting_on": [
-  {"what": "Site__Health__Simulation repository", "who": "cl-1.infra (via cl-1.health.conductor)", "since": "2026-12-15T19:13Z"},
-  {"what": "go or changes on the research plan before any building", "who": "cl-1.health.conductor / Dinis", "since": "2026-12-15T19:30Z"}
+  {
+   "what": "Site__Health__Simulation repository",
+   "who": "cl-1.infra, on Dinis's yes",
+   "since": "2026-12-15T19:13Z"
+  },
+  {
+   "what": "rig interface answers (rig-interface.md)",
+   "who": "cl-1.health.skeleton",
+   "since": "2026-12-15T19:31Z"
+  },
+  {
+   "what": "licences: Lai-Arnold, gait2392, lifting model, Raabe-Chaudhari and Holzbaur Custom Use Agreements, ANC redistribution",
+   "who": "cl-1.maestro",
+   "since": "2026-12-15T19:31Z"
+  }
  ],
- "updated": "2026-12-15T19:30Z",
+ "updated": "2026-12-15T19:31Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

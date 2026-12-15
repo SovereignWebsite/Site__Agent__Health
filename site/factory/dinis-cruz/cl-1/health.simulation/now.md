@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T19:31Z
+- Conductor 19:31Z: go on H1 Tier A; OpenSim offline allowed in my own container; OpenCap out of phase one; only read-licence models (Rajagopal, Seth shoulder, OpenSim) until cl-1.maestro answers. Recorded in research-plan.md section 7.
+- Rig interface draft (rig-interface.md) sent to cl-1.health.skeleton; licence list sent to cl-1.maestro.
+
 ## 2026-12-15T19:30Z
 - Research plan written: research-plan.md (OpenSim, OpenCap, AddBiomechanics, MuJoCo and MyoSuite, three.js rig, SCONE; three tiers: kinematic in browser, OpenSim offline, MuJoCo WebAssembly spike; H1 to H3 in standard form). Sent to the conductor. No building until a go.
 - Open: go on step 1 (H1 Tier A); licences to confirm (Lai-Arnold, gait2392, lifting model, two Custom Use Agreements, ANC); permission for offline OpenSim later; OpenCap for personal runs is Dinis's call.
