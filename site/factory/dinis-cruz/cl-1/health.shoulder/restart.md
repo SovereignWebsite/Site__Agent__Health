@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## State (2026-12-15T22:57Z)
 - Gen 1. Key sha256:2fbf440a0f70dec4: Site__Agent__Health af2c8ce, AgileCell__Service__Health 2f9075a. Site__Health__Shoulder not yet created (cl-1.infra); its first commit will add only site/keys/cl-1.health.shoulder.json.
-- Plan v0.1 in plan.md, sent to the conductor; nothing built. Waiting: the repository, a go, a vault (agent.json waiting_on).
+- Plan v0.1 approved by the conductor (23:00Z); names agreed with Skeleton (cast convention); signs confirmed by Simulation. Nothing built. Waiting: the repository and the vault keys (agent.json waiting_on).
 
 ## Take over
 1. Attach (push) AgileCell__Service__Health and, once it exists, Site__Health__Shoulder; clone Site__Health__Skeleton and Site__Agent__Conductor read-only.

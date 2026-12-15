@@ -25,7 +25,9 @@
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Shoulder (being created by cl-1.infra; not yet attached)"],
+  "work": [
+   "SovereignWebsite/Site__Health__Shoulder (being created by cl-1.infra; not yet attached)"
+  ],
   "cell": "SovereignWebsite/AgileCell__Service__Health (attached, push)",
   "read": [
    "SovereignWebsite/Site__Health__Skeleton (anatomy, LICENCES.json, docs)",
@@ -33,11 +35,18 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Started; keys published; plan v0.1 written (plan.md) and sent to the conductor. Nothing built.",
+ "state": "Plan v0.1 approved by the conductor; names agreed with Skeleton; signs confirmed by Simulation. Nothing built: waiting on the repository and the vault keys.",
  "waiting_on": [
-  {"what": "Site__Health__Shoulder repository", "who": "cl-1.infra, via cl-1.health.conductor", "since": "2026-12-15T22:53Z"},
-  {"what": "a go on plan.md v0.1", "who": "cl-1.health.conductor", "since": "2026-12-15T22:57Z"},
-  {"what": "an asset vault for the shoulder meshes", "who": "cl-1.health.conductor", "since": "2026-12-15T22:57Z"}
+  {
+   "what": "Site__Health__Shoulder repository",
+   "who": "cl-1.infra (Dinis's IaC attach), via cl-1.health.conductor",
+   "since": "2026-12-15T22:53Z"
+  },
+  {
+   "what": "health-shoulder-assets read key and sealed write key",
+   "who": "cl-1.health.conductor",
+   "since": "2026-12-15T23:00Z"
+  }
  ],
  "updated": "2026-12-15T23:00Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)"

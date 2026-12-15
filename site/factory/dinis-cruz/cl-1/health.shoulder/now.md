@@ -1,6 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
 ## 2026-12-15T23:00Z
+- Conductor: plan v0.1 approved (right shoulder; humerus only in v0.1 with the Rajagopal limitation stated plainly; scapulohumeral rhythm as labelled v0.2; clinical ranges only once read). Signs already confirmed by Simulation (22:59Z). Vault health-shoulder-assets being created; read key and sealed write key to come. Repository waits on cl-1.infra (Dinis's IaC attach). Fill my cast.json entry when Skeleton's review/cast-a lands.
+
+## 2026-12-15T23:00Z
 - cl-1.health.skeleton agreed: acromial_r with arm_flex_r, arm_add_r, arm_rot_r, right_shoulder a label only; now the cast convention (Site__Health__Skeleton docs/cast.md, review/cast-a f71c26a). Scapula and clavicle: names first, from a published model (Holzbaur or Seth), picked together.
 - Shared humerus: in health-skeleton-assets at humerus/right/v1/ (mesh, landmarks, LICENCES.json). Elbow builds it into a public-read share; Skeleton copies, verifies and commits (write key stays with Skeleton and cl-1.maestro). Route passed to Elbow. Cast entry details sent to Skeleton.
 
