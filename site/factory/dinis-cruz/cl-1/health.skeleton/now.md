@@ -1,5 +1,8 @@
 # cl-1.health.skeleton@dinis: now
 
+## 2026-12-15T23:36Z
+- Dinis in this session (~23:25Z): Atlas 01 knee bent the wrong way (fixed, review/knee-flex, with a regression test), the nose cartilage looked wrong (motion atlas hides the floating alar cartilages, review/nose-cartilage), SPL image kept, immutability relaxed. Cast: registry, shared humerus v1 in the vault and served for Shoulder, character.mjs specification for ChatGPT (cast-a, cast-parts, cast-b). Paused on the cell order (~23:35Z); all branches pushed; state in restart.md.
+
 ## 2026-12-15T22:29Z
 - Live on Site__Health__Skeleton: bca9940 (review fixes: family CSP on every page with tests/csp.test.mjs, official three r180 only), f9290de (credit below the version bar, Dinis's iPhone screenshot), b06d00d (health family bar from Site__Health 67e7ace, byte for byte, and a Health family section). Each passed cl-1.google.dev gen 7 and Semgrep before dev. Notes HS-4 (03d2465) and HS-5 (7f82b8f) to ChatGPT.
 - Vault write key opened (sealed in Site__Agent__Conductor b350cb8), stored 0600, never printed.

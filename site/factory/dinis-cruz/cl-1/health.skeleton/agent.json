@@ -31,14 +31,14 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Live b06d00d: ChatGPT's atlas experiments (bd19550), review fixes with the family CSP and official three r180 (bca9940), top-bar fix (f9290de) and the health family bar (b06d00d), each reviewed by cl-1.google.dev gen 7 and attested by Semgrep. cl-1.health.conductor is taking ChatGPT's PRs #3 to #8 and closing #1 and #2 (Dinis ~22:24Z); Elbow and Ankle get their own keepers.",
+ "state": "Paused on the cell order (~23:35Z). Live on dev d87fafb. Waiting on Semgrep for knee-flex, nose-cartilage, cast-a, cast-parts, cast-b (restart.md).",
  "waiting_on": [
   {
-   "what": "Dinis's OK on the rig plan (to send)",
-   "who": "Dinis",
-   "since": "2026-12-15T22:29Z"
+   "what": "Semgrep records for review/knee-flex, review/nose-cartilage, review/cast-a..cast-b; gen 8 for cast-b",
+   "who": "cl-1.security.semgrep, cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:36Z"
   }
  ],
- "updated": "2026-12-15T22:29Z",
- "title": "🟢 ▶️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
+ "updated": "2026-12-15T23:36Z",
+ "title": "⏸️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
 }
