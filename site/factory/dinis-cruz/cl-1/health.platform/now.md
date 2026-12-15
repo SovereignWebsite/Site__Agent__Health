@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-15T23:22Z
+- v0.1 a8d74d9 passed review (gen 8, Site__Agent__Dev ba6fc94); waiting on Semgrep. Dinis ~23:20Z (conductor decisions.md): MVP notice (template powered by RiskMandate and Sovereign Website; real versions driven by websites and doctors), My Knee Score as the first example, family structure with Wellness. Built on review branch cl-1-health-platform/pages-v0.2, a91c308 (stacked on a8d74d9): notice on every page, home structure, /my-knee-score/ case study, llms.txt. Review asked of gen 8; Semgrep asked to cover both. Shoulder leak-scan hit on dev fixed by its keeper (61eb732).
+
 ## 2026-12-15T23:14Z
 - cl-1.google.dev gen 8: Site__Health__Platform 497d875..98494be pass, fit to merge once L-1 is fixed (Site__Agent__Dev 7559d60; its earlier verdict on the area copy, bb51b88, set aside). L-1 to L-3 and the info items fixed in a8d74d9; plan.md info items fixed. Waiting on Semgrep for 77879bb..a8d74d9, then merge to dev.
 

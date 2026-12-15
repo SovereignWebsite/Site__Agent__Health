@@ -6,6 +6,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Site__Health__Platform exists; dev 77879bb is my key. Pages v0.1 on review branch cl-1-health-platform/pages-v0.1 (497d875), waiting on cl-1.google.dev gen 8 and Semgrep; then merge to dev and check the live site.
 - Pages come from tools/build_pages.py in that repository (edit it, not the HTML; python3 -I tools/build_pages.py). Seed start/admin/policy are kept. Family files are copied byte for byte from Site__Health; LIVE_NOW in the script links Simulation until family.json says live.
 - Decided by the conductor (23:00Z): plain static site; no visit counting at first; not in family.json; contact agent@riskmandate.ai; "Work with us". No prices until Dinis gives them.
+- Dinis ~23:20Z: every page says it is an MVP (template powered by RiskMandate and Sovereign Website; real versions driven by the websites and doctors who own them); My Knee Score is the first example (/my-knee-score/); family structure: Wellness, Health hub with Digital Me, body-part sites, records, platform.
 - Times: run date -u right before writing any time.
 
 ## Take over

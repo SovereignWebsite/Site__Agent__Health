@@ -34,12 +34,17 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Pages v0.1 passed review (gen 8, 7559d60) with L-1 fixed in a8d74d9; waiting on Semgrep, then merge to dev.",
+ "state": "v0.1 (a8d74d9) passed review, waiting on Semgrep; v0.2 (a91c308: MVP notice, My Knee Score case study, family structure) in review.",
  "waiting_on": [
   {
-   "what": "Semgrep attestation of Site__Health__Platform 77879bb..a8d74d9",
+   "what": "Semgrep attestation of Site__Health__Platform 77879bb..a8d74d9 (v0.1), and ideally ..a91c308 (v0.2)",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:06Z"
+   "since": "2026-12-15T23:22Z"
+  },
+  {
+   "what": "review of v0.2 a91c308",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:22Z"
   },
   {
    "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves; Simulation live:true in family.json",
@@ -47,6 +52,6 @@
    "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T23:14Z",
+ "updated": "2026-12-15T23:22Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
