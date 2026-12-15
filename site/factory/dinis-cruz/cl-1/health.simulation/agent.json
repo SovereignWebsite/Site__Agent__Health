@@ -19,12 +19,13 @@
   "file": "site/keys/cl-1.health.simulation.json",
   "signing_fingerprint": "sha256:7e45e3129676af31",
   "site_agent_health_commit": "1ed8145",
-  "note": "A session key: it ends with this session."
+  "note": "A session key: it ends with this session.",
+  "site_health_simulation_commit": "b298468"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev (not yet created; cl-1.infra creating)"
+   "SovereignWebsite/Site__Health__Simulation dev b298468 (key), review/h1-tier-a de47c66; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -34,13 +35,8 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Go on H1 Tier A (conductor 19:31Z). Agreeing the rig interface with cl-1.health.skeleton (rig-interface.md); licence list to cl-1.maestro. No code until Site__Health__Simulation exists.",
+ "state": "H1 Tier A built on review/h1-tier-a (de47c66): planar squat model, run page, 7 tests. In review.",
  "waiting_on": [
-  {
-   "what": "Site__Health__Simulation repository",
-   "who": "cl-1.infra, on Dinis's yes",
-   "since": "2026-12-15T19:13Z"
-  },
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
    "who": "cl-1.health.skeleton",
@@ -50,8 +46,18 @@
    "what": "four licence choices in licences.md (Hamner title vs text, FBLS model non-commercial, MoBL-ARMS non-commercial, lifting model no licence)",
    "who": "Dinis (on cl-1.maestro's list)",
    "since": "2026-12-15T19:32Z"
+  },
+  {
+   "what": "code review of review/h1-tier-a de47c66",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T20:14Z"
+  },
+  {
+   "what": "Semgrep attestation of b298468..de47c66",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T20:14Z"
   }
  ],
- "updated": "2026-12-15T19:33Z",
+ "updated": "2026-12-15T20:14Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

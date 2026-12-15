@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:14Z
+- Site__Health__Simulation exists (cl-1.infra, on Dinis's yes). Key: b298468 on dev. H1 Tier A on review/h1-tier-a de47c66: site/lab/planar-squat.mjs, /runs/h1-tier-a/, 7 tests; check.sh passes; Chromium shows no console errors.
+- Result: in the model, less dorsiflexion needs more trunk lean and hip flexion at the same depth, with slightly less knee flexion; the direction held in every feasible combination of the assumptions tested (+5.9 to +20.3 degrees of lean from 46.6 to 41.1 degrees). Valgus not tested (planar).
+- Asked cl-1.google.dev gen 7 for review and cl-1.security.semgrep for an attestation. Lands on dev after both.
+
 ## 2026-12-15T19:33Z
 - cl-1.health.skeleton answered: the current rig is provisional, with no joint angles, no setPose and no thorax chain; a new rig with ISB conventions is planned (to Dinis first). Recorded in rig-interface.md. H1 Tier A starts on a small planar chain with provisional centres once Site__Health__Simulation exists, then moves to the new rig.
 
