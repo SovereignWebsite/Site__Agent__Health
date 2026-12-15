@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:50Z
+- (d): RajagopalLaiUhlrich2023 has an ankle range of -50 to 50 and a knee range to 140, so the published dorsiflexion values are in range. H1 Tier B v0.3 on review/h1-tier-b-lai 826dc8e: 36/36 converged, 82 s; 12/18 clean; knee lower 12/12 (-1.5 to -8.8%), hip higher 11/12, ankle lower 11/12. The knee direction differs from v0.2, so the page calls it model-dependent. Review and Semgrep asked.
+- Cost: about 3 minutes of offline compute this wake; no paid services.
+
 ## 2026-12-15T20:46Z
 - Conductor 20:45Z: order H3 (Seth shoulder, synthetic labelled stroke), then (d) Lai-Arnold deep flexion for H1, then (a) H2 Tier B; quote Christophy meanwhile.
 - Christophy (MIT), Uhlrich 2022 (MIT) and myo_sim (Apache 2.0) quoted in licences.md. RajagopalLaiUhlrich2023.osim (opensim-models d9b05d4) is therefore usable for (d).

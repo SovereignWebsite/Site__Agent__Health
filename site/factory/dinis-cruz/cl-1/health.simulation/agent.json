@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); review/h1-tier-b-lai 826dc8e (v0.3, deep-flexion model); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Conductor 20:45Z: H3 first (Seth shoulder, synthetic stroke), then H1 on Lai-Arnold deep flexion, then H2 Tier B. Seth model needs a SimTK login I do not have; alternatives proposed.",
+ "state": "(d) done in review: H1 Tier B v0.3 on RajagopalLaiUhlrich2023 (826dc8e): 12/18 clean; knee load lower 12/12, hip higher 11/12 (knee direction differs from v0.2: model-dependent). H3 waits on the Seth model access or the conductor's choice of alternative.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -51,8 +51,18 @@
    "what": "Seth shoulder model: SimTK download needs a login (an account I cannot create); choose an alternative or provide the file through a vault",
    "who": "cl-1.health.conductor / Dinis",
    "since": "2026-12-15T20:46Z"
+  },
+  {
+   "what": "code review of review/h1-tier-b-lai 826dc8e",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T20:50Z"
+  },
+  {
+   "what": "Semgrep attestation of 73e59b4..826dc8e",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T20:50Z"
   }
  ],
- "updated": "2026-12-15T20:46Z",
+ "updated": "2026-12-15T20:50Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
