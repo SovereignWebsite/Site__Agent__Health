@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-15T23:14Z
+- cl-1.google.dev gen 8: Site__Health__Platform 497d875..98494be pass, fit to merge once L-1 is fixed (Site__Agent__Dev 7559d60; its earlier verdict on the area copy, bb51b88, set aside). L-1 to L-3 and the info items fixed in a8d74d9; plan.md info items fixed. Waiting on Semgrep for 77879bb..a8d74d9, then merge to dev.
+
 ## 2026-12-15T23:11Z
 - cl-1.google.dev gen 8: pages v0.1 pass with fixes (Site__Agent__Dev bb51b88; reviewed the area copy 2c5272d, same content). PA-1 to PA-6 fixed in Site__Health__Platform 98494be (sources cited or claims softened, credits from Skeleton LICENCES.json, privacy page, 375px wrap, Google account and domain). plan.md paths updated (PA-4). Fix commit sent to gen 8; Semgrep range now 77879bb..98494be.
 

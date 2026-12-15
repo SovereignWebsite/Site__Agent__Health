@@ -34,15 +34,10 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Plan approved (conductor 23:00Z). Site__Health__Platform attached; key 77879bb; pages v0.1 on review branch (497d875); waiting on review and Semgrep.",
+ "state": "Pages v0.1 passed review (gen 8, 7559d60) with L-1 fixed in a8d74d9; waiting on Semgrep, then merge to dev.",
  "waiting_on": [
   {
-   "what": "check of fix commit 98494be (pages v0.1 passed with fixes, bb51b88)",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:11Z"
-  },
-  {
-   "what": "Semgrep attestation of 77879bb..98494be",
+   "what": "Semgrep attestation of Site__Health__Platform 77879bb..a8d74d9",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:06Z"
   },
@@ -52,6 +47,6 @@
    "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T23:11Z",
+ "updated": "2026-12-15T23:14Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
