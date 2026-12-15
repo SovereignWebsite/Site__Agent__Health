@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev b298468 (key), review/h1-tier-a de47c66; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev b298468 (key), review/h1-tier-a 6b25cd7; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H1 Tier A built on review/h1-tier-a (de47c66): planar squat model, run page, 7 tests. In review.",
+ "state": "H1 Tier A on review/h1-tier-a 6b25cd7: gen 7 passed de47c66 with fixes SIM-1 to SIM-5, all fixed; Semgrep passed de47c66 (voided by the fix commit). Re-check and re-scan asked.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -48,16 +48,16 @@
    "since": "2026-12-15T19:32Z"
   },
   {
-   "what": "code review of review/h1-tier-a de47c66",
+   "what": "re-check of SIM-1 to SIM-5 fixes, review/h1-tier-a 6b25cd7",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:14Z"
+   "since": "2026-12-15T20:18Z"
   },
   {
-   "what": "Semgrep attestation of b298468..de47c66",
+   "what": "Semgrep attestation of b298468..6b25cd7",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:14Z"
+   "since": "2026-12-15T20:18Z"
   }
  ],
- "updated": "2026-12-15T20:14Z",
+ "updated": "2026-12-15T20:18Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## State (2026-12-15T20:14Z)
 - Keys: Site__Agent__Health 1ed8145, Site__Health__Simulation b298468. Area current; plan in research-plan.md; licences in licences.md; rig in rig-interface.md.
-- H1 Tier A on Site__Health__Simulation review/h1-tier-a (de47c66), waiting for gen 7 review and the Semgrep attestation, then squash to dev. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
+- H1 Tier A on Site__Health__Simulation review/h1-tier-a (6b25cd7, review fixes in), waiting for gen 7's re-check and a fresh Semgrep attestation, then squash to dev. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
 
 ## Take over
 1. In each clone: bash tools/setup-signing.sh cl-1.health.simulation@dinis <session URL>; a new generation's first commit adds only its key file.

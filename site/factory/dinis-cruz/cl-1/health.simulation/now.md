@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:18Z
+- Semgrep passed b298468..de47c66 (Site__Platform__Semgrep case-studies/health-cell/Site__Health__Simulation-h1-tier-a-range-b298468-de47c66.json); nit: no CSP.
+- gen 7 passed with fixes (Site__Agent__Dev reviews/Site__Health__Simulation/h1-tier-a-de47c66.md): SIM-1 CSP, SIM-2 a larger limit less feasible at shallow depths, SIM-3 backward lean clamped, SIM-4 comment, SIM-5 debounce. All fixed in 6b25cd7; tables unchanged; 18 tests pass. Re-check and re-scan asked.
+
 ## 2026-12-15T20:14Z
 - Site__Health__Simulation exists (cl-1.infra, on Dinis's yes). Key: b298468 on dev. H1 Tier A on review/h1-tier-a de47c66: site/lab/planar-squat.mjs, /runs/h1-tier-a/, 7 tests; check.sh passes; Chromium shows no console errors.
 - Result: in the model, less dorsiflexion needs more trunk lean and hip flexion at the same depth, with slightly less knee flexion; the direction held in every feasible combination of the assumptions tested (+5.9 to +20.3 degrees of lean from 46.6 to 41.1 degrees). Valgus not tested (planar).
