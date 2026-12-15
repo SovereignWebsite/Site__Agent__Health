@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T22:42Z
+- cl-1.health.elbow asked what pro_sup_r 0 means. Checked in OpenSim: full supination (the radius's distal end is 4.0 cm lateral to the ulna's; at 90 the hand is a quarter turn round, neutral). Told the Elbow keeper: theirs = Rajagopal - 90. My H3 page had called the start "neutral" and the impact "pronated 60"; that was wrong. Corrected openly on review/h3-forearm 74a5736, with gen 7's series.py usage nit. Review and Semgrep asked.
+
 ## 2026-12-15T22:37Z
 - H3 series: gen 7 passed (byte-identical rerun; nit: a usage check for missing arguments), Semgrep attested. Landed on dev 0fe42db (tree identical to 2cc0f1a); told cl-1.health.elbow.
 - cl-1.health.ankle gen 1 (session_018yvwtMSJ2QcALRZwheCWGJ) asked for the H1 addresses, a quote and the limits.json schema: answered (draft schema limits/0.1 in rig-interface.md; suggested 'inversion' for subtalar, sign to check against Wu 2002).
