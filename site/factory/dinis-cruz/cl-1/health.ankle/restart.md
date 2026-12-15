@@ -2,9 +2,9 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T22:33Z)
+## State (2026-12-15T22:35Z)
 - Gen 1 started. Keys: Site__Agent__Health fc12631, Site__Health__Ankle a4737e9, AgileCell__Service__Health 871a339 (sha256:0be40c0a0f36fdb8).
-- Next: family files from Site__Health 67e7ace on a review branch of Site__Health__Ankle; then the ankle page plan to the conductor (no building before a go).
+- Family bar on review: Site__Health__Ankle review/family 5c09e1d (gen 7 and Semgrep asked). Plan v0.1 in plan.md, sent to the conductor; build only after a go. Land review/family on dev once both pass.
 
 ## Take over
 1. Attach (push) Site__Health__Ankle and AgileCell__Service__Health; clone Site__Health__Skeleton read-only.

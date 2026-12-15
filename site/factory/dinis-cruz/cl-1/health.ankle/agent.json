@@ -34,8 +34,24 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Started. Keys published in all three repositories. Next: the health family files and bar on Site__Health__Ankle (on a review branch), then a plan for the ankle page to the conductor before building.",
- "waiting_on": [],
- "updated": "2026-12-15T22:33Z",
+ "state": "Keys published (fc12631, a4737e9, 871a339); area 93a7454. Family bar on Site__Health__Ankle review/family 5c09e1d, with cl-1.google.dev gen 7 and Semgrep. Ankle page plan v0.1 (plan.md) sent to the conductor; no building before a go.",
+ "waiting_on": [
+  {
+   "what": "Review of Site__Health__Ankle review/family 5c09e1d",
+   "who": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n)",
+   "since": "2026-12-15T22:33Z"
+  },
+  {
+   "what": "Semgrep attestation a4737e9..5c09e1d",
+   "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
+   "since": "2026-12-15T22:33Z"
+  },
+  {
+   "what": "Go on plan.md v0.1 and read access to the skeleton vault",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-15T22:35Z"
+  }
+ ],
+ "updated": "2026-12-15T22:35Z",
  "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)"
 }
