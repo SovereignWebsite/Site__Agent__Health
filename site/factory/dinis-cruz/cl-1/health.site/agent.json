@@ -41,8 +41,18 @@
    "what": "simulation.health.sovereignweb.site to serve HTTPS, then flip live:true in family.json and send the new hash to the conductor",
    "who": "cl-1.health.simulation / cl-1.infra",
    "since": "2026-12-15T21:57Z"
+  },
+  {
+   "what": "agreement on the hub first-screen plan (sent 22:5xZ): stages A shell+themes+routes, B interactive Digital Me from the cast module, C platform move; questions on 'Check in' and moving home content to /check-up/",
+   "who": "cl-1.health.conductor (Dinis)",
+   "since": "2026-12-15T22:55Z"
+  },
+  {
+   "what": "platform.health.sovereignweb.site repository; agree which seed pages move (start, agents, admin, policy)",
+   "who": "cl-1.health.platform, cl-1.infra",
+   "since": "2026-12-15T22:55Z"
   }
  ],
- "updated": "2026-12-15T22:32Z",
+ "updated": "2026-12-15T22:55Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

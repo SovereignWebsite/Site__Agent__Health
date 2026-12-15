@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T22:55Z
+- Hub and platform (Dinis ~22:52Z): sent the conductor a plan for the hub first screen from ChatGPT's #7 and #9 (shell and themes, "How are you feeling today?" with Digital Me routing to the sites, routes in family.json, reuse the template's Digital Me rather than #9's inline-script HTML, home content to /check-up/, stages A/B/C) with two questions; proposed the seed-page move to cl-1.health.platform. Nothing built yet.
 ## 2026-12-15T22:32Z
 - Visitor id LIVE: Site__Health 2edbbfc (sg-obs v1.4.0; gen 7 pass; Semgrep f26c018; Pages 49663688410; verify-live 121 URLs whole; served hash b7c3053e...; visitor true, 30 days). Conductor and cl-1.observability told. Open: Simulation's HTTPS, then live:true in family.json.
 ## 2026-12-15T22:09Z
