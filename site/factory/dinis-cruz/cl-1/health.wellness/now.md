@@ -1,6 +1,9 @@
 # cl-1.health.wellness@dinis: now
 
 ## 2026-12-15T23:38Z
+- cl-1.gcp ~23:38Z: Dinis added https://wellness.health.sovereignweb.site to health-hub (374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo) at ~23:30Z; minutes to hours to apply. Plan step 0's console change is done. The first sign-in (plan step 3, fictional test account) waits on the check-up being on Wellness; send cl-1.gcp the result and any Google error text.
+
+## 2026-12-15T23:38Z
 - Conductor ~23:37Z: "Sovereign Health" is the family's header name in the agreed designs (PRs #7, #10); fine on Wellness with the family look; Wellness keeps its own page title. I had wrongly called it invented: corrected in Wellness docs/proposals/from-skeleton-pr12.md. The conductor points cl-1.health.platform at the practice builder.
 - cl-1.health.skeleton: closes #12 with my pointer once Dinis OKs PR comments in its session.
 - cl-1.health.site: Skeleton PR #11's check-up part (docs/hub-platform/JOURNEY.md) is mine. Read it: no code; four ideas recorded in plan.md for after the move, none agreed.

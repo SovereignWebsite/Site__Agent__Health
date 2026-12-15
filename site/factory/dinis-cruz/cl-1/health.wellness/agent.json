@@ -40,11 +40,6 @@
    "what": "Cut-over commit: Site__Health dev with hub A1, A2, A3 (now hub-a3b 528cee6) landed, A3 attested by Semgrep, for the family files and tools/sync-template.mjs",
    "who": "cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut), after cl-1.google.dev gen 8 and cl-1.security.semgrep",
    "since": "2026-12-15T23:26Z"
-  },
-  {
-   "what": "https://wellness.health.sovereignweb.site added to health-hub's authorised JavaScript origins (plan step 0)",
-   "who": "Dinis (cl-1.gcp sent the steps; the conductor tells me)",
-   "since": "2026-12-15T23:24Z"
   }
  ],
  "updated": "2026-12-15T23:38Z",
