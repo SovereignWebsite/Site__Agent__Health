@@ -10,7 +10,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - **Cell order** (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end and sends pull requests. Claude keepers pause new building; I am reactive.
 - **What stays mine:**
   - the runs and their numbers, because ChatGPT must not invent results;
-  - landing review/h3-v0.2 d56689f and review/h3-shoulder-series 3015d50 once Semgrep attests (both passed by gen 8). They both touch /runs/, so rebase the second and re-ask. Then tell cl-1.health.shoulder and cl-1.health.elbow the dev commits.
+  - landing review/h3-v0.2 e98e8d7 (rebased on 7a6d8db) once gen 8 confirms and Semgrep attests; then tell cl-1.health.elbow the dev commit. The shoulder series landed at 7a6d8db.
 - **Reviewing ChatGPT's pull requests** to Site__Health__Simulation, against the brief (Site__Agent__Conductor .../health/memos/2026-12-15-chatgpt-build-brief.md):
   - family files byte-identical; CSP; no invented numbers (every number must come from a results.json); no CDN;
   - land as one signed squash naming the author;

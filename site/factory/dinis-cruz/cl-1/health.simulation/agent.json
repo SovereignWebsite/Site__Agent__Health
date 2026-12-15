@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series 3015d50 (gen 8 pass); review/h3-v0.2 d56689f (gen 8 pass at 47d3561, fixes in); https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev 7a6d8db; review/h3-v0.2 e98e8d7 (rebased; gen 8 passed d56689f); https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Paused (cell order, Dinis ~23:31Z: ChatGPT builds the sites, Claude keepers pause new building). Runs stay mine. To land when Semgrep attests: review/h3-v0.2 d56689f and review/h3-shoulder-series 3015d50 (both passed by gen 8). v0.2b specified in h3-v0.2-plan.md, not built. Role now: review and merge ChatGPT pull requests to Site__Health__Simulation against the brief; scripts also to gen 8 and Semgrep.",
+ "state": "Paused (cell order). The shoulder series landed (7a6d8db); Shoulder keeper told. H3 v0.2 stage 1 rebased to e98e8d7: waiting for gen 8 to confirm and Semgrep to attest 7a6d8db..e98e8d7, then land.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -63,16 +63,16 @@
    "since": "2026-12-15T23:10Z"
   },
   {
-   "what": "re-check of review/h3-v0.2 d56689f",
+   "what": "confirmation that the pass carries to rebased review/h3-v0.2 e98e8d7",
    "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-15T23:16Z"
+   "since": "2026-12-15T23:39Z"
   },
   {
-   "what": "Semgrep attestations of 6480fc3..3015d50 and 6480fc3..d56689f",
+   "what": "Semgrep attestation of 7a6d8db..e98e8d7",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:16Z"
+   "since": "2026-12-15T23:39Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-15T23:39Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
