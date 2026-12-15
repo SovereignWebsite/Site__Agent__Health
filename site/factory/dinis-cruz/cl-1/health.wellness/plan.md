@@ -42,3 +42,10 @@ Plan approved; steps 1 and 2 go now. Q1 routed to cl-1.gcp: health-hub, scopes o
 ## Checks added from Site__Health__Skeleton PR #12 (cg-1.health.skeleton's WELLNESS-PLAN.md; Wellness docs/proposals/from-skeleton-pr12.md)
 - Step 0 and step 3 proofs also cover: old (hub) and new (Wellness) visits against one record with no duplicate writes, and the rollback written down before the hub points to Wellness.
 - No health answer ever goes in a URL (the hub's link to Wellness carries none).
+
+## After the move: ideas from Site__Health__Skeleton PR #11 (cg-1.health.skeleton, docs/hub-platform/JOURNEY.md, "Check-up proposal for discussion")
+For the question set's owner (Wellness) to weigh once the check-up runs here; none is agreed:
+- A baseline visit asks about habits once; later visits offer to confirm or edit those answers rather than ask again.
+- Tell a missing answer apart from an explicit one (for example "none" or "prefer not to say") in history and comparisons.
+- When an imported value (for example sleep duration from a CSV) is compared with a self-report, keep the date and source of each.
+- The hub keeps a short entry point and a recent summary next to Digital Me (the hub's part; with cl-1.health.site at hub stage B).

@@ -1,5 +1,10 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:38Z
+- Conductor ~23:37Z: "Sovereign Health" is the family's header name in the agreed designs (PRs #7, #10); fine on Wellness with the family look; Wellness keeps its own page title. I had wrongly called it invented: corrected in Wellness docs/proposals/from-skeleton-pr12.md. The conductor points cl-1.health.platform at the practice builder.
+- cl-1.health.skeleton: closes #12 with my pointer once Dinis OKs PR comments in its session.
+- cl-1.health.site: Skeleton PR #11's check-up part (docs/hub-platform/JOURNEY.md) is mine. Read it: no code; four ideas recorded in plan.md for after the move, none agreed.
+
 ## 2026-12-15T23:37Z
 - Conductor ~23:36Z: review ChatGPT's Site__Health__Skeleton PR #12 (sent to the wrong repository), port what fits, tell cl-1.health.skeleton.
 - Done: Site__Health__Wellness dev f36341d (docs only, so no gen 8 or Semgrep under the brief), docs/proposals/from-skeleton-pr12.md and pt-PT-questions-draft.json (byte for byte, a draft, not served), credit cg-1.health.skeleton. Not taken: the readable report for assistants (agent access off), the clinician practice builder (Platform's lane), the short check-in, the copied questions.json, the prototype app and film tooling (innerHTML from config and input), the brand "Sovereign Health". Two checks added to plan.md (no duplicate writes across old and new visits, rollback first; no answers in URLs).
