@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev e4d7591 (H1 Tier A); review/h2-tier-a a6a4a56; review/h1-tier-b 0673a86; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev ac3d51a (H1 Tier A, H2 Tier A); review/h1-tier-b cb3192c (rebased); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H2 Tier A: Semgrep passed 16cf819; gen 7 passed with fixes H2-1 to H2-9, all in a6a4a56; re-check and re-scan asked. H1 Tier B (0673a86) in review.",
+ "state": "H2 Tier A landed (ac3d51a, tree identical to the reviewed and attested a6a4a56). H1 Tier B rebased to cb3192c: gen 7 review in progress; Semgrep passed 0673a86, re-attest of ac3d51a..cb3192c asked.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -48,26 +48,16 @@
    "since": "2026-12-15T19:32Z"
   },
   {
-   "what": "re-check of H2-1 to H2-9 fixes, review/h2-tier-a a6a4a56",
+   "what": "code review of review/h1-tier-b (now cb3192c)",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:33Z"
+   "since": "2026-12-15T20:35Z"
   },
   {
-   "what": "Semgrep attestation of e4d7591..a6a4a56",
+   "what": "Semgrep re-attestation of ac3d51a..cb3192c",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:33Z"
-  },
-  {
-   "what": "code review of review/h1-tier-b 0673a86",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:31Z"
-  },
-  {
-   "what": "Semgrep attestation of e4d7591..0673a86",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:31Z"
+   "since": "2026-12-15T20:35Z"
   }
  ],
- "updated": "2026-12-15T20:33Z",
+ "updated": "2026-12-15T20:35Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

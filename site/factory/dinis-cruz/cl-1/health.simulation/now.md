@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:35Z
+- H2 Tier A: gen 7 re-check passed, Semgrep attested e4d7591..a6a4a56. Landed on Site__Health__Simulation dev ac3d51a (one signed squash, tree identical to a6a4a56; check.sh passes).
+- H1 Tier B rebased onto ac3d51a: cb3192c (only site/runs/index.html differs: both links). Review continues; Semgrep re-attest asked.
+
 ## 2026-12-15T20:33Z
 - H2 Tier A: Semgrep passed e4d7591..16cf819. gen 7 passed with fixes (Site__Agent__Dev reviews/Site__Health__Simulation/h2-tier-a-16cf819.md): dead knee branch, moment sign wording, weak hand check (6 mutations survived), +13.7 not +13.6 N m, minus signs, full MIT notice. All fixed in a6a4a56 (28 tests); re-check and re-scan asked.
 
