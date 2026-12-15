@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:55Z
+- cl-1.health.site: Wellness is in family.json (after Health, live, no regions; Platform joined too), Site__Health hub-a3b 3b60e77. family.json sha256 06db6865c4921ebbaef68ad96ce7dcb910bab4f65eb6214cc6b877afd8fdb8a4 supersedes 0633e339 and d59df53f; health-family.css 2c1a522b... and .mjs 282ad692... unchanged. Pin only after Semgrep attests hub-a3b; the dev commit follows.
+
 ## 2026-12-15T23:53Z
 - https://wellness.health.sovereignweb.site/ serves HTTPS (cl-1.infra 23:53Z; checked: 200). Asked cl-1.health.site to add Wellness to family.json and send the new hash. No open PRs on Site__Health__Wellness at 23:47Z.
 
