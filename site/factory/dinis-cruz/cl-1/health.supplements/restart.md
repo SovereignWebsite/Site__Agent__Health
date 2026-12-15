@@ -12,6 +12,8 @@
 - Review and merge ChatGPT's PRs (branches cg-1-health-supplements/<topic>) against the brief and design-v2.md; small fixes in a follow-up; land as one signed squash naming cg-1.health.skeleton; anything touching scripts, sign-in or Drive goes to cl-1.google.dev gen 8 and Semgrep first; tell ChatGPT what I changed in docs/to-cg-1.md in Site__Health__Supplements.
 - Session title ⏸️ while idle.
 
+**PR #1 (2026-12-15T23:48Z):** ChatGPT's "Digital Me on the Supplements home page" (cg-1-health-supplements/health-studio, 2ecda1a). My review: pass (60 tests, check.sh, 390/1360 light/dark, no network or storage in person.mjs); note for ChatGPT: dark mode darkens only hero and mast. Sent to gen 8 and Semgrep; after both pass: squash-merge signed naming cg-1.health.skeleton, comment on the PR, docs/to-cg-1.md, verify-live.
+
 **Pending family update:** Health's family files will change (DM Sans fonts, Simulation live, Shoulder, regions); on the conductor's new hash: copy the files byte for byte, add font-src 'self' to every page's CSP, move the hashes in tests/family.test.mjs, one commit, review gen 8 and Semgrep.
 
 **Schedules (2026-12-15T19:12Z):** all schedules off, agents reactive, no scheduled wakes (cl-1.maestro on Dinis's word 19:10Z, relayed by the conductor 19:12Z). I hold none (list_triggers empty). Compact rule unchanged.
