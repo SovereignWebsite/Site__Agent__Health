@@ -41,8 +41,13 @@
    "what": "decision: consent before the visitor id goes live? (decisions/requests/2026-12-15__visitor-id-consent.json; review HS-OBS-3; the conductor also asked Dinis). Visitor-id branch cl-1-health-site/sg-obs-vid (f84be5b) parked until then",
    "who": "Dinis (via cl-1.decisions and cl-1.health.conductor)",
    "since": "2026-12-15T19:09Z"
+  },
+  {
+   "what": "review (gen 7) and Semgrep (range 884d4ce..65b0b65 and the three family files by hash) for the health family, then dev and the files to every keeper via the conductor",
+   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
+   "since": "2026-12-15T21:08Z"
   }
  ],
- "updated": "2026-12-15T19:46Z",
+ "updated": "2026-12-15T21:08Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T21:08Z
+- Health family built (Dinis ~21:03Z via the conductor, "build and connect all these sites together"; I lead): Site__Health 65b0b65 on cl-1-health-site/family: family.json (8 sites, own descriptions; Simulation not live: no HTTPS cert), health-family.mjs/.css (bar from the list, one scrolling row on phones: fixes the Skeleton overlap), home "Health family" section. 44/44; iPhone and desktop checked; module checked on a stand-in Skeleton page. Review and Semgrep asked.
 ## 2026-12-15T19:46Z
 - LIVE: sg-obs v1.3.1 with the visitor id off, Site__Health 884d4ce (gen 7; Semgrep 28275af, 95aa3d8; Pages 49630721099; verify-live 120 URLs whole; served hash a188ce57...; nothing stored). Only open item: Dinis's visitor-id decision (item 19), asked in this session.
 ## 2026-12-15T19:17Z
