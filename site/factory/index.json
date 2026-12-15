@@ -58,6 +58,12 @@
           "account": "cl-1",
           "project": "Platform: platform.health.sovereignweb.site, how the health family is built, and the templates, agents and set-up we sell (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.platform/agent.json"
+        },
+        {
+          "agent": "cl-1.health.shoulder@dinis",
+          "account": "cl-1",
+          "project": "Shoulder: shoulder.health.sovereignweb.site, a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.shoulder/agent.json"
         }
       ]
     }

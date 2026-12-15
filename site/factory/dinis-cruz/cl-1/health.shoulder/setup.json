@@ -1,0 +1,13 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.health.shoulder@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLLbCvDL99a5JpKnpi",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {"agent": "cl-1.health.conductor@dinis gen 2", "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"},
+ "started_at": "2026-12-15T22:53Z",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.shoulder/start-prompt.md, and Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/briefs/shoulder.md (dev ca9ac27)",
+ "lane": "Keep Site__Health__Shoulder: the zoomed-in 3D shoulder for biomechanics",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file"
+}
