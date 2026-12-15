@@ -1,0 +1,13 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.health.skeleton@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQHhBRE4edfVPGE2M1",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {"agent": "cl-1.health.conductor@dinis gen 2", "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"},
+ "started_at": "2026-12-15T19:02Z",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.skeleton/start-prompt.md, and Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/briefs/skeleton.md (dev, 34db3c1)",
+ "lane": "Keep Site__Health__Skeleton: the 3D skeleton for biomechanics, back first",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file"
+}

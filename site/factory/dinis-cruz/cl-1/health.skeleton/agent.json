@@ -1,0 +1,38 @@
+{
+ "agent": "cl-1.health.skeleton@dinis",
+ "name": "cl-1.health.skeleton",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Site__Health__Skeleton at skeleton.health.sovereignweb.site: a 3D animated human skeleton for biomechanics in the browser, the back first",
+ "role": "Keeper of Site__Health__Skeleton in the health cell; role.md",
+ "session": "https://claude.ai/code/session_018yvwtQHhBRE4edfVPGE2M1",
+ "started": "2026-12-15T19:02Z",
+ "started_by": {
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+  "basis": "Dinis in cl-1.health.conductor's session, 15 Dec 2026 ~17:14Z, ~17:16Z, ~17:18Z and ~19:02Z (https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/health/decisions.md); confirmed by Dinis in this session, 15 Dec 2026 ~19:06Z: 'Yes. Go ahead'"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.health.skeleton.json",
+  "signing_fingerprint": "sha256:757dc4d1f97a4324",
+  "site_health_skeleton_commit": "7771611",
+  "site_agent_health_commit": "bf56cf6",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+  "work": ["SovereignWebsite/Site__Health__Skeleton dev at bd19550, https://skeleton.health.sovereignweb.site"],
+  "read": ["SovereignWebsite/AgileCell__Service__Health (the cell)"]
+ },
+ "state": "Landed cg-1.health.skeleton's PRs #1 and #2 as one signed squash commit (bd19550): /experiments/atlas/ (motion atlas) and /experiments/atlas-01/ (Atlas 01), linked from the home page. Landed before review at Dinis's ask to see it live; review and Semgrep asked after.",
+ "waiting_on": [
+  {"what": "code review of Site__Health__Skeleton bd19550", "who": "cl-1.google.dev gen 7", "since": "2026-12-15T19:10Z"},
+  {"what": "Semgrep attestation of bd19550", "who": "cl-1.security.semgrep", "since": "2026-12-15T19:10Z"},
+  {"what": "my write key for vault health-skeleton-assets, sealed to my key", "who": "cl-1.health.conductor", "since": "2026-12-15T19:10Z"}
+ ],
+ "updated": "2026-12-15T19:10Z",
+ "title": "🟢 ▶️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
+}

@@ -28,6 +28,12 @@
           "account": "cl-1",
           "project": "Health: health.sovereignweb.site, the main wellness site, a white label of the health-check template, data in the person's own Drive (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
+        },
+        {
+          "agent": "cl-1.health.skeleton@dinis",
+          "account": "cl-1",
+          "project": "Skeleton: skeleton.health.sovereignweb.site, a 3D animated human skeleton for biomechanics, the back first (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.skeleton/agent.json"
         }
       ]
     }
