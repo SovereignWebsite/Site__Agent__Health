@@ -34,7 +34,7 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Pages v0.1 and v0.2 passed review (gen 8: ba6fc94, 4b945be); branch head 29967ca; waiting on Semgrep, then merge to dev.",
+ "state": "Paused for new building (Dinis ~23:31Z). v0.1 and v0.2 passed review, waiting on Semgrep to land. Reviews ChatGPT PRs in Site__Health__Platform.",
  "waiting_on": [
   {
    "what": "Semgrep attestation of Site__Health__Platform 77879bb..29967ca",
@@ -47,6 +47,6 @@
    "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T23:26Z",
- "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
+ "updated": "2026-12-15T23:35Z",
+ "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }

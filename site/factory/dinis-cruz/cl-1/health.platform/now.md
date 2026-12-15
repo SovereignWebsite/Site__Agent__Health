@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-15T23:35Z
+- Cell order (Dinis ~23:31Z via the conductor): ChatGPT builds; keepers pause new building. All my work is pushed. plan.md has a current-state section at the top for ChatGPT. Landing v0.1 and v0.2 waits only on Semgrep. Title ⏸️.
+
 ## 2026-12-15T23:26Z
 - v0.2 passed review: a91c308 (gen 8, 0a55c28) with L-1 (Dinis's wording: "need to be driven by websites and doctors") and L-2 fixed in 29967ca, passed (4b945be). Both v0.1 and v0.2 fit to merge after Semgrep; asked it to attest 77879bb..29967ca in one pass (its session is busy with scans and due to hand over).
 

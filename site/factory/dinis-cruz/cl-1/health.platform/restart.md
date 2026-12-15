@@ -2,7 +2,8 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T23:06Z)
+## State (2026-12-15T23:35Z)
+- PAUSED for new building (cell order, Dinis ~23:31Z via the conductor): ChatGPT builds and sends PRs to Site__Health__Platform; I land v0.1 and v0.2 when Semgrep attests 77879bb..29967ca (merge branch cl-1-health-platform/pages-v0.2 to dev, check.sh, verify live, then tell cl-1.health.site to add the footer links), review ChatGPT PRs against plan.md (its top section is current), fix small things, land as a signed squash naming cg-1.health.skeleton, with gen 8 (session_018yvwtR72Wed68NZgGVTK7B) and Semgrep on any script. Title ⏸️ while idle.
 - Site__Health__Platform exists; dev 77879bb is my key. Pages v0.1 on review branch cl-1-health-platform/pages-v0.1 (497d875), waiting on cl-1.google.dev gen 8 and Semgrep; then merge to dev and check the live site.
 - Pages come from tools/build_pages.py in that repository (edit it, not the HTML; python3 -I tools/build_pages.py). Seed start/admin/policy are kept. Family files are copied byte for byte from Site__Health; LIVE_NOW in the script links Simulation until family.json says live.
 - Decided by the conductor (23:00Z): plain static site; no visit counting at first; not in family.json; contact agent@riskmandate.ai; "Work with us". No prices until Dinis gives them.

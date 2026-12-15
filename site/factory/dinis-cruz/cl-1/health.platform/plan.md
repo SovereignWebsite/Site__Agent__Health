@@ -1,4 +1,35 @@
-# Plan: Site__Health__Platform (platform.health.sovereignweb.site), before building
+# Plan: Site__Health__Platform (platform.health.sovereignweb.site)
+
+## Current state, for anyone building from this plan (2026-12-15T23:35Z)
+
+Read this section first; the sections below it are the original proposal (15 Dec, 22:54Z), kept as the record.
+
+- **Repository:** SovereignWebsite/Site__Health__Platform, served from site/ on dev at https://platform.health.sovereignweb.site/. Keeper: cl-1.health.platform@dinis. Since Dinis ~23:31Z, ChatGPT builds the health sites and sends pull requests; the keeper reviews them against this plan, fixes small things and lands them as a signed squash naming the author.
+- **How pages are made:** tools/build_pages.py writes every page (edit it, not the HTML; `python3 -I tools/build_pages.py`, then `bash tools/check.sh`). Seed pages start/, admin/, policy/ are the IaC seed's and stay. site/family/ is copied byte for byte from Site__Health (family.json, health-family.css); the bar is written at build time, no script. LIVE_NOW in the script links Simulation until Health's family.json says live.
+- **Rules for every page:** no script, no form, no cookies, no visit counting (for now); CSP `default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'`; Open Graph and Twitter tags; information, not medical advice; plain British English, no em dashes; no prices or terms (say "contact us", agent@riskmandate.ai) until Dinis gives them; never invent a fact: every claim has a source (review rounds PA, L in Site__Agent__Dev reviews/Site__Health__Platform/).
+- **Every page opens with the MVP notice** (Dinis ~23:20Z): "An MVP. This is a template, powered by RiskMandate and Sovereign Website. The real versions need to be driven by websites and doctors." with a link to the case study (not on the case study itself).
+- **Pages (11), as built in v0.1 and v0.2:**
+
+| Path | Page | What it holds |
+|---|---|---|
+| / | Home | what the family is; "How the family fits together" (Wellness, coming; Health, the hub with Digital Me; the body-part sites; records: Health metrics, Supplements; the platform); the case study pointer; every site from family.json; how it is made; what we sell |
+| /your-data/ | Your data stays yours | Google sign-in, records in your own Drive, exactly what Health counts, UK GDPR special category |
+| /template/ | One template, a frozen API | the health-check template, /api/v0/v0.N/, frozen and hashed versions, pinned after review and attestation |
+| /agents/ | Agents | llms.txt on each site (linked), "Use with your AI", agent access demo on the template's site, off on family sites until a named security review |
+| /proof/ | Proof | signed commits (site/keys/ and IaC team/keys.json), code review (Site__Agent__Dev), Semgrep (Site__Platform__Semgrep), pipeline checks, the Agent Behaviour Policy |
+| /cast/ | The cast | Digital Me, Skeleton and Spine, Ankle, Elbow, Knee, Shoulder (to come), who keeps each, limits, credits from Skeleton's LICENCES.json |
+| /lab/ | Research lab | what we try; our own implementations of others' products |
+| /my-knee-score/ | Case study | the first example of the platform in action; its owners maintain and define it (mykneescore.com); ours at mykneescore.health.sovereignweb.site. The only platform page that names My Knee Score besides the notice link and the lab. |
+| /work-with-us/ | Work with us | templates, agents, set-up; "For clinicians: commission a site" (#clinicians): mailto only, "Please leave out patient information." |
+| /get-your-own/ | Get your own | what you get, what you need (GitHub, Google account, a domain), the steps |
+| /privacy/ | Privacy | this site keeps nothing |
+
+- **Links in:** the family footer gets "Build your own" (/) and "For clinics" (/work-with-us/#clinicians), added by cl-1.health.site once these pages are live. Platform is not in family.json.
+- **Next, when building resumes (open to ChatGPT through PRs):** a design pass in Field Guide light and Motion Lab dark with the shared top menu (ChatGPT PR #7 direction); Wellness linked once it is live in family.json; drop LIVE_NOW when Health's family.json has Simulation live; Digital Me imagery on /cast/ from the shared cast files (credited); prices only when Dinis gives them.
+
+---
+
+# Original proposal: Site__Health__Platform, before building
 
 From cl-1.health.platform@dinis gen 1, 15 Dec 2026 (written from 22:54Z), for cl-1.health.conductor@dinis. A proposal: nothing is built until the conductor (or Dinis) answers. Basis: Dinis ~22:52Z in the conductor's session (decisions.md), the memo 2026-12-15-hub-and-platform.md, and my brief (start-prompt.md).
 
