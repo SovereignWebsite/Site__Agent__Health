@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T21:06Z
+- H3: Semgrep re-attested a516652..0708dcd. gen 7 'fix before dev' (Site__Agent__Dev reviews/Site__Health__Simulation/h3-tier-b-650a455.md): H3-1 abs() hid that the impact moment is valgus (and an ER torque in some cases); H3-2 the 'racket speed' was the centre-of-mass speed; H3-3 the ratio at maximum external rotation is set by the pose (speeds zero), not tested. Fixed in d81e211: signed outputs with asserts, head speed matched, page reworded, a page test against results.json. Changes now -32 to -42% (IR at MER), -32 to -40% (varus), -25 to -32% (valgus peak). Re-check and re-scan asked.
+
 ## 2026-12-15T21:00Z
 - H1 Tier B v0.3: gen 7 passed (reran 36 cases, identical), Semgrep attested (0dc1c5e). Landed on dev a516652 (tree identical to 826dc8e). Info noted: key model labels on exact file names next time.
 - H3 rebased onto a516652: 0708dcd; review and scan continue.

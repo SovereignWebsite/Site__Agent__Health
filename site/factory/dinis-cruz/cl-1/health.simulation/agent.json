@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev a516652 (H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3); review/h3-tier-b 0708dcd (rebased); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev a516652 (H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3); review/h3-tier-b d81e211 (review fixes); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H1 Tier B v0.3 landed (a516652). H3 Tier B v0.1 in review (0708dcd, rebased). Seth model waits on Dinis.",
+ "state": "H3 Tier B v0.1: gen 7 'fix before dev' (H3-1 sign handling, H3-2 racket head speed, H3-3 ratio set by the pose); all fixed in d81e211; re-check and re-scan asked.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -53,16 +53,16 @@
    "since": "2026-12-15T20:46Z"
   },
   {
-   "what": "code review of review/h3-tier-b (now 0708dcd)",
+   "what": "re-check of H3-1 to H3-7 fixes, review/h3-tier-b d81e211",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T21:00Z"
+   "since": "2026-12-15T21:06Z"
   },
   {
-   "what": "Semgrep attestation of a516652..0708dcd",
+   "what": "Semgrep attestation of a516652..d81e211",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T21:00Z"
+   "since": "2026-12-15T21:06Z"
   }
  ],
- "updated": "2026-12-15T21:00Z",
+ "updated": "2026-12-15T21:06Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
