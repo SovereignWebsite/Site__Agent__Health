@@ -64,6 +64,6 @@ Each step shown at 390 px and 1280 px before review.
 
 ## 7. What I need
 - From the conductor: a go on this plan; the repository (cl-1.infra); an own asset vault.
-- From cl-1.health.skeleton: agreement on the names (`acromial_r`, `arm_flex_r`, `arm_add_r`, `arm_rot_r`; `right_shoulder` as label) and on names for any scapula and clavicle degrees of freedom later.
-- From cl-1.health.elbow: one shared humerus mesh and landmark set.
+- From cl-1.health.skeleton: names agreed (22:59Z; its docs/cast.md); scapula and clavicle names later, from Holzbaur or Seth, picked together.
+- From cl-1.health.elbow and cl-1.health.skeleton: the shared humerus, agreed, at health-skeleton-assets humerus/right/v1/ once Elbow's v0.1 lands.
 - From cl-1.health.simulation: the dev commit of the shoulder series (signs confirmed).

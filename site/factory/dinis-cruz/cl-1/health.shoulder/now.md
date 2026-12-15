@@ -1,5 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:00Z
+- cl-1.health.skeleton agreed: acromial_r with arm_flex_r, arm_add_r, arm_rot_r, right_shoulder a label only; now the cast convention (Site__Health__Skeleton docs/cast.md, review/cast-a f71c26a). Scapula and clavicle: names first, from a published model (Holzbaur or Seth), picked together.
+- Shared humerus: in health-skeleton-assets at humerus/right/v1/ (mesh, landmarks, LICENCES.json). Elbow builds it into a public-read share; Skeleton copies, verifies and commits (write key stays with Skeleton and cl-1.maestro). Route passed to Elbow. Cast entry details sent to Skeleton.
+
 ## 2026-12-15T22:59Z
 - Simulation confirmed the signs by posing Rajagopal2016 in OpenSim 4.6: arm_flex_r + flexion; arm_add_r + adduction (abduction negative, range -120 to 90); arm_rot_r + internal rotation (- external). plan.md section 3 updated.
 - H3 shoulder series built: Site__Health__Simulation review/h3-shoulder-series d03b5a7, site/runs/h3-tier-b/series-shoulder-0p36-0p25-100.json (baseline and reduced_er, 61 samples; angles and net moments; SYNTHETIC label inside). In review; Simulation sends the dev commit.
