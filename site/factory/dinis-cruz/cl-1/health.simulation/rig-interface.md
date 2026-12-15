@@ -67,4 +67,9 @@ From the model file, and by posing Rajagopal2016 (d9b05d4) in the anatomical pos
 - **`wrist_flex_r` positive is flexion.**
 - **`wrist_dev_r` positive is ulnar deviation:** +20° moves the hand tip 2.7 cm medially, so radial deviation is negative.
 - **Joint:** `radius_hand_r` is a UniversalJoint with its coordinates in the order flexion, then deviation. Its frames are oriented (−1.5708, 0, −1.5708).
-- **Not yet tested:** the order of the rotations themselves. As I understand Simbody's universal joint, it is x, then the rotated y.
+- **Rotation order, tested in OpenSim** (right arm hanging, `pro_sup_r` 0; ground x forward, y up, z lateral). The unit vector from the wrist centre to the hand tip:
+  - at flexion 0, deviation 0: (0, −1, 0);
+  - at flexion 40, deviation 0: (0.6428, −0.7660, 0);
+  - at flexion 0, deviation 20: (0, −0.9397, −0.3420);
+  - at flexion 40, deviation 20: (0.6040, −0.7198, −0.3420).
+  This is body-fixed flexion first, then deviation about the moved axis, which matches the Elbow rig.

@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:13Z
+- gen 8 passed the shoulder series at 3015d50 (Site__Agent__Dev b8dd6eb). Follow-ups for a later change: SIM-7, check every moment sample or a hash; SIM-8, record when er_peak happens in results.json, or say it was seen only in the replayed case. Waiting on Semgrep.
+- Wrist rotation order tested in OpenSim (flexion first, then deviation about the moved axis) and sent to cl-1.health.elbow; recorded in rig-interface.md. The conductor's cast loading rule (connect-src only skeleton.health..., checked against a same-origin cast.json) does not apply: no cast characters on Simulation pages.
+
 ## 2026-12-15T23:10Z
 - gen 8 (Site__Agent__Dev bd93668): the shoulder series passed with fixes. Done in 3015d50: every column tested, "ER peak late in the stroke, not at impact", Euler axes stated, the -270 N m impact adduction moment discussed. Shoulder keeper told not to quote "at impact".
 - cl-1.health.elbow answered for v0.2b: backhand first (wrist about 20 degrees extended against 10-15 flexed and flexing; Blackwell and Cole 1994, to be read before citing), its fields, t_impact and ball_contact. Wrist signs and ranges sent and recorded in rig-interface.md (wrist_dev + is ulnar).

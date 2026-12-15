@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Shoulder series: gen 8 passed with fixes, all in 3015d50; re-check and re-scan asked. H3 v0.2 stage 1 in review with gen 8. v0.2b planned with cl-1.health.elbow (backhand first, wrist extended against flexing).",
+ "state": "Shoulder series: gen 8 passed 3015d50 (follow-ups SIM-7, a check on every moment sample, and SIM-8, er_peak timing, for a later change); waiting on Semgrep. H3 v0.2 stage 1 with gen 8. Wrist rotation order tested and sent to Elbow.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -63,9 +63,9 @@
    "since": "2026-12-15T22:59Z"
   },
   {
-   "what": "code review of review/h3-shoulder-series (fixes in 3015d50) and review/h3-v0.2 47d3561",
+   "what": "code review of review/h3-v0.2 47d3561 (shoulder series passed at 3015d50)",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:10Z"
+   "since": "2026-12-15T23:13Z"
   },
   {
    "what": "Semgrep attestation of 6480fc3..47d3561",
@@ -83,6 +83,6 @@
    "since": "2026-12-15T23:10Z"
   }
  ],
- "updated": "2026-12-15T23:10Z",
+ "updated": "2026-12-15T23:13Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
