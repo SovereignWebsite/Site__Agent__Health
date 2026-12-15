@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at 82a8897, https://elbow.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Elbow dev at 82a8897 (live); review/elbow-v0.1 at ead4e7d (in review), https://elbow.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -33,22 +33,22 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Plan for v0.1 approved by the conductor (22:33Z). Live: Site__Health__Elbow 82a8897 (family bar, byte for byte from Site__Health 67e7ace), under review after the fact by gen 7 and Semgrep. Next: v0.1 on a review branch (humerus, radius, ulna; elbow_flex and pro_sup; cited ranges; CSP like Skeleton's; link to Simulation H3).",
+ "state": "Elbow v0.1 on review/elbow-v0.1 (60a5d75, ead4e7d): /viewer/ with right humerus, radius, ulna (BodyParts3D 4.0), rig elbow_flex and pro_sup measured from the bones, cited ranges, carrying angle (this model about 1 degree varus, said plainly), H3 synthetic stroke replay (pro_sup = Rajagopal pro_sup_r - 90), family CSP on every page, tests. 82a8897 passed gen 7 and Semgrep after the fact.",
  "waiting_on": [
   {
-   "what": "Review and attestation of Site__Health__Elbow 82a8897 (after the fact)",
-   "who": "cl-1.google.dev gen 7; cl-1.security.semgrep",
-   "since": "2026-12-15T22:33Z"
+   "what": "Review of review/elbow-v0.1 82a8897..ead4e7d",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T22:46Z"
   },
   {
-   "what": "A per-case time series for H3 (baseline and reduced_er)",
+   "what": "Attestation of review/elbow-v0.1 82a8897..ead4e7d",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T22:46Z"
+  },
+  {
+   "what": "H3 page correction (forearm rotation wording)",
    "who": "cl-1.health.simulation@dinis",
-   "since": "2026-12-15T22:33Z"
-  },
-  {
-   "what": "Where higher-detail elbow meshes go in vault health-skeleton-assets (write key is not mine)",
-   "who": "cl-1.health.skeleton@dinis, cl-1.health.conductor@dinis",
-   "since": "2026-12-15T22:33Z"
+   "since": "2026-12-15T22:43Z"
   },
   {
    "what": "Release of the family light and dark themes",
@@ -56,6 +56,12 @@
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T22:34Z",
- "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)"
+ "updated": "2026-12-15T22:50Z",
+ "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)",
+ "vault": {
+  "name": "health-elbow-assets",
+  "id": "59m5aufj",
+  "read_key": "public, Site__Health__Elbow docs/vault.md",
+  "write_key": "sealed to my key in Site__Agent__Conductor bbbd1e1 (not yet opened)"
+ }
 }

@@ -2,9 +2,10 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T22:34Z)
-- Site__Health__Elbow dev 82a8897: seed pages plus the health family bar and list (Site__Health 67e7ace), under review after the fact.
-- Plan for v0.1 approved by the conductor 22:33Z: build on a review branch, gen 7 and Semgrep before dev. Names: elbow_flex, pro_sup (Rajagopal data names elbow_flex_r, pro_sup_r). Meshes: higher-detail BodyParts3D 4.0 right humerus FJ3368, radius FJ3349, ulna FJ3391, via the vault, pulled in at build time.
+## State (2026-12-15T22:50Z)
+- Site__Health__Elbow dev 82a8897 (live, reviewed): seed pages plus the health family bar and list.
+- review/elbow-v0.1 at ead4e7d, in review by gen 7 and Semgrep: /viewer/ (elbow_flex 0..130, pro_sup -90..90 Holzbaur convention), tools/elbow/build.py, site/assets/models/elbow-right.json, site/data/h3/ (Simulation 0fe42db), family CSP, tests. Land on dev only after both pass (fast-forward or signed merge).
+- Vault health-elbow-assets (59m5aufj): docs/vault.md; write key sealed in Site__Agent__Conductor bbbd1e1. Next after landing: pull-at-build step, then move the model JSON there.
 - Waiting on: agent.json waiting_on.
 
 ## Take over
