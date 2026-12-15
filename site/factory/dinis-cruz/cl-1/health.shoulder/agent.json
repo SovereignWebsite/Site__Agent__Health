@@ -35,25 +35,20 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Plan v0.1 approved. Site__Health__Shoulder: key 8679c44 on dev; review/family-csp 94d8850 in review. Vault aba3brld holds the scapula, clavicle and context OBJs (6b3d88deb47d). Next: static viewer on a review branch.",
+ "state": "Plan v0.1 approved. Site__Health__Shoulder: review/family-csp passed by gen 8 at 94d8850, SH-1 fixed in 4a6852a (re-check and Semgrep pending). Vault aba3brld filled (6b3d88deb47d). Shared humerus v1 in health-skeleton-assets, served from Skeleton's cast. Next: static viewer.",
  "waiting_on": [
   {
-   "what": "health-shoulder-assets read key and sealed write key",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T23:00Z"
+   "what": "re-check of review/family-csp 94d8850..4a6852a",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-15T23:16Z"
   },
   {
-   "what": "review of review/family-csp 94d8850",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T23:04Z"
-  },
-  {
-   "what": "Semgrep attestation 8679c44..94d8850",
+   "what": "Semgrep attestation 8679c44..4a6852a",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:04Z"
   }
  ],
- "updated": "2026-12-15T23:14Z",
+ "updated": "2026-12-15T23:16Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",
