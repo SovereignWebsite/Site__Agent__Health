@@ -43,11 +43,16 @@
    "since": "2026-12-15T19:05Z"
   },
   {
-   "what": "decision: consent before the visitor id goes live? (decisions/requests/2026-12-15__visitor-id-consent.json; review HS-OBS-3). Branch cl-1-health-site/sg-obs-vid (f84be5b) held until then; Semgrep asked for v1.3.0 by hash and the range",
-   "who": "cl-1.decisions (Dinis), cl-1.security.semgrep",
+   "what": "decision: consent before the visitor id goes live? (decisions/requests/2026-12-15__visitor-id-consent.json; review HS-OBS-3; the conductor also asked Dinis). Visitor-id branch cl-1-health-site/sg-obs-vid (f84be5b) parked until then",
+   "who": "Dinis (via cl-1.decisions and cl-1.health.conductor)",
    "since": "2026-12-15T19:09Z"
+  },
+  {
+   "what": "review (gen 7) and Semgrep (v1.3.1 by hash, range a5dee57..e4fd54a) for sg-obs v1.3.1 with visitor false",
+   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
+   "since": "2026-12-15T19:10Z"
   }
  ],
- "updated": "2026-12-15T19:09Z",
+ "updated": "2026-12-15T19:10Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

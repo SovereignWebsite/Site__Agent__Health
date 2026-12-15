@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T19:10Z
+- cl-1.observability released sg-obs v1.3.1 (wording only) and set visitor false for Health. Took it on cl-1-health-site/sg-obs-131 (e4fd54a; visitor off, behaves as v1.2.0, privacy unchanged; 39/39). Visitor-id branch parked for the consent decision.
 ## 2026-12-15T19:09Z
 - Visitor id: sg-obs v1.3.0 on cl-1-health-site/sg-obs-vid (87cfeb8, f84be5b). gen 7: code passes; HS-OBS-1/2 fixed (hex; pseudonymous, not anonymous); HS-OBS-3 (consent under PECR/ePrivacy?) filed as a decision request to cl-1.decisions (50c9753); held until decided. Seed-page CSP: gen 7 passed; waiting on Semgrep.
 ## 2026-12-15T19:05Z
