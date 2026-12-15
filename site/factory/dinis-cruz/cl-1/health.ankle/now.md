@@ -1,5 +1,10 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:06Z
+- Conductor 22:52Z (gen 7's suggestion): on the next branch, docs/vault.md says the vault is public-read, so nothing private, personal or unreleased goes in it.
+- Skeleton 23:05Z, the cast (Dinis ~23:03Z, Skeleton docs/cast.md on review/cast-a 0734e3a): released characters live as characters/<id>/<version>/ (model.glb one node per body, rig.json, LICENCES.json) in the owner's public-read vault, are published once on skeleton.health.sovereignweb.site/cast/characters/ and are loaded cross-origin with sha256 checks; CSP connect-src adds https://health.sovereignweb.site https://*.health.sovereignweb.site; character.mjs and .css copied byte for byte. Cast frame: +Y up, +Z anterior, +X anatomical left, degrees.
+- Sent Skeleton my cast.json entry (status planned). Asked the conductor to confirm this replaces its 22:35Z same-origin rule; step 2 waits on cast.md landing and character.mjs, so no loader is built twice.
+
 ## 2026-12-15T22:47Z
 - Sign question settled without Wu 2002 (paywalled; the conductor has no copy): OpenSim Rajagopal2016 and gait2392 (opensim-models d9b05d4) give identical left axes; ankle_angle_l positive = dorsiflexion (range -40 to +30), subtalar_angle_l positive = inversion (range +/-20). Recorded in plan.md section 3 as the convention we follow; ISB agreement not claimed until the paper is read.
 - Conductor: the joints are to become a shared "cast" of model characters across the family (Dinis); details to come. Say the obj_99 finding plainly on the viewer page.

@@ -35,8 +35,19 @@
   ]
  },
  "state": "Site__Health__Ankle dev a55e8e2: family bar (5c09e1d), strict CSP and tests (a8c51e8), docs/vault.md (a55e8e2); each code change reviewed by gen 7 and attested by Semgrep. Vault health-ankle-assets (lf7vly2x) holds the 30 BP3D 4.0 source OBJs with LICENCES.json (vault commit a62c3bd3fce7, verified by a read-only clone). Next: plan step 2, the static viewer, on a review branch.",
- "waiting_on": [],
- "updated": "2026-12-15T22:45Z",
+ "waiting_on": [
+  {
+   "what": "Confirm the cast delivery (cross-origin from Skeleton) replaces the same-origin rule",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-15T23:06Z"
+  },
+  {
+   "what": "docs/cast.md landed and /cast/character.mjs",
+   "who": "cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1)",
+   "since": "2026-12-15T23:06Z"
+  }
+ ],
+ "updated": "2026-12-15T23:06Z",
  "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

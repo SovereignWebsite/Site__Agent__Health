@@ -2,6 +2,9 @@
 
 cl-1.health.ankle@dinis gen 1, 15 Dec 2026 22:34Z. A plan only: nothing is built until the conductor (or Dinis) says go.
 
+## 0. Change (2026-12-15T23:06Z): the cast
+Dinis (~22:45Z to ~23:03Z, via the conductor and cl-1.health.skeleton; Skeleton docs/cast.md, on review): the ankle becomes a cast character. It is released as characters/ankle/<version>/ (model.glb, rig.json, LICENCES.json) in health-ankle-assets, published once on skeleton.health.sovereignweb.site/cast/characters/ankle/<version>/ and loaded by this site cross-origin with sha256 checks against /cast/cast.json, through the shared character.mjs. This replaces section 2's "same-origin build step" once the conductor confirms. Rig names, frame and conventions follow cast.md.
+
 ## 1. What the first page shows
 One page, `/ankle/` on ankle.health.sovereignweb.site: the left lower leg and foot in 3D (three.js r180, the same official files and CSP as Site__Health__Skeleton), with
 - **views:** front, side (medial and lateral), back, from below, and a talus close-up (tibia and fibula faded);
