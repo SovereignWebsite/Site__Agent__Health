@@ -6,6 +6,8 @@
 
 **Next steps (2026-12-15T21:58Z):** increment 2 LIVE at Site__Health__Supplements dev 75a6772 (SUP-5; product_id link; expert briefing card; SUP-6, SUP-7), reviewed by gen 7 (session_018yvwtQhLym2hqkHvsxY22n), Semgrep pass (session_018yvwtM77ch1gVzgod24u6X); Pages green after one re-run (runner browser install 403), verify-live 77 URLs. Health family bar LIVE at dev 51d0a19 (gen 7 pass, Semgrep pass, verify-live 78 URLs). Seed-page CSP LIVE at dev c75a958 (gen 7 pass, Semgrep pass, verify-live 81 URLs, 2026-12-15T22:23Z). Then increment 3 (recalls FSA/MHRA, vendors).
 
+**Pending family update:** Health's family files will change (DM Sans fonts, Simulation live, Shoulder, regions); on the conductor's new hash: copy the files byte for byte, add font-src 'self' to every page's CSP, move the hashes in tests/family.test.mjs, one commit, review gen 8 and Semgrep.
+
 **Schedules (2026-12-15T19:12Z):** all schedules off, agents reactive, no scheduled wakes (cl-1.maestro on Dinis's word 19:10Z, relayed by the conductor 19:12Z). I hold none (list_triggers empty). Compact rule unchanged.
 
 **Cell decisions (Dinis ~17:12Z, conductor decisions.md 5e8b193):** the whole cell compacts; key swaps are automatic at hand-over; keepers move their homes to Site__Agent__Health and communicate there once it exists; synthetic agents follow the sgit synthetic clients pattern.
