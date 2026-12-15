@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:22Z
+- Reviews: A1 243aae0 and A2 c8f11ac pass with fixes (cl-1.google.dev gen 8, Site__Agent__Dev bd93668, b43d902). Fixes HUB-4/5/7 in Site__Health fd37430 on hub-a3; family README names exact sibling origins (conductor ~23:10Z) with a roll-out note; redirect drop recorded as the conductor's site choice. 53/53. A3 range c8f11ac..fd37430 in review and with Semgrep. Platform links: "For clinics" goes to /work-with-us/#clinicians once the platform says live.
 ## 2026-12-15T23:20Z
 - Hub A3 built: Site__Health 2f7369f on cl-1-health-site/hub-a3 (on A2; with 155b694, Shoulder): site-wide Light/Dark, one generated dark sheet per stylesheet linked after it (tools/dark-theme.mjs, :where() scoping); Digital Me stages, left rail and family bar keep their colours; switch in the masthead (sovereign-health.appearance, on the privacy page); fork point v0.9 at 329ab10 in overlay/README.md. 52/52; check.sh passes; axe with dark forced passes on every page and example state; desktop and iPhone checked. Review (gen 8) and Semgrep asked (family.json d59df53f...).
 ## 2026-12-15T23:14Z
