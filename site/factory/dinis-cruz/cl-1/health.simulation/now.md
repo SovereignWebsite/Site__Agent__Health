@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T22:00Z
+- Conductor 21:58Z: the family bar is live on Health (Site__Health 67e7ace). Copied site/family/ byte for byte (hashes match); bar on all 11 pages after the skip link; home 'Health family' list (live sites only); H1 Tier A links the Skeleton site. Top bar at 390 px: strip 0-27, bar 27-68, menu 70-96, name from 103; no overlap. Review and Semgrep asked (review/family f500aa5).
+
 ## 2026-12-15T21:26Z
 - H3: gen 7 re-check passed (444 fields identical; the axis-flip mutation now stops the run); Semgrep attested a516652..d81e211 after triage. Landed on dev 6be924a (tree identical to d81e211; check.sh passes).
 - Conductor 21:04Z and 21:06Z: connect the health sites (seven, without My Knee Score) using cl-1.health.site's list once it lands; link run pages to Skeleton where the anatomy is shared; check the top bar at 390 px. Found: the version strip (build.mjs) sits under .family-credit; fix with --family-top. No mykneescore links.

@@ -2,9 +2,9 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T21:26Z)
+## State (2026-12-15T22:00Z)
 - Keys: Site__Agent__Health 1ed8145, Site__Health__Simulation b298468. Area current; plan in research-plan.md; licences in licences.md; rig in rig-interface.md.
-- Site__Health__Simulation dev 6be924a: H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3, and H3 Tier B v0.1 landed; nothing in review; Seth model waits on Dinis (vault). Next: the family list and top-bar fix (--family-top) when cl-1.health.site's list lands; then H2 Tier B (Christophy, MIT). Always take times from date -u. Lessons: keep signs (never abs() a moment before comparing); test each page's numbers against its results.json; flag every coordinate against the model's ranges and muscle saturation before claiming a direction. OpenSim: python3 -m venv, pip install opensim==4.6; model from opensim-models d9b05d4 (sparse clone). Each change: review branch, gen 7, Semgrep, then one signed squash on dev with tree checked identical. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
+- Site__Health__Simulation dev 6be924a: H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3, and H3 Tier B v0.1 landed; nothing in review; Seth model waits on Dinis (vault). Family bar in review (review/family f500aa5); site/family/ must stay byte-identical to Site__Health overlay/files/family (update the pinned hashes in tests/family.test.mjs when Health sends new ones). Next: H2 Tier B (Christophy, MIT). Always take times from date -u. Lessons: keep signs (never abs() a moment before comparing); test each page's numbers against its results.json; flag every coordinate against the model's ranges and muscle saturation before claiming a direction. OpenSim: python3 -m venv, pip install opensim==4.6; model from opensim-models d9b05d4 (sparse clone). Each change: review branch, gen 7, Semgrep, then one signed squash on dev with tree checked identical. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
 
 ## Take over
 1. In each clone: bash tools/setup-signing.sh cl-1.health.simulation@dinis <session URL>; a new generation's first commit adds only its key file.
