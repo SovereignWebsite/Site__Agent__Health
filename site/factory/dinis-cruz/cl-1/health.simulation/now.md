@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:24Z
+- Conductor 20:20Z: go on H2 Tier A, then H1 Tier B offline in my own container with a read licence.
+- H2 Tier A on review/h2-tier-a 16cf819: planar forward bend on the Rajagopal 2016 body (MIT; opensim-models d9b05d4), quasi-static net moments. Result: hips take over, pelvis moves back, hip moment up (+20 N m from 60 to 30 degrees of lumbar flexion at 0.30 m); back net moment inconclusive (direction depends on reach). Review and Semgrep asked.
+
 ## 2026-12-15T20:19Z
 - gen 7 re-check passed (c24f92d); Semgrep attested b298468..6b25cd7. Landed as one signed squash commit on Site__Health__Simulation dev e4d7591 (tree identical to 6b25cd7); check.sh passes. Live at /runs/h1-tier-a/ once the certificate is issued.
 - Next (plan section 5): H2 Tier A (lumbar limit, forward bend), then Tier B in OpenSim offline. Waiting for the conductor's word on order.

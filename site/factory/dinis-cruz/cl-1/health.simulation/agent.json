@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev e4d7591 (H1 Tier A landed); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev e4d7591 (H1 Tier A), review/h2-tier-a 16cf819; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H1 Tier A landed on Site__Health__Simulation dev e4d7591 (reviewed by gen 7, attested by Semgrep). Next per plan: H2 Tier A, then Tier B (OpenSim offline), on the conductor's word.",
+ "state": "H2 Tier A on review/h2-tier-a 16cf819 (Rajagopal 2016 body, quasi-static moments), in review. Next: H1 Tier B in OpenSim offline (conductor 20:20Z).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -46,8 +46,18 @@
    "what": "four licence choices in licences.md (Hamner title vs text, FBLS model non-commercial, MoBL-ARMS non-commercial, lifting model no licence)",
    "who": "Dinis (on cl-1.maestro's list)",
    "since": "2026-12-15T19:32Z"
+  },
+  {
+   "what": "code review of review/h2-tier-a 16cf819",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T20:24Z"
+  },
+  {
+   "what": "Semgrep attestation of e4d7591..16cf819",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T20:24Z"
   }
  ],
- "updated": "2026-12-15T20:19Z",
+ "updated": "2026-12-15T20:24Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
