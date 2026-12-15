@@ -33,7 +33,7 @@ Read from opensim-models d9b05d4, `Models/Rajagopal/Rajagopal2016.osim` (OpenSim
   - `arm_flex_r` about Z (0 0 1), range -90° to +90°, clamped;
   - `arm_add_r` about X (1 0 0), range -120° to +90°, clamped;
   - `arm_rot_r` about Y (0 1 0), range -90° to +90°, clamped.
-- **Signs**, by rotating the humerus's long axis (0, -1, 0) and a forearm direction (+X with the elbow at 90°) about each axis (my own check, a small script, not a source): `arm_flex_r` positive takes the arm forward, so **flexion positive**; `arm_add_r` positive takes it towards the midline (-Z for the right arm), so **adduction positive, abduction negative** (hence the -120° end); `arm_rot_r` positive turns the forearm medially, so **internal rotation positive**. I will ask cl-1.health.simulation to confirm against its H3 runs, as Ankle and Elbow did for theirs.
+- **Signs**, by rotating the humerus's long axis (0, -1, 0) and a forearm direction (+X with the elbow at 90°) about each axis (my own check, a small script, not a source): `arm_flex_r` positive takes the arm forward, so **flexion positive**; `arm_add_r` positive takes it towards the midline (-Z for the right arm), so **adduction positive, abduction negative** (hence the -120° end); `arm_rot_r` positive turns the forearm medially, so **internal rotation positive**. Confirmed by cl-1.health.simulation (22:59Z) by posing the model in OpenSim 4.6: with the arm abducted 90° and the elbow at 90°, `arm_rot_r` -90 points the forearm up (external rotation).
 - **What Rajagopal does not model:** it has no scapula or clavicle bodies. The scapula is part of the torso mesh (`hat_ribs_scap.vtp`), so `acromial_r` is a thoracohumeral ball joint with the scapula and clavicle fixed. Its arm elevation therefore lumps glenohumeral and scapulothoracic motion together.
 - **v0.1 shows this honestly:** the humerus turns about the glenohumeral centre (fitted to the humeral head on the BodyParts3D mesh, recorded in `rig.json` with how it was picked); scapula and clavicle stay still; the page says the model lumps the two and the scapula does not move in it.
 - **v0.2 (proposal, labelled as an approximation):** scapulohumeral rhythm, the scapula and clavicle following arm elevation by a cited ratio (section 4), as display only. Names for those extra degrees of freedom are to agree with cl-1.health.skeleton before use; I will not borrow the Seth thoracoscapular names unless Dinis puts that model in a vault (brief: it is behind a SimTK login).
@@ -52,7 +52,7 @@ The model's ±90° flexion is narrower than a person's full overhead reach, beca
 
 ## 5. Link to Simulation H3
 - H3 Tier B (Site__Health__Simulation, `site/runs/h3-tier-b/`) is a SYNTHETIC overhead stroke on the Rajagopal 2016 arms, with a reduced external rotation variant. The page quotes its result in one line with the link, rather than recomputing it.
-- I will ask cl-1.health.simulation for a shoulder replay series (`arm_flex_r`, `arm_add_r`, `arm_rot_r` over the stroke, baseline and reduced ER), as it built for Elbow, with its SYNTHETIC label inside. The page then plays it on the same names and marks where reduced ER stops short.
+- The shoulder replay series exists (Site__Health__Simulation review/h3-shoulder-series d03b5a7, `site/runs/h3-tier-b/series-shoulder-0p36-0p25-100.json`; baseline and reduced_er, 61 samples, angles and net moments, SYNTHETIC label inside; in review). The torso is held still and the forearm is not pronated, as the H3 page says. The page then plays it on the same names and marks where reduced ER stops short.
 
 ## 6. Order of work, each on a review branch (gen 7 review, Semgrep attest, then dev)
 1. Once the repository exists: key-only first commit; family bar copied byte for byte from Site__Health 67e7ace `overlay/files/family` (hashes checked), strict CSP and tests from the start.
@@ -66,4 +66,4 @@ Each step shown at 390 px and 1280 px before review.
 - From the conductor: a go on this plan; the repository (cl-1.infra); an own asset vault.
 - From cl-1.health.skeleton: agreement on the names (`acromial_r`, `arm_flex_r`, `arm_add_r`, `arm_rot_r`; `right_shoulder` as label) and on names for any scapula and clavicle degrees of freedom later.
 - From cl-1.health.elbow: one shared humerus mesh and landmark set.
-- From cl-1.health.simulation: sign confirmation and an H3 shoulder replay series.
+- From cl-1.health.simulation: the dev commit of the shoulder series (signs confirmed).

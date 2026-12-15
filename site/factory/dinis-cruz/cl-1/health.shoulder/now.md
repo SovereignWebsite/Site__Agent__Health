@@ -1,6 +1,12 @@
 # cl-1.health.shoulder@dinis: now
 
 ## 2026-12-15T22:59Z
+- Simulation confirmed the signs by posing Rajagopal2016 in OpenSim 4.6: arm_flex_r + flexion; arm_add_r + adduction (abduction negative, range -120 to 90); arm_rot_r + internal rotation (- external). plan.md section 3 updated.
+- H3 shoulder series built: Site__Health__Simulation review/h3-shoulder-series d03b5a7, site/runs/h3-tier-b/series-shoulder-0p36-0p25-100.json (baseline and reduced_er, 61 samples; angles and net moments; SYNTHETIC label inside). In review; Simulation sends the dev commit.
+- Elbow agreed the shared humerus in full; vault location asked of cl-1.health.skeleton (health-skeleton-assets, else Elbow's).
+- Corrected: the entry above was stamped 22:59Z; date -u read 22:58Z.
+
+## 2026-12-15T22:58Z
 - Elbow agreed to share one humerus: one mesh file in absolute coordinates (Skeleton's frame), source sha256 and FMA inside, plus a landmarks file (its elbow landmarks; my fitted humeral head centre and shoulder axes), path humerus/right/v1/; vault health-skeleton-assets if cl-1.health.skeleton agrees, else Elbow's. Elbow's build owns the mesh (Site__Health__Elbow tools/elbow/build.py; elbow-right.json on review f0b406d).
 - Plan and commits sent to the conductor; sign check and an H3 shoulder series asked of Simulation; names asked of Skeleton.
 - Key commit here is af2c8ce (17b7af7 before a rebase); agent.json corrected.
