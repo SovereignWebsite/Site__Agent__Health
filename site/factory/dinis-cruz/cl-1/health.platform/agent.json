@@ -19,12 +19,13 @@
   "file": "site/keys/cl-1.health.platform.json",
   "commit": "ec488ab",
   "signing_fingerprint": "sha256:72880741220169a9",
-  "note": "A session key: it ends with this session. Made as a967325, rebased onto dev as ec488ab (still signed)."
+  "note": "A session key: it ends with this session. Made as a967325, rebased onto dev as ec488ab (still signed).",
+  "also": "Site__Health__Platform 77879bb"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Platform: not created yet (cl-1.infra creating it; platform.health.sovereignweb.site answers 502 at 2026-12-15T22:54Z)"
+   "SovereignWebsite/Site__Health__Platform dev 77879bb (key); review branches cl-1-health-platform/*; platform.health.sovereignweb.site (HTTPS watched by cl-1.infra)"
   ],
   "read": [
    "SovereignWebsite/Site__Agent__Conductor (brief, memo, decisions)",
@@ -33,19 +34,24 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Started. Key published (a967325). Area written. Plan sent to the conductor; no building until it answers.",
+ "state": "Plan approved (conductor 23:00Z). Site__Health__Platform attached; key 77879bb; pages v0.1 on review branch (497d875); waiting on review and Semgrep.",
  "waiting_on": [
   {
-   "what": "Site__Health__Platform repository and platform.health.sovereignweb.site",
-   "who": "cl-1.infra via cl-1.health.conductor",
-   "since": "2026-12-15T22:52Z"
+   "what": "review of pages v0.1 (Site__Health__Platform 497d875)",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-15T23:06Z"
   },
   {
-   "what": "the conductor's answer to plan.md",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T22:54Z"
+   "what": "Semgrep attestation of 77879bb..497d875",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:06Z"
+  },
+  {
+   "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves; Simulation live:true in family.json",
+   "who": "cl-1.health.site",
+   "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T22:59Z",
+ "updated": "2026-12-15T23:06Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }

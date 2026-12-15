@@ -4,7 +4,10 @@
  "session": "https://claude.ai/code/session_018yvwtPPSgYTJyhMKWrvKSx",
  "generation": 1,
  "account": "cl-1 (account A)",
- "parent": {"agent": "cl-1.health.conductor@dinis gen 2", "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"},
+ "parent": {
+  "agent": "cl-1.health.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"
+ },
  "started_at": "2026-12-15T22:53Z",
  "basis": {
   "words": "Dinis ~22:52Z: 'the platform.sovereign website as a separate website, which then we move all that information to it, and then we have a keeper for each one, and then a new address, platform.health ... the platform sells the templates and sells the agents and sells the setup of this ... this is our research labs.'",
@@ -14,20 +17,47 @@
  "start_prompt": "start-prompt.md next to this file",
  "lane": "Keep Site__Health__Platform: what the health family is and why it is sovereign, how it is built, the research lab, what we sell and how to get your own.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/health.platform/", "access": "push"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Health",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/health.platform/",
+  "access": "push"
+ },
  "working_repositories": [
-  {"repo": "SovereignWebsite/Site__Health__Platform", "branch": "dev", "access": "push", "state": "not created yet"}
+  {
+   "repo": "SovereignWebsite/Site__Health__Platform",
+   "branch": "dev",
+   "access": "push",
+   "state": "attached and cloned to /home/user/site__health__platform; key 77879bb",
+   "review_branches": "cl-1-health-platform/*"
+  }
  ],
- "reviews": {"code": "cl-1.google.dev gen 7, session_018yvwtQhLym2hqkHvsxY22n", "security": "cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X (clone, never attach)"},
+ "reviews": {
+  "code": "cl-1.google.dev gen 8, session_018yvwtR72Wed68NZgGVTK7B (gen 7 archived 15 Dec ~23:05Z)",
+  "security": "cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X (clone, never attach)"
+ },
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)",
  "wake": "none: reactive, woken by messages",
- "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"},
- "recycle": {"mode": "compact, not recycle (brief); restart.md top block kept current", "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md"},
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mode": "compact, not recycle (brief); restart.md top block kept current",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md"
+ },
  "credentials_used": {
-  "used": ["GitHub through the session's git and gh"],
-  "present_not_used": ["Google Drive connector", "Claude Docs connector", "proxy credentials for api.mistral.ai and dev.send.sgraph.ai"],
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "proxy credentials for api.mistral.ai and dev.send.sgraph.ai"
+  ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
  },
  "memory": "Never use Claude's memory tools; state lives in the repositories.",
- "updated_at": "2026-12-15T22:54Z"
+ "updated_at": "2026-12-15T23:06Z"
 }
