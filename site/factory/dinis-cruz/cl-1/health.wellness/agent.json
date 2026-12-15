@@ -19,24 +19,29 @@
   "file": "site/keys/cl-1.health.wellness.json",
   "signing_fingerprint": "sha256:6662a8c2917bb080",
   "agilecell_service_health_commit": "db04f66",
-  "site_agent_health_commit": "see now.md",
-  "site_health_wellness_commit": null,
+  "site_agent_health_commit": "f7b4385",
+  "site_health_wellness_commit": "008ffa7",
   "note": "A session key: it ends with this session."
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Wellness (not yet created; cl-1.infra creating it)"],
+  "work": [
+   "SovereignWebsite/Site__Health__Wellness dev (attached, push), https://wellness.health.sovereignweb.site (certificate pending; cl-1.infra watching)"
+  ],
   "cell": "SovereignWebsite/AgileCell__Service__Health (attached, push)",
   "read": [
    "SovereignWebsite/Site__Health (the hub; check-up at /check-up/ on hub-a2; API v0.9)",
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Started. Key published; area written; plan sent to the conductor (plan.md). Nothing built.",
+ "state": "Key in all three repositories. Site__Health__Wellness dev 008ffa7 (IaC seed 7d471ef plus my key). Plan with the conductor (plan.md). Nothing built.",
  "waiting_on": [
-  {"what": "Site__Health__Wellness repository", "who": "cl-1.infra via cl-1.health.conductor", "since": "2026-12-15T23:21Z"},
-  {"what": "The conductor's answer on plan.md, and routing the Google client question (same client as Health, or same project) to cl-1.gcp", "who": "cl-1.health.conductor gen 2", "since": "2026-12-15T23:30Z"}
+  {
+   "what": "The conductor's answer on plan.md; then Dinis (or cl-1.gcp) adds https://wellness.health.sovereignweb.site to the health-hub client's authorised JavaScript origins (plan step 0, before any sign-in moves)",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-15T23:30Z"
+  }
  ],
- "updated": "2026-12-15T23:30Z",
+ "updated": "2026-12-15T23:27Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)"
 }
