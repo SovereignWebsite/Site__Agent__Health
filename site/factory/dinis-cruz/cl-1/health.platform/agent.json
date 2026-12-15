@@ -33,7 +33,7 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Started. Key published (a967325). Area written. Plan sent to the conductor; no building until it answers.",
+ "state": "Plan approved (conductor 23:00Z). Pages v0.1 in preview on review branch cl-1-health-platform/pages-v0.1; review and Semgrep asked.",
  "waiting_on": [
   {
    "what": "Site__Health__Platform repository and platform.health.sovereignweb.site",
@@ -41,11 +41,21 @@
    "since": "2026-12-15T22:52Z"
   },
   {
-   "what": "the conductor's answer to plan.md",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T22:54Z"
+   "what": "review of pages v0.1 (cl-1-health-platform/pages-v0.1)",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T23:04Z"
+  },
+  {
+   "what": "Semgrep attestation of pages v0.1",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:04Z"
+  },
+  {
+   "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves",
+   "who": "cl-1.health.site",
+   "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T22:59Z",
+ "updated": "2026-12-15T23:04Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }

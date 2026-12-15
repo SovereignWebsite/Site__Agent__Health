@@ -5,7 +5,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 ## State (2026-12-15T22:54Z)
 - Started 22:53Z from the conductor's brief (start-prompt.md, Site__Agent__Conductor ca9ac27). Key ec488ab (sha256:72880741220169a9).
 - Site__Health__Platform does not exist yet (cl-1.infra creating it); platform.health.sovereignweb.site answered 502 at 22:54Z.
-- plan.md sent to the conductor; waiting for its answer before building. The PR #10 clinician panel is mine (/offer/); Health keeps /admin/timeline/.
+- Plan approved by the conductor 23:00Z (answers in now.md). Pages are built in preview/ by tools/build_preview.py (edit the script, not the HTML; run it with python3 -I from the repository root); review branches cl-1-health-platform/*. When Site__Health__Platform exists: change BASE, copy preview/ to its site/, add llms.txt, policy/abp.json, privacy page. The PR #10 clinician panel is mine (/offer/); Health keeps /admin/timeline/.
 - Times: run date -u right before writing any time.
 
 ## Take over
