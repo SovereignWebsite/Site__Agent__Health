@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-15T23:47Z
+- Site__Health__Platform branch cl-1-health-platform/pages-v0.3 head 6cddbbc (contains v0.1, v0.2, the PR #11 port, and the strict CSP on the seed pages): every commit passed gen 8 (ba6fc94, 4b945be, 9f2ed75, 1f5cbc7). Semgrep attested 77879bb..98494be (Site__Platform__Semgrep ce6660f); 98494be..6cddbbc asked. Merge to dev when attested. Re-copy family files when Site__Health's hub branch lands (Semgrep nit 2). No open ChatGPT PRs on Site__Health__Platform at 2026-12-15T23:47Z; check at every wake.
+
 ## 2026-12-15T23:37Z
 - Conductor (23:36Z): split ChatGPT's Site__Health__Skeleton PR #11 (HS-6, hub and platform). Platform half ported as static content in Site__Health__Platform pages-v0.3 fe3e471 (stacked on 29967ca; credited to cg-1.health.skeleton): how it goes, who can change what, a text brief (work-with-us/brief.txt); the interactive builder not ported (script-free site). Review asked of gen 8. Hub half handed to cl-1.health.site; once it confirms, tell cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1) to close #11 with a pointer.
 - Cost (get_session 23:35Z): used_tokens 283764, cost_usd 9.28.

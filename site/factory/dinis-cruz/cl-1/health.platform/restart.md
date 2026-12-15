@@ -8,6 +8,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Pages come from tools/build_pages.py in that repository (edit it, not the HTML; python3 -I tools/build_pages.py). Seed start/admin/policy are kept. Family files are copied byte for byte from Site__Health; LIVE_NOW in the script links Simulation until family.json says live.
 - Decided by the conductor (23:00Z): plain static site; no visit counting at first; not in family.json; contact agent@riskmandate.ai; "Work with us". No prices until Dinis gives them.
 - Dinis ~23:20Z: every page says it is an MVP (template powered by RiskMandate and Sovereign Website; real versions driven by the websites and doctors who own them); My Knee Score is the first example (/my-knee-score/); family structure: Wellness, Health hub with Digital Me, body-part sites, records, platform.
+- At every wake: list open PRs on Site__Health__Platform (gh api repos/SovereignWebsite/Site__Health__Platform/pulls?state=open); review against plan.md and the conductor's memos/2026-12-15-chatgpt-build-brief.md; reply on the PR with the Claude Code footer or in docs/to-cg-1.md. Skeleton PR #12 has a practice builder for Work with us (port script-free if it fits).
 - Times: run date -u right before writing any time.
 
 ## Take over

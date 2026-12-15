@@ -34,17 +34,12 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Paused for new building (Dinis ~23:31Z). v0.1 and v0.2 passed review, waiting on Semgrep to land. Reviews ChatGPT PRs in Site__Health__Platform.",
+ "state": "Paused for new building. Branch pages-v0.3 (6cddbbc) fully reviewed; Semgrep attested to 98494be, rest asked; then merge to dev. Reviews ChatGPT PRs to Site__Health__Platform (none open).",
  "waiting_on": [
   {
-   "what": "Semgrep attestation of Site__Health__Platform 77879bb..29967ca",
+   "what": "Semgrep attestation of Site__Health__Platform 98494be..6cddbbc (77879bb..98494be attested, ce6660f)",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:06Z"
-  },
-  {
-   "what": "review of pages-v0.3 fe3e471 (PR #11 platform port)",
-   "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-15T23:37Z"
+   "since": "2026-12-15T23:39Z"
   },
   {
    "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves; Simulation live:true in family.json",
@@ -57,6 +52,6 @@
    "since": "2026-12-15T23:37Z"
   }
  ],
- "updated": "2026-12-15T23:37Z",
+ "updated": "2026-12-15T23:47Z",
  "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
