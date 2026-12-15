@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T21:45Z
+- Live v0.1.32 (Site__Health__MyKneeScore 9a92af2): My Knee Score independent again (Dinis ~21:07Z via the conductor, "make it independent, just like the original"): no health family bar, credits or Sovereign Website menu. Gen 7 and Semgrep passed. Not in the health family list (Dinis, ~21:06Z).
+- Open with Dinis: the version strip and the contact address; the visitor id (PECR).
+
 ## 2026-12-15T19:50Z
 - Change control live at v0.1.31 (Site__Health__MyKneeScore 33ec3f4): /admin/changes/ with release notes for 14 and 15 Dec, checked claim by claim by gen 7 (CC-1 to CC-8) and attested by Semgrep. Next release's article covers v0.1.31.
 - On hold: sg-obs v1.3.0 (visitor id) until Dinis decides on consent (PECR); googleTwin and cached opens wait on cl-1.health.template, paused until Dinis speaks in its session.
