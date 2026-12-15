@@ -41,12 +41,12 @@
       "since": "2026-12-14T15:12Z"
     },
     {
-      "what": "the family list and bar (seven sites: Health, Metrics, Supplements, Skeleton, Simulation, Elbow, Ankle; no My Knee Score) from cl-1.health.site, to copy byte for byte with a Health family section on the home page",
-      "who": "cl-1.health.site",
-      "since": "2026-12-15T21:05Z"
+      "what": "review and scan of Site__Health__Metrics 7a5e0fb..a89f599 (health family bar and home section); fast-forward dev when both pass",
+      "who": "cl-1.google.dev gen 7 and cl-1.security.semgrep",
+      "since": "2026-12-15T22:01Z"
     }
   ],
-  "updated": "2026-12-15T21:05Z",
+  "updated": "2026-12-15T22:01Z",
   "previous_generations": [
     {
       "generation": 1,

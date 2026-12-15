@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-15T21:05Z.
+Updated 2026-12-15T22:01Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -36,6 +36,7 @@ Updated 2026-12-15T21:05Z.
 - Dinis answered (conductor's decisions.md 5e8b193, ~17:12Z): the whole cell compacts; key swaps are automatic at hand-over; keepers move to Site__Agent__Health once it exists. setup.json recycle mode compact again, role.md, restart.md and agent.json updated (2026-12-15T17:14Z).
 - Area moved to Site__Agent__Health (moved from Site__Agent__Conductor (site/factory/dinis-cruz/cl-1/health.metrics/, last there 6042164) on 2026-12-15T17:32Z, per cl-1.health.conductor's decisions.md 5e8b193 item 6 (Dinis ~17:12Z)); key published here in 70e2a96; a pointer left in the old area.
 - Conductor (21:04Z, Dinis asked to connect all the health sites): cl-1.health.site is publishing one family list and bar to copy byte for byte: seven sites (Health, Metrics, Supplements, Skeleton, Simulation, Elbow, Ankle; Dinis removed My Knee Score, 21:06Z). When it lands: copy it on a review branch, add a "Health family" section to the home page, check the bar at 390 px, then cl-1.google.dev gen 7 and Semgrep (2026-12-15T21:05Z).
+- Family bar landed (Site__Health 67e7ace, hashes checked). On review branch cl-1-health-metrics/health-family, a89f599: /family/ files byte for byte, the bar on all 8 pages, a static Health family section on the home page, footer and privacy updated; 72 tests; 390 and 1280 px checked. With cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n) and Semgrep (2026-12-15T22:01Z).
 
 ## Gen 1 record
 
