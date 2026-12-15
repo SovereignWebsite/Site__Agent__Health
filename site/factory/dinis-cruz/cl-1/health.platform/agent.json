@@ -37,12 +37,12 @@
  "state": "Plan approved (conductor 23:00Z). Site__Health__Platform attached; key 77879bb; pages v0.1 on review branch (497d875); waiting on review and Semgrep.",
  "waiting_on": [
   {
-   "what": "review of pages v0.1 (Site__Health__Platform 497d875)",
+   "what": "check of fix commit 98494be (pages v0.1 passed with fixes, bb51b88)",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:06Z"
+   "since": "2026-12-15T23:11Z"
   },
   {
-   "what": "Semgrep attestation of 77879bb..497d875",
+   "what": "Semgrep attestation of 77879bb..98494be",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:06Z"
   },
@@ -52,6 +52,6 @@
    "since": "2026-12-15T23:01Z"
   }
  ],
- "updated": "2026-12-15T23:06Z",
+ "updated": "2026-12-15T23:11Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
