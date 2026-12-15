@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:02Z
+- Hub stage A built: Site__Health 243aae0 on cl-1-health-site/hub-a: "How are you feeling today?", Check in, Digital Me (template twinView, neutral) routing by family.json regions, old home at /check-up/. 47/47; desktop and iPhone checked. Review and Semgrep asked; family.json new hash ff280d8a... for keepers after attestation.
 ## 2026-12-15T22:56Z
 - Dinis (~22:55Z via the conductor): bring all mature template functionality to Health so he can start entering his own data. Checked: the newest released, frozen, attested API is v0.9 (329ab10), which Health already runs; template pages since are keys only; v0.10 unreleased. What Health leaves out is by decision (agent access, doctor sharing, designs) or template-only (exercises, admin, credit). Sent the table; asked whether Dinis wants agent access or doctor sharing lifted for Health. "Check in" is a main door of the hub.
 ## 2026-12-15T22:55Z
