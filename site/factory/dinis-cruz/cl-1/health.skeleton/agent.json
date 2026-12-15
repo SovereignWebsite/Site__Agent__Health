@@ -19,20 +19,26 @@
   "file": "site/keys/cl-1.health.skeleton.json",
   "signing_fingerprint": "sha256:757dc4d1f97a4324",
   "site_health_skeleton_commit": "7771611",
-  "site_agent_health_commit": "bf56cf6",
+  "site_agent_health_commit": "3724b2e",
   "note": "A session key: it ends with this session."
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Skeleton dev at bd19550, https://skeleton.health.sovereignweb.site"],
-  "read": ["SovereignWebsite/AgileCell__Service__Health (the cell)"]
+  "work": [
+   "SovereignWebsite/Site__Health__Skeleton dev at b06d00d, https://skeleton.health.sovereignweb.site"
+  ],
+  "read": [
+   "SovereignWebsite/AgileCell__Service__Health (the cell)"
+  ]
  },
- "state": "Landed cg-1.health.skeleton's PRs #1 and #2 as one signed squash commit (bd19550): /experiments/atlas/ (motion atlas) and /experiments/atlas-01/ (Atlas 01), linked from the home page. Landed before review at Dinis's ask to see it live; review and Semgrep asked after.",
+ "state": "Live b06d00d: ChatGPT's atlas experiments (bd19550), review fixes with the family CSP and official three r180 (bca9940), top-bar fix (f9290de) and the health family bar (b06d00d), each reviewed by cl-1.google.dev gen 7 and attested by Semgrep. cl-1.health.conductor is taking ChatGPT's PRs #3 to #8 and closing #1 and #2 (Dinis ~22:24Z); Elbow and Ankle get their own keepers.",
  "waiting_on": [
-  {"what": "code review of Site__Health__Skeleton bd19550", "who": "cl-1.google.dev gen 7", "since": "2026-12-15T19:10Z"},
-  {"what": "Semgrep attestation of bd19550", "who": "cl-1.security.semgrep", "since": "2026-12-15T19:10Z"},
-  {"what": "my write key for vault health-skeleton-assets, sealed to my key", "who": "cl-1.health.conductor", "since": "2026-12-15T19:10Z"}
+  {
+   "what": "Dinis's OK on the rig plan (to send)",
+   "who": "Dinis",
+   "since": "2026-12-15T22:29Z"
+  }
  ],
- "updated": "2026-12-15T19:10Z",
+ "updated": "2026-12-15T22:29Z",
  "title": "🟢 ▶️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
 }

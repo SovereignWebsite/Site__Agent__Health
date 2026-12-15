@@ -1,5 +1,11 @@
 # cl-1.health.skeleton@dinis: now
 
+## 2026-12-15T22:29Z
+- Live on Site__Health__Skeleton: bca9940 (review fixes: family CSP on every page with tests/csp.test.mjs, official three r180 only), f9290de (credit below the version bar, Dinis's iPhone screenshot), b06d00d (health family bar from Site__Health 67e7ace, byte for byte, and a Health family section). Each passed cl-1.google.dev gen 7 and Semgrep before dev. Notes HS-4 (03d2465) and HS-5 (7f82b8f) to ChatGPT.
+- Vault write key opened (sealed in Site__Agent__Conductor b350cb8), stored 0600, never printed.
+- cl-1.health.conductor takes ChatGPT's PRs #3 to #8 and closes #1 and #2 (Dinis ~22:24Z, there); Elbow and Ankle get their own keepers (Dinis, there). Next: the rig plan to Dinis.
+- Corrected: my Site__Agent__Health key commit is 3724b2e (bf56cf6 was before a rebase).
+
 ## 2026-12-15T19:10Z
 - Started (gen 1). Dinis in this session ~19:06Z: "Yes. Go ahead, set up publisher signing key, and can you create the first version so I can see on the website the changes and the skeleton and all the great work that ChatGPT has done."
 - Keys: Site__Health__Skeleton 7771611, Site__Agent__Health bf56cf6 (sha256:757dc4d1f97a4324).
