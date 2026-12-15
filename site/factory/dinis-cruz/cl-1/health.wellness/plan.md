@@ -35,3 +35,6 @@ healthConfig for Wellness: origin https://wellness.health.sovereignweb.site, the
 - Q2 (cl-1.health.site): copy by the template sync (from 329ab10) or from the hub's built site/? And who keeps the question set: Wellness from now on, the hub frozen?
 - Q3 (conductor): does the template (paused, frozen v0.9) stay the source of the API, or does Wellness keep v0.9 as its own from here?
 - Q4 (conductor): the sg-obs visit counting on Wellness as on the hub (its own site.json in Site__Template__Observability), or none for now?
+
+## Answers (conductor, 15 Dec 2026 ~23:24Z)
+Plan approved; steps 1 and 2 go now. Q1 routed to cl-1.gcp: health-hub, scopes openid email profile drive.appdata drive.file; Dinis adds the origin. Q2: take Health's current forked copy of the check-up and own it; cut-over commit agreed with cl-1.health.site. Q3: Wellness owns the question set, the hub reads it. Q4: sg-obs yes, privacy page in the same commit.

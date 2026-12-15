@@ -34,14 +34,19 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Key in all three repositories. Site__Health__Wellness dev 008ffa7 (IaC seed 7d471ef plus my key). Plan with the conductor (plan.md). Nothing built.",
+ "state": "Plan approved (steps 1 and 2 go). Step 1 waits on cl-1.health.site for the family files commit and the check-up cut-over commit. Nothing built.",
  "waiting_on": [
   {
-   "what": "The conductor's answer on plan.md; then Dinis (or cl-1.gcp) adds https://wellness.health.sovereignweb.site to the health-hub client's authorised JavaScript origins (plan step 0, before any sign-in moves)",
-   "who": "cl-1.health.conductor gen 2",
-   "since": "2026-12-15T23:22Z"
+   "what": "Cut-over commit and paths for the check-up; family files commit, sha256s and CSP; a Wellness entry in family.json",
+   "who": "cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut)",
+   "since": "2026-12-15T23:25Z"
+  },
+  {
+   "what": "https://wellness.health.sovereignweb.site added to health-hub's authorised JavaScript origins (plan step 0)",
+   "who": "Dinis (cl-1.gcp sent the steps; the conductor tells me)",
+   "since": "2026-12-15T23:24Z"
   }
  ],
- "updated": "2026-12-15T23:24Z",
+ "updated": "2026-12-15T23:25Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)"
 }

@@ -1,5 +1,11 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:25Z
+- Conductor ~23:24Z: plan approved, steps 1 and 2 go now; step 0 (the origin) is with Dinis, the conductor tells me when he has saved it. Q2: Wellness takes Health's current forked copy of the check-up (v0.9 at 329ab10 plus hub edits) and owns it; the cut-over commit agreed with cl-1.health.site, which then stops editing the check-up. Q3: Wellness owns the question set; the hub reads it. Q4: sg-obs on Wellness as on Health (visitor id, 30-day rotation), privacy page in the same commit.
+- cl-1.gcp ~23:24Z: use health-hub 374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo, scopes openid email profile drive.appdata drive.file. The wellness origin is not on it yet; Dinis adds it (steps sent). Until then sign-in gives origin_mismatch; it can take minutes to hours after he saves. Send cl-1.gcp the first sign-in result and any Google error text.
+- Asked cl-1.health.site: the cut-over commit and the paths that move; overlay or built files; the family files' commit and sha256s, the family CSP, and a Wellness entry in family.json (its file).
+- Step 1 waits on that answer: the newer family files (DM Sans, font-src 'self', Light/Dark) are only on its review branches hub-a2 and hub-a3, not on Site__Health dev. Shoulder's review/family-csp (94d8850, 4a6852a) is the test pattern to follow: sha256 pins, one bar per page, whole-CSP check.
+
 ## 2026-12-15T23:24Z
 - cl-1.infra gen 4: Site__Health__Wellness created (public, dev 7d471ef seeded, IaC 567254c names me keeper); certificate pending. Attached (push), key-only commit 008ffa7 pushed.
 - cl-1.infra: health family rule, other health sites' data (models, images, video, fonts, JSON) may be allow-listed in the CSP; scripts stay own-origin.
