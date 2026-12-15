@@ -61,3 +61,22 @@ The same project's data package, `FBLS Model Data.zip`, is titled "CC BY 4.0 Use
 4. **Lifting model:** ask its authors through SimTK for a licence, or leave it out? H2 can run on Christophy's lumbar model (MIT Use Agreement, per the research pass; the clause is not yet quoted here) or gait2392 instead.
 
 Until those answers come, I use Rajagopal, Lai-Arnold, gait2392, Seth and Holzbaur, and credit each one on every run page.
+
+## Added 2026-12-15T20:46Z
+
+| Model | Text says | Use now? |
+|---|---|---|
+| Christophy lumbar spine (lumbarspine, `Lumbar_C_210.osim`) | MIT ("Copyright (c) 2010, University of California at Berkeley") | **yes** (for H2 Tier B) |
+| Uhlrich et al. 2022 passive calibration (fbmodpassivecal) | MIT ("Copyright (c) 2020, Stanford University") | **yes**; with Rajagopal and Lai-Arnold (both MIT), this makes `RajagopalLaiUhlrich2023.osim` in opensim-models d9b05d4 usable |
+| myo_sim (MyoArm, MyoElbow and others) | Apache License 2.0 (repository LICENSE) | **yes**, credited |
+
+**Christophy** (https://simtk.org/projects/lumbarspine, `Lumbar_C_210.osim`, titled "MIT Use Agreement"):
+> Copyright (c) 2010, University of California at Berkeley Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software ... The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+**Uhlrich 2022** (https://simtk.org/projects/fbmodpassivecal, titled "MIT Use Agreement"):
+> Copyright (c) 2020, Stanford University Permission is hereby granted, free of charge, to any person obtaining a copy of this software ... to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute ...
+
+**myo_sim** (https://github.com/MyoHub/myo_sim, LICENSE):
+> Apache License Version 2.0, January 2004 ... TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+**Access, not licence:** downloading the Seth thoracoscapular shoulder (`ThoracoscapularShoulderPaperMaterials.zip`, CC BY 4.0) from SimTK requires a SimTK login, which this agent does not have. Its download link redirects to `/account/login.php`.

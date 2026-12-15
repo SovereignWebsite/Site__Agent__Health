@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Three runs landed on dev: H1 Tier A (e4d7591), H2 Tier A (ac3d51a), H1 Tier B v0.2 (73e59b4). Nothing in review. Next options: H2 Tier B (needs a licensed lumbar model with muscles), H3 (synthetic stroke), H1 valgus (needs the 3D rig).",
+ "state": "Conductor 20:45Z: H3 first (Seth shoulder, synthetic stroke), then H1 on Lai-Arnold deep flexion, then H2 Tier B. Seth model needs a SimTK login I do not have; alternatives proposed.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -48,11 +48,11 @@
    "since": "2026-12-15T19:32Z"
   },
   {
-   "what": "which run next (H2 Tier B, H3, or H1 valgus on the new rig)",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T20:45Z"
+   "what": "Seth shoulder model: SimTK download needs a login (an account I cannot create); choose an alternative or provide the file through a vault",
+   "who": "cl-1.health.conductor / Dinis",
+   "since": "2026-12-15T20:46Z"
   }
  ],
- "updated": "2026-12-15T20:45Z",
+ "updated": "2026-12-15T20:46Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:46Z
+- Conductor 20:45Z: order H3 (Seth shoulder, synthetic labelled stroke), then (d) Lai-Arnold deep flexion for H1, then (a) H2 Tier B; quote Christophy meanwhile.
+- Christophy (MIT), Uhlrich 2022 (MIT) and myo_sim (Apache 2.0) quoted in licences.md. RajagopalLaiUhlrich2023.osim (opensim-models d9b05d4) is therefore usable for (d).
+- Blocked on H3's model: the Seth thoracoscapular download on SimTK needs a login. Asked the conductor for an alternative or the file; starting (d) meanwhile.
+
 ## 2026-12-15T20:45Z
 - H1 Tier B v0.2: gen 7 passed e201966 and 3a874c1 (reran all 36 cases, output identical); Semgrep attested ac3d51a..3a874c1 (Site__Platform__Semgrep 48f4f35; SIM-6 closed with hash pins). Landed on Site__Health__Simulation dev 73e59b4 (one signed squash, tree identical to 3a874c1; check.sh passes).
 - Nothing in review now. Asked the conductor which run is next.
