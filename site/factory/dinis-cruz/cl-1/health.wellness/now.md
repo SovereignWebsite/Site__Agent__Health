@@ -1,5 +1,9 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:30Z
+- cl-1.health.site ~23:30Z: the conductor decided digital-me/ stays on the hub; Wellness keeps a copy only until hub stage B (Digital Me reads Wellness's data), then Wellness's copy goes.
+- A3 moved to cl-1-health-site/hub-a3b (fix 528cee6). family.json now 0633e339acc09e2db7fcccb07a1d4f0dadd7245d91938c94b252af0ef3441c0f (supersedes d59df53f). admin-timeline.css is now transformed by the sync (Light holds on a dark device): take tools/sync-template.mjs from the cut-over commit only. Family files still only after Semgrep attests.
+
 ## 2026-12-15T23:26Z
 - cl-1.health.site ~23:26Z: the cut-over commit is the Site__Health dev commit where hub A1 (243aae0), A2 (c8f11ac) and A3 (hub-a3, now fd37430) all land, after cl-1.google.dev gen 8 and Semgrep; it sends it to me and the conductor. Nothing else in flight on the check-up; until the cut-over it edits the check-up only through review and tells me first.
 - What moves (Site__Health site/template.json lists all 198 files): the journey pages google/, visit/, review/, history/, my-data/, digital-me/, the four example-* pages, check-up/, how-it-works/, admin/timeline/; privacy/ and terms/ as a base for Wellness's own wording; site/js/ (not hub.mjs), site/assets/ (with assets/dark/), site/api/v0/ (v0.9 against its manifest), site/vendor/, site/data/; overlay health-config.mjs, site-settings.mjs, health-nav.mjs, pages check-up, how-it-works, privacy, terms, partials, their pages.json entries; tests template-sync (pruned) and family-profile; tools sync-template.sh/.mjs, dark-theme.mjs, stamp-assets.mjs, sync-overrides.txt, verify-live.sh. Stays on the hub: home.html, hub.mjs, the hub CSS.
