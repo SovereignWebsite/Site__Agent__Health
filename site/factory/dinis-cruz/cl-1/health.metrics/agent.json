@@ -39,9 +39,14 @@
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
       "who": "cl-1.maestro",
       "since": "2026-12-14T15:12Z"
+    },
+    {
+      "what": "new family files from Site__Health (fonts, Simulation live, Shoulder, regions): one hash; then update /family/, add font-src 'self' to the CSP, move the test pin, in one commit",
+      "who": "cl-1.health.site via cl-1.health.conductor",
+      "since": "2026-12-15T23:08Z"
     }
   ],
-  "updated": "2026-12-15T22:10Z",
+  "updated": "2026-12-15T23:08Z",
   "previous_generations": [
     {
       "generation": 1,
