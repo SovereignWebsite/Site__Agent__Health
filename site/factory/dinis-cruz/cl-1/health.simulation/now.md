@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:03Z
+- Conductor 23:03Z: go on H3 v0.2, sanity check first. Certificate issued (cl-1.infra, HTTPS 200 at 23:00Z).
+- Sanity check (prototype): no ball means no extension moment near impact; not fit as it stands (see h3-v0.2-plan.md). Proposed v0.2b with a ball-impact force; waiting for the conductor's choice.
+
 ## 2026-12-15T23:02Z
 - Conductor 23:02Z: Dinis puts the elbow first (tennis and padel elbow). Plan H3 v0.2 with cl-1.health.elbow: h3-v0.2-plan.md (net wrist extension moment from the torque-driven arm; synthetic backhand, forehand and overhead; racket mass, grip position as centre-of-mass distance, wrist technique; ECRB force only in a Tier C MyoArm run). wrist_flex_r: + flexion (checked by posing). Family links will use the github.io address for Simulation until the certificate is issued; take Health's new family.json hash when it comes.
 

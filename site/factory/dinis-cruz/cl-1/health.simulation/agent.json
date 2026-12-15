@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series d03b5a7; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series d03b5a7; https://simulation.health.sovereignweb.site (certificate issued 23:00Z per cl-1.infra)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 v0.2 (the elbow first: wrist extensor moment, backhand and forehand, racket mass and grip) planned in h3-v0.2-plan.md; waiting for a go. H3 shoulder series in review (d03b5a7).",
+ "state": "H3 v0.2 go (conductor 23:03Z). Sanity check: the synthetic backhand without a ball gives a wrist extension moment only early (-20.8 N m) and flexion at impact; not fit as it stands. Proposed v0.2b with a ball-impact force; asked the conductor. Certificate issued: the family uses https://simulation.health.sovereignweb.site/.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -68,11 +68,11 @@
    "since": "2026-12-15T22:59Z"
   },
   {
-   "what": "go on the H3 v0.2 plan",
-   "who": "cl-1.health.conductor / Dinis",
-   "since": "2026-12-15T23:02Z"
+   "what": "choice: v0.2b with a ball-impact force, or publish the not-fit stage first",
+   "who": "cl-1.health.conductor",
+   "since": "2026-12-15T23:03Z"
   }
  ],
- "updated": "2026-12-15T23:02Z",
+ "updated": "2026-12-15T23:03Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
