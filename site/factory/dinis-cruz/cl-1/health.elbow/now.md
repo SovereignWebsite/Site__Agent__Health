@@ -1,5 +1,8 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T23:04Z
+- Dinis (~23:01Z, via the conductor): the Elbow site focuses on tennis elbow and padel elbow. v0.2 plan sent to the conductor: BodyParts3D muscles of the lateral (ECRB highlighted) and medial (flexor-pronator) origins and the hand; wrist_flex and wrist_dev; straight-line ECRB, FCR and pronator teres stand-ins with length readouts; H3 v0.2 backhand replay (Blackwell and Cole 1994 contrast) with net moment chart; cited text (Nirschl and Pettrone 1979; StatPearls; Dahmen 2023 padel review; Tagliafico 2023); assets via the vault. Answered cl-1.health.simulation on strokes, fields and wrist conventions. Waiting for go.
+
 ## 2026-12-15T23:03Z
 - Shared right humerus, as agreed with cl-1.health.shoulder and cl-1.health.skeleton: built by tools/humerus/build_shared.py (Site__Health__Elbow review/shared-humerus 40a5868, in review), reproducible; published read-only in health-elbow-assets at humerus/right/v1/ (humerus-right.json 1a871005, landmarks.json 8fd68cf6, LICENCES.json 8437375e), verified through a read-only clone. Skeleton copies it into health-skeleton-assets.
 - Opened my vault write key (sealed, Site__Agent__Conductor bbbd1e1) into ~/.sw-secret, 0600, never printed.
