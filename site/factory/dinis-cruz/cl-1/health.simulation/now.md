@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T22:37Z
+- H3 series: gen 7 passed (byte-identical rerun; nit: a usage check for missing arguments), Semgrep attested. Landed on dev 0fe42db (tree identical to 2cc0f1a); told cl-1.health.elbow.
+- cl-1.health.ankle gen 1 (session_018yvwtMSJ2QcALRZwheCWGJ) asked for the H1 addresses, a quote and the limits.json schema: answered (draft schema limits/0.1 in rig-interface.md; suggested 'inversion' for subtalar, sign to check against Wu 2002).
+
 ## 2026-12-15T22:35Z
 - cl-1.health.elbow gen 1 (session_018yvwtPdQZtsJ5GquaFuHzF, started 22:29Z) will link H3 from the Elbow page; answered its coordinate question (Rajagopal names, ranges, signs) and, at its request, built a replay series for one case (0.36 kg, 0.25 m, elbow 100 degrees; baseline and reduced_er; 61 samples) with the SYNTHETIC and net-moment labels inside: review/h3-series 2cc0f1a. Review and Semgrep asked; I will tell the Elbow keeper the dev commit.
 
