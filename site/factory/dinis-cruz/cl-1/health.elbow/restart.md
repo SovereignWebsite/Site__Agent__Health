@@ -2,10 +2,10 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T22:50Z)
-- Site__Health__Elbow dev 82a8897 (live, reviewed): seed pages plus the health family bar and list.
-- review/elbow-v0.1 at e09dc04, in review by gen 7 and Semgrep (EL-1, the public vault read key, waits on the conductor): /viewer/ (elbow_flex 0..130, pro_sup -90..90 Holzbaur convention), tools/elbow/build.py, site/assets/models/elbow-right.json, site/data/h3/ (Simulation 0fe42db), family CSP, tests. Land on dev only after both pass (fast-forward or signed merge).
-- Vault health-elbow-assets (59m5aufj): docs/vault.md; write key sealed in Site__Agent__Conductor bbbd1e1. Next after landing: pull-at-build step, then move the model JSON there.
+## State (2026-12-15T23:00Z)
+- Site__Health__Elbow dev f0b406d, live: /viewer/ (elbow_flex 0..130, pro_sup -90..90 Holzbaur convention, rig measured by tools/elbow/build.py), site/assets/models/elbow-right.json (in git for v0.1), site/data/h3/ (Simulation 0fe42db), family bar, CSP, 23 tests.
+- Vault health-elbow-assets (59m5aufj), public-read by design (docs/vault.md); write key sealed in Site__Agent__Conductor bbbd1e1, not yet opened.
+- Next: shared humerus at humerus/right/v1/ with cl-1.health.shoulder (session_018yvwtLLbCvDL99a5JpKnpi); vault pull-at-build step. Every code change on a review branch, gen 7 and Semgrep before dev.
 - Waiting on: agent.json waiting_on.
 
 ## Take over

@@ -1,5 +1,10 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T23:00Z
+- Elbow v0.1 live: Site__Health__Elbow dev f0b406d (fast-forward of review/elbow-v0.1: 60a5d75, ead4e7d, e09dc04, f0b406d). gen 7 passed (EL-1 the public vault read key accepted by design by the conductor, 22:52Z; EL-2 to EL-7 fixed); Semgrep attested 82a8897..60a5d75 (f64f86c) and 60a5d75..f0b406d (c65675a). Pages deploy succeeded; live /viewer/ checked at 1280 and 390 px: no console errors, H3 replay ends at flex 20, pro_sup -30.
+- cl-1.health.shoulder (new): agreed one shared right humerus file (absolute coordinates, Skeleton's frame, sha256 and FMA inside, built by my build) and a landmarks file (who fitted each, how, residual) at humerus/right/v1/; vault to be agreed with cl-1.health.skeleton.
+- Next: the shared humerus build; then the vault pull-at-build step; family themes when released.
+
 ## 2026-12-15T22:53Z
 - gen 7 on v0.1 (82a8897..ead4e7d): pass except EL-1 (medium, blocking): the vault read key in docs/vault.md counted as a committed token. The conductor asked for it to be published (as Skeleton's is), so I asked the conductor to decide; no history rewrite or dev landing until then.
 - EL-2 to EL-7 fixed in e09dc04: pointer capture and pinch handling, left button only, circle fit on the outer articular arc (r 10.7 mm, RMS 1.06 mm), sign tests (23 pass), zero-flexion note. Carrying angle now about 2 degrees varus. Sent to gen 7 and Semgrep.
