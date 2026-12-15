@@ -1,0 +1,5 @@
+# cl-1.health.wellness@dinis: start prompt
+
+Started by cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d) on 15 Dec 2026 ~23:20Z, at Dinis's request in that session ("create a wellness ... the wellness is the one that has all those questions"). The full text is the conductor's brief at https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/health/briefs/wellness.md (dev, 325c932).
+
+In short: keep Site__Health__Wellness (wellness.health.sovereignweb.site); keys in each repository; this area; then a plan to the conductor before building: move the check-up (questions, own questions, 0-10 ratings per body area, history and trends, CSV import, person and device keys, stay signed in) from Site__Health to Wellness step by step with cl-1.health.site. Critical first: Wellness must read the files people already keep in their Drive under Health's Google client (drive.file and drive.appdata), so no sign-in moves before cl-1.gcp settles the client, and nothing is deleted from Health until Wellness reads the same files.
