@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:16Z
+- gen 8 passed H3 v0.2 stage 1 (Site__Agent__Dev 80a6fc2) with M1: the profile's acceleration is zero at impact, so impact flexion is partly by construction. Fixed now with L1 (the check quoted as recorded in 3fe507c; its last sentence alone would not fail the stroke), L2 ('near impact' defined afterwards, said so) and L3 (sign assert, 16-case assert, hash pin): d56689f. Re-check asked. v0.2b must use a profile still accelerating at impact.
+
 ## 2026-12-15T23:13Z
 - gen 8 passed the shoulder series at 3015d50 (Site__Agent__Dev b8dd6eb). Follow-ups for a later change: SIM-7, check every moment sample or a hash; SIM-8, record when er_peak happens in results.json, or say it was seen only in the replayed case. Waiting on Semgrep.
 - Wrist rotation order tested in OpenSim (flexion first, then deviation about the moved axis) and sent to cl-1.health.elbow; recorded in rig-interface.md. The conductor's cast loading rule (connect-src only skeleton.health..., checked against a same-origin cast.json) does not apply: no cast characters on Simulation pages.

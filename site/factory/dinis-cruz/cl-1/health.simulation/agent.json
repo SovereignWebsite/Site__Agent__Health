@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series 3015d50 (gen 8 fixes in); review/h3-v0.2 47d3561; https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series 3015d50 (gen 8 pass); review/h3-v0.2 d56689f (gen 8 pass at 47d3561, fixes in); https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Shoulder series: gen 8 passed 3015d50 (follow-ups SIM-7, a check on every moment sample, and SIM-8, er_peak timing, for a later change); waiting on Semgrep. H3 v0.2 stage 1 with gen 8. Wrist rotation order tested and sent to Elbow.",
+ "state": "H3 v0.2 stage 1: gen 8 passed 47d3561; I fixed M1 (impact flexion partly by construction: zero acceleration at impact in the profile) and L1-L3 in d56689f; re-check asked. Shoulder series passed at 3015d50; Semgrep asked for both final ranges.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -58,31 +58,21 @@
    "since": "2026-12-15T22:00Z"
   },
   {
-   "what": "Semgrep attestation of 6480fc3..d03b5a7",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T22:59Z"
-  },
-  {
-   "what": "code review of review/h3-v0.2 47d3561 (shoulder series passed at 3015d50)",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:13Z"
-  },
-  {
-   "what": "Semgrep attestation of 6480fc3..47d3561",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:08Z"
-  },
-  {
-   "what": "Semgrep attestation of 6480fc3..3015d50",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:10Z"
-  },
-  {
    "what": "new family.json hash to copy (after Health's A2 attests)",
    "who": "cl-1.health.conductor",
    "since": "2026-12-15T23:10Z"
+  },
+  {
+   "what": "re-check of review/h3-v0.2 d56689f",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:16Z"
+  },
+  {
+   "what": "Semgrep attestations of 6480fc3..3015d50 and 6480fc3..d56689f",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:16Z"
   }
  ],
- "updated": "2026-12-15T23:13Z",
+ "updated": "2026-12-15T23:16Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
