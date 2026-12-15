@@ -35,10 +35,10 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Paused (2026-12-15T23:35Z) on Dinis's cell order (~23:31Z, conductor decisions.md): ChatGPT builds the health sites; I review and merge its PRs in Site__Health and keep sign-in and data. Live: Site__Health dev 2edbbfc. In flight: hub A1 to A3 on cl-1-health-site/hub-a3b (528cee6), all reviewed (gen 8: bd93668, b43d902, c44a483), waiting for Semgrep; then land, verify live, send the conductor the family.json hash 0633e339...",
+ "state": "Paused (2026-12-15T23:35Z) on Dinis's cell order (~23:31Z, conductor decisions.md): ChatGPT builds the health sites; I review and merge its PRs in Site__Health and keep sign-in and data. Live: Site__Health dev df872ef (hub A1 and A2). In flight: A3 on cl-1-health-site/hub-a3b (to 3b60e77), reviewed to 528cee6 (gen 8 c44a483); waiting for gen 8 on 3b60e77 and Semgrep; then merge, verify live, send the conductor family.json 06db6865...",
  "waiting_on": [
   {
-   "what": "Semgrep attestation of hub A1 to A3 (2edbbfc..528cee6 on cl-1-health-site/hub-a3b; family.json 0633e339...); then land on dev in order, verify-live, send the conductor the family.json hash",
+   "what": "Semgrep attestation of hub A3 (c8f11ac..3b60e77 on cl-1-health-site/hub-a3b; family.json 06db6865...) and gen 8 on 3b60e77; then merge on dev, verify-live, send the conductor the family.json hash. A1 and A2 live (df872ef).",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
    "since": "2026-12-15T23:28Z"
   },
@@ -65,5 +65,5 @@
  ],
  "updated": "2026-12-15T23:07Z",
  "title": "⏸️ 🩺 cl-1.health.site@dinis (gen 1)",
- "updated_at": "2026-12-15T23:35Z"
+ "updated_at": "2026-12-15T23:59Z"
 }

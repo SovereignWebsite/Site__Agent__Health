@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:59Z
+- Hub A1 and A2 LIVE: Site__Health dev df872ef (signed merge of c8f11ac; gen 8 bd93668, b43d902; Semgrep case-studies/health-cell/Site__Health-hub-a2-range-2edbbfc-c8f11ac.json, tree 2df9a18f matches; Pages 49678775082; verify-live 125 URLs whole; live family.json c6dbef55). A3 on hub-a3b to 3b60e77 (Wellness and Platform joined; family.json 06db6865...) waits for gen 8 on 3b60e77 and Semgrep.
 ## 2026-12-15T23:47Z
 - ChatGPT PR #1 (Site__Health, hub home) reviewed: not merged as is (built under A1 to A3: second appearance switch, hand-written routes, double hub script, a 404 cast link, one-page masthead restyle). Reply in Site__Health docs/to-cg-1.md (dev c5a966c, docs only). Its look is taken after A1 to A3 land, as a signed squash crediting cg-1.health.skeleton; then close #1. hub-a3b to be rebased onto c5a966c at landing.
 ## 2026-12-15T23:30Z
