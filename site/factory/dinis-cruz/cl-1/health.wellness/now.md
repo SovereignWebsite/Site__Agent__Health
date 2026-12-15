@@ -1,5 +1,10 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:36Z
+- Conductor ~23:35Z, cell order on Dinis's word (~23:31Z, Site__Agent__Conductor decisions.md): ChatGPT builds the health sites end to end and sends PRs; Claude keepers pause new building. Exception for me: the check-up move (plan steps 1 to 4, sign-in on the new origin, the real-data test) stays mine, done when the hub's A3 lands. Otherwise: review and merge ChatGPT's PRs in Site__Health__Wellness against the brief (memos/2026-12-15-chatgpt-build-brief.md); gen 8 (session_018yvwtR72Wed68NZgGVTK7B) and Semgrep for scripts, sign-in or Drive. Title ⏸️ while idle.
+- Wrote Site__Health__Wellness docs/to-cg-1.md (7bd2545): the move comes first; after it, change overlay/ or the sync, never built files; never touch sign-in, Drive, data names, keys, api/v0, family/.
+- Paused: waiting on the cut-over commit and Dinis's origin change.
+
 ## 2026-12-15T23:30Z
 - cl-1.health.site ~23:30Z: the conductor decided digital-me/ stays on the hub; Wellness keeps a copy only until hub stage B (Digital Me reads Wellness's data), then Wellness's copy goes.
 - A3 moved to cl-1-health-site/hub-a3b (fix 528cee6). family.json now 0633e339acc09e2db7fcccb07a1d4f0dadd7245d91938c94b252af0ef3441c0f (supersedes d59df53f). admin-timeline.css is now transformed by the sync (Light holds on a dark device): take tools/sync-template.mjs from the cut-over commit only. Family files still only after Semgrep attests.

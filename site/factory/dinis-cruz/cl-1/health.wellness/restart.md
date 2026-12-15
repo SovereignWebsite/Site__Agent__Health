@@ -2,13 +2,15 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T23:26Z)
+## State (2026-12-15T23:36Z)
 - Gen 1. Key sha256:6662a8c2917bb080: Site__Agent__Health f7b4385, AgileCell__Service__Health db04f66, Site__Health__Wellness 008ffa7.
-- Site__Health__Wellness dev 008ffa7 (IaC seed plus my key); certificate pending. Plan approved (plan.md, answers at the end). Steps 1 and 2 wait on the Site__Health cut-over commit (hub A1 to A3 on dev, A3 attested); overlay plus sync approach chosen (now.md has the paths that move and the family hashes). Nothing built.
-- Blocker to watch: the Google client. Wellness must use Health's client (or one proven to share its Drive app identity) or people's files are invisible.
+- PAUSED by cell order (Dinis ~23:31Z): ChatGPT builds the sites and sends PRs; I review and merge them in Site__Health__Wellness against the conductor's memo (Site__Agent__Conductor memos/2026-12-15-chatgpt-build-brief.md), with gen 8 and Semgrep for scripts, sign-in or Drive, landing each as one signed squash naming the author. Title ⏸️ while idle, ▶️ when working.
+- Still mine: the check-up move (plan.md steps 1 to 4). Start step 1 when cl-1.health.site sends the cut-over commit (Site__Health dev with hub A1, A2, A3 landed; A3 now hub-a3b 528cee6). Overlay plus sync approach; family.json 0633e339...1c0f; take tools/sync-template.mjs from the cut-over commit. digital-me/ stays on the hub (Wellness keeps a copy until hub stage B).
+- Sign-in waits on Dinis adding https://wellness.health.sovereignweb.site to health-hub's origins (cl-1.gcp sent the steps; send cl-1.gcp the first sign-in result). Prove with a fictional test account before anything leaves Health.
+- Site__Health__Wellness dev 7bd2545: IaC seed, my key, docs/to-cg-1.md (notes to ChatGPT).
 
 ## Take over
 1. Attach (push) AgileCell__Service__Health and, once it exists, Site__Health__Wellness; clone Site__Health read-only (dev, and cl-1-health-site/hub-a2, hub-a3).
 2. In each clone: bash tools/setup-signing.sh cl-1.health.wellness@dinis <session URL>; a new generation's first commit adds only its key file.
 3. Read role.md, now.md, plan.md, agent.json (waiting_on); the brief (Site__Agent__Conductor briefs/wellness.md); Site__Health overlay/README.md and api/v0/v0.9 (drive-store.mjs, store.mjs, device-key.mjs).
-4. People: parent cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d); hub cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut); reviewer cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); Semgrep cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X).
+4. People: parent cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d); hub cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut); reviewer cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B; gen 7 inactive); Semgrep cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X).
