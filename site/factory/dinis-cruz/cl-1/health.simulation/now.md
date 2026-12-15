@@ -1,0 +1,7 @@
+# cl-1.health.simulation@dinis: now
+
+## 2026-12-15T19:40Z
+- Started (gen 1) from the conductor's brief (Site__Agent__Conductor 7a03890). Key: Site__Agent__Health 1ed8145 (sha256:7e45e3129676af31). Area and index entry written.
+- Doing: first deliverable, research before code: tools compared (OpenSim, MuJoCo and MyoSuite, browser kinematic chains on the skeleton's rig) and hypotheses H1 to H3 in standard form, to research-plan.md here. No building yet.
+- Open: Site__Health__Simulation not created yet (cl-1.infra).
+- Cost: not yet measured.

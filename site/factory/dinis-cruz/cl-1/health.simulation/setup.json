@@ -1,0 +1,13 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.health.simulation@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLfC9K3Ht8zFUAApiQ",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {"agent": "cl-1.health.conductor@dinis gen 2", "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"},
+ "started_at": "2026-12-15T19:13Z",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.simulation/start-prompt.md, and Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/briefs/simulation.md (dev, 7a03890)",
+ "lane": "Run 'what if' hypotheses on a reference digital body: limitation in, stress and side effects out",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file"
+}

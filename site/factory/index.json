@@ -34,6 +34,12 @@
           "account": "cl-1",
           "project": "Skeleton: skeleton.health.sovereignweb.site, a 3D animated human skeleton for biomechanics, the back first (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.skeleton/agent.json"
+        },
+        {
+          "agent": "cl-1.health.simulation@dinis",
+          "account": "cl-1",
+          "project": "Simulation: the health cell's 'what if' lab, hypotheses run on a reference digital body (limitation in, stress out) (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.simulation/agent.json"
         }
       ]
     }
