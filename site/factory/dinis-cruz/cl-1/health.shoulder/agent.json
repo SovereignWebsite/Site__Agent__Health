@@ -35,17 +35,12 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Paused for new building (cell order, Dinis ~23:31Z): ChatGPT builds from plan.md. Site__Health__Shoulder review/family-csp 530dfa7 and review/viewer-v0.1 69293e5, both passed by gen 8, wait on Semgrep, then dev. I review and land ChatGPT's PRs.",
+ "state": "Paused for new building (ChatGPT builds from plan.md). Site__Health__Shoulder dev 94d8850 (family bar, CSP, tests). On review, gen 8 passed, Semgrep pending: 530dfa7 (CSP test, docs/vault.md) and 69293e5 (viewer v0.1). No ChatGPT PRs yet.",
  "waiting_on": [
   {
-   "what": "Semgrep attestation 8679c44..530dfa7 (gen 8 passed)",
+   "what": "Semgrep attestation 94d8850..530dfa7 and 530dfa7..69293e5 (gen 8 passed both)",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:04Z"
-  },
-  {
-   "what": "Semgrep attestation 530dfa7..69293e5",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:28Z"
+   "since": "2026-12-15T23:49Z"
   },
   {
    "what": "humerus v1 live at skeleton.health.sovereignweb.site/cast/parts/humerus/right/v1/",
@@ -53,7 +48,7 @@
    "since": "2026-12-15T23:23Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-15T23:49Z",
  "title": "⏸️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",

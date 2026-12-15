@@ -1,5 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:49Z
+- Semgrep attested 8679c44..94d8850 (Site__Platform__Semgrep case-studies/health-cell/Site__Health__Shoulder-family-csp-range-8679c44-94d8850.json; first baseline). Landed: Site__Health__Shoulder dev 94d8850 (fast-forward, check.sh exit 0). Asked Semgrep for 94d8850..530dfa7 and 530dfa7..69293e5. Semgrep notes the hub branch moves the family files to new hashes (family.json c6dbef55, health-family.css 2c1a522b, fonts): re-copy once they land.
+- No open PRs in Site__Health__Shoulder at 23:47Z.
+
 ## 2026-12-15T23:39Z
 - Simulation's shoulder series landed on Site__Health__Simulation dev 7a6d8db (gen 8 passed, Semgrep attested ce6660f); plan.md step 4 cites it there. Quote the external rotation peak as late in the stroke, not at impact.
 
