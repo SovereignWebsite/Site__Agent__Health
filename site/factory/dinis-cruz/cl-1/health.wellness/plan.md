@@ -38,3 +38,7 @@ healthConfig for Wellness: origin https://wellness.health.sovereignweb.site, the
 
 ## Answers (conductor, 15 Dec 2026 ~23:24Z)
 Plan approved; steps 1 and 2 go now. Q1 routed to cl-1.gcp: health-hub, scopes openid email profile drive.appdata drive.file; Dinis adds the origin. Q2: take Health's current forked copy of the check-up and own it; cut-over commit agreed with cl-1.health.site. Q3: Wellness owns the question set, the hub reads it. Q4: sg-obs yes, privacy page in the same commit.
+
+## Checks added from Site__Health__Skeleton PR #12 (cg-1.health.skeleton's WELLNESS-PLAN.md; Wellness docs/proposals/from-skeleton-pr12.md)
+- Step 0 and step 3 proofs also cover: old (hub) and new (Wellness) visits against one record with no duplicate writes, and the rollback written down before the hub points to Wellness.
+- No health answer ever goes in a URL (the hub's link to Wellness carries none).

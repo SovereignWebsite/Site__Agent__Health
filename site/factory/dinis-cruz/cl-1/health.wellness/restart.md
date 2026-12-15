@@ -7,7 +7,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - PAUSED by cell order (Dinis ~23:31Z): ChatGPT builds the sites and sends PRs; I review and merge them in Site__Health__Wellness against the conductor's memo (Site__Agent__Conductor memos/2026-12-15-chatgpt-build-brief.md), with gen 8 and Semgrep for scripts, sign-in or Drive, landing each as one signed squash naming the author. Title ⏸️ while idle, ▶️ when working.
 - Still mine: the check-up move (plan.md steps 1 to 4). Start step 1 when cl-1.health.site sends the cut-over commit (Site__Health dev with hub A1, A2, A3 landed; A3 now hub-a3b 528cee6). Overlay plus sync approach; family.json 0633e339...1c0f; take tools/sync-template.mjs from the cut-over commit. digital-me/ stays on the hub (Wellness keeps a copy until hub stage B).
 - Sign-in waits on Dinis adding https://wellness.health.sovereignweb.site to health-hub's origins (cl-1.gcp sent the steps; send cl-1.gcp the first sign-in result). Prove with a fictional test account before anything leaves Health.
-- Site__Health__Wellness dev 7bd2545: IaC seed, my key, docs/to-cg-1.md (notes to ChatGPT).
+- Site__Health__Wellness dev f36341d: IaC seed, my key, docs/to-cg-1.md (notes to ChatGPT), docs/proposals/ (Skeleton PR #12 port: pt-PT drafts, what was and was not taken).
 
 ## Take over
 1. Attach (push) AgileCell__Service__Health and, once it exists, Site__Health__Wellness; clone Site__Health read-only (dev, and cl-1-health-site/hub-a2, hub-a3).

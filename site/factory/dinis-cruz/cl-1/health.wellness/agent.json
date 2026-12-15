@@ -34,7 +34,7 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Paused (cell order ~23:31Z: ChatGPT builds, keepers review). Mine still: the check-up move, plan steps 1 to 4, when the cut-over commit lands. Site__Health__Wellness dev 7bd2545 (docs/to-cg-1.md). Nothing built.",
+ "state": "Paused (cell order). Site__Health__Wellness dev f36341d (to-cg-1 notes; PR #12 port, docs only). The check-up move waits on the cut-over commit.",
  "waiting_on": [
   {
    "what": "Cut-over commit: Site__Health dev with hub A1, A2, A3 (now hub-a3b 528cee6) landed, A3 attested by Semgrep, for the family files and tools/sync-template.mjs",
@@ -47,7 +47,7 @@
    "since": "2026-12-15T23:24Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-15T23:37Z",
  "title": "⏸️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }
