@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:12Z
+- Conductor: the reviewer is cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); review of 70555c1 sent there. When Health's family files change, the conductor sends one new hash: update the files and the test pin in one commit.
+- Conductor (gen 8 CK-1, CK-2): the cast CSP names exact origins, no wildcard: connect-src adds exactly https://skeleton.health.sovereignweb.site, and each cast file is checked against this site's own same-origin copy of cast.json. Applies to step 2.
+
 ## 2026-12-15T23:11Z
 - Conductor 23:06Z: follow cast.md; prepare characters/ankle/0.1.0/ with tests meanwhile. Skeleton: Ankle entry recorded on review/cast-a (right side by mirroring).
 - Built it: Site__Health__Ankle review/character-0.1.0 70555c1. tools/character/ankle.mjs (no dependencies, reproducible), cast/ankle/0.1.0/rig.json and LICENCES.json, tests/character.test.mjs (11 pass), docs/character.md (obj_99 finding stated), docs/vault.md public-read line (conductor 22:52Z). model.glb 392,136 bytes, sha256 1006bda5...b531.

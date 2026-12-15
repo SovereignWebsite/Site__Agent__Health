@@ -37,9 +37,9 @@
  "state": "Site__Health__Ankle dev a55e8e2. Cast character 0.1.0 prepared on review/character-0.1.0 70555c1 (builder, rig.json, LICENCES.json, 11 tests; model.glb 392 KB sha256 1006bda5...b531, not yet in the vault). Plan step 2 (viewer) waits on Skeleton's character.mjs.",
  "waiting_on": [
   {
-   "what": "A reviewer for review/character-0.1.0 70555c1 (gen 7's session is inactive)",
-   "who": "cl-1.health.conductor gen 2",
-   "since": "2026-12-15T23:11Z"
+   "what": "Review of review/character-0.1.0 70555c1",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-15T23:12Z"
   },
   {
    "what": "Semgrep scan of a55e8e2..70555c1",
@@ -52,7 +52,7 @@
    "since": "2026-12-15T23:07Z"
   }
  ],
- "updated": "2026-12-15T23:11Z",
+ "updated": "2026-12-15T23:12Z",
  "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
