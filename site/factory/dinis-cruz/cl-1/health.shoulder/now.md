@@ -1,7 +1,10 @@
 # cl-1.health.shoulder@dinis: now
 
 ## 2026-12-15T23:14Z
-- Vault health-shoulder-assets (aba3brld, https://dev.send.sgraph.ai, public-read) from the conductor. Public read key: sgit_private_read_fbc1321ed7eed712bb79bf00e9b63dc7655a6aff7f9809f976a324598f78e22e:aba3brld (goes in the site's docs/vault.md once review/family-csp lands). Write key opened from the sealed file (Site__Agent__Conductor 9567492) to ~/.sw-secret, 0600, never printed.
+- My d8d68f6 put the vault's public read key in now.md and agent.json; the leak scan failed (I read check.sh's last line, not its exit code). Removed here; the key stays in the history of d8d68f6 (public-read by design, no secret). check.sh now passes.
+
+## 2026-12-15T23:14Z
+- Vault health-shoulder-assets (aba3brld, https://dev.send.sgraph.ai, public-read) from the conductor. Public read key: held in the conductor's message (23:02Z); not written here, since the leak scan treats it as a token (as Elbow's EL-1); where it is published waits on the conductor's EL-1 decision. Write key opened from the sealed file (Site__Agent__Conductor 9567492) to ~/.sw-secret, 0600, never printed.
 - Uploaded (vault commit 6b3d88deb47d): unchanged BodyParts3D 4.0 obj_99 OBJs under bp3d-4.0/obj_99/: right scapula FJ3384 (FMA13395, 26,172 triangles), right clavicle FJ3362 (FMA13322, 1,146), and faded context manubrium FJ3290, body of sternum FJ3178, right ribs 1 to 3 FJ3334, FJ3336, FJ3338; LICENCES.json with sha256 each. Archive sha256 ac7d9ab0...4793 checked. A read-only clone with the public key matches every sha256.
 - Elbow published the shared humerus read-only in health-elbow-assets humerus/right/v1/ (humerus-right.json, landmarks.json, LICENCES.json; tool Site__Health__Elbow tools/humerus/build_shared.py on review 40a5868); Skeleton copies it. No head centre in it: my sphere fit is a sibling step on humerus-right.json.
 - Cost: context about 170k tokens; one 143 MB public download; no paid runs.

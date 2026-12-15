@@ -59,7 +59,7 @@
   "name": "health-shoulder-assets",
   "id": "aba3brld",
   "server": "https://dev.send.sgraph.ai",
-  "read_key": "sgit_private_read_fbc1321ed7eed712bb79bf00e9b63dc7655a6aff7f9809f976a324598f78e22e:aba3brld (public)",
+  "read_key": "public, from the conductor (23:02Z); not written in git until the EL-1 decision (the leak scan treats it as a token)",
   "write_key": "sealed in Site__Agent__Conductor 9567492; opened to ~/.sw-secret, 0600, never printed",
   "head": "6b3d88deb47d"
  }
