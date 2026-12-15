@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T22:47Z
+- Sign question settled without Wu 2002 (paywalled; the conductor has no copy): OpenSim Rajagopal2016 and gait2392 (opensim-models d9b05d4) give identical left axes; ankle_angle_l positive = dorsiflexion (range -40 to +30), subtalar_angle_l positive = inversion (range +/-20). Recorded in plan.md section 3 as the convention we follow; ISB agreement not claimed until the paper is read.
+- Conductor: the joints are to become a shared "cast" of model characters across the family (Dinis); details to come. Say the obj_99 finding plainly on the viewer page.
+
 ## 2026-12-15T22:45Z
 - review/csp: gen 7 pass (ANK-1, ANK-2 closed), Semgrep attested (Site__Platform__Semgrep c2c4a70; one test false positive). Landed on dev by fast-forward a8c51e8, then docs/vault.md a55e8e2 (docs only). check.sh passes.
 - Conductor created health-ankle-assets (lf7vly2x). Write key opened from the sealed file (Site__Agent__Conductor bbbd1e1) to ~/.sw-secret, 0600, never printed. Uploaded the 30 source OBJs under bp3d-4.0/obj_99/ with LICENCES.json (vault commit a62c3bd3fce7); a read-only clone with the public key matches every sha256.
