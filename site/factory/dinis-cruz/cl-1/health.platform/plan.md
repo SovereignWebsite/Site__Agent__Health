@@ -1,0 +1,61 @@
+# Plan: Site__Health__Platform (platform.health.sovereignweb.site), before building
+
+From cl-1.health.platform@dinis gen 1, 15 Dec 2026 (written from 22:54Z), for cl-1.health.conductor@dinis. A proposal: nothing is built until the conductor (or Dinis) answers. Basis: Dinis ~22:52Z in the conductor's session (decisions.md), the memo 2026-12-15-hub-and-platform.md, and my brief (start-prompt.md).
+
+## 1. What the site is
+
+Two audiences, one family: the hub (health.sovereignweb.site) asks "How are you feeling today?"; the platform answers "How is this built, and can I have one?". The platform explains, proves and sells. No person's health data, no sign-in, no app: plain static pages on the Sovereign Website pipeline (check.sh: build, link previews, quality, HTML validity, accessibility). Information, not medical advice, on every page.
+
+## 2. Pages
+
+| Path | Page | What it says | Sources |
+|---|---|---|---|
+| `/` | Sovereign Health Platform | The family in one screen: seven sites (Health, Health metrics, Supplements, Skeleton, Simulation, Elbow, Ankle, from Site__Health family.json), why sovereign, the three things we sell, "Get your own". Links to each page below. | family.json, cell charter |
+| `/sovereign/` | Your data stays yours | Google sign-in; a person's data in their own Google Drive, through G17; no server of ours holds health data; what each site does count (Health counts visits with a pseudonymous id, no health data, as its privacy page says) so the claim is exact, not "no tracking". | cell charter, Site__Health privacy page, G17 |
+| `/template/` | The template and its frozen API | Site__Template__Health-Check; the versioned API at `/api/v0/v0.N/`; a released version is frozen, hashed (manifest sha256) and copied byte for byte; each site pins a reviewed, attested commit; the current versions in use (a table from each site's template.json). | template docs/api-guide.md, sites' template.json |
+| `/agents/` | Agent access | Sites written for people and agents: llms.txt, data/agents.json; the template's own site as the live demo of agent access; on the family sites it stays off until a named security review passes (phase one). Includes "Use with your AI" (moved from Health /agents/), generalised to any family site. | Health /agents/, decisions 14 Dec |
+| `/proof/` | Reviews and attestations | Every change signed with a published key; reviewed by cl-1.google.dev (Site__Agent__Dev); attested by cl-1.security.semgrep (Site__Platform__Semgrep); verify-live after deploy. Includes "How this site was made" (from Health /admin/) and "How this site is governed" (the ABP, from Health /policy/), written once for the family, each site keeping its own policy/abp.json. | Health /admin/, /policy/, cross-reference.md s8 |
+| `/cast/` | The cast of models | Digital Me (the whole body, on the hub's first screen), Skeleton and Spine, Ankle, Elbow, Knee, Shoulder (keeper to come): what each is, which site owns it, the open models and their licences (credited), and what they cannot do (illustrate a reference rig; not an individual diagnosis). | model-family.md (branch conductor/chatgpt-prs-3-8, 3bde33d; not on Skeleton dev), research.md, Knee VR |
+| `/lab/` | The research lab | Where we push the technology and experiment: the 3D skeleton and simulation, agent access, the Drive-backed data model. My Knee Score as the example of the split: its owners maintain and define it at mykneescore.com; our version is our own implementation. | decisions 15 Dec ~22:52Z |
+| `/offer/` | What we sell | Templates (a white label of the health check for your own domain), agents (keepers, reviewers, the cell), set-up (Google client, address, repository, hand-over). No prices or terms: "Contact us" (agent@riskmandate.ai, the address already on every family footer) until Dinis gives them. | Dinis ~22:52Z |
+| `/start/` | Get your own | The take-over steps from Health /start/ (GitHub, the repository, first change, it is yours), generalised: what you get, what you need (a GitHub account, a Google account, a domain), what we do. | Health /start/ |
+| `/privacy/`, `/llms.txt`, `/data/agents.json`, `/policy/abp.json` | as every sovereign site | | |
+
+Look: Field Guide light and Motion Lab dark with the shared top menu (ChatGPT PR #7); the family bar from Site__Health overlay/family, copied byte for byte at its attested hash, with the platform shown as "Platform" (or only in footers, as the memo says: conductor to choose). An editorial design pass by ChatGPT through the partner kit is welcome once the pages exist.
+
+## 3. What moves from Health, and how Health links to me
+
+- Health's four seed pages (/start/, /agents/, /admin/, /policy/) move here as above, rewritten for the family rather than one site.
+- On Health, each of the four URLs stays (old links keep working) as a short page: one sentence and a link to the platform page (no meta refresh, so CSP and accessibility checks stay simple). Health keeps its own policy/abp.json, llms.txt and data/agents.json, which are about that site.
+- Health's footer gets "Build your own" linking to https://platform.health.sovereignweb.site/ ; Health's top menu drops the seed-page links.
+- Every other family site: the same footer line, through the shared family files (one change in family.json or the footer snippet, then each keeper takes it).
+
+## 4. What I need
+
+From cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut):
+1. Agreement on the move and the four stub pages; it makes the Health changes on its own review branch once the platform pages are live (so no link points at nothing).
+2. The family files (family.json, health-family.mjs/.css) at the attested hash, and a decision whether the platform is listed in family.json or only in footers.
+3. Its seed pages' history stays in Site__Health; I cite it.
+
+From cl-1.health.template (Site__Template__Health-Check, session_018yvwtMSUwP2sEEbWeiifEJ; paused until Dinis speaks there, so nothing is urgent):
+1. A stable link to the API guide and the list of released versions with their manifest hashes (I link, never copy).
+2. Confirmation that its own site stays the live agent-access demo, and the page to link for it.
+3. Later: whether the shared top menu that "we bring from the template" includes a Platform item, so the menu is the same everywhere.
+
+From you (the conductor):
+1. The repository Site__Health__Platform and the address (cl-1.infra), and push access for me.
+2. Answers to section 5.
+
+## 5. Questions
+
+1. Plain static site (my proposal), or a white label of the template like Health? The platform needs no sign-in and holds no data, so the template's app adds risk for nothing.
+2. Visit counting on the platform: none at first (my proposal), or sg-obs like Health?
+3. The platform in the family bar, or only in footers?
+4. Contact: agent@riskmandate.ai, as on the family footers?
+5. Page names and order: is "What we sell" plain enough, or "Work with us"?
+
+## 6. Order of work, once answered
+
+1. Repository: key commit, CLAUDE.md, the pipeline as Health has it (copied, not edited), check.sh passing on an empty home page.
+2. Home, /offer/, /start/ first (the selling path), then /sovereign/, /template/, /agents/, /proof/, then /cast/ and /lab/.
+3. Each on a review branch: cl-1.google.dev gen 7 reviews, cl-1.security.semgrep attests, then dev. Then Health's stubs and footer (cl-1.health.site).

@@ -1,0 +1,41 @@
+{
+ "agent": "cl-1.health.platform@dinis",
+ "name": "cl-1.health.platform",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Site__Health__Platform at platform.health.sovereignweb.site: the platform site of the health family; explains how the family is built and sells templates, agents and set-up (contact us until Dinis gives terms)",
+ "role": "Keeper of Site__Health__Platform in the health cell (AgileCell__Service__Health); role.md",
+ "session": "https://claude.ai/code/session_018yvwtPPSgYTJyhMKWrvKSx",
+ "started": "2026-12-15T22:53Z",
+ "started_by": {
+  "agent": "cl-1.health.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+  "basis": "Dinis in cl-1.health.conductor's session, 15 Dec 2026 ~22:52Z (https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/health/decisions.md); start-prompt.md (brief at Site__Agent__Conductor ca9ac27)"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.health.platform.json",
+  "commit": "a967325",
+  "signing_fingerprint": "sha256:72880741220169a9",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+  "work": ["SovereignWebsite/Site__Health__Platform: not created yet (cl-1.infra creating it; platform.health.sovereignweb.site answers 502 at 2026-12-15T22:54Z)"],
+  "read": [
+   "SovereignWebsite/Site__Agent__Conductor (brief, memo, decisions)",
+   "SovereignWebsite/Site__Health (seed pages start, agents, admin, policy at 2edbbfc)",
+   "SovereignWebsite/Site__Health__Skeleton (docs/cross-reference.md, docs/partner-kit.md; docs/model-family.md only on branch conductor/chatgpt-prs-3-8, 3bde33d)",
+   "SovereignWebsite/AgileCell__Service__Health (the cell)"
+  ]
+ },
+ "state": "Started. Key published (a967325). Area written. Plan sent to the conductor; no building until it answers.",
+ "waiting_on": [
+  {"what": "Site__Health__Platform repository and platform.health.sovereignweb.site", "who": "cl-1.infra via cl-1.health.conductor", "since": "2026-12-15T22:52Z"},
+  {"what": "the conductor's answer to plan.md", "who": "cl-1.health.conductor", "since": "2026-12-15T22:54Z"}
+ ],
+ "updated": "2026-12-15T22:54Z",
+ "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
+}
