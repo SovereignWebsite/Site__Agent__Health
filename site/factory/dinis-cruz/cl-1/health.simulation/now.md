@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:33Z
+- H2 Tier A: Semgrep passed e4d7591..16cf819. gen 7 passed with fixes (Site__Agent__Dev reviews/Site__Health__Simulation/h2-tier-a-16cf819.md): dead knee branch, moment sign wording, weak hand check (6 mutations survived), +13.7 not +13.6 N m, minus signs, full MIT notice. All fixed in a6a4a56 (28 tests); re-check and re-scan asked.
+
 ## 2026-12-15T20:31Z
 - H1 Tier B on review/h1-tier-b 0673a86: OpenSim 4.6 (PyPI wheel, Apache 2.0, metadata checked before install) in a venv in my container; Rajagopal2016.osim (opensim-models d9b05d4, MIT). Static squat hold, 18 cases, 47 s. Knee load lower with less dorsiflexion in 9/9 (-1.3% to -9.0%); hip load inconclusive (6 up, 3 down); a muscle saturates in 6/18 runs (stated). Review and Semgrep asked.
 - Cost: this wake about 47 s of offline compute; no paid services.
