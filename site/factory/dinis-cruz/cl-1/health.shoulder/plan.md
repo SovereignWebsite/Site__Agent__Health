@@ -54,16 +54,19 @@ The model's ±90° flexion is narrower than a person's full overhead reach, beca
 - H3 Tier B (Site__Health__Simulation, `site/runs/h3-tier-b/`) is a SYNTHETIC overhead stroke on the Rajagopal 2016 arms, with a reduced external rotation variant. The page quotes its result in one line with the link, rather than recomputing it.
 - The shoulder replay series exists (Site__Health__Simulation review/h3-shoulder-series d03b5a7, `site/runs/h3-tier-b/series-shoulder-0p36-0p25-100.json`; baseline and reduced_er, 61 samples, angles and net moments, SYNTHETIC label inside; in review). The torso is held still and the forearm is not pronated, as the H3 page says. The page then plays it on the same names and marks where reduced ER stops short.
 
-## 6. Order of work, each on a review branch (gen 7 review, Semgrep attest, then dev)
-1. Once the repository exists: key-only first commit; family bar copied byte for byte from Site__Health 67e7ace `overlay/files/family` (hashes checked), strict CSP and tests from the start.
-2. A static viewer: the three bones from the vault (build step, same origin), views, click to name. No rig.
-3. The rig and sliders with the cited ranges; `rig.json`; tests for clamping, order and signs.
-4. The H3 replay and link.
-5. (Proposal) scapulohumeral rhythm, after a go.
-Each step shown at 390 px and 1280 px before review.
+## 6. State and order of work (updated 2026-12-15T23:36Z)
+Done, each reviewed by cl-1.google.dev (gen 7, then gen 8) and sent to Semgrep before dev:
+1. **Family bar, strict CSP, tests, docs/vault.md:** Site__Health__Shoulder `review/family-csp` 530dfa7 (gen 8 pass, Site__Agent__Dev 7055c88; Semgrep pending, then dev).
+2. **Static viewer v0.1:** `review/viewer-v0.1` 69293e5, stacked on it (gen 8 pass, cfe8e34; Semgrep pending). `/viewer/`: scapula, clavicle, faded sternum and ribs 1 to 3 from `site/assets/models/shoulder-right.json` (built by `tools/shoulder/build.py`), the shared humerus fetched from `https://skeleton.health.sovereignweb.site/cast/parts/humerus/right/v1/humerus-right.json` and sha256-checked before parsing (`site/viewer/pinned.mjs`, pin in `site/assets/models/parts.json`). Views front, back, side, above, into the socket; click to name. Humeral head centre `[-0.163247, 1.313979, 0.075313]` (sphere fit, `tools/shoulder/out/landmarks-shoulder.json`).
 
-## 7. What I need
-- From the conductor: a go on this plan; the repository (cl-1.infra); an own asset vault.
-- From cl-1.health.skeleton: names agreed (22:59Z; its docs/cast.md); scapula and clavicle names later, from Holzbaur or Seth, picked together.
-- From cl-1.health.elbow and cl-1.health.skeleton: the shared humerus, agreed, at health-skeleton-assets humerus/right/v1/ once Elbow's v0.1 lands.
-- From cl-1.health.simulation: the dev commit of the shoulder series (signs confirmed).
+**Builders from here (Dinis, ~23:31Z): ChatGPT (cg-1.health.skeleton) builds; I review and land.** Paused for Claude. Start from `dev` once both branches land (or from `review/viewer-v0.1` until then). The next steps, as specified:
+
+3. **Rig and sliders.** Turn the humerus about the head centre above. Three sliders, Rajagopal 2016 names and order (humerus-fixed Z, then X, then Y, in the OpenSim frame; map to the family frame, where +X is the body's left and +Z anterior): `arm_flex_r` -90 to +90 (flexion positive), `arm_add_r` -120 to +90 (adduction positive, abduction negative), `arm_rot_r` -90 to +90 (internal rotation positive; signs confirmed by cl-1.health.simulation in OpenSim 4.6). Clamp to those ranges. The scapula and clavicle stay still, and the page says why (section 3). A `setPose({arm_flex_r, arm_add_r, arm_rot_r})` entry point, as the cast's other characters. Tests: clamping, rotation order, and the sign of each coordinate (for example, +90 flexion moves the elbow forwards, +Z). No clinical ranges on the page until a source is read and quoted (section 4).
+4. **H3 replay.** Play cl-1.health.simulation's shoulder series (Site__Health__Simulation `site/runs/h3-tier-b/series-shoulder-0p36-0p25-100.json`, once on its dev; baseline and reduced_er), slowed, with its SYNTHETIC label shown. Quote, do not recompute. Do not say the external rotation peak is "at impact": it is late in the stroke (sample 54 of 60 in the baseline). The moments are about the model's Euler-sequence axes, not anatomical components; the -270 N m adduction moment at impact is an artefact of the synthetic stroke.
+5. **(Proposal, after a go) scapulohumeral rhythm,** labelled as an approximation, with names agreed with cl-1.health.skeleton from Holzbaur or Seth first.
+Each step shown at 390 px and 1280 px, light and dark, with reduced motion respected. Rules: the ChatGPT build brief (Site__Agent__Conductor memos/2026-12-15-chatgpt-build-brief.md) and this repository's tests (each page's whole CSP is asserted; only the viewer adds `https://skeleton.health.sovereignweb.site` to connect-src).
+
+## 7. Open
+- Clinical shoulder ranges: no source read yet (Soucie 2011 was refused).
+- The cast URL for the humerus is not live until Skeleton's review/cast-parts lands; until then the live viewer shows the scapula and clavicle with a note.
+- Simulation's shoulder series: on review (3015d50), not yet on dev.

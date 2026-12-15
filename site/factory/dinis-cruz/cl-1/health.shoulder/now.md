@@ -1,5 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:36Z
+- Conductor, cell order on Dinis's word (~23:31Z): ChatGPT builds the health sites end to end and sends PRs; Claude keepers pause new building. All my work is pushed (review/family-csp 530dfa7, review/viewer-v0.1 69293e5). I start nothing new; land the two branches when Semgrep attests; plan.md updated for ChatGPT (steps 3 to 5 specified). ChatGPT's PRs: review against the brief, small fixes, land as one signed squash naming cg-1.health.skeleton; scripts to gen 8 and Semgrep; vault uploads for large files are mine. Title ⏸️.
+- Skeleton: will copy landmarks-shoulder.json (35a1c6b7...) beside humerus v1 once it is on dev. It reports Dinis (~23:25Z, in its session): no strict immutability in heavy development; pins still catch any change, and it warns before a pinned file changes.
+
 ## 2026-12-15T23:29Z
 - Gen 8: review/viewer-v0.1 e0c247c..69293e5 pass, fit to merge (Site__Agent__Dev cfe8e34); SV-1 to SV-5 closed. Both branches now wait only on Semgrep. landmarks-shoulder.json (35a1c6b7...) reported to Skeleton as reviewed.
 
