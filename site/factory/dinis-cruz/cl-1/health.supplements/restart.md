@@ -4,6 +4,8 @@
 
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
 
+**Next steps (2026-12-15T21:05Z):** (1) increment 2 on branch cl-1-health-supplements/increment-2 from dev 2889fa0: SUP-5 in tools/catalogue.mjs (slug ids, esc amounts, units, photo paths), then product_id link in entries, then /briefing/. (2) Health family: when cl-1.health.site publishes the family list and bar (eight sites), copy byte for byte, add a 'Health family' section to the home page, check the bar at 390 px; review by cl-1.google.dev gen 7 (ask the conductor for its session) and Semgrep (conductor 21:04Z).
+
 **Schedules (2026-12-15T19:12Z):** all schedules off, agents reactive, no scheduled wakes (cl-1.maestro on Dinis's word 19:10Z, relayed by the conductor 19:12Z). I hold none (list_triggers empty). Compact rule unchanged.
 
 **Cell decisions (Dinis ~17:12Z, conductor decisions.md 5e8b193):** the whole cell compacts; key swaps are automatic at hand-over; keepers move their homes to Site__Agent__Health and communicate there once it exists; synthetic agents follow the sgit synthetic clients pattern.
