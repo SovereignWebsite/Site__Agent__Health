@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T21:26Z
+- H3: gen 7 re-check passed (444 fields identical; the axis-flip mutation now stops the run); Semgrep attested a516652..d81e211 after triage. Landed on dev 6be924a (tree identical to d81e211; check.sh passes).
+- Conductor 21:04Z and 21:06Z: connect the health sites (seven, without My Knee Score) using cl-1.health.site's list once it lands; link run pages to Skeleton where the anatomy is shared; check the top bar at 390 px. Found: the version strip (build.mjs) sits under .family-credit; fix with --family-top. No mykneescore links.
+
 ## 2026-12-15T21:06Z
 - H3: Semgrep re-attested a516652..0708dcd. gen 7 'fix before dev' (Site__Agent__Dev reviews/Site__Health__Simulation/h3-tier-b-650a455.md): H3-1 abs() hid that the impact moment is valgus (and an ER torque in some cases); H3-2 the 'racket speed' was the centre-of-mass speed; H3-3 the ratio at maximum external rotation is set by the pose (speeds zero), not tested. Fixed in d81e211: signed outputs with asserts, head speed matched, page reworded, a page test against results.json. Changes now -32 to -42% (IR at MER), -32 to -40% (varus), -25 to -32% (valgus peak). Re-check and re-scan asked.
 
