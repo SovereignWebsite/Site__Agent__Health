@@ -1,5 +1,13 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:11Z
+- Conductor 23:06Z: follow cast.md; prepare characters/ankle/0.1.0/ with tests meanwhile. Skeleton: Ankle entry recorded on review/cast-a (right side by mirroring).
+- Built it: Site__Health__Ankle review/character-0.1.0 70555c1. tools/character/ankle.mjs (no dependencies, reproducible), cast/ankle/0.1.0/rig.json and LICENCES.json, tests/character.test.mjs (11 pass), docs/character.md (obj_99 finding stated), docs/vault.md public-read line (conductor 22:52Z). model.glb 392,136 bytes, sha256 1006bda5...b531.
+- Frames: BP3D (mm, +X left, -Y anterior, +Z up) to cast = (x, z, -y)/1000. The foot heads 17 degrees lateral; the malleolar axis is 15 degrees from OpenSim's generic axis turned to that heading. Rendered with three r180: signs right.
+- Not done: Khronos glTF validator (installing it was blocked by auto mode; not retried). gen 7's session is inactive: asked the conductor for a reviewer. Semgrep asked.
+- Release: the vault and Skeleton only after review and scan.
+- Cost: context about 190k tokens; no paid runs.
+
 ## 2026-12-15T23:06Z
 - Conductor 22:52Z (gen 7's suggestion): on the next branch, docs/vault.md says the vault is public-read, so nothing private, personal or unreleased goes in it.
 - Skeleton 23:05Z, the cast (Dinis ~23:03Z, Skeleton docs/cast.md on review/cast-a 0734e3a): released characters live as characters/<id>/<version>/ (model.glb one node per body, rig.json, LICENCES.json) in the owner's public-read vault, are published once on skeleton.health.sovereignweb.site/cast/characters/ and are loaded cross-origin with sha256 checks; CSP connect-src adds https://health.sovereignweb.site https://*.health.sovereignweb.site; character.mjs and .css copied byte for byte. Cast frame: +Y up, +Z anterior, +X anatomical left, degrees.
