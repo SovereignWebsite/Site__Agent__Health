@@ -33,16 +33,11 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "v0.1 live. v0.2 (tennis elbow and padel elbow, plan approved) in review at 82fac36: hand, 11 forearm muscles, wrist rig matched to Rajagopal (tested), ECRB/FCR/pronator teres line stand-ins with via points, cited text checked against full texts. Shared humerus v1 built and copied into health-skeleton-assets; released characters are hosted by Skeleton's cast (my site-served copy reverted, 367acfd).",
+ "state": "Paused for new building (cell order, Dinis ~23:31Z: ChatGPT builds, keepers review). v0.1 live; shared-humerus and v0.2 passed by gen 8 (a8db0bd), waiting on Semgrep, then dev. v0.3 plan for ChatGPT in plan.md. Reviewing ChatGPT's Elbow PRs when they come.",
  "waiting_on": [
   {
    "what": "Attestation of review/shared-humerus f0b406d..367acfd and review/elbow-v0.2 367acfd..dc40197",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:33Z"
-  },
-  {
-   "what": "gen 8's look at dc40197 (EV-1 to EV-3)",
-   "who": "cl-1.google.dev gen 8",
    "since": "2026-12-15T23:33Z"
   },
   {
@@ -56,8 +51,8 @@
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T23:33Z",
- "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)",
+ "updated": "2026-12-15T23:36Z",
+ "title": "⏸️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",
   "id": "59m5aufj",

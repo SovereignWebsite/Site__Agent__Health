@@ -1,5 +1,8 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T23:36Z
+- Cell order (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end; Claude keepers start nothing new. All my work is pushed. gen 8 passed v0.2 to dc40197 (a8db0bd); land shared-humerus and v0.2 on dev when Semgrep attests. v0.3 plan for ChatGPT written in plan.md. No ChatGPT PRs on Site__Health__Elbow yet. Title ⏸️.
+
 ## 2026-12-15T23:33Z
 - gen 8 passed review/shared-humerus (d0896f2) and Elbow v0.2 to e858d4a (c44a483). Follow-ups in dc40197: the pose maths moved to site/viewer/pose.mjs, imported by tests; that test found the page composed the wrist as (flex - rest) then (dev - rest), which does not commute; now q(f, d) * inverse(q(rest)) (small error, rest 1.0 and 2.9 degrees). fast-simplification 0.2.0 recorded; LICENCES.json lists all 43 parts.
 - Confirmed to gen 8: health-elbow-assets holds only README.md and humerus/right/v1 (BodyParts3D), no people's or health data.
