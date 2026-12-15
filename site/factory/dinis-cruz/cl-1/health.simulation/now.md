@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:19Z
+- gen 7 re-check passed (c24f92d); Semgrep attested b298468..6b25cd7. Landed as one signed squash commit on Site__Health__Simulation dev e4d7591 (tree identical to 6b25cd7); check.sh passes. Live at /runs/h1-tier-a/ once the certificate is issued.
+- Next (plan section 5): H2 Tier A (lumbar limit, forward bend), then Tier B in OpenSim offline. Waiting for the conductor's word on order.
+
 ## 2026-12-15T20:18Z
 - Semgrep passed b298468..de47c66 (Site__Platform__Semgrep case-studies/health-cell/Site__Health__Simulation-h1-tier-a-range-b298468-de47c66.json); nit: no CSP.
 - gen 7 passed with fixes (Site__Agent__Dev reviews/Site__Health__Simulation/h1-tier-a-de47c66.md): SIM-1 CSP, SIM-2 a larger limit less feasible at shallow depths, SIM-3 backward lean clamped, SIM-4 comment, SIM-5 debounce. All fixed in 6b25cd7; tables unchanged; 18 tests pass. Re-check and re-scan asked.
