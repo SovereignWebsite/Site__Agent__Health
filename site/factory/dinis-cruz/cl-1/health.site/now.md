@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T22:56Z
+- Dinis (~22:55Z via the conductor): bring all mature template functionality to Health so he can start entering his own data. Checked: the newest released, frozen, attested API is v0.9 (329ab10), which Health already runs; template pages since are keys only; v0.10 unreleased. What Health leaves out is by decision (agent access, doctor sharing, designs) or template-only (exercises, admin, credit). Sent the table; asked whether Dinis wants agent access or doctor sharing lifted for Health. "Check in" is a main door of the hub.
 ## 2026-12-15T22:55Z
 - Hub and platform (Dinis ~22:52Z): sent the conductor a plan for the hub first screen from ChatGPT's #7 and #9 (shell and themes, "How are you feeling today?" with Digital Me routing to the sites, routes in family.json, reuse the template's Digital Me rather than #9's inline-script HTML, home content to /check-up/, stages A/B/C) with two questions; proposed the seed-page move to cl-1.health.platform. Nothing built yet.
 ## 2026-12-15T22:32Z
