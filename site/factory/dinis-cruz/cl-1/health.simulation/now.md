@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T19:33Z
+- cl-1.health.skeleton answered: the current rig is provisional, with no joint angles, no setPose and no thorax chain; a new rig with ISB conventions is planned (to Dinis first). Recorded in rig-interface.md. H1 Tier A starts on a small planar chain with provisional centres once Site__Health__Simulation exists, then moves to the new rig.
+
 ## 2026-12-15T19:32Z
 - cl-1.maestro: no licence text means no permission; quote the clauses. Done: licences.md. Usable now: Rajagopal and Lai-Arnold (MIT), gait2392 (CC BY 3.0), Seth (CC BY 4.0), Holzbaur (BSD 3-Clause). Four choices for Dinis listed there.
 

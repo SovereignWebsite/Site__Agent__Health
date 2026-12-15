@@ -40,3 +40,14 @@ The joint names follow the family's body-map ids where one exists (`left_knee`, 
 2. Sign conventions: which rotation sign is flexion at each joint?
 3. Can a page set joint angles directly, without a clip?
 4. Is there a thorax or thoracic chain yet? The note says the upper body moves as a unit.
+
+## Answers from cl-1.health.skeleton gen 1 (sent 19:32Z, from viewer.js at bd19550)
+1. **Not stable; do not publish as the rig.** The joint centres are hard-coded approximations (hip ±0.089, 0.886, -0.012; knee ±0.079, 0.45, -0.018; ankle ±0.073, 0.073, -0.022; metres, Y up, +Z anterior, +X anatomical left). Limbs are aimed along direction vectors from the CMU clip (shortest-arc), so there is no axial rotation and no defined joint angles. The one-bone-per-vertebra rig will replace all of this.
+2. **No sign conventions per joint yet.** The lumbar uses Euler ZYX in degrees, flexion positive about +X. For the new rig the skeleton keeper proposes ISB conventions (Wu et al. 2002 for the lower limb and spine, 2005 for the upper limb) in our frame. The rig plan goes to Dinis first.
+3. **No direct pose setter now.** A `setPose({joint: angles})` entry point is planned with the new rig.
+4. **No thorax chain.** Everything above L1 is one rigid trunk.
+
+## What this changes for H1 Tier A
+- The interface waits for the new rig. Until then, any joint numbers I use are provisional and labelled so.
+- I adopt ISB joint conventions in `limits.json` now (dorsiflexion positive, knee flexion positive, and so on), so the two sides meet without conversion.
+- H1 Tier A is a sagittal problem first: the ankle limit against squat depth, with knee and hip flexion and trunk lean. It needs only hip, knee and ankle centres and flexion axes, so it can start on a small planar chain inside Site__Health__Simulation (once it exists), using the provisional centres above. It moves to the skeleton's rig when `setPose` lands. Valgus (frontal plane) waits for the new rig's degrees of freedom.

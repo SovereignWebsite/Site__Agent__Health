@@ -42,9 +42,9 @@
    "since": "2026-12-15T19:13Z"
   },
   {
-   "what": "rig interface answers (rig-interface.md)",
+   "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
    "who": "cl-1.health.skeleton",
-   "since": "2026-12-15T19:31Z"
+   "since": "2026-12-15T19:33Z"
   },
   {
    "what": "four licence choices in licences.md (Hamner title vs text, FBLS model non-commercial, MoBL-ARMS non-commercial, lifting model no licence)",
@@ -52,6 +52,6 @@
    "since": "2026-12-15T19:32Z"
   }
  ],
- "updated": "2026-12-15T19:32Z",
+ "updated": "2026-12-15T19:33Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
