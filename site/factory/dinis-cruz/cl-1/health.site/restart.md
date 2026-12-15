@@ -2,9 +2,9 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T22:09Z)
+## State (2026-12-15T22:32Z)
 - Site__Health dev 6bf7662 is live on template API v0.9 (pages at 329ab10; manifest ab52506b...), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Privacy page: one 0 to 10 rating per area, tested against bandFor and body-map.json. Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
-- Visit counting (sg-obs v1.2.0) live since a5dee57; cl-1.observability adds Health to its drains. Seed-page CSP live (c6a78ed). Visitor id (sg-obs v1.3.0) on cl-1-health-site/sg-obs-vid (f84be5b): gen 7 passed the code; Dinis decided ~22:09Z: on ("Add the visitor id to the policy, since we're not capturing any sensitive data"; decision request marked decided). Waits only for cl-1.observability's release with rotation and DNT/GPC delete (Semgrep's conditions); sg-obs v1.3.1 with visitor false is live (884d4ce; behaves as v1.2.0); once yes, the id is a config change plus sg-obs-vid's privacy text, and Semgrep's checklist (random, one key, Pause deletes, none under DNT/GPC and a stored one deleted when DNT/GPC is seen, a stated lifetime with rotation, never in a URL, shown in the panel).
+- Visit counting live with the visitor id: sg-obs v1.4.0, visitor true, visitor_days 30 (Site__Health 2edbbfc; Dinis ~22:09Z; gen 7; Semgrep f26c018). Privacy "Counting visits" covers sg.obs.vid. The older sg-obs-vid and sg-obs-131 branches are superseded.
 - JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
 - Health family LIVE (67e7ace): seven sites (My Knee Score left, Dinis ~21:06Z); family/family.json, health-family.mjs, health-family.css (overlay/files/family/; README overlay/family/README.md), attested by hash (Semgrep 414fbbe/0d022d4) and sent to every keeper via the conductor. Simulation live:false until it serves HTTPS: then flip it, test, review, Semgrep, and send the new hash.
 - Decided: family bar only on family sites; agent access off until a named security review passes (cl-1.decisions 14 Dec 15:13Z, relayed). Timeline recorder stays on (conductor 14 Dec 15:05Z).

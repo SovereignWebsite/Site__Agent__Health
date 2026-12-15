@@ -26,7 +26,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area; moved from Site__Agent__Conductor 15 Dec 2026)",
   "work": [
-   "SovereignWebsite/Site__Health dev at 67e7ace, live at https://health.sovereignweb.site (template API v0.9; sg-obs v1.3.1 visitor off; standard CSP; the health family bar and list from family/family.json)"
+   "SovereignWebsite/Site__Health dev at 2edbbfc, live at https://health.sovereignweb.site (template API v0.9; sg-obs v1.4.0 with the visitor id, 30 days; standard CSP; the health family bar and list)"
   ],
   "read": [
    "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
@@ -41,13 +41,8 @@
    "what": "simulation.health.sovereignweb.site to serve HTTPS, then flip live:true in family.json and send the new hash to the conductor",
    "who": "cl-1.health.simulation / cl-1.infra",
    "since": "2026-12-15T21:57Z"
-  },
-  {
-   "what": "sg-obs release with Semgrep's two visitor-id conditions (rotation after a stated number of days; delete a stored id on DNT/GPC); then turn the visitor id on with the sg-obs-vid privacy text (Dinis ~22:09Z)",
-   "who": "cl-1.observability",
-   "since": "2026-12-15T22:09Z"
   }
  ],
- "updated": "2026-12-15T22:09Z",
+ "updated": "2026-12-15T22:32Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

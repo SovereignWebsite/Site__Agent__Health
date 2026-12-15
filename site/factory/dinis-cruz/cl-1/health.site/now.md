@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T22:32Z
+- Visitor id LIVE: Site__Health 2edbbfc (sg-obs v1.4.0; gen 7 pass; Semgrep f26c018; Pages 49663688410; verify-live 121 URLs whole; served hash b7c3053e...; visitor true, 30 days). Conductor and cl-1.observability told. Open: Simulation's HTTPS, then live:true in family.json.
 ## 2026-12-15T22:09Z
 - Visitor id: Dinis decided ~22:09Z (in the conductor's session, decisions.md 9e5adba, read): "Add the visitor id to the policy, since we're not capturing any sensitive data". Decision request marked decided by Dinis directly. Next: cl-1.observability's sg-obs with rotation and DNT/GPC delete, then the id on with the sg-obs-vid privacy text, review, Semgrep, dev.
 ## 2026-12-15T21:57Z
