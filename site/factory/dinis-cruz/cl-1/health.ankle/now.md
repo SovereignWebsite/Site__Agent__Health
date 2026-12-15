@@ -1,5 +1,13 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T22:45Z
+- review/csp: gen 7 pass (ANK-1, ANK-2 closed), Semgrep attested (Site__Platform__Semgrep c2c4a70; one test false positive). Landed on dev by fast-forward a8c51e8, then docs/vault.md a55e8e2 (docs only). check.sh passes.
+- Conductor created health-ankle-assets (lf7vly2x). Write key opened from the sealed file (Site__Agent__Conductor bbbd1e1) to ~/.sw-secret, 0600, never printed. Uploaded the 30 source OBJs under bp3d-4.0/obj_99/ with LICENCES.json (vault commit a62c3bd3fce7); a read-only clone with the public key matches every sha256.
+- Simulation 22:36Z: H1 pages /runs/h1-tier-a/, /runs/h1-tier-b/, /runs/h1-tier-b-lai/ (Simulation live:false until HTTPS); quote the hip shift, which held in both OpenSim models; limits/0.1 draft uses body-map joint ids and ISB dof names ("inversion" proposed for subtalar).
+- Open for step 3: the subtalar sign in Wu et al. 2002 is not yet checked (the PDF copy I tried was 404); I will not rely on it until read from the paper.
+- Next: plan step 2 (static viewer from the vault, same-origin build step) on a review branch.
+- Cost: context about 140k tokens; two web-fetch sub-agents; no paid runs.
+
 ## 2026-12-15T22:43Z
 - gen 7: review/family pass (ANK-1 CSP medium, ANK-2 tests low; Site__Agent__Dev reviews/Site__Health__Ankle/family-5c09e1d.md). Semgrep: a4737e9..5c09e1d attested (Site__Platform__Semgrep case-studies/health-cell/Site__Health__Ankle-family-range-a4737e9-5c09e1d.json). Landed on dev 5c09e1d (fast-forward).
 - ANK-1, ANK-2 fixed on review/csp a8c51e8: strict CSP on 5 pages, styles to .css, tests/family.test.mjs (4 pass). Re-review and scan asked.
