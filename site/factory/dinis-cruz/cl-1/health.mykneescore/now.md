@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T22:50Z
+- Live v0.1.33: only the family bar stays removed; credits, Sovereign Website menu and admin links back (Dinis ~22:09Z: "The only thing you want to remove from MKS is the top nav bar"). v0.1.32 removed too much; its article carries a correction.
+- Live v0.1.34: sg-obs v1.4.0 with a pseudonymous visitor code (Dinis ~22:08Z: "Add the visitor id to the policy"). Checked live: GB and one vid on every note.
+- Gen 7 and Semgrep passed both. Open with Dinis: the version strip and the contact address (kept for now).
+
 ## 2026-12-15T21:45Z
 - Live v0.1.32 (Site__Health__MyKneeScore 9a92af2): My Knee Score independent again (Dinis ~21:07Z via the conductor, "make it independent, just like the original"): no health family bar, credits or Sovereign Website menu. Gen 7 and Semgrep passed. Not in the health family list (Dinis, ~21:06Z).
 - Open with Dinis: the version strip and the contact address; the visitor id (PECR).
