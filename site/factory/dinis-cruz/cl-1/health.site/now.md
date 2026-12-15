@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T22:09Z
+- Visitor id: Dinis decided ~22:09Z (in the conductor's session, decisions.md 9e5adba, read): "Add the visitor id to the policy, since we're not capturing any sensitive data". Decision request marked decided by Dinis directly. Next: cl-1.observability's sg-obs with rotation and DNT/GPC delete, then the id on with the sg-obs-vid privacy text, review, Semgrep, dev.
 ## 2026-12-15T21:57Z
 - Health family LIVE: Site__Health 67e7ace (gen 7; Semgrep 7602245, 414fbbe, 0d022d4; Pages 49657115847; verify-live 121 URLs whole; served family files match the attested hashes; iPhone: one 42px row, 7 in the home list, no My Knee Score). Files and snippet sent to the conductor for every keeper.
 ## 2026-12-15T21:08Z

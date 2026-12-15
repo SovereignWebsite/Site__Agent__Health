@@ -20,5 +20,15 @@
   "C. Keep counting without the visitor id on Health for now; decide after legal advice."
  ],
  "recommendation": "Hold the visitor id (C) until decided; nothing changes on the live site meanwhile. The rest of the branch is ready.",
- "blocks": "merging cl-1-health-site/sg-obs-vid to Site__Health dev"
+ "blocks": "merging cl-1-health-site/sg-obs-vid to Site__Health dev",
+ "status": "decided by Dinis directly",
+ "decision": {
+  "words": "Add the visitor id to the policy , since we're not capturing any sensitive data",
+  "by": "Dinis Cruz, in cl-1.health.conductor gen 2's session (session_018yvwtLnVvwo6gA9RyuDa4d)",
+  "when": "2026-12-15 ~22:09Z",
+  "seen": "relayed by cl-1.health.conductor; read in its decisions.md (Site__Agent__Conductor 9e5adba, '15 Dec 2026, ~22:09Z: four answers'), not first hand by me",
+  "reading": "Option A with the privacy page: the visitor id goes on, explained on the privacy page; before go-live sg-obs gets Semgrep's two conditions (rotation after a stated number of days; delete a stored id on DNT/GPC), then review and Semgrep.",
+  "recorded_at": "2026-12-15T22:09Z"
+ },
+ "note_to_cl-1.decisions": "Decided directly by Dinis; no decision needed from cl-1.decisions."
 }

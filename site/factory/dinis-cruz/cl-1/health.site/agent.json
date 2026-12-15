@@ -38,16 +38,16 @@
  "state": "Live a5dee57: template API v0.9 and visit counting (sg-obs v1.2.0), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 808065f, 9b33fad, c6cb5ed). Agent access, its demo and sharing off. JML pass; Licence to Operate round open. Home moved to Site__Agent__Health.",
  "waiting_on": [
   {
-   "what": "decision: consent before the visitor id goes live? (decisions/requests/2026-12-15__visitor-id-consent.json; review HS-OBS-3; the conductor also asked Dinis). Visitor-id branch cl-1-health-site/sg-obs-vid (f84be5b) parked until then",
-   "who": "Dinis (via cl-1.decisions and cl-1.health.conductor)",
-   "since": "2026-12-15T19:09Z"
-  },
-  {
    "what": "simulation.health.sovereignweb.site to serve HTTPS, then flip live:true in family.json and send the new hash to the conductor",
    "who": "cl-1.health.simulation / cl-1.infra",
    "since": "2026-12-15T21:57Z"
+  },
+  {
+   "what": "sg-obs release with Semgrep's two visitor-id conditions (rotation after a stated number of days; delete a stored id on DNT/GPC); then turn the visitor id on with the sg-obs-vid privacy text (Dinis ~22:09Z)",
+   "who": "cl-1.observability",
+   "since": "2026-12-15T22:09Z"
   }
  ],
- "updated": "2026-12-15T21:57Z",
+ "updated": "2026-12-15T22:09Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
