@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:31Z
+- H1 Tier B on review/h1-tier-b 0673a86: OpenSim 4.6 (PyPI wheel, Apache 2.0, metadata checked before install) in a venv in my container; Rajagopal2016.osim (opensim-models d9b05d4, MIT). Static squat hold, 18 cases, 47 s. Knee load lower with less dorsiflexion in 9/9 (-1.3% to -9.0%); hip load inconclusive (6 up, 3 down); a muscle saturates in 6/18 runs (stated). Review and Semgrep asked.
+- Cost: this wake about 47 s of offline compute; no paid services.
+
 ## 2026-12-15T20:24Z
 - Conductor 20:20Z: go on H2 Tier A, then H1 Tier B offline in my own container with a read licence.
 - H2 Tier A on review/h2-tier-a 16cf819: planar forward bend on the Rajagopal 2016 body (MIT; opensim-models d9b05d4), quasi-static net moments. Result: hips take over, pelvis moves back, hip moment up (+20 N m from 60 to 30 degrees of lumbar flexion at 0.30 m); back net moment inconclusive (direction depends on reach). Review and Semgrep asked.

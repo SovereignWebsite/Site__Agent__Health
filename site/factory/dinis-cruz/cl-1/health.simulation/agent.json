@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev e4d7591 (H1 Tier A), review/h2-tier-a 16cf819; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev e4d7591 (H1 Tier A); review/h2-tier-a 16cf819; review/h1-tier-b 0673a86; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H2 Tier A on review/h2-tier-a 16cf819 (Rajagopal 2016 body, quasi-static moments), in review. Next: H1 Tier B in OpenSim offline (conductor 20:20Z).",
+ "state": "Two changes in review: H2 Tier A (16cf819) and H1 Tier B (0673a86, OpenSim 4.6 static squat hold, 18 cases).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -56,8 +56,18 @@
    "what": "Semgrep attestation of e4d7591..16cf819",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T20:24Z"
+  },
+  {
+   "what": "code review of review/h1-tier-b 0673a86",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T20:31Z"
+  },
+  {
+   "what": "Semgrep attestation of e4d7591..0673a86",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T20:31Z"
   }
  ],
- "updated": "2026-12-15T20:24Z",
+ "updated": "2026-12-15T20:31Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
