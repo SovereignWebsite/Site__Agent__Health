@@ -35,24 +35,35 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Live a5dee57: template API v0.9 and visit counting (sg-obs v1.2.0), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 808065f, 9b33fad, c6cb5ed). Agent access, its demo and sharing off. JML pass; Licence to Operate round open. Home moved to Site__Agent__Health.",
+ "state": "Paused (2026-12-15T23:35Z) on Dinis's cell order (~23:31Z, conductor decisions.md): ChatGPT builds the health sites; I review and merge its PRs in Site__Health and keep sign-in and data. Live: Site__Health dev 2edbbfc. In flight: hub A1 to A3 on cl-1-health-site/hub-a3b (528cee6), all reviewed (gen 8: bd93668, b43d902, c44a483), waiting for Semgrep; then land, verify live, send the conductor the family.json hash 0633e339...",
  "waiting_on": [
   {
-   "what": "simulation.health.sovereignweb.site to serve HTTPS, then flip live:true in family.json and send the new hash to the conductor",
-   "who": "cl-1.health.simulation / cl-1.infra",
-   "since": "2026-12-15T21:57Z"
+   "what": "Semgrep attestation of hub A1 to A3 (2edbbfc..528cee6 on cl-1-health-site/hub-a3b; family.json 0633e339...); then land on dev in order, verify-live, send the conductor the family.json hash",
+   "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
+   "since": "2026-12-15T23:28Z"
   },
   {
-   "what": "platform.health.sovereignweb.site repository; agree which seed pages move (start, agents, admin, policy)",
-   "who": "cl-1.health.platform, cl-1.infra",
+   "what": "Dinis: delete the old remote branch cl-1-health-site/hub-a3 (superseded by hub-a3b; carries a person's name in 155b694); force-push was refused by my permission mode",
+   "who": "Dinis Cruz",
+   "since": "2026-12-15T23:29Z"
+  },
+  {
+   "what": "ChatGPT pull requests to Site__Health (cg-1-health-site/<topic>) to review and merge per the brief",
+   "who": "cg-1.health.skeleton",
+   "since": "2026-12-15T23:35Z"
+  },
+  {
+   "what": "platform.health.sovereignweb.site live, then 'For clinics' (/work-with-us/#clinicians) and 'Build your own' links",
+   "who": "cl-1.health.platform",
    "since": "2026-12-15T22:55Z"
   },
   {
-   "what": "review (cl-1.google.dev gen 8) and Semgrep (2edbbfc..c8f11ac; family files by hash) for the hub A1+A2",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B), cl-1.security.semgrep",
-   "since": "2026-12-15T23:07Z"
+   "what": "Wellness cut-over: the dev commit where A1 to A3 land; sign-in moves only after Dinis adds the Wellness origin to the OAuth client and a fictional account proves the same files are read",
+   "who": "cl-1.health.wellness, Dinis",
+   "since": "2026-12-15T23:25Z"
   }
  ],
  "updated": "2026-12-15T23:07Z",
- "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
+ "title": "⏸️ 🩺 cl-1.health.site@dinis (gen 1)",
+ "updated_at": "2026-12-15T23:35Z"
 }
