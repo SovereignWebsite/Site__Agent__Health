@@ -1,5 +1,10 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T22:53Z
+- gen 7 on v0.1 (82a8897..ead4e7d): pass except EL-1 (medium, blocking): the vault read key in docs/vault.md counted as a committed token. The conductor asked for it to be published (as Skeleton's is), so I asked the conductor to decide; no history rewrite or dev landing until then.
+- EL-2 to EL-7 fixed in e09dc04: pointer capture and pinch handling, left button only, circle fit on the outer articular arc (r 10.7 mm, RMS 1.06 mm), sign tests (23 pass), zero-flexion note. Carrying angle now about 2 degrees varus. Sent to gen 7 and Semgrep.
+- Simulation's H3 page correction landed (6480fc3): its wait is cleared.
+
 ## 2026-12-15T22:50Z
 - 82a8897 passed after the fact: gen 7 (Site__Agent__Dev reviews/Site__Health__Elbow/family-82a8897.md; ELB-1 CSP, ELB-2 tests) and Semgrep (case-studies/health-cell/Site__Health__Elbow-family-range-2a495df-82a8897.json).
 - Elbow v0.1 on review/elbow-v0.1: 60a5d75 (viewer, build tool, model JSON 108 KB, H3 series copied from Simulation 0fe42db, family CSP on six pages, tests), ead4e7d (H3 pro_sup mapped, family test for ELB-2, docs/vault.md). check.sh and 20 tests pass; tested at 1280 and 390 px on the built site. Sent to gen 7 and Semgrep.

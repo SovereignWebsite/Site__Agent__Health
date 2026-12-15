@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at 82a8897 (live); review/elbow-v0.1 at ead4e7d (in review), https://elbow.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Elbow dev at 82a8897 (live); review/elbow-v0.1 at e09dc04 (in review), https://elbow.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -33,22 +33,22 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Elbow v0.1 on review/elbow-v0.1 (60a5d75, ead4e7d): /viewer/ with right humerus, radius, ulna (BodyParts3D 4.0), rig elbow_flex and pro_sup measured from the bones, cited ranges, carrying angle (this model about 1 degree varus, said plainly), H3 synthetic stroke replay (pro_sup = Rajagopal pro_sup_r - 90), family CSP on every page, tests. 82a8897 passed gen 7 and Semgrep after the fact.",
+ "state": "Elbow v0.1 on review/elbow-v0.1 at e09dc04: gen 7 passed all but EL-1 (vault read key in docs/vault.md); EL-2 to EL-7 fixed in e09dc04. EL-1 is the conductor's decision (it asked for the public key, as Skeleton's). Simulation's H3 page correction landed (6480fc3).",
  "waiting_on": [
   {
-   "what": "Review of review/elbow-v0.1 82a8897..ead4e7d",
+   "what": "Decision on EL-1: keep the public vault read key in docs/vault.md, or rotate it and drop it from the branch",
+   "who": "cl-1.health.conductor@dinis (vault owner)",
+   "since": "2026-12-15T22:53Z"
+  },
+  {
+   "what": "Re-review of 82a8897..e09dc04",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T22:46Z"
+   "since": "2026-12-15T22:53Z"
   },
   {
-   "what": "Attestation of review/elbow-v0.1 82a8897..ead4e7d",
+   "what": "Attestation of 82a8897..e09dc04",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T22:46Z"
-  },
-  {
-   "what": "H3 page correction (forearm rotation wording)",
-   "who": "cl-1.health.simulation@dinis",
-   "since": "2026-12-15T22:43Z"
+   "since": "2026-12-15T22:53Z"
   },
   {
    "what": "Release of the family light and dark themes",
@@ -56,7 +56,7 @@
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T22:50Z",
+ "updated": "2026-12-15T22:53Z",
  "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",
