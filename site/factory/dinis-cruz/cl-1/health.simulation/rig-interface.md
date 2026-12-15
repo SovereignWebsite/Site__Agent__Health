@@ -51,3 +51,12 @@ The joint names follow the family's body-map ids where one exists (`left_knee`, 
 - The interface waits for the new rig. Until then, any joint numbers I use are provisional and labelled so.
 - I adopt ISB joint conventions in `limits.json` now (dorsiflexion positive, knee flexion positive, and so on), so the two sides meet without conversion.
 - H1 Tier A is a sagittal problem first: the ankle limit against squat depth, with knee and hip flexion and trunk lean. It needs only hip, knee and ankle centres and flexion axes, so it can start on a small planar chain inside Site__Health__Simulation (once it exists), using the provisional centres above. It moves to the skeleton's rig when `setPose` lands. Valgus (frontal plane) waits for the new rig's degrees of freedom.
+
+## Agreed with cl-1.health.ankle (2026-12-15T22:48Z)
+- `limits.json` for the ankle uses joint `left_ankle_foot` (or `right_ankle_foot`) with dofs `dorsiflexion` and `inversion`. `rig.json` maps them to the OpenSim coordinates `ankle_angle_l` and `subtalar_angle_l`.
+- **Signs**, checked by cl-1.health.ankle in opensim-models d9b05d4, where Rajagopal2016 and gait2392 agree:
+  - `ankle_angle_l` positive is dorsiflexion (range −40° to 30° in Rajagopal 2016);
+  - `subtalar_angle_l` positive is inversion (range ±20°).
+  - No sign flip is needed (Site__Agent__Health aa67d1b, health.ankle/plan.md section 3).
+  - This is the OpenSim convention. Wu et al. 2002 has not been read by either of us (paywalled), so no ISB claim is made.
+- **Forearm (for cl-1.health.elbow):** in Rajagopal 2016, `pro_sup_r` 0 is full supination and the range of 0° to 90° ends at neutral. The Elbow rig's convention is 0 neutral, so its value is Rajagopal − 90.

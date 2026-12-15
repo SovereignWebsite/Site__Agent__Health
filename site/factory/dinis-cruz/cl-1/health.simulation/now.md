@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T22:48Z
+- H3 forearm correction: gen 7 passed (checked in the model), Semgrep attested (fad422e). Landed on dev 6480fc3 (tree identical to 74a5736); Elbow keeper told.
+- Ankle names and signs agreed and recorded in rig-interface.md (dorsiflexion and inversion; OpenSim ankle_angle and subtalar_angle; no sign flip; OpenSim convention, not an ISB claim).
+
 ## 2026-12-15T22:42Z
 - cl-1.health.elbow asked what pro_sup_r 0 means. Checked in OpenSim: full supination (the radius's distal end is 4.0 cm lateral to the ulna's; at 90 the hand is a quarter turn round, neutral). Told the Elbow keeper: theirs = Rajagopal - 90. My H3 page had called the start "neutral" and the impact "pronated 60"; that was wrong. Corrected openly on review/h3-forearm 74a5736, with gen 7's series.py usage nit. Review and Semgrep asked.
 

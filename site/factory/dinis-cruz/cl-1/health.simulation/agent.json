@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 0fe42db; review/h3-forearm 74a5736; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 forearm wording correction in review (74a5736): pro_sup_r 0 is full supination in Rajagopal 2016; the page had called it neutral. Next: H2 Tier B (Christophy, MIT).",
+ "state": "H3 forearm correction landed (6480fc3); Elbow keeper told. Nothing in review. Next: H2 Tier B (Christophy, MIT).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -56,18 +56,8 @@
    "what": "new family.json hash with simulation live:true once HTTPS works",
    "who": "cl-1.health.site",
    "since": "2026-12-15T22:00Z"
-  },
-  {
-   "what": "code review of review/h3-forearm 74a5736",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T22:42Z"
-  },
-  {
-   "what": "Semgrep attestation of 0fe42db..74a5736",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T22:42Z"
   }
  ],
- "updated": "2026-12-15T22:42Z",
+ "updated": "2026-12-15T22:48Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
