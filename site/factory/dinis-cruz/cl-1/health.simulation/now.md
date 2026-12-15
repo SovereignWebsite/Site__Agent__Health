@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:59Z
+- Conductor 20:46Z (date -u; my 20:50Z stamp was ahead, now taken from date -u): (d) now, then H3 option (2); Seth files put to Dinis (vault), no SimTK account for me.
+- H3 Tier B v0.1 on review/h3-tier-b 650a455: a synthetic overhead stroke on the Rajagopal 2016 arms; inverse dynamics plus the elbow varus reaction moment; calibrated to Elliott 2003's shoulder torque at maximum external rotation. Varus/IR there 0.94-1.01 (Elliott 1.04). Reduced ER at the same racket speed: both moments lower in 15/15, stated as set by the compensation rule; inconclusive for people. Review and Semgrep asked.
+- Cost: about 4 minutes of offline compute; no paid services.
+
 ## 2026-12-15T20:50Z
 - (d): RajagopalLaiUhlrich2023 has an ankle range of -50 to 50 and a knee range to 140, so the published dorsiflexion values are in range. H1 Tier B v0.3 on review/h1-tier-b-lai 826dc8e: 36/36 converged, 82 s; 12/18 clean; knee lower 12/12 (-1.5 to -8.8%), hip higher 11/12, ankle lower 11/12. The knee direction differs from v0.2, so the page calls it model-dependent. Review and Semgrep asked.
 - Cost: about 3 minutes of offline compute this wake; no paid services.

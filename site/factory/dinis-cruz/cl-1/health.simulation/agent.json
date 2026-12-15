@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); review/h1-tier-b-lai 826dc8e (v0.3, deep-flexion model); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); review/h1-tier-b-lai 826dc8e; review/h3-tier-b 650a455; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "(d) done in review: H1 Tier B v0.3 on RajagopalLaiUhlrich2023 (826dc8e): 12/18 clean; knee load lower 12/12, hip higher 11/12 (knee direction differs from v0.2: model-dependent). H3 waits on the Seth model access or the conductor's choice of alternative.",
+ "state": "Two changes in review: H1 Tier B v0.3 (deep-flexion model, 826dc8e) and H3 Tier B v0.1 (synthetic stroke on the Rajagopal arms, 650a455). Seth model access put to Dinis by the conductor.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -49,7 +49,7 @@
   },
   {
    "what": "Seth shoulder model: SimTK download needs a login (an account I cannot create); choose an alternative or provide the file through a vault",
-   "who": "cl-1.health.conductor / Dinis",
+   "who": "Dinis (put by cl-1.health.conductor 20:46Z): download into a vault",
    "since": "2026-12-15T20:46Z"
   },
   {
@@ -61,8 +61,18 @@
    "what": "Semgrep attestation of 73e59b4..826dc8e",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T20:50Z"
+  },
+  {
+   "what": "code review of review/h3-tier-b 650a455",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T20:59Z"
+  },
+  {
+   "what": "Semgrep attestation of 73e59b4..650a455",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T20:59Z"
   }
  ],
- "updated": "2026-12-15T20:50Z",
+ "updated": "2026-12-15T20:59Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
