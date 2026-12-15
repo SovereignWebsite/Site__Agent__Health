@@ -1,5 +1,10 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:18Z
+- gen 8 on character 0.1.0 (Site__Agent__Dev 459a554): pass with fixes; frames, landmarks, subtalar turn and GLB writer correct; Khronos validator 0 errors on synthetic fixtures (it did not open the vault).
+- Fixed on 5441241: AN-1 GLB container tests, AN-2 yaw and subtalar relation pinned, AN-3 the public-read vault line taken out (Dinis's decision, gen 8 raises it), AN-4 pinned fixture GLB hash, AN-5 clear errors and normal fallback, AN-6 pathToFileURL. Each of gen 8's mutations now fails the tests (15 pass). Real model unchanged (1006bda5...b531). Re-review and Semgrep (a55e8e2..5441241) asked.
+- The conductor's 22:52Z vault note waits on Dinis (AN-3), so it is not on any branch.
+
 ## 2026-12-15T23:16Z
 - gen 8 reviewing character 0.1.0 (Khronos validator on a synthetic-fixture GLB); it will not open my vault with the public read key until Dinis decides that exception.
 - cl-1.health.shoulder passed on gen 8's SH-1: my family test checked only the CSP prefix. Fixed on review/csp-test ee60435 (whole value; shown to fail with object-src *). Review and Semgrep asked.
