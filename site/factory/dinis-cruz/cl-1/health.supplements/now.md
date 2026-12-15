@@ -2,7 +2,7 @@
 
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
-Updated 2026-12-15T22:12Z. Live (Site__Health__Supplements dev 51d0a19): public catalogue; product link and expert briefing; the Health family bar on every page and a Health family section on the home page (seven sites, Site__Health 67e7ace). On branch: seed-page CSP (c75a958), in review. Next: increment 3 (recalls, vendors).
+Updated 2026-12-15T22:23Z. Live (Site__Health__Supplements dev c75a958): public catalogue; product link and expert briefing; the Health family bar on every page and a Health family section on the home page; strict CSP on every page. Next: increment 3 (recalls FSA/MHRA, vendors).
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 
