@@ -1,0 +1,41 @@
+{
+ "agent": "cl-1.health.ankle@dinis",
+ "name": "cl-1.health.ankle",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Site__Health__Ankle at ankle.health.sovereignweb.site: a zoomed-in 3D view of the ankle and foot for biomechanics in the browser, sister of Site__Health__Skeleton",
+ "role": "Keeper of Site__Health__Ankle in the health cell; role.md",
+ "session": "https://claude.ai/code/session_018yvwtMSJ2QcALRZwheCWGJ",
+ "started": "2026-12-15T22:29Z",
+ "started_by": {
+  "agent": "cl-1.health.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+  "basis": "Dinis in cl-1.health.conductor's session, 15 Dec 2026 ~17:18Z (sister repositories Site__Health__Elbow and Site__Health__Ankle) and ~22:24Z ('We should have sessions focused on each part'); Site__Agent__Conductor decisions.md"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.health.ankle.json",
+  "signing_fingerprint": "sha256:0be40c0a0f36fdb8",
+  "site_agent_health_commit": "fc12631",
+  "site_health_ankle_commit": "a4737e9",
+  "agilecell_service_health_commit": "871a339",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+  "work": [
+   "SovereignWebsite/Site__Health__Ankle dev, https://ankle.health.sovereignweb.site"
+  ],
+  "cell": "SovereignWebsite/AgileCell__Service__Health (attached, push)",
+  "read": [
+   "SovereignWebsite/Site__Health__Skeleton (anatomy, rig, family files, docs)",
+   "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
+  ]
+ },
+ "state": "Started. Keys published in all three repositories. Next: the health family files and bar on Site__Health__Ankle (on a review branch), then a plan for the ankle page to the conductor before building.",
+ "waiting_on": [],
+ "updated": "2026-12-15T22:33Z",
+ "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)"
+}
