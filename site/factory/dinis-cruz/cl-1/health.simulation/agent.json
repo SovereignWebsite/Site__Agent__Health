@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev dc049e7 (5 runs and the health family bar); https://simulation.health.sovereignweb.site (certificate pending; live:false in family.json until HTTPS works)"
+   "SovereignWebsite/Site__Health__Simulation dev dc049e7 (5 runs and the health family bar); review/h3-series 2cc0f1a; https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Health family bar landed (dc049e7). Nothing in review. Next: H2 Tier B (Christophy, MIT).",
+ "state": "H3 replay series for cl-1.health.elbow in review (2cc0f1a). Next: H2 Tier B (Christophy, MIT).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -56,8 +56,18 @@
    "what": "new family.json hash with simulation live:true once HTTPS works",
    "who": "cl-1.health.site",
    "since": "2026-12-15T22:00Z"
+  },
+  {
+   "what": "code review of review/h3-series 2cc0f1a",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T22:35Z"
+  },
+  {
+   "what": "Semgrep attestation of dc049e7..2cc0f1a",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T22:35Z"
   }
  ],
- "updated": "2026-12-15T22:01Z",
+ "updated": "2026-12-15T22:35Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

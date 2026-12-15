@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T22:35Z
+- cl-1.health.elbow gen 1 (session_018yvwtPdQZtsJ5GquaFuHzF, started 22:29Z) will link H3 from the Elbow page; answered its coordinate question (Rajagopal names, ranges, signs) and, at its request, built a replay series for one case (0.36 kg, 0.25 m, elbow 100 degrees; baseline and reduced_er; 61 samples) with the SYNTHETIC and net-moment labels inside: review/h3-series 2cc0f1a. Review and Semgrep asked; I will tell the Elbow keeper the dev commit.
+
 ## 2026-12-15T22:01Z
 - Family change: gen 7 passed, Semgrep attested (6be924a..f500aa5). Landed on dev dc049e7 (tree identical to f500aa5; check.sh passes). Nothing in review.
 
