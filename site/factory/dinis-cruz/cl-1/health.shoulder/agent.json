@@ -35,7 +35,7 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Site__Health__Shoulder: review/family-csp 530dfa7 passed by gen 8, Semgrep pending. Step 2 in progress on review/viewer-v0.1 f1c8d4e (build step, model JSON, head-centre fit). Vault aba3brld filled.",
+ "state": "Site__Health__Shoulder: review/family-csp 530dfa7 (gen 8 passed, Semgrep pending); review/viewer-v0.1 e0c247c (viewer v0.1, in review). Next: plan step 3, the rig and sliders.",
  "waiting_on": [
   {
    "what": "Semgrep attestation 8679c44..530dfa7 (gen 8 passed)",
@@ -43,12 +43,22 @@
    "since": "2026-12-15T23:04Z"
   },
   {
-   "what": "how the v0.1 viewer loads the shared humerus before the cast is released",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T23:20Z"
+   "what": "review of review/viewer-v0.1 530dfa7..e0c247c",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-15T23:23Z"
+  },
+  {
+   "what": "Semgrep attestation 530dfa7..e0c247c",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:23Z"
+  },
+  {
+   "what": "humerus v1 live at skeleton.health.sovereignweb.site/cast/parts/humerus/right/v1/",
+   "who": "cl-1.health.skeleton",
+   "since": "2026-12-15T23:23Z"
   }
  ],
- "updated": "2026-12-15T23:20Z",
+ "updated": "2026-12-15T23:23Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",
