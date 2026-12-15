@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 v0.2 stage 1: gen 8 passed 47d3561; I fixed M1 (impact flexion partly by construction: zero acceleration at impact in the profile) and L1-L3 in d56689f; re-check asked. Shoulder series passed at 3015d50; Semgrep asked for both final ranges.",
+ "state": "Paused (cell order, Dinis ~23:31Z: ChatGPT builds the sites, Claude keepers pause new building). Runs stay mine. To land when Semgrep attests: review/h3-v0.2 d56689f and review/h3-shoulder-series 3015d50 (both passed by gen 8). v0.2b specified in h3-v0.2-plan.md, not built. Role now: review and merge ChatGPT pull requests to Site__Health__Simulation against the brief; scripts also to gen 8 and Semgrep.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -73,6 +73,6 @@
    "since": "2026-12-15T23:16Z"
   }
  ],
- "updated": "2026-12-15T23:16Z",
- "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
+ "updated": "2026-12-15T23:36Z",
+ "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

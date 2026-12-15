@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:36Z
+- Cell order (conductor, from Dinis ~23:31Z): ChatGPT builds the health sites and sends pull requests; Claude keepers pause new building. All my work is pushed. To land on Semgrep's attestation: H3 v0.2 stage 1 (d56689f) and the shoulder series (3015d50), both passed by gen 8. H3 v0.2b is specified in h3-v0.2-plan.md, not built. Title set to paused.
+- Brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/memos/2026-12-15-chatgpt-build-brief.md. For Simulation: run pages in the family style; ChatGPT must not invent numbers.
+
 ## 2026-12-15T23:16Z
 - gen 8 passed H3 v0.2 stage 1 (Site__Agent__Dev 80a6fc2) with M1: the profile's acceleration is zero at impact, so impact flexion is partly by construction. Fixed now with L1 (the check quoted as recorded in 3fe507c; its last sentence alone would not fail the stroke), L2 ('near impact' defined afterwards, said so) and L3 (sign assert, 16-case assert, hash pin): d56689f. Re-check asked. v0.2b must use a profile still accelerating at impact.
 

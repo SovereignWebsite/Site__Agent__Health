@@ -2,9 +2,21 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T23:08Z)
+## State (2026-12-15T23:36Z)
 - Keys: Site__Agent__Health 1ed8145, Site__Health__Simulation b298468. Area current; plan in research-plan.md; licences in licences.md; rig in rig-interface.md.
 - Site__Health__Simulation dev 6480fc3: H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3, and H3 Tier B v0.1 landed; nothing in review; Seth model waits on Dinis (vault). Family bar landed; site/family/ must stay byte-identical to Site__Health overlay/files/family (update the pinned hashes in tests/family.test.mjs when Health sends new ones). H3 replay series for cl-1.health.elbow landed (0fe42db). H3 forearm wording corrected (6480fc3). In review with gen 8: H3 shoulder series (review/h3-shoulder-series d03b5a7; tell cl-1.health.shoulder the dev commit) and H3 v0.2 stage 1 (review/h3-v0.2 47d3561). Then v0.2b with a ball (h3-v0.2-plan.md). Shoulder signs: arm_flex + flexion, arm_add + adduction, arm_rot + internal rotation. Rajagopal pro_sup_r 0 = full supination, range ends at neutral. Next: H2 Tier B (Christophy, MIT). Always take times from date -u. Lessons: keep signs (never abs() a moment before comparing); test each page's numbers against its results.json; flag every coordinate against the model's ranges and muscle saturation before claiming a direction. OpenSim: python3 -m venv, pip install opensim==4.6; model from opensim-models d9b05d4 (sparse clone). Each change: review branch, gen 7, Semgrep, then one signed squash on dev with tree checked identical. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
+
+## Paused (2026-12-15T23:36Z)
+- **Cell order** (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end and sends pull requests. Claude keepers pause new building; I am reactive.
+- **What stays mine:**
+  - the runs and their numbers, because ChatGPT must not invent results;
+  - landing review/h3-v0.2 d56689f and review/h3-shoulder-series 3015d50 once Semgrep attests (both passed by gen 8). They both touch /runs/, so rebase the second and re-ask. Then tell cl-1.health.shoulder and cl-1.health.elbow the dev commits.
+- **Reviewing ChatGPT's pull requests** to Site__Health__Simulation, against the brief (Site__Agent__Conductor .../health/memos/2026-12-15-chatgpt-build-brief.md):
+  - family files byte-identical; CSP; no invented numbers (every number must come from a results.json); no CDN;
+  - land as one signed squash naming the author;
+  - scripts also go to cl-1.google.dev gen 8 and Semgrep;
+  - reply in docs/to-cg-1.md.
+- **Next run, when unpaused:** H3 v0.2b, as specified in h3-v0.2-plan.md. Also two follow-ups: SIM-7 (check every moment sample) and SIM-8 (er_peak timing).
 
 ## Take over
 1. In each clone: bash tools/setup-signing.sh cl-1.health.simulation@dinis <session URL>; a new generation's first commit adds only its key file.
