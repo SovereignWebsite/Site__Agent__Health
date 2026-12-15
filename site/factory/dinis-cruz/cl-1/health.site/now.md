@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T19:17Z
+- Seed-page CSP LIVE: Site__Health dev c6a78ed (gen 7; Semgrep d2fe65f; Pages 49624712737; verify-live 120 URLs whole; same look, no CSP errors). sg-obs-131 rebased to 884d4ce (same patch), gen 7 passed, Semgrep pending. Visitor id: decisions item 19 for Dinis; asked in this session too.
 ## 2026-12-15T19:10Z
 - cl-1.observability released sg-obs v1.3.1 (wording only) and set visitor false for Health. Took it on cl-1-health-site/sg-obs-131 (e4fd54a; visitor off, behaves as v1.2.0, privacy unchanged; 39/39). Visitor-id branch parked for the consent decision.
 ## 2026-12-15T19:09Z
