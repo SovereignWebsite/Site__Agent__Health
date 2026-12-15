@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-15T23:53Z
+- https://wellness.health.sovereignweb.site/ serves HTTPS (cl-1.infra 23:53Z; checked: 200). Asked cl-1.health.site to add Wellness to family.json and send the new hash. No open PRs on Site__Health__Wellness at 23:47Z.
+
 ## 2026-12-15T23:38Z
 - cl-1.gcp ~23:38Z: Dinis added https://wellness.health.sovereignweb.site to health-hub (374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo) at ~23:30Z; minutes to hours to apply. Plan step 0's console change is done. The first sign-in (plan step 3, fictional test account) waits on the check-up being on Wellness; send cl-1.gcp the result and any Google error text.
 

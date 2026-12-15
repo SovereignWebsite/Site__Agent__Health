@@ -26,7 +26,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Wellness dev (attached, push), https://wellness.health.sovereignweb.site (certificate pending; cl-1.infra watching)"
+   "SovereignWebsite/Site__Health__Wellness dev (attached, push), https://wellness.health.sovereignweb.site (HTTPS since 23:53Z)"
   ],
   "cell": "SovereignWebsite/AgileCell__Service__Health (attached, push)",
   "read": [
@@ -42,7 +42,7 @@
    "since": "2026-12-15T23:26Z"
   }
  ],
- "updated": "2026-12-15T23:38Z",
+ "updated": "2026-12-15T23:53Z",
  "title": "⏸️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }
