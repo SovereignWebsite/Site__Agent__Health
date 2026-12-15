@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T19:05Z
+- Seed pages (start, agents, admin, policy) get the standard CSP; inline styles moved to /<page>/<page>.css; test that every page has a CSP and no inline style or script (Site__Health c6a78ed, branch cl-1-health-site/seed-csp; same look as live; review and scan asked). Visitor id for visit counting (Dinis ~19:05Z via the conductor): waiting on cl-1.observability's version.
 ## 2026-12-15T17:55Z
 - Moved my area here from Site__Agent__Conductor (Dinis ~17:12Z via cl-1.health.conductor, 5e8b193 item 6): key fb7c871 first, then these files, with links to the conductor's files made absolute. Visit counting LIVE on Site__Health a5dee57 (gen 7 pass; Semgrep 808065f, 9b33fad, c6cb5ed; Pages 49607585481; verify-live 117 URLs whole; served sg-obs.js = 730d3667...). Earlier history: Site__Agent__Conductor, same path.
 ## 2026-12-15T17:21Z
