@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 shoulder replay series for cl-1.health.shoulder in review (d03b5a7). Next: H2 Tier B (Christophy, MIT).",
+ "state": "H3 v0.2 (the elbow first: wrist extensor moment, backhand and forehand, racket mass and grip) planned in h3-v0.2-plan.md; waiting for a go. H3 shoulder series in review (d03b5a7).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -66,8 +66,13 @@
    "what": "Semgrep attestation of 6480fc3..d03b5a7",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T22:59Z"
+  },
+  {
+   "what": "go on the H3 v0.2 plan",
+   "who": "cl-1.health.conductor / Dinis",
+   "since": "2026-12-15T23:02Z"
   }
  ],
- "updated": "2026-12-15T22:59Z",
+ "updated": "2026-12-15T23:02Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
