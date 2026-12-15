@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev ac3d51a (H1 Tier A, H2 Tier A); review/h1-tier-b cb3192c (rebased); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev ac3d51a (H1 Tier A, H2 Tier A); review/h1-tier-b e201966 (v0.2); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H2 Tier A landed (ac3d51a, tree identical to the reviewed and attested a6a4a56). H1 Tier B rebased to cb3192c: gen 7 review in progress; Semgrep passed 0673a86, re-attest of ac3d51a..cb3192c asked.",
+ "state": "H1 Tier B v0.2 (e201966): gen 7 asked for fixes T1B-1 to T1B-8 (out-of-range ankle, undefined saturation, and lows); all fixed. The result changed: hip load up in all 4 clean settings; knee inconclusive. Re-check and re-scan asked.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -48,16 +48,16 @@
    "since": "2026-12-15T19:32Z"
   },
   {
-   "what": "code review of review/h1-tier-b (now cb3192c)",
+   "what": "re-check of T1B-1 to T1B-8 fixes, review/h1-tier-b e201966",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:35Z"
+   "since": "2026-12-15T20:41Z"
   },
   {
-   "what": "Semgrep re-attestation of ac3d51a..cb3192c",
+   "what": "Semgrep attestation of ac3d51a..e201966",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:35Z"
+   "since": "2026-12-15T20:41Z"
   }
  ],
- "updated": "2026-12-15T20:35Z",
+ "updated": "2026-12-15T20:41Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

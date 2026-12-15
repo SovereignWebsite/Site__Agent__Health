@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:41Z
+- H1 Tier B: Semgrep passed 0673a86; gen 7 "fix before dev" (Site__Agent__Dev reviews/Site__Health__Simulation/h1-tier-b-0673a86.md): T1B-1 the ankle was posed past the model range (46.6/41.1 vs max 30), T1B-2 the saturation threshold was undefined, plus lows. Fixed in e201966: an in-range pair A (30/25 degrees at 0.55-0.65 m), flags for range, saturation and convergence; 36 cases in 85 s.
+- The result changed, and the page says so: hip load up in all 4 clean settings (+37 to +88%); knee inconclusive (v0.1's "knee lower 9/9" came only from out-of-range poses). Re-check and re-scan asked.
+
 ## 2026-12-15T20:35Z
 - H2 Tier A: gen 7 re-check passed, Semgrep attested e4d7591..a6a4a56. Landed on Site__Health__Simulation dev ac3d51a (one signed squash, tree identical to a6a4a56; check.sh passes).
 - H1 Tier B rebased onto ac3d51a: cb3192c (only site/runs/index.html differs: both links). Review continues; Semgrep re-attest asked.
