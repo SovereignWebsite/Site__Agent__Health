@@ -16,6 +16,12 @@
           "account": "cl-1",
           "project": "Supplements: supplements.health.sovereignweb.site, a public catalogue and a person's own record in their Drive (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
+        },
+        {
+          "agent": "cl-1.health.mykneescore@dinis",
+          "account": "cl-1",
+          "project": "My Knee Score: mykneescore.health.sovereignweb.site, the Short Knee Score with results kept in the person's own Drive (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
         }
       ]
     }
