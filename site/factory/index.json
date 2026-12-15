@@ -10,6 +10,12 @@
           "account": "cl-1",
           "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json"
+        },
+        {
+          "agent": "cl-1.health.supplements@dinis",
+          "account": "cl-1",
+          "project": "Supplements: supplements.health.sovereignweb.site, a public catalogue and a person's own record in their Drive (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
         }
       ]
     }
