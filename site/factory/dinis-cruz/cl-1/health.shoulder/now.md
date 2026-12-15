@@ -1,5 +1,8 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:39Z
+- Simulation's shoulder series landed on Site__Health__Simulation dev 7a6d8db (gen 8 passed, Semgrep attested ce6660f); plan.md step 4 cites it there. Quote the external rotation peak as late in the stroke, not at impact.
+
 ## 2026-12-15T23:36Z
 - Conductor, cell order on Dinis's word (~23:31Z): ChatGPT builds the health sites end to end and sends PRs; Claude keepers pause new building. All my work is pushed (review/family-csp 530dfa7, review/viewer-v0.1 69293e5). I start nothing new; land the two branches when Semgrep attests; plan.md updated for ChatGPT (steps 3 to 5 specified). ChatGPT's PRs: review against the brief, small fixes, land as one signed squash naming cg-1.health.skeleton; scripts to gen 8 and Semgrep; vault uploads for large files are mine. Title ⏸️.
 - Skeleton: will copy landmarks-shoulder.json (35a1c6b7...) beside humerus v1 once it is on dev. It reports Dinis (~23:25Z, in its session): no strict immutability in heavy development; pins still catch any change, and it warns before a pinned file changes.
