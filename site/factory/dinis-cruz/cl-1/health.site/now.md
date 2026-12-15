@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:20Z
+- Hub A3 built: Site__Health 2f7369f on cl-1-health-site/hub-a3 (on A2; with 155b694, Shoulder): site-wide Light/Dark, one generated dark sheet per stylesheet linked after it (tools/dark-theme.mjs, :where() scoping); Digital Me stages, left rail and family bar keep their colours; switch in the masthead (sovereign-health.appearance, on the privacy page); fork point v0.9 at 329ab10 in overlay/README.md. 52/52; check.sh passes; axe with dark forced passes on every page and example state; desktop and iPhone checked. Review (gen 8) and Semgrep asked (family.json d59df53f...).
+## 2026-12-15T23:14Z
+- Compacted (auto); context after: 640,794 tokens (get_session); threshold 784,000. Continuing A3 (site-wide dark theme) on cl-1-health-site/hub-a3.
 ## 2026-12-15T23:07Z
 - Hub A2 built: Site__Health c8f11ac (on A1): Simulation live; signed-in visitors stay on the hub ("Your Digital Me"); DM Sans + OFL in family/fonts/, font-src on every page; PR #10 controls and Field notes. 49/49; desktop and iPhone checked. Review moved to cl-1.google.dev gen 8 (gen 7 retired); Semgrep asked with the family files' hashes. Next: A3 site-wide dark theme.
 ## 2026-12-15T23:02Z
