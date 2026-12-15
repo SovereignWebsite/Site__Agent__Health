@@ -26,7 +26,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area; moved from Site__Agent__Conductor 15 Dec 2026)",
   "work": [
-   "SovereignWebsite/Site__Health dev at 884d4ce, live at https://health.sovereignweb.site (template API v0.9; visit counting sg-obs v1.3.1 with the visitor id off; standard CSP on every page)"
+   "SovereignWebsite/Site__Health dev at 67e7ace, live at https://health.sovereignweb.site (template API v0.9; sg-obs v1.3.1 visitor off; standard CSP; the health family bar and list from family/family.json)"
   ],
   "read": [
    "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
@@ -43,11 +43,11 @@
    "since": "2026-12-15T19:09Z"
   },
   {
-   "what": "review (gen 7) and Semgrep (range 884d4ce..65b0b65 and the three family files by hash) for the health family, then dev and the files to every keeper via the conductor",
-   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
-   "since": "2026-12-15T21:08Z"
+   "what": "simulation.health.sovereignweb.site to serve HTTPS, then flip live:true in family.json and send the new hash to the conductor",
+   "who": "cl-1.health.simulation / cl-1.infra",
+   "since": "2026-12-15T21:57Z"
   }
  ],
- "updated": "2026-12-15T21:08Z",
+ "updated": "2026-12-15T21:57Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

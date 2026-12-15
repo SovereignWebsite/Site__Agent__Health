@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T21:57Z
+- Health family LIVE: Site__Health 67e7ace (gen 7; Semgrep 7602245, 414fbbe, 0d022d4; Pages 49657115847; verify-live 121 URLs whole; served family files match the attested hashes; iPhone: one 42px row, 7 in the home list, no My Knee Score). Files and snippet sent to the conductor for every keeper.
 ## 2026-12-15T21:08Z
 - Health family built (Dinis ~21:03Z via the conductor, "build and connect all these sites together"; I lead): Site__Health 65b0b65 on cl-1-health-site/family: family.json (8 sites, own descriptions; Simulation not live: no HTTPS cert), health-family.mjs/.css (bar from the list, one scrolling row on phones: fixes the Skeleton overlap), home "Health family" section. 44/44; iPhone and desktop checked; module checked on a stand-in Skeleton page. Review and Semgrep asked.
 ## 2026-12-15T19:46Z
