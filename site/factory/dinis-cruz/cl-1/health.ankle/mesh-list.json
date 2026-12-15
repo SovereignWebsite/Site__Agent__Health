@@ -1,0 +1,313 @@
+{
+ "about": "Left lower-leg and foot bones for Site__Health__Ankle, from the BodyParts3D 4.0 release (the only mesh set it offers, obj_99), unchanged source OBJs, for a vault upload. Prepared by cl-1.health.ankle@dinis gen 1, 15 Dec 2026, at cl-1.health.conductor's ask (22:35Z). Parts picked by the FJ keys in Site__Health__Skeleton site/assets/models/LICENCES.json (bone layer, left side, tibia to toes).",
+ "source": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+ "archive_bytes": 142717267,
+ "archive_sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793",
+ "downloaded": "2026-12-15T22:43Z",
+ "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+ "licence": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html (each OBJ header points to this page)",
+ "terms": "https://creativecommons.org/licenses/by/4.0/",
+ "finding": "There is no finer BodyParts3D 4.0 set than obj_99. The source OBJs carry more triangles than Skeleton's packed GLB (which came via human-atlas with upstream simplification): tibia 1,692 vs 620, fibula 1,124 vs 278, talus 1,356 vs 1,144; the foot bones are 5 to 25% denser. All 30 files total 1,164,306 bytes of OBJ.",
+ "parts": [
+  {
+   "name": "Distal phalanx of left big toe",
+   "fma": "FMA32651",
+   "fj": "FJ3182",
+   "file": "isa_BP3D_4.0_obj_99/FJ3182.obj",
+   "bytes": 25827,
+   "sha256": "078d5a5a504ac381f8346418508b2124142b8524bc509bfe2db88f5bae4a2e15",
+   "triangles_source": 378,
+   "triangles_skeleton_glb": 366
+  },
+  {
+   "name": "Distal phalanx of left fourth toe",
+   "fma": "FMA32657",
+   "fj": "FJ3181",
+   "file": "isa_BP3D_4.0_obj_99/FJ3181.obj",
+   "bytes": 14764,
+   "sha256": "f8583fc244ebba1cd60f679c7cedace902cd7ef7f10e0ac296ec11a4fe9fca8f",
+   "triangles_source": 226,
+   "triangles_skeleton_glb": 226
+  },
+  {
+   "name": "Distal phalanx of left little toe",
+   "fma": "FMA32659",
+   "fj": "FJ3185",
+   "file": "isa_BP3D_4.0_obj_99/FJ3185.obj",
+   "bytes": 15455,
+   "sha256": "18caaff0a65c8c3639d9e354674a3f8e46f2c6cabeb24e1c8052e2aa434baff6",
+   "triangles_source": 220,
+   "triangles_skeleton_glb": 220
+  },
+  {
+   "name": "Distal phalanx of left second toe",
+   "fma": "FMA32653",
+   "fj": "FJ3179",
+   "file": "isa_BP3D_4.0_obj_99/FJ3179.obj",
+   "bytes": 16559,
+   "sha256": "ee99a117f62caf264c34b8617483f26ea9f9ad5dc2d5be0ff98dbe1b7b184ce6",
+   "triangles_source": 240,
+   "triangles_skeleton_glb": 238
+  },
+  {
+   "name": "Distal phalanx of left third toe",
+   "fma": "FMA32655",
+   "fj": "FJ3180",
+   "file": "isa_BP3D_4.0_obj_99/FJ3180.obj",
+   "bytes": 20441,
+   "sha256": "e26693c87ee7623471d3298a9e2978349c81c760a009656d430b0c0c2a3b9923",
+   "triangles_source": 336,
+   "triangles_skeleton_glb": 336
+  },
+  {
+   "name": "Left calcaneus",
+   "fma": "FMA24498",
+   "fj": "FJ3256",
+   "file": "isa_BP3D_4.0_obj_99/FJ3256.obj",
+   "bytes": 80178,
+   "sha256": "a0c180d356dd7c86a1e6286070bf200fff94b3f6b50a1157e2db111c19e866a7",
+   "triangles_source": 1288,
+   "triangles_skeleton_glb": 1122
+  },
+  {
+   "name": "Left cuboid bone",
+   "fma": "FMA24529",
+   "fj": "FJ3258",
+   "file": "isa_BP3D_4.0_obj_99/FJ3258.obj",
+   "bytes": 55025,
+   "sha256": "9622434ddb2fca15c92cd45f63678bd6b8e025b708b1cb6970e2a54e3471b708",
+   "triangles_source": 886,
+   "triangles_skeleton_glb": 806
+  },
+  {
+   "name": "Left fibula",
+   "fma": "FMA24481",
+   "fj": "FJ3260",
+   "file": "isa_BP3D_4.0_obj_99/FJ3260.obj",
+   "bytes": 66841,
+   "sha256": "2f29bdb59023acfd8cb20cbbef459efd3bd155529be2460486d997b329c9368c",
+   "triangles_source": 1124,
+   "triangles_skeleton_glb": 278
+  },
+  {
+   "name": "Left fifth metatarsal bone",
+   "fma": "FMA24516",
+   "fj": "FJ3253",
+   "file": "isa_BP3D_4.0_obj_99/FJ3253.obj",
+   "bytes": 51547,
+   "sha256": "888853ba3541bad4089df26f8b99d578b5d1c3b6b65167ce92709ee1deace8a2",
+   "triangles_source": 864,
+   "triangles_skeleton_glb": 702
+  },
+  {
+   "name": "Left first metatarsal bone",
+   "fma": "FMA24508",
+   "fj": "FJ3241",
+   "file": "isa_BP3D_4.0_obj_99/FJ3241.obj",
+   "bytes": 70737,
+   "sha256": "4d4def837e2afdec9c1fb9f5af65c29baf8af3cb861641ea582c144a80377ab1",
+   "triangles_source": 1172,
+   "triangles_skeleton_glb": 944
+  },
+  {
+   "name": "Left fourth metatarsal bone",
+   "fma": "FMA24514",
+   "fj": "FJ3250",
+   "file": "isa_BP3D_4.0_obj_99/FJ3250.obj",
+   "bytes": 48310,
+   "sha256": "ee341842eb0a4613e5778ce8803a1f8ce4e2757202d07b0decaa41bfd2eb406f",
+   "triangles_source": 772,
+   "triangles_skeleton_glb": 610
+  },
+  {
+   "name": "Left intermediate cuneiform bone",
+   "fma": "FMA24524",
+   "fj": "FJ3264",
+   "file": "isa_BP3D_4.0_obj_99/FJ3264.obj",
+   "bytes": 31340,
+   "sha256": "c47a9d4cb7f1babac7c47ff7c6079980d432fcb5c80d4ac6aa073e2f5f55f806",
+   "triangles_source": 466,
+   "triangles_skeleton_glb": 440
+  },
+  {
+   "name": "Left lateral cuneiform bone",
+   "fma": "FMA24526",
+   "fj": "FJ3267",
+   "file": "isa_BP3D_4.0_obj_99/FJ3267.obj",
+   "bytes": 43639,
+   "sha256": "57262d53b1de495c6689aeb130b5bdf548aa798bc58e9a63e8d9b687190a9097",
+   "triangles_source": 680,
+   "triangles_skeleton_glb": 648
+  },
+  {
+   "name": "Left medial cuneiform bone",
+   "fma": "FMA24522",
+   "fj": "FJ3271",
+   "file": "isa_BP3D_4.0_obj_99/FJ3271.obj",
+   "bytes": 63477,
+   "sha256": "cd966dfb9c9d340fe9e16adf4339f3519669c8bb6e1aa1f0ca20474ee223db92",
+   "triangles_source": 996,
+   "triangles_skeleton_glb": 872
+  },
+  {
+   "name": "Left second metatarsal bone",
+   "fma": "FMA24510",
+   "fj": "FJ3244",
+   "file": "isa_BP3D_4.0_obj_99/FJ3244.obj",
+   "bytes": 51339,
+   "sha256": "88d28aabf75d183a4d8645b5d1b33380d77edce8c3dba9e3243a4b8f98938062",
+   "triangles_source": 774,
+   "triangles_skeleton_glb": 618
+  },
+  {
+   "name": "Left talus",
+   "fma": "FMA24483",
+   "fj": "FJ3280",
+   "file": "isa_BP3D_4.0_obj_99/FJ3280.obj",
+   "bytes": 85721,
+   "sha256": "5bcb46b17a6a643adf640059649a1ab53a246a832cc833827a44232f8980f70f",
+   "triangles_source": 1356,
+   "triangles_skeleton_glb": 1144
+  },
+  {
+   "name": "Left third metatarsal bone",
+   "fma": "FMA24512",
+   "fj": "FJ3247",
+   "file": "isa_BP3D_4.0_obj_99/FJ3247.obj",
+   "bytes": 46909,
+   "sha256": "38d552d13cab8d4ee20aed8fc10cdf98fcd7496579f8f3368b49cf17156faaeb",
+   "triangles_source": 742,
+   "triangles_skeleton_glb": 628
+  },
+  {
+   "name": "Left tibia",
+   "fma": "FMA24478",
+   "fj": "FJ3282",
+   "file": "isa_BP3D_4.0_obj_99/FJ3282.obj",
+   "bytes": 101151,
+   "sha256": "75e0119fc1098a30c2b966776ac7da5b745bff99152d61c9948d6a7bc1aca671",
+   "triangles_source": 1692,
+   "triangles_skeleton_glb": 620
+  },
+  {
+   "name": "Middle phalanx of left fourth toe",
+   "fma": "FMA32647",
+   "fj": "FJ3295",
+   "file": "isa_BP3D_4.0_obj_99/FJ3295.obj",
+   "bytes": 18660,
+   "sha256": "553a80eea3b7de0e04f182ffa384d92f1f3dbccaee9412eafd18bba793d18097",
+   "triangles_source": 284,
+   "triangles_skeleton_glb": 280
+  },
+  {
+   "name": "Middle phalanx of left little toe",
+   "fma": "FMA230988",
+   "fj": "FJ3298",
+   "file": "isa_BP3D_4.0_obj_99/FJ3298.obj",
+   "bytes": 14562,
+   "sha256": "7f026d887e4bfb606a18872eef79edb36cd4fadea2a0f2a286a6ed474bd45fd5",
+   "triangles_source": 226,
+   "triangles_skeleton_glb": 224
+  },
+  {
+   "name": "Middle phalanx of left second toe",
+   "fma": "FMA32643",
+   "fj": "FJ3293",
+   "file": "isa_BP3D_4.0_obj_99/FJ3293.obj",
+   "bytes": 20649,
+   "sha256": "26ac7f3c209580f1fb2bddd84b8e73ac96104f0e3c16944f043dcdacad8bd824",
+   "triangles_source": 324,
+   "triangles_skeleton_glb": 322
+  },
+  {
+   "name": "Middle phalanx of left third toe",
+   "fma": "FMA32645",
+   "fj": "FJ3294",
+   "file": "isa_BP3D_4.0_obj_99/FJ3294.obj",
+   "bytes": 19058,
+   "sha256": "fa620df1a692433f1c20f4166a0d897eca8204f3c71ed4fca75a63f24970a661",
+   "triangles_source": 294,
+   "triangles_skeleton_glb": 288
+  },
+  {
+   "name": "Navicular bone of left foot",
+   "fma": "FMA24501",
+   "fj": "FJ3307",
+   "file": "isa_BP3D_4.0_obj_99/FJ3307.obj",
+   "bytes": 48715,
+   "sha256": "6c530e2f65e2441be6dc744d08ed6434bda1c30b9390ffaa297d4a2d7fd24547",
+   "triangles_source": 744,
+   "triangles_skeleton_glb": 624
+  },
+  {
+   "name": "Proximal phalanx of left big toe",
+   "fma": "FMA43254",
+   "fj": "FJ3329",
+   "file": "isa_BP3D_4.0_obj_99/FJ3329.obj",
+   "bytes": 33555,
+   "sha256": "3c93663f05b71fef6cebd1f7be3ec65e3e854e19c731d7e447e37b53117bf084",
+   "triangles_source": 516,
+   "triangles_skeleton_glb": 502
+  },
+  {
+   "name": "Proximal phalanx of left fourth toe",
+   "fma": "FMA32639",
+   "fj": "FJ3312",
+   "file": "isa_BP3D_4.0_obj_99/FJ3312.obj",
+   "bytes": 27503,
+   "sha256": "cd16b13d39c3c3053d0987a3d999890538f353be9a69fe1a0145bab39508f5c7",
+   "triangles_source": 438,
+   "triangles_skeleton_glb": 418
+  },
+  {
+   "name": "Proximal phalanx of left little toe",
+   "fma": "FMA32641",
+   "fj": "FJ3315",
+   "file": "isa_BP3D_4.0_obj_99/FJ3315.obj",
+   "bytes": 24795,
+   "sha256": "2acf3f2351a9690603cb82d9f202a77801edc125707d7b1f58bb2c918f1d7daa",
+   "triangles_source": 396,
+   "triangles_skeleton_glb": 386
+  },
+  {
+   "name": "Proximal phalanx of left second toe",
+   "fma": "FMA32635",
+   "fj": "FJ3328",
+   "file": "isa_BP3D_4.0_obj_99/FJ3328.obj",
+   "bytes": 24490,
+   "sha256": "398c36bd83674e7fc242eeb0948061a933e880def331f6c29e239ddcb8f59189",
+   "triangles_source": 380,
+   "triangles_skeleton_glb": 374
+  },
+  {
+   "name": "Proximal phalanx of left third toe",
+   "fma": "FMA32637",
+   "fj": "FJ3311",
+   "file": "isa_BP3D_4.0_obj_99/FJ3311.obj",
+   "bytes": 26215,
+   "sha256": "a84e5ff08977765f272e37f92f9a84809a970917229331834de52086e14d93e7",
+   "triangles_source": 408,
+   "triangles_skeleton_glb": 388
+  },
+  {
+   "name": "Sesamoid bone of left foot",
+   "fma": "FMA45098",
+   "fj": "FJ3266",
+   "file": "isa_BP3D_4.0_obj_99/FJ3266.obj",
+   "bytes": 7362,
+   "sha256": "d50d5ac6c6ed963809f466ca194c91bdac59df0f58a35a9dabeb6bb48ef174dc",
+   "triangles_source": 100,
+   "triangles_skeleton_glb": 100
+  },
+  {
+   "name": "Sesamoid bone of left foot",
+   "fma": "FMA45098",
+   "fj": "FJ3270",
+   "file": "isa_BP3D_4.0_obj_99/FJ3270.obj",
+   "bytes": 9482,
+   "sha256": "234fa633aee7825717eacfb0e98c4f31155fa2d622b96b6f4dd37fb821747837",
+   "triangles_source": 144,
+   "triangles_skeleton_glb": 142
+  }
+ ]
+}

@@ -34,24 +34,29 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Keys published (fc12631, a4737e9, 871a339); area 93a7454. Family bar on Site__Health__Ankle review/family 5c09e1d, with cl-1.google.dev gen 7 and Semgrep. Ankle page plan v0.1 (plan.md) sent to the conductor; no building before a go.",
+ "state": "Family bar live on Site__Health__Ankle dev 5c09e1d (gen 7 pass, Semgrep attested). Seed CSP and tests on review/csp a8c51e8. Plan v0.1 approved by the conductor (22:35Z); rig names OpenSim (tibia_l, talus_l, calcn_l; ankle_angle_l, subtalar_angle_l). Mesh list for the vault ready (mesh-list.json, 30 source OBJs, 1.16 MB).",
  "waiting_on": [
   {
-   "what": "Review of Site__Health__Ankle review/family 5c09e1d",
+   "what": "Re-review of review/csp a8c51e8",
    "who": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n)",
-   "since": "2026-12-15T22:33Z"
+   "since": "2026-12-15T22:43Z"
   },
   {
-   "what": "Semgrep attestation a4737e9..5c09e1d",
+   "what": "Semgrep scan of 5c09e1d..a8c51e8",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-15T22:33Z"
+   "since": "2026-12-15T22:43Z"
   },
   {
-   "what": "Go on plan.md v0.1 and read access to the skeleton vault",
-   "who": "cl-1.health.conductor gen 2",
+   "what": "An Ankle vault (or upload under health-skeleton-assets ankle/) for mesh-list.json",
+   "who": "cl-1.health.conductor gen 2, else cl-1.health.skeleton",
+   "since": "2026-12-15T22:43Z"
+  },
+  {
+   "what": "limits.json schema and H1 page address",
+   "who": "cl-1.health.simulation (session_018yvwtLfC9K3Ht8zFUAApiQ)",
    "since": "2026-12-15T22:35Z"
   }
  ],
- "updated": "2026-12-15T22:35Z",
+ "updated": "2026-12-15T22:43Z",
  "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)"
 }

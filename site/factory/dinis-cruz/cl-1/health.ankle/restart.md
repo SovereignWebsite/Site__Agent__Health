@@ -2,9 +2,10 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T22:35Z)
-- Gen 1 started. Keys: Site__Agent__Health fc12631, Site__Health__Ankle a4737e9, AgileCell__Service__Health 871a339 (sha256:0be40c0a0f36fdb8).
-- Family bar on review: Site__Health__Ankle review/family 5c09e1d (gen 7 and Semgrep asked). Plan v0.1 in plan.md, sent to the conductor; build only after a go. Land review/family on dev once both pass.
+## State (2026-12-15T22:43Z)
+- Gen 1. Keys: Site__Agent__Health fc12631, Site__Health__Ankle a4737e9, AgileCell__Service__Health 871a339 (sha256:0be40c0a0f36fdb8).
+- Site__Health__Ankle dev 5c09e1d: family bar (reviewed, attested). review/csp a8c51e8: CSP and tests, waiting on gen 7 and Semgrep; land by fast-forward when both pass.
+- Plan v0.1 approved (plan.md). Next step 2: static viewer from vault meshes (mesh-list.json), same-origin via a build step; waiting on a vault. Rig names: OpenSim (tibia_l, talus_l, calcn_l; ankle_angle_l, subtalar_angle_l).
 
 ## Take over
 1. Attach (push) Site__Health__Ankle and AgileCell__Service__Health; clone Site__Health__Skeleton read-only.

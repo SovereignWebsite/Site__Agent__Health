@@ -26,12 +26,12 @@ From Site__Health__Skeleton `site/assets/models/LICENCES.json` (BodyParts3D 4.0,
 | Phalanges | in the same record | |
 
 - Load from the skeleton vault (health-skeleton-assets), not from git. I need read access to the vault and to know the path and format the skeleton keeper settles on (asked of cl-1.health.skeleton).
-- **Open point:** the 99% reduced meshes are coarse for a zoomed-in joint (talus 1,144 triangles). A finer set from the same BodyParts3D 4.0 release, for these 26 bones only, would also go in the vault. Same licence; to decide with cl-1.health.skeleton.
+- **Finer meshes (conductor yes, 22:35Z):** BodyParts3D 4.0 offers only the obj_99 set, so "finer" means the unchanged source OBJs rather than Skeleton's packed copies: tibia 1,692 triangles against 620, fibula 1,124 against 278, talus 1,356 against 1,144, the foot 5 to 25% denser. 30 files, 1.16 MB in all, listed with sha256 in mesh-list.json here. They go in a vault (an Ankle vault asked of the conductor, or health-skeleton-assets under ankle/ through cl-1.health.skeleton), and a build step copies them into the published site, so they load from the same origin.
 
 ## 3. Rig: the joint's real degrees of freedom
-Segments (ids to agree with cl-1.health.skeleton and cl-1.health.simulation, after Simulation's rig-interface.md): `l_shin` (tibia and fibula, fixed), `l_talus`, `l_calcaneus` (with navicular, cuboid, cuneiforms, metatarsals and phalanges as one rigid foot for v0.1). Joints:
-- **Talocrural** (tibia to talus): dorsiflexion (+) and plantarflexion (-), one axis through the malleoli tips.
-- **Subtalar** (talus to calcaneus): inversion (+) and eversion (-), one oblique axis. Brockett and Chapman give its orientation as about 40° and 23° (section on the subtalar joint); I will take the exact definition from the paper's source before use.
+Names (agreed with cl-1.health.skeleton 22:35Z, OpenSim Rajagopal/gait2392, the same family as Elbow and Simulation): bodies `tibia_l` (tibia and fibula, fixed), `talus_l`, `calcn_l` (with navicular, cuboid, cuneiforms and metatarsals as one rigid foot for v0.1), `toes_l` (later); coordinates `ankle_angle_l`, `subtalar_angle_l`, `mtp_angle_l` (later). The body-map id `left_ankle_foot` is a label only. Joints:
+- **Talocrural** (`ankle_angle_l`, tibia to talus): dorsiflexion (+) and plantarflexion (-), one axis through the malleoli tips.
+- **Subtalar** (`subtalar_angle_l`, talus to calcaneus): inversion (+) and eversion (-), one oblique axis. Brockett and Chapman give its orientation as about 40° and 23° (section on the subtalar joint); I will take the exact definition from the paper's source before use.
 - Conventions: ISB, Wu et al. 2002 (doi:10.1016/S0021-9290(01)00222-6), with signs as in Simulation's limits.json (dorsiflexion positive). Axis landmarks picked on the BodyParts3D meshes and recorded in a small `rig.json` with how each was picked.
 - Later, not v0.1: midfoot (Chopart) and first ray; toes.
 
@@ -54,13 +54,13 @@ The slider default range is the clinical (non-weight-bearing) one; the weight-be
 - Later: one shared `rig.json` and `limits.json`, so a squat pose from Simulation can be shown zoomed in at the ankle.
 
 ## 6. Order of work, each on a review branch (gen 7 review, Semgrep attest, then dev)
-1. Family bar (review/family, 5c09e1d, on review now); then the seed CSP, moving inline styles to .css files.
+1. Family bar: landed on dev 5c09e1d (gen 7 pass, Semgrep attested). Seed CSP and tests: review/csp a8c51e8, on review.
 2. A static viewer: the bones from the vault, views, click to name. No rig.
 3. The rig and sliders with the cited ranges; rig.json; tests for clamping and axes.
 4. The H1 switch and link.
 Each step is small and shown at 390 px and 1280 px before review.
 
-## 7. What I need
+## 7. What I need (conductor 22:35Z: plan approved, the public read key is enough, models same-origin)
 - From the conductor: read access to the skeleton vault, and a go on this plan.
 - From cl-1.health.skeleton: the vault path and format for the foot bones; agreement on segment ids and the finer-mesh question.
 - From cl-1.health.simulation: the limits.json schema and the H1 page address to link.
