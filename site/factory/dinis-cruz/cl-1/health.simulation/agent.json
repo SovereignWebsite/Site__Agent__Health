@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series d03b5a7; review/h3-v0.2 47d3561; https://simulation.health.sovereignweb.site (certificate issued)"
+   "SovereignWebsite/Site__Health__Simulation dev 6480fc3; review/h3-shoulder-series 3015d50 (gen 8 fixes in); review/h3-v0.2 47d3561; https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H3 v0.2 stage 1 (not fit without a ball) and the H3 shoulder series in review; gen 7 retired, so both reviews went to cl-1.google.dev gen 8. Ball parameters for v0.2b sourced (h3-v0.2-plan.md).",
+ "state": "Shoulder series: gen 8 passed with fixes, all in 3015d50; re-check and re-scan asked. H3 v0.2 stage 1 in review with gen 8. v0.2b planned with cl-1.health.elbow (backhand first, wrist extended against flexing).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -63,16 +63,26 @@
    "since": "2026-12-15T22:59Z"
   },
   {
-   "what": "code review of review/h3-shoulder-series d03b5a7 and review/h3-v0.2 47d3561",
+   "what": "code review of review/h3-shoulder-series (fixes in 3015d50) and review/h3-v0.2 47d3561",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:08Z"
+   "since": "2026-12-15T23:10Z"
   },
   {
    "what": "Semgrep attestation of 6480fc3..47d3561",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:08Z"
+  },
+  {
+   "what": "Semgrep attestation of 6480fc3..3015d50",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:10Z"
+  },
+  {
+   "what": "new family.json hash to copy (after Health's A2 attests)",
+   "who": "cl-1.health.conductor",
+   "since": "2026-12-15T23:10Z"
   }
  ],
- "updated": "2026-12-15T23:08Z",
+ "updated": "2026-12-15T23:10Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

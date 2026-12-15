@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T23:10Z
+- gen 8 (Site__Agent__Dev bd93668): the shoulder series passed with fixes. Done in 3015d50: every column tested, "ER peak late in the stroke, not at impact", Euler axes stated, the -270 N m impact adduction moment discussed. Shoulder keeper told not to quote "at impact".
+- cl-1.health.elbow answered for v0.2b: backhand first (wrist about 20 degrees extended against 10-15 flexed and flexing; Blackwell and Cole 1994, to be read before citing), its fields, t_impact and ball_contact. Wrist signs and ranges sent and recorded in rig-interface.md (wrist_dev + is ulnar).
+- Conductor: the family files will change; update them and the test pin in one commit when the hash comes.
+
 ## 2026-12-15T23:08Z
 - Conductor 23:04Z: (b). Stage 1 built and published for review as not fit: review/h3-v0.2 47d3561 (16 cases, page and test). Knudson and Blackwell 1997 is cited unlinked with its DOI (the publisher answers 404 to the checker's HEAD request).
 - Ball parameters sourced for v0.2b (see h3-v0.2-plan.md; the padel ball figures are from a snippet only, to be read before citing).

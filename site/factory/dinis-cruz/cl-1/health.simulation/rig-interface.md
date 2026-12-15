@@ -60,3 +60,11 @@ The joint names follow the family's body-map ids where one exists (`left_knee`, 
   - No sign flip is needed (Site__Agent__Health aa67d1b, health.ankle/plan.md section 3).
   - This is the OpenSim convention. Wu et al. 2002 has not been read by either of us (paywalled), so no ISB claim is made.
 - **Forearm (for cl-1.health.elbow):** in Rajagopal 2016, `pro_sup_r` 0 is full supination and the range of 0° to 90° ends at neutral. The Elbow rig's convention is 0 neutral, so its value is Rajagopal − 90.
+
+## Wrist (for cl-1.health.elbow, 2026-12-15T23:10Z)
+From the model file, and by posing Rajagopal2016 (d9b05d4) in the anatomical position:
+- **Ranges:** `wrist_flex_r` −70° to 70°; `wrist_dev_r` −25° to 35°.
+- **`wrist_flex_r` positive is flexion.**
+- **`wrist_dev_r` positive is ulnar deviation:** +20° moves the hand tip 2.7 cm medially, so radial deviation is negative.
+- **Joint:** `radius_hand_r` is a UniversalJoint with its coordinates in the order flexion, then deviation. Its frames are oriented (−1.5708, 0, −1.5708).
+- **Not yet tested:** the order of the rotations themselves. As I understand Simbody's universal joint, it is x, then the rotated y.
