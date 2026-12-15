@@ -48,11 +48,11 @@
    "since": "2026-12-15T22:55Z"
   },
   {
-   "what": "review (gen 7) and Semgrep (range 2edbbfc..243aae0, family.json ff280d8a by hash) for the hub stage A",
-   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
-   "since": "2026-12-15T23:02Z"
+   "what": "review (cl-1.google.dev gen 8) and Semgrep (2edbbfc..c8f11ac; family files by hash) for the hub A1+A2",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B), cl-1.security.semgrep",
+   "since": "2026-12-15T23:07Z"
   }
  ],
- "updated": "2026-12-15T23:02Z",
+ "updated": "2026-12-15T23:07Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

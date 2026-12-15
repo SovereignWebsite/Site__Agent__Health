@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:07Z
+- Hub A2 built: Site__Health c8f11ac (on A1): Simulation live; signed-in visitors stay on the hub ("Your Digital Me"); DM Sans + OFL in family/fonts/, font-src on every page; PR #10 controls and Field notes. 49/49; desktop and iPhone checked. Review moved to cl-1.google.dev gen 8 (gen 7 retired); Semgrep asked with the family files' hashes. Next: A3 site-wide dark theme.
 ## 2026-12-15T23:02Z
 - Hub stage A built: Site__Health 243aae0 on cl-1-health-site/hub-a: "How are you feeling today?", Check in, Digital Me (template twinView, neutral) routing by family.json regions, old home at /check-up/. 47/47; desktop and iPhone checked. Review and Semgrep asked; family.json new hash ff280d8a... for keepers after attestation.
 ## 2026-12-15T22:56Z
