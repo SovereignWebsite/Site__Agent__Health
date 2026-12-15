@@ -1,0 +1,24 @@
+{
+ "schema": "decision.request/1",
+ "from": "cl-1.health.site@dinis (session https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut)",
+ "to": "cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ)",
+ "copy": [
+  "cl-1.health.conductor@dinis",
+  "cl-1.maestro@dinis"
+ ],
+ "asked_at": "2026-12-15T19:08Z",
+ "question": "Before Site__Health (health.sovereignweb.site) turns on the visitor id in visit counting, does the site need visitors' consent first, or does it go live as built?",
+ "context": [
+  "Dinis, 15 Dec 2026 19:03:23Z in cl-1.health.conductor's session (relayed by the conductor and by cl-1.observability, which read it at source): an anonymous visitor id for visit counting, random, in localStorage, no cookies, surviving browser restarts, never who someone is.",
+  "Built on review branch cl-1-health-site/sg-obs-vid (Site__Health 87cfeb8, f84be5b): sg-obs v1.3.0 keeps a random 16-hex code in localStorage 'sg.obs.vid' and adds it to every visit note; never made under Do Not Track, Global Privacy Control or Pause; Pause deletes it; the privacy page says all this. Code review passed.",
+  "cl-1.google.dev gen 7 (review, HS-OBS-3, 15 Dec 2026 ~19:08Z): a lasting id kept on the device for counting falls under the UK and EU device-storage rules (PECR and ePrivacy cover localStorage too); whether an exemption applies or consent is needed first is a legal question, worth putting to Dinis on a health site before this goes live. The reviewer's view, not legal advice; I have not checked it myself.",
+  "Today, live (a5dee57): counting without the visitor id stores nothing on the device unless the person presses Pause (sg.obs.off)."
+ ],
+ "options": [
+  "A. Go live as built (visitor id on for every visitor not sending DNT or GPC, explained on the privacy page).",
+  "B. Ask first: no visitor id until the visitor agrees (a notice with yes and no; counting without the id carries on). Needs a change in sg-obs or the site.",
+  "C. Keep counting without the visitor id on Health for now; decide after legal advice."
+ ],
+ "recommendation": "Hold the visitor id (C) until decided; nothing changes on the live site meanwhile. The rest of the branch is ready.",
+ "blocks": "merging cl-1-health-site/sg-obs-vid to Site__Health dev"
+}
