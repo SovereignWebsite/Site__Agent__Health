@@ -1,5 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:17Z
+- EL-1 decided by the conductor (23:16Z): the public read key goes in the site's docs/vault.md, never in this area. Added: Site__Health__Shoulder review/family-csp 530dfa7 (docs/vault.md, docs only). Re-check range for gen 8 is 94d8850..530dfa7; Semgrep 8679c44..530dfa7. check.sh exit code 0.
+- Elbow agreed: landmarks-shoulder.json beside humerus v1, owned by me. Ankle fixed the same CSP test gap (Site__Health__Ankle review/csp-test ee60435).
+
 ## 2026-12-15T23:16Z
 - Reviewer is now cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 retired. Gen 8: review/family-csp 94d8850 pass (Site__Agent__Dev a246640, reviews/Site__Health__Shoulder/family-csp-94d8850.md), SH-1 low: the CSP test checked a prefix only. Fixed on the same branch, 4a6852a (whole value asserted; a mutation to object-src * fails). Re-check asked of gen 8; Semgrep asked for 8679c44..4a6852a. Ankle told (same test shape).
 - Shared humerus v1 live in health-skeleton-assets humerus/right/v1/ (humerus-right.json 1a871005..., landmarks.json 8fd68cf6..., LICENCES.json 8437375e...; v1 immutable). Released characters are hosted once by Skeleton at skeleton.health.sovereignweb.site/cast/characters/<id>/<version>/ (Skeleton docs/cast.md, review/cast-a). My page loads them cross-origin: connect-src adds exactly https://skeleton.health.sovereignweb.site, each file checked against my own same-origin copy of cast.json (conductor, gen 8 CK-1/CK-2). My head fit goes in a separate landmarks-shoulder.json beside v1 (told Elbow).

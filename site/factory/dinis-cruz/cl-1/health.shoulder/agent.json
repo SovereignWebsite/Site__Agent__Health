@@ -38,23 +38,23 @@
  "state": "Plan v0.1 approved. Site__Health__Shoulder: review/family-csp passed by gen 8 at 94d8850, SH-1 fixed in 4a6852a (re-check and Semgrep pending). Vault aba3brld filled (6b3d88deb47d). Shared humerus v1 in health-skeleton-assets, served from Skeleton's cast. Next: static viewer.",
  "waiting_on": [
   {
-   "what": "re-check of review/family-csp 94d8850..4a6852a",
+   "what": "re-check of review/family-csp 94d8850..530dfa7",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
    "since": "2026-12-15T23:16Z"
   },
   {
-   "what": "Semgrep attestation 8679c44..4a6852a",
+   "what": "Semgrep attestation 8679c44..530dfa7",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:04Z"
   }
  ],
- "updated": "2026-12-15T23:16Z",
+ "updated": "2026-12-15T23:17Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",
   "id": "aba3brld",
   "server": "https://dev.send.sgraph.ai",
-  "read_key": "public, from the conductor (23:02Z); not written in git until the EL-1 decision (the leak scan treats it as a token)",
+  "read_key": "public: Site__Health__Shoulder docs/vault.md (review/family-csp 530dfa7, on dev once it lands)",
   "write_key": "sealed in Site__Agent__Conductor 9567492; opened to ~/.sw-secret, 0600, never printed",
   "head": "6b3d88deb47d"
  }
