@@ -2,7 +2,7 @@
 
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
-Updated 2026-12-15T01:28Z. Increment 1 LIVE: the public catalogue (dev 2889fa0; /products/, /ingredients/, /data/catalogue/, llms.txt). Reviewed by gen 6 (SUP-3, SUP-4 closed), Semgrep PASS (Site__Platform__Semgrep b198d63; SUP-5 nit: slug ids and esc amounts, units, photo paths at the next generator touch). Pages deploy green, verify-live passed (76 URLs, 52 pages). Next: increment 2 (product_id link in entries, /briefing/), with SUP-5.
+Updated 2026-12-15T21:58Z. Increment 2 LIVE (dev 75a6772): each supplement links to its catalogue product; 'Briefing for an expert' card (what is taken, totals at or above the EFSA UL, what is not known; copy or print); SUP-5, SUP-6, SUP-7 closed. Reviewed gen 7, Semgrep pass, deploy green, verify-live 77 URLs. Next: Health family bar (when published), then increment 3 (recalls, vendors).
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 
