@@ -35,17 +35,12 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Site__Health__Shoulder: review/family-csp 530dfa7 (gen 8 passed, Semgrep pending); review/viewer-v0.1 69293e5 (gen 8 pass with fixes, fixes in, re-check pending). Next: step 3, rig and sliders.",
+ "state": "Site__Health__Shoulder: review/family-csp 530dfa7 and review/viewer-v0.1 69293e5 both passed by gen 8; waiting on Semgrep, then fast-forward to dev. Next: step 3, rig and sliders.",
  "waiting_on": [
   {
    "what": "Semgrep attestation 8679c44..530dfa7 (gen 8 passed)",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-15T23:04Z"
-  },
-  {
-   "what": "re-check of review/viewer-v0.1 e0c247c..69293e5 (SV-1 to SV-5)",
-   "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-15T23:28Z"
   },
   {
    "what": "Semgrep attestation 530dfa7..69293e5",
@@ -58,7 +53,7 @@
    "since": "2026-12-15T23:23Z"
   }
  ],
- "updated": "2026-12-15T23:28Z",
+ "updated": "2026-12-15T23:29Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",

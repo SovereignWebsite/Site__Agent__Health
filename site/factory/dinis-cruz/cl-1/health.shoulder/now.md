@@ -1,5 +1,8 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:29Z
+- Gen 8: review/viewer-v0.1 e0c247c..69293e5 pass, fit to merge (Site__Agent__Dev cfe8e34); SV-1 to SV-5 closed. Both branches now wait only on Semgrep. landmarks-shoulder.json (35a1c6b7...) reported to Skeleton as reviewed.
+
 ## 2026-12-15T23:28Z
 - Gen 8 on review/viewer-v0.1 530dfa7..e0c247c: pass with fixes (Site__Agent__Dev de9b24a). Rebuild byte-identical, three.js equals the npm tarball, sphere fit independently r 22.87 mm RMS 0.55, hash before parse, exact-origin CSP, tamper/abort/404/redirect all stop. SV-1 (medium, nothing tested the hash check) and SV-2 to SV-5 (low) fixed in 69293e5: pinned.mjs with injectable fetch and parse, tests/pinned.test.mjs (deleting the check fails 2 tests), redirect: 'error', full URL pinned, model sha256 recorded and tested, both fit figures on the page (191 points RMS 0.55 mm; all 257, 2.13 mm) and the selection sensitivity noted (gen 8: 7.8 mm for a looser selection). 13 tests pass, check.sh exit 0. Re-check and Semgrep (530dfa7..69293e5) asked. landmarks-shoulder.json sha256 is now 35a1c6b7...
 - Skeleton: humerus v1 to be served at /cast/parts/humerus/right/v1/ on review/cast-parts 530dabf (my cast.json facts in the same commit); it tells me when live.
