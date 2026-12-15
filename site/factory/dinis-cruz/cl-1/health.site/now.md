@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T19:46Z
+- LIVE: sg-obs v1.3.1 with the visitor id off, Site__Health 884d4ce (gen 7; Semgrep 28275af, 95aa3d8; Pages 49630721099; verify-live 120 URLs whole; served hash a188ce57...; nothing stored). Only open item: Dinis's visitor-id decision (item 19), asked in this session.
 ## 2026-12-15T19:17Z
 - Seed-page CSP LIVE: Site__Health dev c6a78ed (gen 7; Semgrep d2fe65f; Pages 49624712737; verify-live 120 URLs whole; same look, no CSP errors). sg-obs-131 rebased to 884d4ce (same patch), gen 7 passed, Semgrep pending. Visitor id: decisions item 19 for Dinis; asked in this session too.
 ## 2026-12-15T19:10Z

@@ -26,7 +26,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area; moved from Site__Agent__Conductor 15 Dec 2026)",
   "work": [
-   "SovereignWebsite/Site__Health dev at c6a78ed, live at https://health.sovereignweb.site (template API v0.9; visit counting sg-obs v1.2.0; standard CSP on every page)"
+   "SovereignWebsite/Site__Health dev at 884d4ce, live at https://health.sovereignweb.site (template API v0.9; visit counting sg-obs v1.3.1 with the visitor id off; standard CSP on every page)"
   ],
   "read": [
    "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
@@ -41,13 +41,8 @@
    "what": "decision: consent before the visitor id goes live? (decisions/requests/2026-12-15__visitor-id-consent.json; review HS-OBS-3; the conductor also asked Dinis). Visitor-id branch cl-1-health-site/sg-obs-vid (f84be5b) parked until then",
    "who": "Dinis (via cl-1.decisions and cl-1.health.conductor)",
    "since": "2026-12-15T19:09Z"
-  },
-  {
-   "what": "Semgrep: sg-obs v1.3.1 by hash and range c6a78ed..884d4ce (gen 7 passed)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T19:17Z"
   }
  ],
- "updated": "2026-12-15T19:17Z",
+ "updated": "2026-12-15T19:46Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
