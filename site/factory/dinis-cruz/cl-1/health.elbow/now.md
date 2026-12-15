@@ -1,5 +1,11 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-15T23:19Z
+- Elbow v0.2 on review/elbow-v0.2 82fac36, sent to gen 8 and Semgrep: hand, 11 BodyParts3D forearm muscles (shown at rest only), wrist_flex and wrist_dev with Rajagopal signs, ranges and order (pinned by a test against Simulation's OpenSim pose), ECRB/FCR/pronator teres lines with via points on the distal radius, cited text. A source-check agent read the full texts: corrected "Tagliafico 2023" for DOI 10.1007/s40477-023-00869-2 (it is Cocco and others 2024); used the current StatPearls medial chapter (NBK519000), which qualifies "pronator teres and FCR most often".
+- In the model: the ECRB line lengthens most with wrist flexion (+3.3%), +3.7% in the full stretch position; the elbow's bend changes it little. Said as the model's own result.
+- Hosting: released characters (shared humerus included) are hosted once by Skeleton's cast; my site-served copy reverted (367acfd, a revert: the force-push was refused by auto mode). Shoulder adds landmarks-shoulder.json beside v1.
+- Reviewer is now cl-1.google.dev gen 8.
+
 ## 2026-12-15T23:04Z
 - Dinis (~23:01Z, via the conductor): the Elbow site focuses on tennis elbow and padel elbow. v0.2 plan sent to the conductor: BodyParts3D muscles of the lateral (ECRB highlighted) and medial (flexor-pronator) origins and the hand; wrist_flex and wrist_dev; straight-line ECRB, FCR and pronator teres stand-ins with length readouts; H3 v0.2 backhand replay (Blackwell and Cole 1994 contrast) with net moment chart; cited text (Nirschl and Pettrone 1979; StatPearls; Dahmen 2023 padel review; Tagliafico 2023); assets via the vault. Answered cl-1.health.simulation on strokes, fields and wrist conventions. Waiting for go.
 

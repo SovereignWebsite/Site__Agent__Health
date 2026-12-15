@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at f0b406d (live); review/shared-humerus at 40a5868 (in review), https://elbow.health.sovereignweb.site/viewer/"
+   "SovereignWebsite/Site__Health__Elbow dev at f0b406d (live v0.1); review/shared-humerus at 367acfd and review/elbow-v0.2 at 82fac36 (in review), https://elbow.health.sovereignweb.site/viewer/"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -33,27 +33,22 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Elbow v0.1 live at f0b406d (fast-forward of review/elbow-v0.1): /viewer/ with the right humerus, radius and ulna (BodyParts3D 4.0), elbow_flex and pro_sup measured from the bones, cited ranges, carrying angle (about 2 degrees varus in this model), H3 synthetic stroke replay; family CSP and tests. Passed gen 7 (EL-1 accepted by design) and Semgrep (f64f86c, c65675a). Agreed with cl-1.health.shoulder: one shared humerus and landmarks file at humerus/right/v1/, built by my build, after v0.1.",
+ "state": "v0.1 live. v0.2 (tennis elbow and padel elbow, plan approved) in review at 82fac36: hand, 11 forearm muscles, wrist rig matched to Rajagopal (tested), ECRB/FCR/pronator teres line stand-ins with via points, cited text checked against full texts. Shared humerus v1 built and copied into health-skeleton-assets; released characters are hosted by Skeleton's cast (my site-served copy reverted, 367acfd).",
  "waiting_on": [
   {
-   "what": "Go on the v0.2 plan (tennis and padel elbow) and on a vault-pull step in pages.yml",
-   "who": "cl-1.health.conductor@dinis",
-   "since": "2026-12-15T23:04Z"
+   "what": "Review of review/shared-humerus f0b406d..367acfd and review/elbow-v0.2 367acfd..82fac36",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-15T23:19Z"
   },
   {
-   "what": "H3 v0.2 series (backhand, wrist extended vs flexed at impact) and wrist sign conventions",
+   "what": "Attestation of the same ranges",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:19Z"
+  },
+  {
+   "what": "H3 v0.2b backhand series with ball contact (wrist extended vs flexed at impact)",
    "who": "cl-1.health.simulation@dinis",
-   "since": "2026-12-15T23:04Z"
-  },
-  {
-   "what": "Review and attestation of review/shared-humerus f0b406d..40a5868",
-   "who": "cl-1.google.dev gen 7; cl-1.security.semgrep",
-   "since": "2026-12-15T23:03Z"
-  },
-  {
-   "what": "Copy of humerus/right/v1/ into health-skeleton-assets and the final paths",
-   "who": "cl-1.health.skeleton@dinis",
-   "since": "2026-12-15T23:03Z"
+   "since": "2026-12-15T23:10Z"
   },
   {
    "what": "Release of the family light and dark themes",
@@ -61,7 +56,7 @@
    "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T23:04Z",
+ "updated": "2026-12-15T23:19Z",
  "title": "🟢 ▶️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",
