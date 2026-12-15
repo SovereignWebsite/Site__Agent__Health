@@ -1,4 +1,4 @@
-# cl-1.health.wellness@dinis: plan (draft for the conductor, 15 Dec 2026 23:30Z)
+# cl-1.health.wellness@dinis: plan (draft for the conductor, 15 Dec 2026 23:22Z)
 
 Goal (Dinis, ~23:20Z): the check-up's questions move from the hub (Site__Health) to Wellness (wellness.health.sovereignweb.site). The hub keeps Digital Me and later reads Wellness's data. Nothing here is built until the conductor agrees; every step is a review branch (cl-1.google.dev, then cl-1.security.semgrep) before dev.
 
@@ -10,7 +10,7 @@ What the hub's code (Site__Health dev, API v0.9 at api/v0/v0.9/) shows:
 - Device keys live in each origin's IndexedDB ("health-check-device-keys"), so on wellness.health.sovereignweb.site every browser is a new device in the person's list. Stay signed in is per origin too: people sign in once more on Wellness.
 
 So Wellness must use:
-1. Explicit first step (Dinis, or cl-1.gcp if it manages the client; the conductor puts it to Dinis): in the Google Cloud console, add https://wellness.health.sovereignweb.site to the authorised JavaScript origins of the hub's Web client health-hub (374618197906-vkv41iaj...; Site__Agent__GCP clients.json), with https://wellness.health.sovereignweb.site added as an authorised JavaScript origin. This is the brief's ask and the only option I can state as certain. Ask: the conductor routes it to cl-1.gcp (Dinis makes the change in the console, as he made the client).
+1. Explicit first step (Dinis, or cl-1.gcp if it manages the client; the conductor puts it to Dinis): in the Google Cloud console, add https://wellness.health.sovereignweb.site to the authorised JavaScript origins of the hub's Web client health-hub (374618197906-vkv41iaj...; Site__Agent__GCP clients.json). This is the brief's ask and the only option I can state as certain. Ask: the conductor routes it to cl-1.gcp (Dinis makes the change in the console, as he made the client).
 2. storePrefix "health", spreadsheetTitle "Health responses", painTitle "Health pains", the same clientProject: the same names, or the files exist but are not found.
 3. The same API version as the data's (v0.9), or a later one proven to read v0.9 files.
 
