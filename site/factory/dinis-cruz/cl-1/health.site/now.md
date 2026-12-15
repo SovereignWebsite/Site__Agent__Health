@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T23:47Z
+- ChatGPT PR #1 (Site__Health, hub home) reviewed: not merged as is (built under A1 to A3: second appearance switch, hand-written routes, double hub script, a 404 cast link, one-page masthead restyle). Reply in Site__Health docs/to-cg-1.md (dev c5a966c, docs only). Its look is taken after A1 to A3 land, as a signed squash crediting cg-1.health.skeleton; then close #1. hub-a3b to be rebased onto c5a966c at landing.
 ## 2026-12-15T23:30Z
 - A3 review (gen 8, Site__Agent__Dev 0a55c28): pass with fixes; HA3-1 (a person's name quoted in family.json) fixed, and the history rebuilt so it lands nowhere: new branch cl-1-health-site/hub-a3b (9fabef2, da752e7, f8a800e: trees identical to 155b694, 2f7369f, fd37430; fix 528cee6, also generator L1 to L6 and Light over device dark). Force-push to hub-a3 refused by my permission mode; old hub-a3 still carries the name: asking Dinis to delete it. family.json now 0633e339... 55/55. Re-review and Semgrep asked. digital-me/ stays on the hub (conductor); Wellness told.
 ## 2026-12-15T23:22Z
