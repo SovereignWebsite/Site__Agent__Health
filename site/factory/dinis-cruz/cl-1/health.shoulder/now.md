@@ -1,5 +1,11 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:04Z
+- Site__Health__Shoulder exists (cl-1.infra gen 4, IaC 6df0406; seed def3f2d). Attached (push). Key-only first commit 8679c44 on dev (check.sh passed).
+- review/family-csp 94d8850: family files byte for byte from Site__Health 67e7ace (hashes in tests), bar on all five pages, home list from family.json, strict CSP, inline styles moved unchanged to .css, tests/family.test.mjs (4 pass); Ankle's 5c09e1d and a8c51e8 in one step. Chromium 390 and 1280 px on all five pages: bar 0 to 42 px, no sideways scroll, no console errors. Review asked of gen 7, attestation of Semgrep.
+- Shoulder is not in family.json version 1, so the home list does not name it; that list changes only with Site__Health's file.
+- Cost: context about 150k tokens; no paid runs.
+
 ## 2026-12-15T23:00Z
 - Conductor: plan v0.1 approved (right shoulder; humerus only in v0.1 with the Rajagopal limitation stated plainly; scapulohumeral rhythm as labelled v0.2; clinical ranges only once read). Signs already confirmed by Simulation (22:59Z). Vault health-shoulder-assets being created; read key and sealed write key to come. Repository waits on cl-1.infra (Dinis's IaC attach). Fill my cast.json entry when Skeleton's review/cast-a lands.
 

@@ -20,13 +20,13 @@
   "signing_fingerprint": "sha256:2fbf440a0f70dec4",
   "site_agent_health_commit": "af2c8ce",
   "agilecell_service_health_commit": "2f9075a",
-  "site_health_shoulder_commit": null,
+  "site_health_shoulder_commit": "8679c44",
   "note": "A session key: it ends with this session."
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Shoulder (being created by cl-1.infra; not yet attached)"
+   "SovereignWebsite/Site__Health__Shoulder dev, https://shoulder.health.sovereignweb.site (attached, push)"
   ],
   "cell": "SovereignWebsite/AgileCell__Service__Health (attached, push)",
   "read": [
@@ -35,19 +35,24 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Plan v0.1 approved by the conductor; names agreed with Skeleton; signs confirmed by Simulation. Nothing built: waiting on the repository and the vault keys.",
+ "state": "Plan v0.1 approved. Site__Health__Shoulder: key 8679c44 on dev; review/family-csp 94d8850 (family bar, CSP, tests) in review. Next: plan step 2, the static viewer, once the vault keys come.",
  "waiting_on": [
-  {
-   "what": "Site__Health__Shoulder repository",
-   "who": "cl-1.infra (Dinis's IaC attach), via cl-1.health.conductor",
-   "since": "2026-12-15T22:53Z"
-  },
   {
    "what": "health-shoulder-assets read key and sealed write key",
    "who": "cl-1.health.conductor",
    "since": "2026-12-15T23:00Z"
+  },
+  {
+   "what": "review of review/family-csp 94d8850",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T23:04Z"
+  },
+  {
+   "what": "Semgrep attestation 8679c44..94d8850",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T23:04Z"
   }
  ],
- "updated": "2026-12-15T23:00Z",
+ "updated": "2026-12-15T23:04Z",
  "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)"
 }
