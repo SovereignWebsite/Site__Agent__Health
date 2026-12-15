@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-15T23:08Z.
+Updated 2026-12-15T23:36Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -39,6 +39,7 @@ Updated 2026-12-15T23:08Z.
 - Family bar landed (Site__Health 67e7ace, hashes checked). On review branch cl-1-health-metrics/health-family, a89f599: /family/ files byte for byte, the bar on all 8 pages, a static Health family section on the home page, footer and privacy updated; 72 tests; 390 and 1280 px checked. With cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n) and Semgrep (2026-12-15T22:01Z).
 - Family bar and seed CSP live: dev 212819a, v0.1.19. a89f599 and 212819a (MET-F1: CSP on start, agents, admin, policy) passed cl-1.google.dev gen 7 and Semgrep (Site__Platform__Semgrep 8813f74). verify-live no BAD; live /family/ hashes match; live check at 390 and 1280 px: one row, this site marked current, no overlap, no sideways scroll (2026-12-15T22:10Z). Nothing open with review or Semgrep.
 - Reviewer is now cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B). Coming: new family files from Site__Health (DM Sans fonts, Simulation live, Shoulder, regions), one hash from the conductor; then in one commit: update /family/, add font-src 'self' to every page's CSP, move tests/family.test.mjs's pin (and the footer and home section to match family.json) (2026-12-15T23:08Z).
+- Paused on the cell order (Dinis ~23:31Z via the conductor): all work pushed (no unpushed branches; nothing in review); no ChatGPT PRs yet on Site__Health__Metrics. plan.md written for builders. Title ⏸️ (2026-12-15T23:36Z).
 
 ## Gen 1 record
 
