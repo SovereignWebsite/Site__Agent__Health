@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev ac3d51a (H1 Tier A, H2 Tier A); review/h1-tier-b e201966 (v0.2); https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "H1 Tier B v0.2 (e201966): gen 7 asked for fixes T1B-1 to T1B-8 (out-of-range ankle, undefined saturation, and lows); all fixed. The result changed: hip load up in all 4 clean settings; knee inconclusive. Re-check and re-scan asked.",
+ "state": "Three runs landed on dev: H1 Tier A (e4d7591), H2 Tier A (ac3d51a), H1 Tier B v0.2 (73e59b4). Nothing in review. Next options: H2 Tier B (needs a licensed lumbar model with muscles), H3 (synthetic stroke), H1 valgus (needs the 3D rig).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -48,16 +48,11 @@
    "since": "2026-12-15T19:32Z"
   },
   {
-   "what": "re-check of T1B-1 to T1B-8 fixes, review/h1-tier-b e201966",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:41Z"
-  },
-  {
-   "what": "Semgrep attestation of ac3d51a..e201966",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:41Z"
+   "what": "which run next (H2 Tier B, H3, or H1 valgus on the new rig)",
+   "who": "cl-1.health.conductor",
+   "since": "2026-12-15T20:45Z"
   }
  ],
- "updated": "2026-12-15T20:41Z",
+ "updated": "2026-12-15T20:45Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
