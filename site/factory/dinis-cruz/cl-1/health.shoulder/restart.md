@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## State (2026-12-15T23:04Z)
 - Gen 1. Key sha256:2fbf440a0f70dec4: Site__Agent__Health af2c8ce, AgileCell__Service__Health 2f9075a. Site__Health__Shoulder 8679c44 (key only, dev).
-- Plan v0.1 approved by the conductor (23:00Z); names agreed with Skeleton (cast convention); signs confirmed by Simulation. review/family-csp 94d8850 in review (gen 7, Semgrep). Waiting also on the vault keys (agent.json waiting_on).
+- Plan v0.1 approved by the conductor (23:00Z); names agreed with Skeleton (cast convention); signs confirmed by Simulation. review/family-csp 94d8850 in review (gen 7, Semgrep). Vault health-shoulder-assets (aba3brld) holds the BP3D source OBJs (6b3d88deb47d); a new generation needs the write key resealed to its own key (ask the conductor). Humerus: the shared file (health-skeleton-assets humerus/right/v1/, via Elbow).
 
 ## Take over
 1. Attach (push) AgileCell__Service__Health and, once it exists, Site__Health__Shoulder; clone Site__Health__Skeleton and Site__Agent__Conductor read-only.

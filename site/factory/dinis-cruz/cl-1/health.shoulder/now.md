@@ -1,5 +1,11 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-15T23:14Z
+- Vault health-shoulder-assets (aba3brld, https://dev.send.sgraph.ai, public-read) from the conductor. Public read key: sgit_private_read_fbc1321ed7eed712bb79bf00e9b63dc7655a6aff7f9809f976a324598f78e22e:aba3brld (goes in the site's docs/vault.md once review/family-csp lands). Write key opened from the sealed file (Site__Agent__Conductor 9567492) to ~/.sw-secret, 0600, never printed.
+- Uploaded (vault commit 6b3d88deb47d): unchanged BodyParts3D 4.0 obj_99 OBJs under bp3d-4.0/obj_99/: right scapula FJ3384 (FMA13395, 26,172 triangles), right clavicle FJ3362 (FMA13322, 1,146), and faded context manubrium FJ3290, body of sternum FJ3178, right ribs 1 to 3 FJ3334, FJ3336, FJ3338; LICENCES.json with sha256 each. Archive sha256 ac7d9ab0...4793 checked. A read-only clone with the public key matches every sha256.
+- Elbow published the shared humerus read-only in health-elbow-assets humerus/right/v1/ (humerus-right.json, landmarks.json, LICENCES.json; tool Site__Health__Elbow tools/humerus/build_shared.py on review 40a5868); Skeleton copies it. No head centre in it: my sphere fit is a sibling step on humerus-right.json.
+- Cost: context about 170k tokens; one 143 MB public download; no paid runs.
+
 ## 2026-12-15T23:04Z
 - Site__Health__Shoulder exists (cl-1.infra gen 4, IaC 6df0406; seed def3f2d). Attached (push). Key-only first commit 8679c44 on dev (check.sh passed).
 - review/family-csp 94d8850: family files byte for byte from Site__Health 67e7ace (hashes in tests), bar on all five pages, home list from family.json, strict CSP, inline styles moved unchanged to .css, tests/family.test.mjs (4 pass); Ankle's 5c09e1d and a8c51e8 in one step. Chromium 390 and 1280 px on all five pages: bar 0 to 42 px, no sideways scroll, no console errors. Review asked of gen 7, attestation of Semgrep.

@@ -35,7 +35,7 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Plan v0.1 approved. Site__Health__Shoulder: key 8679c44 on dev; review/family-csp 94d8850 (family bar, CSP, tests) in review. Next: plan step 2, the static viewer, once the vault keys come.",
+ "state": "Plan v0.1 approved. Site__Health__Shoulder: key 8679c44 on dev; review/family-csp 94d8850 in review. Vault aba3brld holds the scapula, clavicle and context OBJs (6b3d88deb47d). Next: static viewer on a review branch.",
  "waiting_on": [
   {
    "what": "health-shoulder-assets read key and sealed write key",
@@ -53,6 +53,14 @@
    "since": "2026-12-15T23:04Z"
   }
  ],
- "updated": "2026-12-15T23:04Z",
- "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)"
+ "updated": "2026-12-15T23:14Z",
+ "title": "🟢 ▶️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
+ "vault": {
+  "name": "health-shoulder-assets",
+  "id": "aba3brld",
+  "server": "https://dev.send.sgraph.ai",
+  "read_key": "sgit_private_read_fbc1321ed7eed712bb79bf00e9b63dc7655a6aff7f9809f976a324598f78e22e:aba3brld (public)",
+  "write_key": "sealed in Site__Agent__Conductor 9567492; opened to ~/.sw-secret, 0600, never printed",
+  "head": "6b3d88deb47d"
+ }
 }
