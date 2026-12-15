@@ -1,0 +1,42 @@
+{
+ "agent": "cl-1.health.site@dinis",
+ "name": "cl-1.health.site",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Site__Health at health.sovereignweb.site: the main wellness site of the Sovereignty Health cell (working name), a white label of the health-check template",
+ "role": "Keeper of Site__Health in the Sovereignty Health go-to-market cell; role.md",
+ "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+ "started": "2026-12-13T18:48Z",
+ "started_by": {
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+  "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026 about 18:44Z to 18:46Z (https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/health/decisions.md); start-prompt.md"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message; gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT, which started this session)",
+ "key": {
+  "file": "site/keys/cl-1.health.site.json",
+  "commit": "453c1ae",
+  "signing_fingerprint": "sha256:8b1c46d5fa60690f",
+  "site_health_commit": "71b7234",
+  "note": "A session key: it ends with this session.",
+  "site_agent_health_commit": "fb7c871"
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Health dev (this area; moved from Site__Agent__Conductor 15 Dec 2026)",
+  "work": [
+   "SovereignWebsite/Site__Health dev at a5dee57, live at https://health.sovereignweb.site (template API v0.9, pages at 329ab10; visit counting with sg-obs v1.2.0)"
+  ],
+  "read": [
+   "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
+   "SovereignWebsite/Site__Platform__Semgrep (attestations)",
+   "SovereignWebsite/Site__Agent__JML (templates; my JML record 4bb93ac)",
+   "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
+  ]
+ },
+ "state": "Live a5dee57: template API v0.9 and visit counting (sg-obs v1.2.0), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 808065f, 9b33fad, c6cb5ed). Agent access, its demo and sharing off. JML pass; Licence to Operate round open. Home moved to Site__Agent__Health.",
+ "waiting_on": [],
+ "updated": "2026-12-15T17:55Z",
+ "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
+}
