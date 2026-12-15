@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 73e59b4 (H1 Tier A, H2 Tier A, H1 Tier B v0.2); review/h1-tier-b-lai 826dc8e; review/h3-tier-b 650a455; https://simulation.health.sovereignweb.site (certificate pending)"
+   "SovereignWebsite/Site__Health__Simulation dev a516652 (H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3); review/h3-tier-b 0708dcd (rebased); https://simulation.health.sovereignweb.site (certificate pending)"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Two changes in review: H1 Tier B v0.3 (deep-flexion model, 826dc8e) and H3 Tier B v0.1 (synthetic stroke on the Rajagopal arms, 650a455). Seth model access put to Dinis by the conductor.",
+ "state": "H1 Tier B v0.3 landed (a516652). H3 Tier B v0.1 in review (0708dcd, rebased). Seth model waits on Dinis.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -53,26 +53,16 @@
    "since": "2026-12-15T20:46Z"
   },
   {
-   "what": "code review of review/h1-tier-b-lai 826dc8e",
+   "what": "code review of review/h3-tier-b (now 0708dcd)",
    "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:50Z"
+   "since": "2026-12-15T21:00Z"
   },
   {
-   "what": "Semgrep attestation of 73e59b4..826dc8e",
+   "what": "Semgrep attestation of a516652..0708dcd",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:50Z"
-  },
-  {
-   "what": "code review of review/h3-tier-b 650a455",
-   "who": "cl-1.google.dev gen 7",
-   "since": "2026-12-15T20:59Z"
-  },
-  {
-   "what": "Semgrep attestation of 73e59b4..650a455",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T20:59Z"
+   "since": "2026-12-15T21:00Z"
   }
  ],
- "updated": "2026-12-15T20:59Z",
+ "updated": "2026-12-15T21:00Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

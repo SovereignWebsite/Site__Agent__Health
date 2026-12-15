@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T21:00Z
+- H1 Tier B v0.3: gen 7 passed (reran 36 cases, identical), Semgrep attested (0dc1c5e). Landed on dev a516652 (tree identical to 826dc8e). Info noted: key model labels on exact file names next time.
+- H3 rebased onto a516652: 0708dcd; review and scan continue.
+
 ## 2026-12-15T20:59Z
 - Conductor 20:46Z (date -u; my 20:50Z stamp was ahead, now taken from date -u): (d) now, then H3 option (2); Seth files put to Dinis (vault), no SimTK account for me.
 - H3 Tier B v0.1 on review/h3-tier-b 650a455: a synthetic overhead stroke on the Rajagopal 2016 arms; inverse dynamics plus the elbow varus reaction moment; calibrated to Elliott 2003's shoulder torque at maximum external rotation. Varus/IR there 0.94-1.01 (Elliott 1.04). Reduced ER at the same racket speed: both moments lower in 15/15, stated as set by the compensation rule; inconclusive for people. Review and Semgrep asked.
