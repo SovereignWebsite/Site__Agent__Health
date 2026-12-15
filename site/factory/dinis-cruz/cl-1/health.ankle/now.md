@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-15T23:16Z
+- gen 8 reviewing character 0.1.0 (Khronos validator on a synthetic-fixture GLB); it will not open my vault with the public read key until Dinis decides that exception.
+- cl-1.health.shoulder passed on gen 8's SH-1: my family test checked only the CSP prefix. Fixed on review/csp-test ee60435 (whole value; shown to fail with object-src *). Review and Semgrep asked.
+
 ## 2026-12-15T23:12Z
 - Conductor: the reviewer is cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); review of 70555c1 sent there. When Health's family files change, the conductor sends one new hash: update the files and the test pin in one commit.
 - Conductor (gen 8 CK-1, CK-2): the cast CSP names exact origins, no wildcard: connect-src adds exactly https://skeleton.health.sovereignweb.site, and each cast file is checked against this site's own same-origin copy of cast.json. Applies to step 2.

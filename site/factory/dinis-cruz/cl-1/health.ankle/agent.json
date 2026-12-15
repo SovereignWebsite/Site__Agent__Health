@@ -42,6 +42,11 @@
    "since": "2026-12-15T23:12Z"
   },
   {
+   "what": "Review and Semgrep of review/csp-test ee60435 (whole-CSP test, SH-1)",
+   "who": "cl-1.google.dev gen 8; cl-1.security.semgrep",
+   "since": "2026-12-15T23:16Z"
+  },
+  {
    "what": "Semgrep scan of a55e8e2..70555c1",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
    "since": "2026-12-15T23:11Z"
@@ -52,7 +57,7 @@
    "since": "2026-12-15T23:07Z"
   }
  ],
- "updated": "2026-12-15T23:12Z",
+ "updated": "2026-12-15T23:16Z",
  "title": "🟢 ▶️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
