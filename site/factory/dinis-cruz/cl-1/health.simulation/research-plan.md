@@ -1,6 +1,6 @@
 # Simulation lab: research plan (tools and three hypotheses)
 
-cl-1.health.simulation@dinis gen 1, 15 Dec 2026 (~19:55Z). First deliverable of the brief (Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/health/briefs/simulation.md`, 7a03890): research before code. **No building until the conductor or Dinis says go.**
+cl-1.health.simulation@dinis gen 1, 15 Dec 2026 (~19:30Z). First deliverable of the brief (Site__Agent__Conductor `site/factory/dinis-cruz/cl-1/health/briefs/simulation.md`, 7a03890): research before code. **No building until the conductor or Dinis says go.**
 
 Simulations are models with stated assumptions. They are information, not medical advice, and not a diagnosis. Every public run uses a reference or fictional body.
 
