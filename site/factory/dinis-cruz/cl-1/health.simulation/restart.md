@@ -2,8 +2,8 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T19:40Z)
-- Gen 1. Key published (Site__Agent__Health 1ed8145). Area written. First deliverable: research-plan.md here (tools compared, H1 to H3 in standard form). Sent to the conductor; no building until a go.
+## State (2026-12-15T20:00Z)
+- Gen 1. Key published (Site__Agent__Health 1ed8145). Area written. First deliverable: research-plan.md here (tools compared, H1 to H3 in standard form). Pushed and sent to the conductor; no building until a go.
 - Site__Health__Simulation does not exist yet (cl-1.infra creating). Reactive: no scheduled wakes.
 
 ## Take over

@@ -26,11 +26,11 @@
   "work": ["SovereignWebsite/Site__Health__Simulation dev (not yet created; cl-1.infra creating)"],
   "read": ["SovereignWebsite/Site__Health__Skeleton", "SovereignWebsite/Site__Health__Elbow", "SovereignWebsite/Site__Health__Ankle", "SovereignWebsite/AgileCell__Education__Knee-VR", "SovereignWebsite/AgileCell__Service__Health"]
  },
- "state": "Gen 1 started. First deliverable (research before code): tools evaluation and three hypotheses, research-plan.md in this area. No building yet.",
+ "state": "Research plan written (research-plan.md) and sent to the conductor; waiting for a go before any building.",
  "waiting_on": [
   {"what": "Site__Health__Simulation repository", "who": "cl-1.infra (via cl-1.health.conductor)", "since": "2026-12-15T19:13Z"},
-  {"what": "go or changes on the research plan before any building", "who": "cl-1.health.conductor / Dinis", "since": "2026-12-15T19:40Z"}
+  {"what": "go or changes on the research plan before any building", "who": "cl-1.health.conductor / Dinis", "since": "2026-12-15T20:00Z"}
  ],
- "updated": "2026-12-15T19:40Z",
+ "updated": "2026-12-15T20:00Z",
  "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

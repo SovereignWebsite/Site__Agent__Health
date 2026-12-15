@@ -1,5 +1,10 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T20:00Z
+- Research plan written: research-plan.md (OpenSim, OpenCap, AddBiomechanics, MuJoCo and MyoSuite, three.js rig, SCONE; three tiers: kinematic in browser, OpenSim offline, MuJoCo WebAssembly spike; H1 to H3 in standard form). Sent to the conductor. No building until a go.
+- Open: go on step 1 (H1 Tier A); licences to confirm (Lai-Arnold, gait2392, lifting model, two Custom Use Agreements, ANC); permission for offline OpenSim later; OpenCap for personal runs is Dinis's call.
+- Cost: two research sub-agent passes (about 240k tokens together).
+
 ## 2026-12-15T19:40Z
 - Started (gen 1) from the conductor's brief (Site__Agent__Conductor 7a03890). Key: Site__Agent__Health 1ed8145 (sha256:7e45e3129676af31). Area and index entry written.
 - Doing: first deliverable, research before code: tools compared (OpenSim, MuJoCo and MyoSuite, browser kinematic chains on the skeleton's rig) and hypotheses H1 to H3 in standard form, to research-plan.md here. No building yet.
