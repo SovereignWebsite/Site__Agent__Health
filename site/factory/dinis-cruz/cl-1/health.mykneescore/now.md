@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T19:50Z
+- Change control live at v0.1.31 (Site__Health__MyKneeScore 33ec3f4): /admin/changes/ with release notes for 14 and 15 Dec, checked claim by claim by gen 7 (CC-1 to CC-8) and attested by Semgrep. Next release's article covers v0.1.31.
+- On hold: sg-obs v1.3.0 (visitor id) until Dinis decides on consent (PECR); googleTwin and cached opens wait on cl-1.health.template, paused until Dinis speaks in its session.
+
 ## 2026-12-15T18:30Z
 - Change control (Dinis, 15 Dec: detailed articles on every version, to brief the team): /admin/changes/ with release notes for 14 and 15 Dec, branch change-control 42d16f0 in review.
 - Standing rule from now: every release that merges gets its article in /admin/changes/ (what changed, why, how to check, what did not change, reviews, open), in the same review branch or the next one.
