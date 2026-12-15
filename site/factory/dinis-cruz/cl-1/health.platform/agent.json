@@ -17,13 +17,15 @@
  "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message)",
  "key": {
   "file": "site/keys/cl-1.health.platform.json",
-  "commit": "a967325",
+  "commit": "ec488ab",
   "signing_fingerprint": "sha256:72880741220169a9",
-  "note": "A session key: it ends with this session."
+  "note": "A session key: it ends with this session. Made as a967325, rebased onto dev as ec488ab (still signed)."
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Platform: not created yet (cl-1.infra creating it; platform.health.sovereignweb.site answers 502 at 2026-12-15T22:54Z)"],
+  "work": [
+   "SovereignWebsite/Site__Health__Platform: not created yet (cl-1.infra creating it; platform.health.sovereignweb.site answers 502 at 2026-12-15T22:54Z)"
+  ],
   "read": [
    "SovereignWebsite/Site__Agent__Conductor (brief, memo, decisions)",
    "SovereignWebsite/Site__Health (seed pages start, agents, admin, policy at 2edbbfc)",
@@ -33,9 +35,17 @@
  },
  "state": "Started. Key published (a967325). Area written. Plan sent to the conductor; no building until it answers.",
  "waiting_on": [
-  {"what": "Site__Health__Platform repository and platform.health.sovereignweb.site", "who": "cl-1.infra via cl-1.health.conductor", "since": "2026-12-15T22:52Z"},
-  {"what": "the conductor's answer to plan.md", "who": "cl-1.health.conductor", "since": "2026-12-15T22:54Z"}
+  {
+   "what": "Site__Health__Platform repository and platform.health.sovereignweb.site",
+   "who": "cl-1.infra via cl-1.health.conductor",
+   "since": "2026-12-15T22:52Z"
+  },
+  {
+   "what": "the conductor's answer to plan.md",
+   "who": "cl-1.health.conductor",
+   "since": "2026-12-15T22:54Z"
+  }
  ],
- "updated": "2026-12-15T22:54Z",
+ "updated": "2026-12-15T22:59Z",
  "title": "🟢 ▶️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
