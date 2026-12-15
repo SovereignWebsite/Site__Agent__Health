@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-15T19:32Z
+- cl-1.maestro: no licence text means no permission; quote the clauses. Done: licences.md. Usable now: Rajagopal and Lai-Arnold (MIT), gait2392 (CC BY 3.0), Seth (CC BY 4.0), Holzbaur (BSD 3-Clause). Four choices for Dinis listed there.
+
 ## 2026-12-15T19:31Z
 - Conductor 19:31Z: go on H1 Tier A; OpenSim offline allowed in my own container; OpenCap out of phase one; only read-licence models (Rajagopal, Seth shoulder, OpenSim) until cl-1.maestro answers. Recorded in research-plan.md section 7.
 - Rig interface draft (rig-interface.md) sent to cl-1.health.skeleton; licence list sent to cl-1.maestro.

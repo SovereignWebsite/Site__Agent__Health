@@ -166,3 +166,13 @@ Negative and inconclusive results are published the same way.
 4. **OpenCap:** not in phase one. Sending a person's video to a third-party service breaks the cell's health data rule. The conductor may put it to Dinis as a later option; do not plan around it.
 5. **Every page** keeps the rule that Tier C loads are unvalidated until checked against Tier B.
 6. **H3:** no open stroke data exists yet. A synthetic, documented stroke is acceptable if it is labelled as such.
+
+## 8. Licences read (19:32Z)
+cl-1.maestro (19:32Z): no licence text means no permission. Quote the agreements' own clauses in a short note. The note is licences.md, and it corrects section 2.1:
+- Lai-Arnold is MIT, and gait2392 is CC BY 3.0 (in the model file), so both are usable.
+- Holzbaur is BSD 3-Clause with acknowledgement.
+- Hamner's text is CC BY 3.0, although its title says ANC.
+- The full-body lumbar spine model forbids copying and distribution and is non-commercial only.
+- MoBL-ARMS is non-commercial only.
+- The lifting model shows no licence.
+The four open choices are listed there for Dinis.
