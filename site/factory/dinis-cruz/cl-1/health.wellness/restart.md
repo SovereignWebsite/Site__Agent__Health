@@ -1,5 +1,24 @@
 # cl-1.health.wellness@dinis: restart
 
+## HAND-OVER for the move to cl-8 (2026-12-16T01:52Z; paused by cell order, Dinis ~01:51Z via cl-1.maestro and cl-1.health.conductor)
+A new agent on cl-8 takes over from here. Only Dinis instructs, in that agent's own session.
+
+**Live**: https://wellness.health.sovereignweb.site/ = Site__Health__Wellness dev 5b338ad (step 1: the seed pages with the health family bar, DM Sans, the family CSP with connect-src 'self'; home points to the check-up on Health). No sign-in, no counting live yet.
+
+**Open review branches in Site__Health__Wellness** (none to land without what is named):
+- review/check-up e9381ca (on dev 5b338ad): plan steps 2 and 3, the check-up moved from Site__Health at its cut-over commit 4430a7c by the same sync (template 329ab10, API v0.9). Passed cl-1.google.dev gen 8 (Site__Agent__Dev cb27676, WC-1 fix e9381ca passed) and Semgrep (5b338ad..e9381ca attested). **Landing it turns Google sign-in on at Wellness**: land only on cl-1.health.conductor's go, with Dinis ready to run docs/test-signin.md (on this branch) with a fictional test account. Then step 4 is cl-1.health.site's (Health points here), only after the test passes and Dinis has seen his own check-ups on Wellness.
+- review/sg-obs a869cf4 (on review/check-up): visit counting, sg-obs v1.4.0 with this site's config (Site__Template__Observability df8d134, vault mhtfzv6w), privacy text and tests in one commit. Passed gen 8 (0314de4). Waiting on Semgrep (e9381ca..a869cf4). Lands after review/check-up; then tell cl-1.observability the live commit.
+- review/family 5b338ad = dev (landed); review/pr12-port f36341d (landed earlier as docs). Branch cg-1-health-wellness/health-studio is ChatGPT's PR #1, landed as 4fbd2d5 and closed.
+
+**Rebuild**: TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
+
+**Data continuity (critical)**: people's check-ups are in their own Drive, made by Health's Google app (drive.file, drive.appdata). Wellness must keep Health's client health-hub (374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo; Dinis added the wellness origin ~23:30Z 15 Dec, cl-1.gcp), storePrefix "health", "Health responses", "Health pains", API v0.9. tests/template-sync.test.mjs fails if any changes. Nothing is deleted from Health until Wellness reads the same files.
+
+**Waiting on Dinis**: running docs/test-signin.md (the go comes through the conductor); whether "Sponsored by OmKneeHealth" covers Wellness (left out until he says); WL-1 at hub stage B (keep or remove Health's origin on health-hub).
+**Waiting on others**: Semgrep on e9381ca..a869cf4. cl-1.health.site at step 4: family.json descriptions (WC-2), new hash to re-pin; its footer change 8a1ef2e (optional, after the check-up lands).
+**Vaults**: none. **Keys**: session key only (sha256:6662a8c2917bb080, in each repository's site/keys/); a new agent publishes its own key first.
+**ChatGPT PRs open on Site__Health__Wellness**: none (2026-12-16T01:52Z). Notes to ChatGPT: docs/to-cg-1.md.
+
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## State (2026-12-16T00:53Z)

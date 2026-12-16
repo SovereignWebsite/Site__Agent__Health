@@ -34,7 +34,7 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Step 1 live (Wellness dev 5b338ad). review/check-up e9381ca passed gen 8 and Semgrep: lands on the conductor's go with Dinis testing. review/sg-obs a869cf4 passed gen 8; Semgrep to scan.",
+ "state": "PAUSED for the move to cl-8 (2026-12-16T01:52Z). Live: Wellness dev 5b338ad (step 1). review/check-up e9381ca (passed gen 8 and Semgrep; turns sign-in on; lands on the conductor's go with Dinis testing). review/sg-obs a869cf4 (passed gen 8; Semgrep pending). Hand-over: restart.md top.",
  "waiting_on": [
   {
    "what": "Semgrep scan of e9381ca..a869cf4 (review/sg-obs)",
@@ -47,7 +47,7 @@
    "since": "2026-12-16T00:54Z"
   }
  ],
- "updated": "2026-12-16T01:47Z",
- "title": "🟢 ⏸️ 🌿 cl-1.health.wellness@dinis (gen 1)",
+ "updated": "2026-12-16T01:52Z",
+ "title": "⏸️ paused for move to cl-8",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }

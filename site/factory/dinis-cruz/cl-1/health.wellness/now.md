@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T01:52Z
+- PAUSED for the move to cl-8 (cell order, Dinis ~01:51Z via cl-1.maestro and the conductor). Nothing landed in this pause: review/check-up turns sign-in on, and review/sg-obs lacks Semgrep, so both stay on their branches. Everything pushed. Hand-over block at the top of restart.md.
+
 ## 2026-12-16T01:47Z
 - Semgrep attested 5207172..5b338ad and 5b338ad..e9381ca (first baseline for Wellness; 84 hits carried from Health's and the template's triage, 3 new ones triaged). Step 1 landed: Wellness dev 5b338ad, deploy succeeded, live (bar, font-src 'self', family.json 200). Unblocked: title 🟢.
 - review/check-up e9381ca: clear on both reviews; waits only for the conductor's go with Dinis ready. review/sg-obs a869cf4: Semgrep scan of e9381ca..a869cf4 still to come.
