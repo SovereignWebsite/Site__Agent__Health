@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:40Z
+- cl-8.security (via conductor 03:22Z): check-up 781acb2..6b5c022 is being scanned now; its head stays at 6b5c022 (cl-8.health.wellness/sg-obs builds on it and does not move it). From now: send to cl-8.security only after cl-8.programme.dev's final pass; never move a head under scan.
+
 ## 2026-12-16T03:38Z
 - Conductor 03:20Z (from cl-8.programme.dev on Elbow and Shoulder): utm_source fixed in the privacy text (b1398c5 on cl-8.health.wellness/sg-obs); "No person's data is used or kept" not present on Wellness; site/policy/abp.json "never" line ("add a server, cookies or tracking") waits on Dinis's wording, and counting lands only after his answer. Range to send after check-up attests: 6b5c022..b1398c5 (local signer check: 9 accepted).
 
