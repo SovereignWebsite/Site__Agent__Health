@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:44Z
+- Hub PR #4 landed (Site__Health 924e835). cg-1 PR #17 ported: cl-8.health.skeleton/local-nav a345866..4ee53f3 (family.json from 924e835, sha256 85464596; build_local.py reads Skeleton's menu from it, no snapshot; local-nav.css; 6 headers rebuilt; tests/local-nav.test.mjs; brand.LICENCES.json wording kept; padel link kept; Note-HS-11). check.sh, tests, signer check, Chromium clean. With programme.dev gen 2.
+
 ## 2026-12-16T19:37Z
 - LANDED padel (cg-1 PR #16): Site__Health__Skeleton dev a345866 (signed --no-ff of 47c9e53..bbab83e; programme.dev gen 2 final; cl-8.security signed pre-licence, Site__Agent__Security 3032863). Tree equals reviewed; signer check; Signers and Pages green; live /padel/ checked. PR #16 open until Dinis says close.
 
