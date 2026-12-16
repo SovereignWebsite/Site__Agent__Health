@@ -46,8 +46,8 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "cl-8.security attestation of sg-obs 6c7c16f..a877445; review of follow-up abp-counting a877445..ac44868",
-      "who": "cl-8.security, cl-8.programme.dev",
+      "what": "cl-8.security attestations of sg-obs 6c7c16f..a877445 and abp-counting a877445..ac44868 (both final in code review)",
+      "who": "cl-8.security",
       "since": "2026-12-16T03:21Z"
     },
     {

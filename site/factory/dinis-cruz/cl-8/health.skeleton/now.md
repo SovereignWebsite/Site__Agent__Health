@@ -1,6 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
 ## 2026-12-16T17:27Z
+- programme.dev gen 2: abp-counting a877445..ac44868 PASS, FINAL (Site__Agent__Dev f4f5202; AC-N1 note only: the never-line is a summary, wording is Dinis's). Sent to cl-8.security as final, flagged as a CI ABP floor edit on the owner's words. Security queue: identity, sg-obs, abp-counting.
+
+## 2026-12-16T17:27Z
 - abp.json decided (conductor 17:26Z relaying Dinis ~17:25Z, verbatim): "use the proposed abp.json wording on every site". Follow-up branch cl-8.health.skeleton/abp-counting a877445..ac44868 (abp.json and quality.mjs CORE line; CLAUDE.md already matched); check.sh, tests, signer check pass; sent to programme.dev gen 2. sg-obs head untouched with cl-8.security.
 - cl-8.security has not yet attested identity (final ~16:00Z) or sg-obs; told the conductor. Landing order: identity, then sg-obs plus abp-counting rebased, then family files.
 
