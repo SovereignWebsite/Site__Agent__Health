@@ -3,6 +3,10 @@
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
+## 2026-12-16T20:05Z
+- Hub #4 landed (Site__Health 924e835). Ported cg-1 PR #4 as cl-8.health.ankle/local-nav af7f2fe..307acef: 54b1f9a squash (four pages regenerated with the PR's builder over dev's files), 307acef fixes (family files from 924e835, family.json 85464596...; local menu = my entry, with an agreement test; /padel/ header; "from a generated visual concept"; docstring; Note-AN-4). 36 tests, check.sh, signer check, Chromium clean. With programme.dev gen 2.
+- Flagged to the conductor: the hub's health-family.css comment names a product (line 36); hub's call.
+
 ## 2026-12-16T19:45Z
 - LANDED cg-1 PR #3 (padel): dev af7f2fe (signed --no-ff of c78ae0d; programme.dev gen 2 FINAL 6f19d00, 7353410 with AP-R1 canvas label; cl-8.security signed eb6acbd, pre-licence; tree = attested af74099e). Live https://ankle.health.sovereignweb.site/padel/. PR #3 closed with a pointer comment.
 - Next: PR #4 (local navigation) once the hub's #4 lands (conductor tells me); rules: keep "from a generated visual concept" (no product names), reword build_local.py's docstring, menu from the landed hub.

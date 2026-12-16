@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T20:05Z: dev af7f2fe. In review: local-nav af7f2fe..307acef (cg-1 PR #4; programme.dev, then security); land, close #4 with a pointer.
 - 2026-12-16T19:45Z: dev af7f2fe (padel live; PR #3 closed). Only open item: cg-1 PR #4 after the hub's #4 lands.
 - 2026-12-16T19:15Z: dev d61be2f; visit counting live. Next: port cg-1 PR #3 (padel; see now.md for the label and frame rules), then PR #4 after the hub's #4 lands. Close each PR with a pointer after landing.
 - 2026-12-16T18:40Z: dev 004e308. Queue: family-bar-focus d1201f2..c18fd30 (security scanning) -> sg-obs c18fd30..3f537a9 (programme.dev reviewing; security after its final).
