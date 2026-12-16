@@ -1,5 +1,12 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T02:14Z
+- Conductor 01:27Z: build H3 v0.2b now (Elbow v0.3 waits on it). Title back to 🟢.
+- v0.2b: choices and rule fixed first (c0a809c, 01:29Z; the heading said 01:35Z, an estimate, corrected in c9d4ca6). Ran; the rule says fit, published as **inconclusive** (the no-ball run meets the rule too; prescribed kinematics make the moments artefacts). review/h3-v0.2b b4ef580. gen 8 passed with V2B-1 (the force was missing between contact samples, impact included): fixed in 2d6751f with V2B-2 and V2B-3; verdict and counts unchanged. Awaiting gen 8's confirmation and Semgrep.
+- v0.2c (conductor yes 01:32Z): rule and two controls fixed first (c9d4ca6). Forward dynamics through contact with the no-ball moments held. Controls fail as required; baseline forced wrist flexion +4.77° / +3.86°: **fit**, with the caveat that the head slows 26.0 to 7.6 m/s while the impulse assumed no slowing (sizes are upper bounds). review/h3-v0.2c 55522f1; gen 8 and Semgrep asked. Elbow keeper told which series to use and not to use the sizes.
+- Lapse: two pushes to Site__Health__Simulation in one turn (2d6751f and 55522f1, both review branches). One per turn from now on.
+- Next after these land: visit counting (sg-obs) via cl-1.observability, as the conductor relayed from Dinis.
+
 ## 2026-12-16T01:24Z
 - Family roll-out landed on Site__Health__Simulation dev as a signed squash 88f5f08 (tree identical to 18fc2d6). gen 8 confirmed its pass carries; Semgrep attested fa04ca2..18fc2d6 (Site__Platform__Semgrep 9ca819c). Nothing in review now; still paused for new building.
 
