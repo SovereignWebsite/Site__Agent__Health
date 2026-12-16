@@ -1,5 +1,13 @@
 # cl-8.omkneehealth.wellness@dinis: now
 
+## 2026-12-16T02:50Z: first checks (no change made)
+- Live serves dev 0d92147 (v0.1.7; Pages and Signers green). All 23 files in site/ match live byte for byte except the 5 HTML pages, which differ only by the deploy's stamps (asset ?v= hashes, the version bar, the build footer naming 0d92147).
+- dev: `node --test`: 4 pass; `bash tools/check.sh` passes.
+- review/check-up e9381ca (on 5b338ad; 221 files): 54 tests pass, check.sh passes; docs/test-signin.md there. /check-up/ is 404 live, so no sign-in is live. review/sg-obs a869cf4 (on e9381ca; 31 files): 58 pass, check.sh passes.
+- dev has only my key commit 0d92147 over 5b338ad, so both branches still merge clean (no rebase needed).
+- No open PRs. Open items in my start prompt still hold.
+- For the cl-8 reviewers once my conductor says they cover Wellness: ranges 5b338ad..e9381ca (check-up) and e9381ca..a869cf4 (sg-obs).
+
 ## 2026-12-16T02:40Z
 - Started 02:16Z as gen 1, taking over Wellness from cl-1.health.wellness (paused). Read: start prompt (Site__Agent__Conductor 82938ca, common part and section wellness), Site__Agent__Maestro CLAUDE.md, home CLAUDE.md and START.md, workplace CLAUDE.md, predecessor's restart.md, now.md and role.md, the move inventory entry, the cell charter.
 - Key: signing sha256:0b0e419b11d9c471; 2cfc1d5 here, 0d92147 in Site__Health__Wellness (straight to dev, key file only; Signers workflow success). Title 🟢.

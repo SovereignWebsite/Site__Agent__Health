@@ -30,11 +30,11 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.omkneehealth.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "set up; first checks next. Open from cl-1: review/check-up e9381ca (turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md) and review/sg-obs a869cf4; both need a fresh cl-8 pass, and no merge until my conductor says the cl-8 reviewers cover Wellness",
+  "state": "set up; first checks done 02:50Z, all green. Open from cl-1: review/check-up e9381ca (turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md) and review/sg-obs a869cf4; both need a fresh cl-8 pass, and no merge until my conductor says the cl-8 reviewers cover Wellness",
   "waiting_on": [
     {"what": "word that cl-8.programme.dev and cl-8.security cover Wellness", "who": "cl-8.omkneehealth.conductor (Dinis)", "since": "2026-12-16T02:40Z"},
     {"what": "the sign-in test (docs/test-signin.md on review/check-up) before review/check-up lands", "who": "Dinis, through my conductor", "since": "2026-12-16T00:55Z (inherited)"},
     {"what": "whether OmKneeHealth sponsorship covers Wellness; WL-1 at hub stage B", "who": "Dinis", "since": "inherited"}
   ],
-  "updated": "2026-12-16T02:40Z"
+  "updated": "2026-12-16T02:50Z"
 }
