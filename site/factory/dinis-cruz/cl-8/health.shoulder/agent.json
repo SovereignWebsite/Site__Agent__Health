@@ -44,13 +44,8 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "cl-8.health.shoulder/obs (visit counting, policy wording) in review with cl-8.programme.dev and cl-8.security",
+  "state": "cl-8.health.shoulder/obs ae39e41..0221e6f: code review PASS (cl-8.programme.dev, 03:19Z); waiting on cl-8.security and on Dinis for SH-R2 (counting branches land only after his answer)",
   "waiting_on": [
-    {
-      "what": "code review of cl-8.health.shoulder/obs ae39e41..0221e6f (re-check of 77d6728..0221e6f)",
-      "who": "cl-8.programme.dev",
-      "since": "2026-12-16T03:25Z"
-    },
     {
       "what": "Semgrep scan and attestation of cl-8.health.shoulder/obs ae39e41..0221e6f",
       "who": "cl-8.security",
@@ -73,5 +68,5 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T03:24Z"
+  "updated": "2026-12-16T03:25Z"
 }

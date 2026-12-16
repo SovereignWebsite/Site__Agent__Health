@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T03:25Z
+- cl-8.programme.dev: ae39e41..0221e6f PASS (SH-R1, SH-R3 closed; record obs-77d6728.md addendum). Conductor: counting branches land only after Dinis answers on the abp.json core rule (SH-R2); the panel issue is upstream. Waiting on cl-8.security and Dinis.
+
 ## 2026-12-16T03:24Z
 - cl-8.programme.dev on obs ae39e41..77d6728: two fixes needed (Site__Agent__Dev .../programme-dev/reviews/Site__Health__Shoulder/obs-77d6728.md). SH-R1: name utm_source on the policy. SH-R3: the viewer said "No person's data is used or kept". Both fixed in 0221e6f with a test (mutation checked); 21 tests pass, check.sh exit 0, signer check passes. Re-check asked; security now scans to 0221e6f. SH-R2 (abp.json core rule wording) and the upstream panel issue (focus, Escape) went to the conductor for Dinis and the template keeper.
 
