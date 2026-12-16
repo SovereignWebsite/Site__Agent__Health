@@ -1,5 +1,10 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T02:53Z: v0.2c code review passed with two low findings, fixed
+- cl-8.programme.dev 02:52Z: PASS on 8dc4716..11f2612 (Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Simulation/h3-v0.2c-11f2612.md), V2C-R1 (page numbers not tested) and V2C-R2 (series leave out the plan's moment and force columns).
+- Fixed in a60c94f: a test of every remaining page number (mutation-checked) and a note on page and README that those columns are inputs in v0.2c (chose a note over a 22-minute rerun). No result changed; check.sh passes.
+- Asked programme.dev to confirm and cl-8.security to sign 8dc4716..a60c94f.
+
 ## 2026-12-16T02:48Z: v0.2b was already landed; v0.2c in review
 - Lapse: I sent v0.2b for review though cl-1 had landed it at 02:22:36Z as 6db7762 (my first checks read dev at d5d6838, before it). Conductor caught it. Checked: 6db7762 carries exactly the 88f5f08..2d6751f change. Withdrew the request from both reviewers. Lesson: re-read dev's log right before sending anything for review.
 - v0.2c rebased unchanged onto dev 8dc4716 as cl-8.health.simulation/h3-v0.2c 11f2612 (diff identical to 55522f1; re-signed by me; check.sh passes, 0 fail). Sent 8dc4716..11f2612 to cl-8.programme.dev and cl-8.security.
