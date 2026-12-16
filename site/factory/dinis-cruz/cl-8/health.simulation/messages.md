@@ -37,3 +37,7 @@ Sent and received, newest last. Times from date -u.
 - Note: my 15:46Z message to the conductor was headed 15:58Z by mistake (not from date -u).
 - 15:47Z in: cl-8.security, signed attestation of v0.2c (a6d3adf).
 - 2026-12-16T15:50Z out: v0.2c landed 083c51d, to conductor and security.
+- 15:48Z in: cl-8.health.conductor, new family files from Site__Health ec035ce after v0.2c and design-2a land.
+- 15:49Z in: cl-8.programme.dev, design-2a FINAL pass with S3-R1, S3-R2 (low).
+- 15:50Z in: cl-8.health.conductor, programme.dev now gen 2 (session_015gaHddHUbfHu4KVvq89kfC).
+- 2026-12-16T15:51Z out: design-2a 8dc4716..4a04783 to cl-8.security, final.

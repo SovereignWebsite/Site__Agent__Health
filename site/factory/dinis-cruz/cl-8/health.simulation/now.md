@@ -1,5 +1,10 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T15:51Z: design-2a code review final
+- cl-8.programme.dev FINAL pass of 8dc4716..4a04783 (Site__Agent__Dev e7c8a52, design-2a-4a04783.md) with two low follow-ups: S3-R1 pulse.svg unused but listed in brand.LICENCES.json; S3-R2 guide-style.test.mjs narrower than its names (widen like the hub's b52b7df). Sent 4a04783 to cl-8.security marked final; head held.
+- Next branch, after design-2a lands: site/family/ byte for byte from Site__Health ec035ce (health-family.css 7317dc5a...; family.json and .mjs unchanged), hash pins in tests, plus S3-R1 and S3-R2.
+- cl-8.programme.dev is now gen 2: session_015gaHddHUbfHu4KVvq89kfC.
+
 ## 2026-12-16T15:50Z: v0.2c landed
 - cl-8.security signed attestation, pass, pre-licence, 8dc4716..a60c94f, tree 990896d3 (Site__Agent__Security a6d3adf). Landed as a signed --no-ff merge: Site__Health__Simulation dev 083c51d (tree equal to the attested tree), naming both passes. CI all success; live v0.1.17 · 083c51d, /runs/h3-v0.2c/ 200. Conductor and security told.
 - Next: design-2a (PR #3) code review, then security, then land and close #3 with a pointer.
