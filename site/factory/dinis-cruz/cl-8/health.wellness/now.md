@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T02:53Z
+- Conductor: cl-8.maestro ruled 02:52Z that Dinis's 02:46Z cover stands; cl-8.security signs health ranges pre-licence. review/check-up still lands only after both pass AND Dinis has run docs/test-signin.md (the conductor tells me when).
+
 ## 2026-12-16T02:51Z
 - cl-8.programme.dev: review of 5b338ad..e9381ca in progress (re-running the sync to check site/ is reproducible); findings as WC-R ids.
 - Conductor: cl-8.security sends Semgrep findings unsigned for now (cl-8.licence-to-operate reads the 02:46Z cover as evidence, not a confirmed lane; cl-8.maestro asked to confirm). Fix findings, but land only with cl-8.security's SIGNED attestation for the range plus cl-8.programme.dev's pass (and the sign-in test).
