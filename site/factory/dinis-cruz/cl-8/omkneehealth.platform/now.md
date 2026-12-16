@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:21Z
+- Conductor (02:20Z): visit counting on Platform waits for Dinis's tracking decision for the cell; cl-1-health-platform/sg-obs ab67a81 stays unsent. pr1-studio 036464f (the design) goes first once reviewers cover Platform; reviewers on hold for now.
+- Design to keep (Dinis ~02:17Z, relayed): Site__Agent__Maestro dev 3cd0c1d, site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/.
+- cg-1 work on Site__Health__Platform: one PR, #1 (branch cg-1-health-platform/health-studio, 2b2299d, opened 2026-12-15T23:48Z, 21 files +1548 -267): "Integrate pages-v0.2 and the clinician journey"; open, conflicts with dev (GitHub: dirty); ported by cl-1 as pr1-studio 036464f; to close with a pointer once 036464f lands. No other cg-1 branch.
+
 ## 2026-12-16T02:20Z: first checks (no change made)
 - Live serves what dev builds: dev 3215952 (my key commit, Pages run success); `node .github/ci/verify-live.mjs check https://platform.health.sovereignweb.site/`: 34 files match the build.
 - `bash tools/check.sh` passes in my clone on dev (build, previews, quality, HTML validity, axe); site tests 3/3 pass.
