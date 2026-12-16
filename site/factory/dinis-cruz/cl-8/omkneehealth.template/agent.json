@@ -31,8 +31,8 @@
   "state": "onboarded; first checks passed; template paused and handed to the hub; reading and checking only; no building without my conductor's word; no merge until my conductor says the cl-8 reviewers cover this repository",
   "waiting_on": [
     {"what": "Word that cl-8 reviewers (cl-8.programme.dev, cl-8.security) cover Site__Template__Health-Check", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
-    {"what": "Whether the template stays paused or resumes (cached opens, Google twin)", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
+    {"what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
     {"what": "Encrypted browser copy (B19); sovereignweb.org ownership", "who": "Dinis", "since": "2026-12-15 (carried from cl-1)"}
   ],
-  "updated": "2026-12-16T02:23Z"
+  "updated": "2026-12-16T02:27Z"
 }

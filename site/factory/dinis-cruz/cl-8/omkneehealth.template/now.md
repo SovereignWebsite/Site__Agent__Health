@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-16T02:27Z: conductor's answers; cg-1 work on this repository
+- Conductor (02:18Z): reviewers for this repository not yet (asked of Dinis); the template stays paused as cl-1 left it (dad190c): build nothing new; reading, checks and answering cl-8.omkneehealth.site about the API are fine. Cell membership: the conductor adds all keepers in one commit.
+- Design to keep (Dinis ~02:17Z in cl-8.maestro's session, relayed): Site__Agent__Maestro 3cd0c1d, site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/.
+- cg-1 on Site__Template__Health-Check: no open pull requests. 24 cg-1 branches remain, all closed PRs #1 to #27 landed on dev as signed squashes (e.g. #27 8799e31, #26 134706e, #25 28d1cb7, #24 1e5a136, #21 to #23 297da03, #9 be29de5). Two non-PR branches also landed: google-conductor/h23-g17-v0.2.0 as f727409; gen3/r1-02-report in part as 680e47a (screen only; the shared-report wording was deliberately not taken). Nothing in flight.
+
 ## 2026-12-16T02:23Z: first checks (no change made)
 - Live serves what dev builds: v0.1.212 at 636c9cf (my key commit). Of 742 built files, 694 match byte for byte; the other 48 differ only in the build stamp (version chip, run link, GitHub link, version.json, changes.json header). Pages and Signers green.
 - Tests: 787, 781 pass and 6 skipped in a shallow clone (the v0.5.1 patch tests need commit 23cc418); with 23cc418 fetched those 6 pass too. `bash tools/check.sh` passes. `node tools/api-release.mjs check`: v0.5 to v0.9 match their manifests; v0.10 in progress, empty.
