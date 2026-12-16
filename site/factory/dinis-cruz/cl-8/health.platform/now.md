@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:31Z
+- Conductor (02:41Z): read Skeleton PR #11 docs/hub-platform/ as material for Platform's next steps (it will not land in Skeleton). Read at PR head e0ae7fd (fetched by git; the API is not attached here): 21 files, a script-driven prototype (Digital Me, family switcher, a clinician configures an example practice and downloads a brief; fictional data; MIT). Platform's part already ported script-free by cl-1 (how it goes, who can change what, work-with-us/brief.txt). Next steps for Platform from it, once cover is given and only through review: the per-preset brief, kept script-free unless my conductor and Dinis want script on Platform. pr1-studio 036464f stays held.
+
 ## 2026-12-16T02:29Z
 - New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15; hand-over read at source (Site__Agent__Conductor 88c7f99, handover-to-health-conductor.md; its key e9307fe). I report to it from now. Nothing else changes: merges held for reviewer cover, sg-obs held for the tracking decision.
 
