@@ -1,5 +1,8 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T03:22Z: code review findings
+- cl-8.programme.dev reviewed 5f8bbbb..3fcd171 (record Site__Agent__Dev d14a625, reviews/Site__Health__Elbow/obs-3fcd171.md): EL-R1 policy must list utm_source; EL-R3 home and viewer "No person's data is used or kept" untrue with counting; both fixed in 35a3f75, sent back to both reviewers (range 5f8bbbb..35a3f75). EL-R2: site/policy/abp.json core never-line "add a server, cookies or tracking" is Dinis's; proposed wording sent via my conductor, who says the merge waits for his answer. EL-R4: panel focus and Escape, upstream in Site__Template__Observability.
+
 ## 2026-12-16T03:25Z: visit counting unheld, rebuilt and sent for review
 - Dinis Cruz, in cl-8.health.conductor's session, 16 Dec 2026 ~03:12:57Z, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy".
 - Site__Health__Elbow cl-8.health.elbow/obs 3fcd171 (range 5f8bbbb..3fcd171, one commit on current dev, my key and trailer): cl-1's review/obs f2ea166 rebuilt, plus a plain summary at the top of the policy's "Counting visits" and "no tracking" claims replaced in policy, start page, llms.txt and CLAUDE.md. check.sh passes, 45 of 45 tests, local signer check passes.
