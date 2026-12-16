@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T20:26Z
+- programme.dev gen 3: menu-everywhere 9940c7d..a88e712 PASS, final (Site__Agent__Dev 43d3706; note only: the test matches header class "top", the builder "top|mast"; no mast pages). Sent to cl-8.security as final; head held.
+
 ## 2026-12-16T20:24Z
 - menu-everywhere 9940c7d..a88e712: a slim Skeleton strip under the family bar on the app-header pages (atlas, atlas-01, plan, family, padel), built by tools/build_local.py; test extended; checked in Chromium. Sent to programme.dev gen 3.
 

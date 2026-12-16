@@ -46,12 +46,12 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "code review then scan of menu-everywhere 9940c7d..a88e712",
-      "who": "cl-8.programme.dev gen 3, cl-8.security",
+      "what": "cl-8.security attestation of menu-everywhere 9940c7d..a88e712 (programme.dev final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T20:24Z"
     }
   ],
-  "updated": "2026-12-16T20:24Z",
+  "updated": "2026-12-16T20:26Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
