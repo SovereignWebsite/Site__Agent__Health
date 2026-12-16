@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 18:36Z: family files branch cl-8.health.shoulder/family-bar-focus 6511a75..fcba520 (health-family.css from Site__Health 7c73a03, 74939987...; pin updated). With cl-8.programme.dev gen 2; security after counting's attestation (one at a time). Rebase whichever lands second.
 - 18:21Z: counting is cl-8.health.shoulder/counting 6511a75..6137040 (replaces cl-8.health.shoulder/obs; obs commits replayed, sg-obs v1.4.1 a169f7b, SH-R2 wording 6137040). With cl-8.programme.dev gen 2; then cl-8.security marked final; land signed --no-ff; tell the conductor the commit; counts wait in vault ygcoo8ok (no drain on cl-8 yet).
 - 18:08Z: field-guide LANDED, Site__Health__Shoulder dev 6511a75 (signed --no-ff naming both passes; tree de307312 as attested), live v0.1.9 (checked: version.json, guide header, brand.svg 200). PR #2 closed with a pointer comment. Next: obs rebuilt on 6511a75; family files after the hub's bar-focus notice (health-family.css 74939987...).
 - 17:46Z: obs rebuild uses sg-obs client v1.4.1 (Site__Template__Observability dev f393b7a, both reviews passed): client/v1.4.1/sg-obs.js sha256 00243a8e32c03a6f9e3c2264c35f39f547a69ee61a736a99fd7fe4a01d454223 (Escape closes the panel, focus returns; nothing sent changes). Swap the file, its test hash and any CSP script hash. field-guide is queued at cl-8.security after Platform, the hub privacy and Elbow.

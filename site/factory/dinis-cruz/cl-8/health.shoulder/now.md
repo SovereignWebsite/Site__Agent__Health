@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T18:36Z
+- Hub bar-focus live (Site__Health 7c73a03). Family files copied on cl-8.health.shoulder/family-bar-focus fcba520 (only health-family.css changed, 74939987...); 20 tests, check.sh exit 0; Chromium: white focus ring on the teal bar. Sent to cl-8.programme.dev gen 2. Counting still scanning at cl-8.security.
+
 ## 2026-12-16T18:24Z
 - cl-8.programme.dev gen 2: counting 6511a75..6137040 PASS, final (Site__Agent__Dev ad227ce). SC-N1 (low): site/assets/obs/config.js line 4 comment still says v1.4.0; fix when next touched (head not moved for security). Sent to cl-8.security, final.
 
