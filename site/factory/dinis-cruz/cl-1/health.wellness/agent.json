@@ -34,10 +34,10 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Check-up move: step 1 on review/family 5b338ad, steps 2 and 3 on review/check-up e2a9c63, both in review. Landing e2a9c63 turns sign-in on: only on the conductor's go with a fictional tester ready.",
+ "state": "Check-up move: step 1 on review/family 5b338ad, steps 2 and 3 on review/check-up 1341931 (e2a9c63 plus docs/test-signin.md), both in review. Landing e2a9c63 turns sign-in on: only on the conductor's go with a fictional tester ready.",
  "waiting_on": [
   {
-   "what": "Review of review/family 5b338ad and review/check-up e2a9c63",
+   "what": "Confirm 5b338ad (WE-1 done) for review/family; review of review/check-up e2a9c63 (head 1341931)",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
    "since": "2026-12-16T00:53Z"
   },
@@ -47,12 +47,12 @@
    "since": "2026-12-16T00:53Z"
   },
   {
-   "what": "Go to land e2a9c63 and a fictional-account tester; the sponsor line; Wellness's own sg-obs config",
-   "who": "cl-1.health.conductor gen 2 (Dinis; cl-1.observability)",
-   "since": "2026-12-16T00:53Z"
+   "what": "Go to land review/check-up, Dinis running docs/test-signin.md; sponsor answer from Dinis; sg-obs config from cl-1.observability",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-16T00:55Z"
   }
  ],
- "updated": "2026-12-16T00:53Z",
+ "updated": "2026-12-16T00:55Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }

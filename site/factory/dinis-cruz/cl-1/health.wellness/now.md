@@ -1,5 +1,10 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T00:55Z
+- gen 8: review/family d75b618 pass, with WE-1 (drop the counting host until sg-obs): already done in 5b338ad; asked it to confirm 5b338ad (record Site__Agent__Dev reviews/Site__Health__Wellness/family-d75b618.md).
+- Conductor: no sponsor line until Dinis says the sponsorship covers Wellness (it asks him); sg-obs config routed to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo); land review/check-up only on its go, after gen 8 and Semgrep, with Dinis as the tester.
+- Wrote docs/test-signin.md on review/check-up (1341931, docs only): both directions, the Drive duplicate check, what to report, what to do on failure. Link sent to the conductor.
+
 ## 2026-12-16T00:53Z
 - Cut-over: Site__Health dev 4430a7c (cl-1.health.site and the conductor, ~00:46Z). Conductor: go steps 1 and 2, the fictional-account test, then step 3; tell it before step 4 so Dinis can check his own data.
 - review/family 5b338ad: step 1 plus a follow-up, connect-src 'self' only until counting arrives (least privilege).
