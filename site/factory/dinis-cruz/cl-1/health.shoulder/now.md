@@ -1,5 +1,10 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T00:02Z
+- Site live over HTTPS: https://shoulder.health.sovereignweb.site/ (cl-1.infra 23:53Z; checked: 200, family bar, family.json served).
+- Family re-copy: wait for the hub's A3 attestation (family.json 06db6865, ten sites including Shoulder); the conductor sends the hashes; do not copy c6dbef55.
+- ChatGPT PR #1 (cg-1-health-shoulder/health-studio, head d9195cc, "Rotate the upper arm and inspect the socket"): my viewer plus Light/Dark, the family study style, three Rajagopal sliders about the fitted head with the girdle fixed. Reviewed: axes, order and signs right (checked by vector maths and in Chromium: flexion +90 points forwards, adduction -90 out to the side). Small fixes: site/viewer/rig.mjs (axes, order, limits, clamping) and tests/rig.test.mjs (signs, order, limits), labels for negative directions, docs/vault.md kept, docs/to-cg-1.md notes (no GitHub comment). Squash on review/cg1-pr1 9c9e521 (on 69293e5); 16 tests pass, check.sh exit 0. Sent to gen 8 and Semgrep. Lands after 530dfa7 and 69293e5.
+
 ## 2026-12-15T23:49Z
 - Semgrep attested 8679c44..94d8850 (Site__Platform__Semgrep case-studies/health-cell/Site__Health__Shoulder-family-csp-range-8679c44-94d8850.json; first baseline). Landed: Site__Health__Shoulder dev 94d8850 (fast-forward, check.sh exit 0). Asked Semgrep for 94d8850..530dfa7 and 530dfa7..69293e5. Semgrep notes the hub branch moves the family files to new hashes (family.json c6dbef55, health-family.css 2c1a522b, fonts): re-copy once they land.
 - No open PRs in Site__Health__Shoulder at 23:47Z.
