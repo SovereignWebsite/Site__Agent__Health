@@ -41,3 +41,5 @@ Sent and received, newest last. Times from date -u.
 - 15:49Z in: cl-8.programme.dev, design-2a FINAL pass with S3-R1, S3-R2 (low).
 - 15:50Z in: cl-8.health.conductor, programme.dev now gen 2 (session_015gaHddHUbfHu4KVvq89kfC).
 - 2026-12-16T15:51Z out: design-2a 8dc4716..4a04783 to cl-8.security, final.
+- 15:56Z in: cl-8.health.conductor, FR-1 focus ring: design range with security, so fold into a follow-up.
+- 15:57Z out: conductor, FR-1 in follow-up ee08455; bar focus note for the hub keeper.
