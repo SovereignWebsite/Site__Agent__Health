@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:07Z: family-2a-hub rebased for the signer check; code review fully passed
+- cl-8.programme.dev: HB-R1 closed; 9dca988..efef8e4 passes.
+- Conductor's 03:06Z lesson (Platform): the signer check reads site/keys/ at each commit's parent, so efef8e4 (Agent: cl-8.health.site) would fail: its parent had no cl-8.health.site.json. Rebased onto dev b997935 as cl-8.health.site/family-2a-hub b997935..b52b7df: 5dfff17 = ef636f0, 854f4e9 = ab56232, b52b7df = efef8e4, each differing only by that key file. check.sh 56/56; health-family.css still 7317dc5a.... The old branch cl-8.omkneehealth.site/family-2a-hub is not to be merged.
+- Waiting: cl-8.security's signed attestation of b997935..b52b7df. privacy-no-signin 54b8a22 is on b997935 already (safe).
+
 ## 2026-12-16T02:56Z: privacy sentence fixed on a branch, queued behind family-2a-hub
 - From cl-8.health.conductor (cl-8.programme.dev's WC-R1 in Wellness's review): the hub's /privacy/ said "nothing is saved anywhere" without sign-in; untrue. Checked in Chromium on a fresh profile: health.timeline.v1, and live sg.obs.vid; only if changed: sovereign-health.appearance, health.layout.v1, sg.obs.off.
 - Site__Health cl-8.health.site/privacy-no-signin 54b8a22 (on dev b997935): no answers or ratings saved, reload clears them; those entries named; none holds an answer or a rating. check.sh 56/56. Goes to both reviewers after family-2a-hub lands.
