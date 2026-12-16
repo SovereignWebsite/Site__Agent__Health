@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.template@dinis gen 1 (session_018yvwtMSUwP2sEEbWeiifEJ), paused since dad190c; area Site__Template__Health-Check docs/keeper/cl-1.health.template/ and docs/HANDOVER.md",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message), from 2026-12-16 ~02:30Z; hand-over Site__Agent__Conductor 88c7f99",
   "key": {
     "file": "site/keys/cl-8.health.template.json",
     "commit": "9d88b94",
@@ -26,14 +26,31 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-    "work": ["SovereignWebsite/Site__Template__Health-Check dev, through review branches cl-8.health.template/<topic> (attached with push 2026-12-16T02:16Z)"],
-    "read_only": ["SovereignWebsite/AgileCell__Product__Health-Check", "SovereignWebsite/AgileCell__Template__Health-Check"]
+    "work": [
+      "SovereignWebsite/Site__Template__Health-Check dev, through review branches cl-8.health.template/<topic> (attached with push 2026-12-16T02:16Z)"
+    ],
+    "read_only": [
+      "SovereignWebsite/AgileCell__Product__Health-Check",
+      "SovereignWebsite/AgileCell__Template__Health-Check"
+    ]
   },
   "state": "onboarded; first checks passed; template paused and handed to the hub; reading and checking only; no building without my conductor's word; no merge until my conductor says the cl-8 reviewers cover this repository",
   "waiting_on": [
-    {"what": "Word that cl-8 reviewers (cl-8.programme.dev, cl-8.security) cover Site__Template__Health-Check", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
-    {"what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
-    {"what": "Encrypted browser copy (B19); sovereignweb.org ownership", "who": "Dinis", "since": "2026-12-15 (carried from cl-1)"}
+    {
+      "what": "Word that cl-8 reviewers (cl-8.programme.dev, cl-8.security) cover Site__Template__Health-Check",
+      "who": "cl-8.health.conductor",
+      "since": "2026-12-16T02:16Z"
+    },
+    {
+      "what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T02:16Z"
+    },
+    {
+      "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
+      "who": "Dinis",
+      "since": "2026-12-15 (carried from cl-1)"
+    }
   ],
-  "updated": "2026-12-16T02:26Z"
+  "updated": "2026-12-16T02:27Z"
 }

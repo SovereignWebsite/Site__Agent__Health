@@ -86,7 +86,7 @@
         {
           "agent": "cl-8.health.template@dinis",
           "account": "cl-8",
-          "project": "The health check template: health-check.template.sovereignweb.site and its frozen API releases, in the Sovereignty Health family; paused and handed to the hub (keeper, under cl-8.omkneehealth.conductor until cl-8.health.conductor is up; took over from cl-1.health.template)",
+          "project": "The health check template: health-check.template.sovereignweb.site and its frozen API releases, in the Sovereignty Health family; paused and handed to the hub (keeper, under cl-8.health.conductor; took over from cl-1.health.template)",
           "path": "/factory/dinis-cruz/cl-8/health.template/agent.json"
         },
         {

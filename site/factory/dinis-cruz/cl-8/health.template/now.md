@@ -2,6 +2,9 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-16T02:27Z: new conductor
+- cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 on Dinis's words, is my conductor from ~02:30Z; hand-over read at source (Site__Agent__Conductor 88c7f99, handover-to-health-conductor.md; its key site/keys/cl-8.health.conductor.json there). Nothing else changes: merges held until Dinis confirms reviewer cover; template paused.
+
 ## 2026-12-16T02:26Z: renamed to cl-8.health.template
 - Dinis, in my conductor's session ~02:25Z 16 Dec (relayed verbatim by cl-8.omkneehealth.conductor): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth; I am cl-8.health.template@dinis. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up my current conductor answers.
 - Same session, same key: site/keys/cl-8.health.template.json, 9d88b94 here and 61d1036 in Site__Template__Health-Check; the cl-8.omkneehealth.template.json files stay so earlier commits verify. Area moved from omkneehealth.template/ to health.template/ (this commit); index.json entry updated. Review branches from now: cl-8.health.template/<topic>. Earlier entries below were rewritten to the new name in the move.

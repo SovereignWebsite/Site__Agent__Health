@@ -4,7 +4,11 @@
  "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
  "generation": 1,
  "account": "cl-8",
- "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "parent": {
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "since": "2026-12-16T02:30Z; started me: cl-8.omkneehealth.conductor (session_015gaHdeZbVtPaFzEk2KeRWq)"
+ },
  "started_at": "2026-12-16T02:15:37Z",
  "basis": {
   "words": "Okay, I want to actually start moving all of the health sessions here ... you actually need a dedicated conductor just for the Omni Health projects. Let me give you the correct spelling. https://www.omkneehealth.com/ is where the MyKneeScore is part of. you onboard this agent and make sure that you can do everything else.",
@@ -18,19 +22,69 @@
  "lane": "Keep the health check template and its frozen API releases (site/api/vN); the template is paused and its queue moved to the hub (Site__Health).",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "role_file": "role.md next to this file",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/health.template/", "access": "push", "push_works": "4b9cbbf"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Health",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/health.template/",
+  "access": "push",
+  "push_works": "4b9cbbf"
+ },
  "working_repositories": [
-  {"repo": "SovereignWebsite/Site__Template__Health-Check", "branch": "dev", "role": "the template I keep (review branches cl-8.health.template/*)", "access": "push", "push_needed": true, "checked": "636c9cf"},
-  {"repo": "SovereignWebsite/AgileCell__Product__Health-Check", "access": "read (clone)"},
-  {"repo": "SovereignWebsite/AgileCell__Template__Health-Check", "access": "read (clone)"}
+  {
+   "repo": "SovereignWebsite/Site__Template__Health-Check",
+   "branch": "dev",
+   "role": "the template I keep (review branches cl-8.health.template/*)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "636c9cf"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Product__Health-Check",
+   "access": "read (clone)"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Template__Health-Check",
+   "access": "read (clone)"
+  }
  ],
- "key": {"file": "site/keys/cl-8.health.template.json", "commit": "9d88b94", "earlier_name": "site/keys/cl-8.omkneehealth.template.json (4b9cbbf; workplace 636c9cf), same key", "signing_fingerprint": "sha256:43f8d3ce5efb1c26", "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.template.json, a different name)"},
+ "key": {
+  "file": "site/keys/cl-8.health.template.json",
+  "commit": "9d88b94",
+  "earlier_name": "site/keys/cl-8.omkneehealth.template.json (4b9cbbf; workplace 636c9cf), same key",
+  "signing_fingerprint": "sha256:43f8d3ce5efb1c26",
+  "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.template.json, a different name)"
+ },
  "title": "🟢 ⏳ 🧩 cl-8.health.template@dinis (gen 1)",
- "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"},
- "recycle": {"mark": 600000, "rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word", "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
- "licence": {"file": "", "commit": "", "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"},
- "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"
+ },
+ "recycle": {
+  "mark": 600000,
+  "rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word",
+  "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-8.health.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "media and voice connectors",
+   "Cloudflare connector"
+  ],
+  "rule": "by name only; any use needs Dinis's yes in this session (R16)"
+ },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:26Z"
+ "updated_at": "2026-12-16T02:27Z"
 }
