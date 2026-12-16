@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:05Z: two-level-nav passed code review; no-tracking-words in code review
+- programme.dev gen 2: two-level-nav fe7db84..2b273e8 PASS, final (Site__Agent__Dev 6463ada); queued with cl-8.security after sg-obs-141. Notes: TN-1 Wellness's menu "Check-up" points at the hub's /check-up/ (asked the conductor to ask cl-8.health.wellness; follow-up in family.json); TN-2, TN-3 pre-existing on /start/.
+- no-tracking-words 7c73a03..ac137df sent to programme.dev gen 2.
+
 ## 2026-12-16T19:04Z: sg-obs-141 with cl-8.security; two-level-nav (2b273e8) in code review
 - programme.dev gen 2: sg-obs-141 PASS, final (Site__Agent__Dev fa42816); sent to cl-8.security.
 - two-level-nav: 2b273e8 drops the product name from brand.LICENCES.json's source (conductor 19:07Z); range fe7db84..2b273e8 sent to programme.dev gen 2. no-tracking-words (HA-R1, HA-R2) ready after it.

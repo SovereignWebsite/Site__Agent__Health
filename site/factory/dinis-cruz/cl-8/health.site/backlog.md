@@ -14,6 +14,8 @@ Nothing here is built before reviewer cover for Site__Health is confirmed; each 
 7. Wellness cut-over after Dinis's sign-in test; then family.json Health and Wellness "about" (WC-2) and the new hash to every keeper.
 8. Family design system (brief 2a): landed ec035ce; PRs #1 and #2 closed. F4 (two navigation levels) and 17a604f's brand.svg, licence file and CSS from ChatGPT's next PR.
 9. Skeleton PR #11's hub half (below).
+11. Wellness's local menu in family.json ("Check-up" points at the hub's /check-up/; programme.dev TN-1): change to what cl-8.health.wellness says, after two-level-nav lands.
+12. /start/: says "Sovereignty Health"; at 320 px the credit label meets the site name (programme.dev TN-2, TN-3).
 10. A test tying every query key sg-obs.js reads (q.get) to the privacy page's text, as Shoulder has (Site__Health__Shoulder tests/obs.test.mjs at 0221e6f; suggested by cl-8.programme.dev, 16 Dec): the policy cannot fall behind the counting script again.
 
 ## Material: Skeleton PR #11, docs/hub-platform/ (cg-1-health-skeleton/hub-platform, head e0ae7fd, 21 files, ~105 KB; docs only, will not land in Skeleton), read 16 Dec ~02:31Z
