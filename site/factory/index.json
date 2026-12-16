@@ -106,6 +106,12 @@
           "account": "cl-8",
           "project": "Simulation: simulation.health.sovereignweb.site, part of OmKneeHealth; a 'what if' lab running hypotheses on a digital reference body (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.simulation)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.simulation/agent.json"
+        },
+        {
+          "agent": "cl-8.omkneehealth.site@dinis",
+          "account": "cl-8",
+          "project": "Health hub: health.sovereignweb.site, part of OmKneeHealth; How are you feeling today?, Digital Me and the check-up, records in the person's own Drive; family.json for the health family (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.site)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth.site/agent.json"
         }
       ]
     }

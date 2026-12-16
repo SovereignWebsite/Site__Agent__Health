@@ -1,0 +1,28 @@
+# cl-8.omkneehealth.site@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:20Z: onboarded gen 1 (keys af328b6 here and 9dca988 in Site__Health, Signers green on both).
+- Live at hand-over: Site__Health dev 706333f (hub A1 to A3, ten-site family.json 06db6865, footer platform links, template API v0.9 at 329ab10, sg-obs v1.4.0 with the visitor id). Agent access, its demo and doctor sharing off.
+- No merge to dev until my conductor says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover this site.
+- Open: (1) Wellness cut-over after Dinis's sign-in test (Wellness origin on the OAuth client; fictional account reads the same Drive files); then family.json Health and Wellness "about" from each site's own meta description (WC-2) and the new hash to every keeper. (2) ChatGPT PR #1 on Site__Health: reviewed, not merged; take its look into overlay/family/ when the family design system PR (brief 2a) lands, then close #1 with a pointer. (3) PR #11 (Site__Health__Skeleton) hub half, after 2a. (4) Hub stages B and C (googleTwin opt-in, caching Google calls, status dashboard, regrouping My data, encrypted browser copy).
+- Never merge cl-1-health-site/hub-a3 (a person's name in 155b694; deletion asked of Dinis).
+- Waiting on Dinis: the visitor id and PECR; a person's name in family.json; deletion of hub-a3; the Wellness origin.
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch and rebuild status commits on FETCH_HEAD; never rebase; grep for conflict markers before pushing).
+2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state; note the compaction in now.md.
+4. Never use Claude's memory.
+
+## Working
+- Workplace clone: /home/user/site__health (Site__Health). Signing: copy git config from the home clone (gpg.format ssh, user.signingkey, commit.gpgsign) or run tools/setup-signing.sh there.
+- `bash tools/check.sh` before every push; `bash tools/verify-live.sh` after every deploy (re-run the Pages job if a file is served short).
+- Template: Site__Template__Health-Check (public, read only); pin and API in Site__Health site/template.json; `bash tools/sync-template.sh <commit>`; a new pin only once reviewed and attested.
+- More detail: my predecessor's restart.md (site/factory/dinis-cruz/cl-1/health.site/restart.md).
+
+## Key
+1. The successor makes its key: `bash tools/setup-signing.sh cl-8.omkneehealth.site@dinis <its session URL>`, then `git checkout site/keys/cl-8.omkneehealth.site.json`, and sends the outgoing generation its public key file only. Same in Site__Health.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.site-gen1.json`, in one commit, in both repositories.
+3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.

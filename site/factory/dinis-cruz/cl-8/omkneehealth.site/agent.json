@@ -1,0 +1,39 @@
+{
+  "agent": "cl-8.omkneehealth.site@dinis",
+  "name": "cl-8.omkneehealth.site",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Health hub (health.sovereignweb.site), part of OmKneeHealth: How are you feeling today?, Digital Me and the check-up, with records in the person's own Google Drive; family.json for the health family",
+  "role": "Keeper of Site__Health in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHdb8BwL5yunyNuBVroz",
+  "started": "2026-12-16T02:15Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca"
+  },
+  "predecessor": "cl-1.health.site@dinis gen 1 (session_018yvwtLcShUd1RyeR1Ch5ut), paused for the move; area site/factory/dinis-cruz/cl-1/health.site/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.site.json",
+    "commit": "af328b6",
+    "site_copy_commit": "Site__Health 9dca988",
+    "fingerprint": "sha256:ff33d49788a6e425",
+    "signing_fingerprint": "sha256:47373321061c6b8f",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": ["SovereignWebsite/Site__Health dev, through review branches cl-8.omkneehealth.site/<topic> (attached with push 2026-12-16T02:16Z)"]
+  },
+  "state": "onboarded; first checks next; no merge until my conductor says the cl-8 reviewers cover this site",
+  "waiting_on": [
+    {"what": "word that cl-8.programme.dev (code review) and cl-8.security (scan and attestation) cover Site__Health", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:20Z"},
+    {"what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account", "who": "Dinis", "since": "2026-12-15T23:20Z (carried from cl-1)"},
+    {"what": "deletion of remote branch cl-1-health-site/hub-a3 (a person's name in 155b694)", "who": "Dinis", "since": "2026-12-15T23:30Z (carried from cl-1)"},
+    {"what": "the visitor id and PECR; a person's name in family.json", "who": "Dinis", "since": "carried from cl-1 (start prompt)"}
+  ],
+  "updated": "2026-12-16T02:20Z"
+}
