@@ -38,7 +38,7 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "review branch cast-walk fc20534 (port of PR #13) pushed; waiting on reviewer cover",
+  "state": "cast-walk in review",
   "waiting_on": [
     {
       "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
@@ -51,12 +51,12 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "word that cl-8.programme.dev and cl-8.security cover Skeleton before any merge",
-      "who": "Dinis, through cl-8.health.conductor",
-      "since": "2026-12-16T02:17Z"
+      "what": "code review and scan of cast-walk 4cbf751..fc20534",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-16T02:47Z"
     }
   ],
-  "updated": "2026-12-16T02:29Z",
+  "updated": "2026-12-16T02:47Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

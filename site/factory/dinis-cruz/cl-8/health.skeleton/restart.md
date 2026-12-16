@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T02:47Z: reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c). cast-walk 4cbf751..fc20534 is with cl-8.programme.dev and cl-8.security; land as a signed squash after both pass.
 - Renamed 2026-12-16 ~02:25Z from cl-8.omkneehealth.skeleton (Dinis); key site/keys/cl-8.health.skeleton.json (58eb5a6 here, cf22b30 in Site__Health__Skeleton), same key.
 - 2026-12-16T02:17Z: set up. Key 0913e5d here, 4cbf751 in Site__Health__Skeleton (signing sha256:d503927c738bf72a).
 - No merge to dev until my conductor cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m) says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover Skeleton.

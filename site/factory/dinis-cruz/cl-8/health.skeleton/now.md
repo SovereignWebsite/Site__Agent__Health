@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T02:47Z
+- Reviewer cover confirmed: Dinis, 16 Dec 2026 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c), relayed: "yes, use programme.dev and security as reviewers for all health sites". Still held: visit counting.
+- cast-walk 4cbf751..fc20534 sent to cl-8.programme.dev (code review) and cl-8.security (Semgrep and attestation, pre-licence). Land after both pass as a signed squash crediting PR #13; tell the conductor the commit.
+
 ## 2026-12-16T02:31Z
 - cl-8.health.conductor: PR #11 does not land in Skeleton (docs/hub-platform/ is hub and Platform material; pointed to cl-8.health.site and cl-8.health.platform). Leave it open, no close, no comment, until Dinis's word. cast-walk fc20534 held until reviewer cover. Stale cg-1 branches stay.
 
