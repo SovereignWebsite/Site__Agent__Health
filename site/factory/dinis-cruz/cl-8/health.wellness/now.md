@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:20Z
+- Hub's cut-over files ATTESTED (Site__Agent__Security f83aef7, Site__Health 924e835..60eaf7b, tree d2f82ecc; checked at source; family.json c464d249..., health-family.css cacf305f... in site/ and overlay/).
+- Plan sent to the conductor: after nav-3 lands, on the go, rebuild check-up as check-up-3 on the new dev: merge check-up-2 (site/index.html to the sync), copy the two cut-over files and pin them, regenerate local-menu.json from the new family.json and re-run build_local.py on the four seed pages, build overlay/partials/masthead-nav.html from the same menu, adjust tests; short range to gen 3 then cl-8.security; land; tell the hub; Dinis tests. Offered to prepare check-up-3 ahead of Dinis's go.
+
 ## 2026-12-16T21:10Z
 - cl-8.programme.dev gen 2 closed WN-R1: nav-3 9ea1c2f..12a60bf FINAL (Site__Agent__Dev c932f67); gen 3 told to drop the resend. Sent 9ea1c2f..12a60bf FINAL to cl-8.security; head frozen.
 
