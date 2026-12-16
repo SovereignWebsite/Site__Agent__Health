@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T16:25Z: never merge cl-8.omkneehealth.site/family-2a-hub
+- NEVER MERGE Site__Health branch cl-8.omkneehealth.site/family-2a-hub (head efef8e4): its parent lacks site/keys/cl-8.health.site.json, so the signer check would refuse it. Its content landed as ec035ce. Not deleted (needs Dinis's word). Conductor's check (16:30Z): live = ec035ce; only 5dfff17 and 854f4e9 carry the old trailer on dev, both under the IaC override (5e36473).
+- Before each merge: check every new commit's Agent: trailer against the key files in its parent (privacy-no-signin sits on b997935; bar-focus on ec035ce).
+
 ## 2026-12-16T15:59Z: family bar focus ring prepared (bar-focus 7c1ca90), queued
 - cl-8.health.simulation via the conductor: the bar links had only a faint focus ring (the hub's: the template's blue #3361bf, 2.01:1 on the teal). Site__Health cl-8.health.site/bar-focus 7c1ca90 on ec035ce: white 2px ring, offset 2px; test for at least 2px and 3:1 against the band (fails on the blue). check.sh 57/57; checked in Chromium, not clipped. health-family.css would become 74939987.... Goes to programme.dev gen 2 and cl-8.security after privacy-no-signin lands.
 - cl-8.security is scanning privacy-no-signin b997935..f44b0a0 (expects under the hour from ~15:48Z), then f44b0a0..52df75a.

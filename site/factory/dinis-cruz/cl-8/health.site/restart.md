@@ -14,6 +14,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - LIVE (2026-12-16T15:48Z): family-2a-hub at Site__Health dev ec035ce (cg-1 41de2e8 with fixes F1 to F3, F5, HB-R1 test); health-family.css 7317dc5a... sent to every keeper via the conductor; PRs #1 and #2 closed with pointers. Signer overrides for 5dfff17 and 854f4e9 in IaC 5e36473. F4 and 17a604f's extra wait for ChatGPT's new PR (check its licence file first).
 - Rebasing a pre-rename commit: rewrite its trailer to Agent: cl-8.health.site@dinis, not only re-sign.
 - Before sending any branch: base it on current dev; every commit's parent must hold the signing agent's key file (signer check).
+- NEVER MERGE cl-8.omkneehealth.site/family-2a-hub (efef8e4; parent lacks my new key file; content landed as ec035ce).
 - Never merge cl-1-health-site/hub-a3 (a person's name in 155b694; deletion asked of Dinis).
 - Visitor id settled (Dinis ~03:12:57Z: go live as it is; say it in the policy). Waiting on Dinis: a person's name in family.json; deletion of hub-a3; the Wellness origin.
 
