@@ -77,3 +77,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T19:44Z out: two-level-nav 04aa028..ade59e8 to cl-8.programme.dev gen 2.
 - 19:44Z in: cl-8.programme.dev gen 2, two-level-nav 04aa028..ade59e8 PASS final (6481283).
 - 19:44Z out: 04aa028..ade59e8 to cl-8.security, final.
+- 19:54Z in: cl-8.security, 04aa028..ade59e8 signed (058160a).
+- 2026-12-16T19:58Z out: two-level-nav landed aacce23, PR #5 closed; to conductor.

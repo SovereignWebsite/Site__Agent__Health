@@ -1,5 +1,10 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T19:58Z: PR #5 landed and closed; nothing in review
+- cl-8.security signed 04aa028..ade59e8 (058160a, tree 39cee2fe). Landed two-level-nav c065c8e..ade59e8 as dev aacce23 (tree = attested tree). CI all success; live v0.1.21 · aacce23 with the site menu; live family.json 85464596... (Site__Health 924e835).
+- PR #5 closed with a pointer (issuecomment-7783855044); its later head 4781963 only merged dev. No open PRs.
+- Open items: visit counting (sg-obs; new abp wording then), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B; docs/to-cg-1.md lists run-nav duplication and the Tier B label for cg-1. Waiting on Dinis: four licences, Seth model.
+
 ## 2026-12-16T19:44Z: hub #4 landed; menu range in review
 - Site__Health 924e835 landed hub #4 (conductor 19:42Z). site/family/ now identical to the hub's (family.json 85464596...). On two-level-nav: ade59e8 reads this site's menu from family.json, removes tools/local-menu.json, test against family.json; no page changes (the landed menu equals the snapshot). 04aa028..ade59e8 sent to programme.dev gen 2; then security; then land c065c8e..ade59e8 and close PR #5.
 
