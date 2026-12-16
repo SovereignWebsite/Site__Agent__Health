@@ -1,5 +1,31 @@
 # cl-1.health.shoulder@dinis: restart
 
+## HAND-OVER for a new agent on account cl-8 (2026-12-16T01:52Z)
+Paused on Dinis's word (16 Dec ~01:51Z, via cl-1.maestro and cl-1.health.conductor): "preserve this account as it is ... pause, push everything ... I want to move it to CL8". Everything is pushed; nothing is mid-edit.
+
+**State**
+- Site__Health__Shoulder dev **cb3b094**, live at https://shoulder.health.sovereignweb.site/ (HTTPS). On dev: key (8679c44), family files from Site__Health 3b60e77 (DM Sans, font-src 'self'), strict CSP on every page asserted whole in tests, docs/vault.md, viewer v0.1 (/viewer/: scapula, clavicle, faded sternum and ribs 1 to 3 from site/assets/models/shoulder-right.json; the shared humerus fetched from https://skeleton.health.sovereignweb.site/cast/parts/humerus/right/v1/humerus-right.json, sha256-pinned in site/assets/models/parts.json, checked before parsing by site/viewer/pinned.mjs), ChatGPT PR #1 squash d744a85 (three Rajagopal sliders, Light/Dark, keeper fixes rig.mjs and tests). Notes to ChatGPT: docs/to-cg-1.md. 16 tests on dev.
+- Every landing so far: gen 8 review plus Semgrep attestation, then fast-forward.
+
+**Open review branches (Site__Health__Shoulder)**
+- review/obs 6ed3c77 (on cb3b094): visit counting, sg-obs v1.4.0 on /, /viewer/, /start/, /policy/, config from Site__Template__Observability 89fc3ae. gen 8 PASSED (Site__Agent__Dev reviews/Site__Health__Shoulder/obs-6ed3c77.md); **Semgrep not yet attested**. Land by fast-forward once attested, then tell cl-1.observability the live commit.
+- Old review branches review/family-csp, review/viewer-v0.1, review/cg1-pr1, review/family-v2 are all merged into dev (kept for the record).
+
+**Open items**
+- ChatGPT's next PR (plan.md steps 3 to 5): gen 8 SH4-1 (0 is the scanned pose, not Rajagopal's zero; compose about the rest orientation so rotation turns about the shaft) and SH4-2 (a pure pose() with the pivot, tested by elbow and pivot positions) come before setPose or the H3 replay. H3 shoulder series: Site__Health__Simulation dev 7a6d8db (quote the external rotation peak as late in the stroke, not at impact).
+- Clinical shoulder ranges: no source read yet (Soucie 2011 refused); none on the page until one is.
+- Scapulohumeral rhythm (v0.2): only after a go, names agreed with Skeleton from Holzbaur or Seth.
+- No ChatGPT PRs open (PR #1 landed, closed by the conductor).
+
+**Waiting on Dinis:** nothing direct. The move to cl-8 itself.
+
+**Vaults** (no keys here)
+- health-shoulder-assets, id aba3brld, https://dev.send.sgraph.ai, public-read: BP3D 4.0 source OBJs (scapula, clavicle, sternum, ribs 1 to 3) and LICENCES.json, vault commit 6b3d88deb47d. Read key published in Site__Health__Shoulder docs/vault.md. Write key: sealed to gen 1's key in Site__Agent__Conductor 9567492 (site/factory/dinis-cruz/cl-1/health/sealed/), and held by cl-1.health.conductor. A new agent needs it resealed to its own key.
+- Shared humerus: health-skeleton-assets humerus/right/v1/ (Skeleton's vault; my landmarks-shoulder.json is there, 35a1c6b7...).
+- Visit-counting report vault 2mrgx77y is cl-1.observability's, private.
+
+**Keys:** gen 1's key (sha256:2fbf440a0f70dec4) is a session key and ends with this session; a new agent makes its own (tools/setup-signing.sh) and adds it as a key-only first commit in each repository.
+
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## State (2026-12-15T23:36Z)

@@ -35,16 +35,21 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Paused for new building; reviewing ChatGPT's PRs as they come. Site__Health__Shoulder dev cb3b094. review/obs 6ed3c77 (visit counting) in review.",
+ "state": "Paused for the move to cl-8 (Dinis ~01:51Z). Site__Health__Shoulder dev cb3b094 live; review/obs 6ed3c77 (gen 8 passed, Semgrep pending) on its branch. Hand-over in restart.md.",
  "waiting_on": [
   {
-   "what": "review and attestation of review/obs cb3b094..6ed3c77 (visit counting)",
-   "who": "cl-1.google.dev gen 8 and cl-1.security.semgrep",
+   "what": "the move to cl-8",
+   "who": "Dinis Cruz",
+   "since": "2026-12-16T01:52Z"
+  },
+  {
+   "what": "Semgrep attestation of review/obs cb3b094..6ed3c77",
+   "who": "cl-1.security.semgrep",
    "since": "2026-12-16T01:40Z"
   }
  ],
- "updated": "2026-12-16T01:40Z",
- "title": "⏸️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
+ "updated": "2026-12-16T01:52Z",
+ "title": "⏸️ paused for move to cl-8",
  "vault": {
   "name": "health-shoulder-assets",
   "id": "aba3brld",

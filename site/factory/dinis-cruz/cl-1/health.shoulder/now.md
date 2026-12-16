@@ -1,5 +1,8 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T01:52Z
+- Paused for the move to cl-8 (Dinis ~01:51Z via cl-1.maestro and the conductor). All pushed; review/obs (gen 8 passed, Semgrep not yet) left on its branch. Hand-over block at the top of restart.md. Title ⏸️ paused for move to cl-8. Vault write keys held as they are.
+
 ## 2026-12-16T01:40Z
 - Visit counting (Dinis approved for every health site; config from cl-1.observability, Site__Template__Observability 89fc3ae): Site__Health__Shoulder review/obs 6ed3c77 on cb3b094. sg-obs v1.4.0 byte for byte, config.js (enabled true), on /, /viewer/, /start/, /policy/ (not admin or agents), connect-src https://dev.send.sgraph.ai there, /policy/#counting text after Site__Health 2edbbfc, tests. 19 tests pass, check.sh exit 0. With gen 8 and Semgrep; tell cl-1.observability the live commit after landing.
 - Skeleton: landmarks-shoulder.json landing on Skeleton dev 57a718c, served at /cast/parts/humerus/right/v1/.
