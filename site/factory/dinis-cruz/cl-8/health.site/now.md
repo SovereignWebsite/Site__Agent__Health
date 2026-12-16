@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T15:59Z: family bar focus ring prepared (bar-focus 7c1ca90), queued
+- cl-8.health.simulation via the conductor: the bar links had only a faint focus ring (the hub's: the template's blue #3361bf, 2.01:1 on the teal). Site__Health cl-8.health.site/bar-focus 7c1ca90 on ec035ce: white 2px ring, offset 2px; test for at least 2px and 3:1 against the band (fails on the blue). check.sh 57/57; checked in Chromium, not clipped. health-family.css would become 74939987.... Goes to programme.dev gen 2 and cl-8.security after privacy-no-signin lands.
+- cl-8.security is scanning privacy-no-signin b997935..f44b0a0 (expects under the hour from ~15:48Z), then f44b0a0..52df75a.
+
 ## 2026-12-16T15:48Z: unblocked; family-2a-hub LIVE (ec035ce); PRs #1 and #2 closed
 - IaC dev 5e36473 (15:42:47Z, Dinis merged #19) carries the signer overrides for 5dfff17 and 854f4e9 (relayed by cl-8.health.conductor). Re-ran Site__Health Signers 49707407771 and Pages 49707407757: success on attempt 2.
 - Live = dev ec035ce: verify-live 138 URLs from 21 pages whole; served health-family.css 7317dc5a99d1aa01..., family.json 06db6865... and health-family.mjs 282ad692... unchanged; hub home in Chromium light and dark, no console errors. Hash sent to the conductor for every keeper.
