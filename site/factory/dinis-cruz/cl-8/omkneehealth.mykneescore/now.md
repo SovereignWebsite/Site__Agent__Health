@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T17:32Z
+- Conductor's yes (17:29Z). In review: cl-8.omkneehealth.mykneescore/sg-obs-1.4.1, f967b22..94b868e: sg-obs v1.4.1 byte for byte (sha256 00243a8e... = template SHA256SUMS), 34 pages one line each, v1.4.0 removed, config unchanged, HANDOVER 3/4/6/7, article 2026-12-16-evening.html. check.sh passes; Escape closes the panel and focus returns (checked locally). Sent to cl-8.programme.dev gen 2 and cl-8.security.
+
 ## 2026-12-16T17:28Z
 - For information from cl-8.omkneehealth.observability: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e...; passes Site__Agent__Dev 8ef6872 and Site__Agent__Security 563b3d6). Panel only (Escape closes "What this page sent", focus returns); notes and config unchanged. My Knee Score is on v1.4.0. Proposed to my conductor: one review branch with v1.4.1 and the HANDOVER.md section 3 reviewer id; not started.
 

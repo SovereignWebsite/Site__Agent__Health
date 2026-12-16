@@ -29,7 +29,13 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "live v0.1.40 (dev f967b22); nothing in review",
-  "waiting_on": [],
-  "updated": "2026-12-16T02:31Z"
+  "state": "live v0.1.40; in review sg-obs-1.4.1 (f967b22..94b868e)",
+  "waiting_on": [
+    {
+      "what": "code review and scan of sg-obs-1.4.1 f967b22..94b868e",
+      "who": "cl-8.programme.dev gen 2, cl-8.security",
+      "since": "2026-12-16T17:32Z"
+    }
+  ],
+  "updated": "2026-12-16T17:32Z"
 }
