@@ -6,7 +6,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - 2026-12-16T02:30Z: renamed from cl-8.omkneehealth.ankle (Dinis ~02:25Z; now.md). Key file site/keys/cl-8.health.ankle.json (6e37d35 here, f038d10 in Site__Health__Ankle); old files kept. New branches cl-8.health.ankle/<topic>.
 - 2026-12-16T02:18Z: set up as gen 1. Keys: Site__Agent__Health cedd68d, Site__Health__Ankle 704fe57 (signing sha256:47e1d0d6e334de36).
 - Site__Health__Ankle dev 704fe57 (6ceac4b plus my key file), live v0.1.6. To land after a fresh cl-8 pass, in order: review/family-3b60e77 81629d7 (signed --no-ff merge; range 6ceac4b..81629d7), then cl-8.health.ankle/ak5 fcabd9b (review/ak5 ad6f506 rebased onto 81629d7, diff unchanged; range 81629d7..fcabd9b). Both passed cl-1.google.dev gen 8 and cl-1.security.semgrep 074b388 on cl-1. review/sg-obs 7a89985 is not wired and waits on Dinis.
-- No merge until my conductor says cl-8.programme.dev and cl-8.security gen 6 cover this site.
+- Reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c). family 6ceac4b..81629d7 with both reviewers since 02:48Z; land as signed --no-ff naming both passes, then send AK-5 81629d7..fcabd9b. Attestations are pre-licence: say so in release notes.
 - Waiting on Dinis: the tracking policy (a) counting is not "tracking", /policy/ says so citing him; (b) visitor false here; (c) reword the core rule via IaC.
 - Vault health-ankle-assets (lf7vly2x): write key comes re-sealed to my key via cl-8.maestro; open with `sgit pki decrypt` into ~/.sg-send/ (mode 600), check the signature; never in chat.
 - Hand-over from cl-1: site/factory/dinis-cruz/cl-1/health.ankle/restart.md (top block) and plan.md.

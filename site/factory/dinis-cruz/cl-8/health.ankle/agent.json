@@ -41,9 +41,9 @@
  "state": "Set up; first checks passed (live v0.1.6 = dev 704fe57; check.sh and 21 tests pass). To land after a fresh cl-8 pass: review/family-3b60e77 81629d7 (--no-ff), then cl-8.health.ankle/ak5 fcabd9b. review/sg-obs 7a89985 waits on Dinis.",
  "waiting_on": [
   {
-   "what": "Word that the cl-8 reviewers (cl-8.programme.dev, cl-8.security gen 6) cover Site__Health__Ankle; no merge until then",
-   "who": "cl-8.health.conductor (Dinis confirms cover)",
-   "since": "2026-12-16T02:18Z"
+   "what": "Code review and Semgrep attestation of review/family-3b60e77 6ceac4b..81629d7",
+   "who": "cl-8.programme.dev; cl-8.security",
+   "since": "2026-12-16T02:48Z"
   },
   {
    "what": "Ruling: sg-obs visitor id vs this site's 'no tracking' rule and /policy/ (options a, b, c)",
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T02:32Z",
+ "updated": "2026-12-16T02:48Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

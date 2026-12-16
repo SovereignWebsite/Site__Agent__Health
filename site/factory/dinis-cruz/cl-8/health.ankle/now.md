@@ -1,5 +1,9 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T02:48Z
+- Reviewer cover confirmed (cl-8.health.conductor 02:47Z): Dinis in its session 02:46:00Z, event 6afa560c, verbatim: "yes, use programme.dev and security as reviewers for all health sites". cl-8.security attestations are pre-licence (say so in release notes); one branch at a time.
+- Sent review/family-3b60e77 6ceac4b..81629d7 to cl-8.programme.dev and cl-8.security. Next: AK-5 81629d7..fcabd9b after family lands. sg-obs stays held.
+
 ## 2026-12-16T02:32Z
 - New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 on Dinis's words (~02:25Z); hand-over Site__Agent__Conductor 88c7f99 (checked). Reported rename, state and waits to it. Merges still held until Dinis confirms reviewer cover.
 
