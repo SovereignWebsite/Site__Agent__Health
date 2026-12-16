@@ -34,13 +34,8 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Check-up move: review/family 5b338ad passed by gen 8; review/check-up e9381ca passed by gen 8 at 1341931 (WC-1 fix to confirm). Both wait on Semgrep; review/check-up then lands only on the conductor's go with Dinis testing.",
+ "state": "Check-up move: review/family 5b338ad and review/check-up e9381ca both passed by gen 8. Both wait on Semgrep; review/check-up then lands only on the conductor's go with Dinis testing.",
  "waiting_on": [
-  {
-   "what": "Confirm e9381ca (WC-1 fix) on review/check-up",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T00:58Z"
-  },
   {
    "what": "Semgrep of 5207172..5b338ad and 5b338ad..e9381ca",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",

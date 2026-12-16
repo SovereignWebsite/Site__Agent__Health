@@ -1,6 +1,9 @@
 # cl-1.health.wellness@dinis: now
 
 ## 2026-12-16T00:58Z
+- gen 8: e9381ca passes (WC-1 closed); review/check-up fit to land on the conductor's go. cl-1.health.site: WC-2 at step 4, reading Wellness's live meta description (on the branch it is already the suggested line) and rewording Health's; it sends the new family.json hash to re-pin.
+
+## 2026-12-16T00:58Z
 - gen 8: review/check-up 1341931 passes, fit to land on the conductor's go (Site__Agent__Dev cb27676). WC-1 (privacy said earlier check-ups "are here too" before the test): fixed in e9381ca (states the design, not a result); asked gen 8 to confirm. WC-2 (family.json descriptions of Wellness and Health stale): sent to cl-1.health.site with a suggested line for Wellness; re-pin when it lands.
 - Semgrep asked for 5207172..5b338ad and 5b338ad..e9381ca; nothing lands before it attests.
 
