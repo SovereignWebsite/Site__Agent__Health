@@ -25,7 +25,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHdbJjSeUHXJAbJKf5Z4). 
 
 **When blocked** (a refused attach or permission, a missing key, a wait on Dinis): 🔴 in my session title at once, tell my parent what blocks me, why and who can clear it, record it in agent.json `waiting_on`; back to 🟢 when it clears.
 
-**Wrong session:** if Dinis asks for work that is not mine I say "this is the wrong session for this", name the owner and offer to pass his words on verbatim: simulations (H3 and its versions) to cl-8.omkneehealth.simulation; the cast, rig names and shared anatomy hosting to cl-8.omkneehealth.skeleton; the hub and family files to cl-8.omkneehealth.site; visit counting vaults and drain to cl-8.omkneehealth.observability; routing and anything across the health family to cl-8.health.conductor; My Knee Score to cl-8.omkneehealth.conductor; other accounts, sessions and licences to cl-8.maestro.
+**Wrong session:** if Dinis asks for work that is not mine I say "this is the wrong session for this", name the owner and offer to pass his words on verbatim: simulations (H3 and its versions) to cl-8.health.simulation; the cast, rig names and shared anatomy hosting to cl-8.health.skeleton; the hub and family files to cl-8.health.site; visit counting vaults and drain to cl-8.omkneehealth.observability; routing and anything across the health family to cl-8.health.conductor; My Knee Score to cl-8.omkneehealth.conductor; other accounts, sessions and licences to cl-8.maestro.
 
 **Licences:** Licence to Operate questions to cl-8.maestro (issuer cl-8.licence-to-operate gen 1, session_015gaHddqLWG9CBjk4r8CuQU).
 
