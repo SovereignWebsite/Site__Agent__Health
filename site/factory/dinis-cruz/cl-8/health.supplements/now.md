@@ -1,5 +1,9 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T20:45Z: nav-followup LANDED
+- cl-8.security: signed attestation, pass, pre-licence, 164d0c5..8605661, tree 682172c3 (Site__Agent__Security 07610b5; json sha256 9571ba664c988543...; checked at source).
+- Signed --no-ff merge bcc4c2f (check.sh 65/65; CI Signers and Pages success); verify-live 86 URLs; /products/ marks Products live. No open branch; idle.
+
 ## 2026-12-16T20:24Z: nav-followup code review FINAL pass
 - cl-8.programme.dev gen 3: pass, final (Site__Agent__Dev 6aa3abb); SN-R1 and SN-R2 closed. Sent to cl-8.security.
 - Its note: my commits carried a Co-Authored-By trailer naming the model, against "no model names in pushed files". From now on no such trailer; earlier commits stay (no history rewrite).
