@@ -44,17 +44,12 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "counting rebuilt on dev 6511a75 as cl-8.health.shoulder/counting (in code review); family files wait for the hub notice",
+  "state": "counting landed (dev 92d6c37, live v0.1.10); family files branch with cl-8.security",
   "waiting_on": [
     {
-      "what": "Semgrep scan and attestation of cl-8.health.shoulder/counting 6511a75..6137040 (final)",
+      "what": "Semgrep scan and attestation of cl-8.health.shoulder/family-bar-focus-2 92d6c37..33637e6 (final)",
       "who": "cl-8.security",
-      "since": "2026-12-16T18:24Z"
-    },
-    {
-      "what": "code review of cl-8.health.shoulder/family-bar-focus 6511a75..fcba520 (family files from Site__Health 7c73a03)",
-      "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T18:35Z"
+      "since": "2026-12-16T18:42Z"
     },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
@@ -68,7 +63,7 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T18:36Z",
+  "updated": "2026-12-16T18:43Z",
   "reviewers_now": {
     "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
     "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"

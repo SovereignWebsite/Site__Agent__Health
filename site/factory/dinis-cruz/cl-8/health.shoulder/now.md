@@ -1,5 +1,9 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T18:43Z
+- cl-8.security: counting 6511a75..6137040 signed PASS, pre-licence (99b3ef9). Landed as signed --no-ff 92d6c37 (tree 958e47f9 matches); signers and build success; live v0.1.10, sg-obs.js hash matches. Conductor told.
+- Family files rebased onto 92d6c37 (family-bar-focus-2, 33637e6; same diff as the reviewed fcba520); sent to cl-8.security final.
+
 ## 2026-12-16T18:36Z
 - Hub bar-focus live (Site__Health 7c73a03). Family files copied on cl-8.health.shoulder/family-bar-focus fcba520 (only health-family.css changed, 74939987...); 20 tests, check.sh exit 0; Chromium: white focus ring on the teal bar. Sent to cl-8.programme.dev gen 2. Counting still scanning at cl-8.security.
 
