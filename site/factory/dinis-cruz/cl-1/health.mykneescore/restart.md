@@ -6,8 +6,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Hand-over for the cl-8 keeper (paused 2026-12-16T02:00Z for the move to cl-8)
 Dinis, ~01:51Z 16 Dec (via cl-1.maestro and cl-1.health.conductor): "preserve this account as it is ... pause, push everything ... I want to move it to CL8". Everything is pushed; nothing is mid-flight.
-- **Live:** https://mykneescore.health.sovereignweb.site, v0.1.36 plus 117e4a9 (Site__Health__MyKneeScore dev). Read HANDOVER.md in that repo first: it is the full brief (rules, process, code, admin, observability, open items, account-move checklist).
-- **Open review branch:** cl-1-health-mykneescore/handover-keys 0e0fd1d (HANDOVER.md: observability option (a), sealed keeper file location, referrer stays). cl-1.google.dev gen 8 passed it; Semgrep not yet. Merge once Semgrep passes.
+- **Live:** https://mykneescore.health.sovereignweb.site, Site__Health__MyKneeScore dev a439537 (v0.1.36 and later). Read HANDOVER.md in that repo first: it is the full brief (rules, process, code, admin, observability, open items, account-move checklist).
+- **Open review branches:** none. handover-keys passed gen 8 and Semgrep (074b388) and was merged at 02:13Z as Site__Health__MyKneeScore a439537.
 - **Observability:** sg-obs v1.4.0, data vault looofvb7, report vault 8b1qborn, drained by cl-1.observability by hand. Keeper set sealed to Dinis's pki.sgit.ai key (Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/observability/sealed/mykneescore.health.sovereignweb.site.keeper.to-dinis.cruz.enc); Dinis gives it to the new keeper himself (option a). This keeper holds no vault keys.
 - **Waiting on Dinis:** the version strip and the contact address agent@riskmandate.ai (kept for now); the observability drain workflow's yes; cl-1.health.template's resume (template API with cached opens; googleTwin), then synthetic users.
 - **Open items:** HANDOVER.md section 8 (speed, twin and synthetic users, counting host on dev.send.sgraph.ai, MKN-1, MKS-9/10, drain retention, unused .family-bar CSS).
