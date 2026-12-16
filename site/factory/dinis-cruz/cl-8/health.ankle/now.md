@@ -1,5 +1,11 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T03:35Z
+- LANDED AK-5: Site__Health__Ankle dev 6e6b0f7, signed --no-ff merge of 8823c9e; programme.dev PASS; cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security f2e1c9f); landed tree = attested tree 3bd7896c; CI Signers success. Reported.
+- AK-R1 rebased onto 6e6b0f7: cl-8.health.ankle/family-list-test 49896a8, range 6e6b0f7..49896a8, with both reviewers.
+- sg-obs built (not yet sent; after AK-R1 lands): cl-8.health.ankle/sg-obs 9780fd0 on 6e6b0f7. sg-obs v1.4.0 byte for byte and config on all six pages; CSP connect-src + https://dev.send.sgraph.ai; footer note and panel; /policy/#counting (adapted from Site__Health's privacy text); "no tracking" claims removed from /policy/ list and /start/; CLAUDE.md cites the ruling. abp.json core rule kept: quality.mjs refuses its removal (rewording would need IaC). 27 tests, check.sh, Chromium clean.
+- Cleaned up a stray worktree I had made by mistake at origin/dev inside the Ankle clone (03:11Z, a failed command left the path empty); nothing pushed from it.
+
 ## 2026-12-16T03:16Z
 - programme.dev re-confirmed AK-5 1663daf..8823c9e (PASS). Signer trap 2 (conductor 03:11Z: old-name trailer on a commit whose parent has both key files is refused): 8823c9e already has Agent: cl-8.health.ankle@dinis; local .github/ci/signers.mjs on dev + 8823c9e (keys from an IaC clone, SIGNERS_KEYS_FILE) accepts it. AK-5 waits on cl-8.security only.
 - TRACKING DECIDED. Dinis in cl-8.health.conductor's session ~03:12:57Z, verbatim (relayed): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". So review/sg-obs 7a89985 is unheld: after AK-5 and AK-R1, rebuild on dev with my trailer, wire it, make /policy/ say what is counted (a random visitor code kept in this browser, only to count visits, no name, email, answer or rating; how to pause it if offered) and remove "no tracking" claims this makes untrue; signer check locally; both reviews; land. Counting vaults: nobody on cl-8 drains them yet (conductor's open item).

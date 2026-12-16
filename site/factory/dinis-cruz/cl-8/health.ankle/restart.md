@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T03:35Z: dev 6e6b0f7 (family 1663daf, AK-5 6e6b0f7 landed). In review: AK-R1 49896a8. Built, next: sg-obs 9780fd0 (rebase onto dev after AK-R1, signer check locally with SIGNERS_KEYS_FILE from an IaC clone, then both reviewers).
 - 2026-12-16T03:08Z: family landed dev 1663daf. AK-5 = cl-8.health.ankle/ak5 8823c9e (1663daf..8823c9e) with both reviewers; fcabd9b is superseded (parent lacks my key; never land it). Then AK-R1 cl-8.health.ankle/family-list-test 7d757ef. Every branch must sit on a dev that has my key file.
 - 2026-12-16T02:30Z: renamed from cl-8.omkneehealth.ankle (Dinis ~02:25Z; now.md). Key file site/keys/cl-8.health.ankle.json (6e37d35 here, f038d10 in Site__Health__Ankle); old files kept. New branches cl-8.health.ankle/<topic>.
 - 2026-12-16T02:18Z: set up as gen 1. Keys: Site__Agent__Health cedd68d, Site__Health__Ankle 704fe57 (signing sha256:47e1d0d6e334de36).

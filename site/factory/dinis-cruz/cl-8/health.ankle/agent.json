@@ -38,12 +38,12 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 1663daf. AK-5 8823c9e waits on cl-8.security; then AK-R1 7d757ef; then sg-obs rebuilt with the policy text (Dinis ~03:12:57Z: go live).",
+ "state": "Site__Health__Ankle dev 6e6b0f7 (family and AK-5 landed). AK-R1 49896a8 in review; sg-obs 9780fd0 built, sent after AK-R1 lands.",
  "waiting_on": [
   {
-   "what": "Signed attestation of AK-5, cl-8.health.ankle/ak5 1663daf..8823c9e (programme.dev passed)",
-   "who": "cl-8.security",
-   "since": "2026-12-16T03:08Z"
+   "what": "Review and signed attestation of AK-R1, cl-8.health.ankle/family-list-test 6e6b0f7..49896a8",
+   "who": "cl-8.programme.dev; cl-8.security",
+   "since": "2026-12-16T03:22Z"
   },
   {
    "what": "Vault health-ankle-assets write key re-sealed to my key",
@@ -56,7 +56,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T03:16Z",
+ "updated": "2026-12-16T03:35Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
