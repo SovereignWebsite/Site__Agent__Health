@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:25Z: sg-obs-141 LIVE (fee4ab8)
+- cl-8.security gen 6: signed attestation ec035ce..75745ce, tree d0bbb488 (Site__Agent__Security e5dddd2; checked at source). Merged Site__Health dev fee4ab8. check.sh 57/57; Signers and Pages success; verify-live 138 URLs whole; served sg-obs.js 00243a8e... (v1.4.1).
+- Next: two-level-nav (with cl-8.security; merges cleanly onto fee4ab8), rebuild no-tracking-words, PR #3.
+
 ## 2026-12-16T19:07Z: no-tracking-words passed code review; naming question to Dinis
 - programme.dev gen 2: no-tracking-words 7c73a03..ac137df PASS, final (Site__Agent__Dev 5c93c0b); rebuild on dev after two-level-nav lands, then cl-8.security.
 - Wellness (19:06Z): its menu stays until its check-up lands. programme.dev's family.json note: "about" lines wait for the cut-over (WC-2); "Sovereignty" vs "Sovereign" asked of Dinis via the conductor.
