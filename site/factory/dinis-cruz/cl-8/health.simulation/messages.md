@@ -26,3 +26,4 @@ Sent and received, newest last. Times from date -u.
 - 02:52Z in: cl-8.programme.dev, v0.2c PASS with V2C-R1, V2C-R2 (low).
 - 2026-12-16T02:53Z out: fixes a60c94f to programme.dev; range 8dc4716..a60c94f to cl-8.security.
 - 02:54Z in: cl-8.programme.dev, 11f2612..a60c94f PASS; full range 8dc4716..a60c94f passes code review (addendum in h3-v0.2c-11f2612.md). Waiting on cl-8.security's signed attestation.
+- 03:06Z in: cl-8.health.conductor, lesson from Platform: every review commit's parent must hold my key. Checked v0.2c: 11f2612 and a60c94f both have parents with site/keys/cl-8.health.simulation.json; dev is still 8dc4716.
