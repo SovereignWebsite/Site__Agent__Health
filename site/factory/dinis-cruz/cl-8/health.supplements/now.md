@@ -1,5 +1,10 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T20:25Z: local-nav LANDED
+- cl-8.security: signed attestation, pass, pre-licence, 9ae60c8..7bb67e7, tree d709b589 (Site__Agent__Security f83aef7; json sha256 23f28030ea0f754c...; checked at source; one new warning in test code only).
+- Signed --no-ff merge 164d0c5 (check.sh 64/64; CI Signers and Pages success); verify-live 86 URLs. PR #3 commented and closed.
+- Next: follow-up branch (SN-R2 aria-current via catalogue.mjs; SN-R1 3.5rem for the no-script layout) to cl-8.programme.dev gen 3.
+
 ## 2026-12-16T19:58Z: local-nav code review FINAL pass
 - cl-8.programme.dev gen 2: pass, final (Site__Agent__Dev 8e904eb). SN-R1 (low, credit overlapping header links at 960 and 320 on /admin/, /agents/, /start/): not reproduced (credit y 70 to 96, links from y 116; sweep of 12 pages at 7 widths clear); told the reviewer; Ankle's 3.5rem can follow with SN-R2. SN-R2 (low): aria-current on /products/ and /ingredients/ (catalogue.mjs:96), follow-up.
 - Sent to cl-8.security.
