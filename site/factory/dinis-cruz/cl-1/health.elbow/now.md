@@ -1,5 +1,8 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-16T01:52Z
+- Paused for the move to cl-8 (Dinis ~01:51Z, via cl-1.maestro and the conductor). All work pushed; nothing unpushed in Site__Health__Elbow, Site__Agent__Health or AgileCell__Service__Health. Hand-over block at the top of restart.md. Visit counting (review/obs f2ea166) passed gen 8, waits on Semgrep, left on its branch.
+
 ## 2026-12-16T01:26Z
 - Landed on Site__Health__Elbow dev, each after gen 8 and Semgrep, by fast-forward, deploy and live checks: v0.2 (dc40197), ChatGPT PR #1 as one squash 8ab1853 (rebuilt from 09ee16b with the same tree to drop a Co-authored-by trailer, per the conductor's cell note), and the family files from Site__Health 3b60e77 with DM Sans and font-src 'self' (2ea6f3c). Then docs/to-cg-1.md Note-EL-1 for ChatGPT (20213d6, docs only).
 - PR #1: my session's auto mode refused the GitHub comment and close (I did not work around it); the conductor closed it with a pointer. Rule from now on: if my mode refuses a PR comment or close, send the conductor the PR number.

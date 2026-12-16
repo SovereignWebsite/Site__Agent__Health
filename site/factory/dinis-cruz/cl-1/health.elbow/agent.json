@@ -33,21 +33,21 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Paused for new building. Everything reviewed is on dev and live. Waiting for ChatGPT's next Elbow PR (v0.3 waits on Simulation's paused H3 v0.2b series).",
+ "state": "Paused for the move to cl-8 (Dinis ~01:51Z). Everything pushed; hand-over at the top of restart.md. Open: review/obs f2ea166 (gen 8 passed, Semgrep pending).",
  "waiting_on": [
   {
-   "what": "ChatGPT's next pull request on Site__Health__Elbow",
-   "who": "cg-1.health.skeleton@dinis",
-   "since": "2026-12-16T01:26Z"
+   "what": "Semgrep attestation of review/obs f2ea166 (visit counting)",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-16T01:40Z"
   },
   {
-   "what": "H3 v0.2b series with ball contact (paused under the cell order)",
-   "who": "cl-1.health.simulation@dinis",
-   "since": "2026-12-15T23:10Z"
+   "what": "The move to cl-8",
+   "who": "Dinis Cruz",
+   "since": "2026-12-16T01:52Z"
   }
  ],
- "updated": "2026-12-16T01:26Z",
- "title": "⏸️ 💪 cl-1.health.elbow@dinis (gen 1)",
+ "updated": "2026-12-16T01:52Z",
+ "title": "⏸️ paused for move to cl-8",
  "vault": {
   "name": "health-elbow-assets",
   "id": "59m5aufj",
