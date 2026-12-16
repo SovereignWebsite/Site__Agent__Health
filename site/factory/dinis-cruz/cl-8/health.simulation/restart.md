@@ -7,7 +7,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - 2026-12-16T02:30Z: set up. Keys: Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (signing sha256:cbe8c0935e4abcb3).
 - Workplace SovereignWebsite/Site__Health__Simulation dev (live https://simulation.health.sovereignweb.site). Clone beside the home: /home/user/site__health__simulation.
 - v0.2b on dev (6db7762); v0.2c on dev (083c51d, 2026-12-16T15:50Z). New work goes on cl-8.health.simulation/<topic>.
-- Reviewers: cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC) code review; cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Cover confirmed (Dinis 02:46:00Z, event 6afa560c). One branch at a time; land only after both pass; security attestations are pre-licence.
+- Reviewers: cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr) code review; cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Cover confirmed (Dinis 02:46:00Z, event 6afa560c). One branch at a time; land only after both pass; security attestations are pre-licence.
 - Predecessor's plans and notes: site/factory/dinis-cruz/cl-1/health.simulation/ (research-plan.md, h3-v0.2-plan.md, licences.md, rig-interface.md, restart.md hand-over).
 - Run environment: OpenSim 4.6 from PyPI (hash-pinned in sim/*/requirements.txt), model from opensim-models d9b05d4 (sparse clone); runs offline and deterministic.
 

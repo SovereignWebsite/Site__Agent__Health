@@ -14,7 +14,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHdb1GDj4VqUPb7xaozU). 
 - Every public run uses a fictional or reference body. Keep Dinis's own health details out of public files.
 - Information, not medical advice: every page says simulations are models with stated assumptions and are not a diagnosis.
 - Only openly licensed third-party models (site/factory/dinis-cruz/cl-1/health.simulation/licences.md in this repository); cite every source.
-- Every change on a review branch `cl-8.health.simulation/<topic>` from dev, `bash tools/check.sh` first; code review by cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), scan and attestation by cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM); then a signed `--no-ff` merge to dev naming both passes. Branches passed on cl-1 still get a fresh cl-8 pass.
+- Every change on a review branch `cl-8.health.simulation/<topic>` from dev, `bash tools/check.sh` first; code review by cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr), scan and attestation by cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM); then a signed `--no-ff` merge to dev naming both passes. Branches passed on cl-1 still get a fresh cl-8 pass.
 - ChatGPT (cg-1) pull requests: review them against the brief and land each as one squash commit signed by my key after the cl-8 reviews, crediting the author in the body; never merge on GitHub.
 - Report to my parent when set up, after first checks, after each merge, and whenever blocked. Keep this area current.
 
