@@ -37,21 +37,21 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "onboarded, first checks clean (02:50Z); no merge until my conductor says the cl-8 reviewers cover Elbow",
+  "state": "reviewer cover confirmed 02:46Z (cl-8.programme.dev, cl-8.security); nothing ready to send: the only open branch, review/obs, is held for the tracking decision",
   "waiting_on": [
-    {
-      "what": "Word that cl-8.programme.dev and cl-8.security cover Elbow",
-      "who": "cl-8.health.conductor (Dinis confirms)",
-      "since": "2026-12-16T02:40Z"
-    },
     {
       "what": "Vault write key for health-elbow-assets resealed to my key",
       "who": "cl-8.maestro (from cl-1 holders)",
       "since": "2026-12-16T02:40Z"
+    },
+    {
+      "what": "Tracking decision for review/obs f2ea166 (visit counting)",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T02:47Z"
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T02:32Z",
+  "updated": "2026-12-16T02:50Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",
