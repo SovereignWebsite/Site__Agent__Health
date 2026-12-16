@@ -2,7 +2,7 @@
 
 ## 2026-12-16T15:57Z: follow-up branch prepared (local)
 - cl-8.health.simulation/family-ec035ce ee08455 on design-2a, not pushed: family css from Site__Health ec035ce (pin), S3-R1 (pulse.svg removed), S3-R2 (test widened, break-checked), FR-1 (focus ring scoped off the family bar, Site__Agent__Dev f23671e; test). Rebase onto dev after design-2a lands, then programme.dev gen 2, then security.
-- Told the conductor: the bar's own focus style (family file) is weak on teal; for the hub keeper.
+- Told the conductor: the bar's own focus style (family file) is weak on teal; for the hub keeper.. Hub fixing it (Site__Health 7c1ca90); later a one-file follow-up with the new health-family.css hash (74939987...).
 
 ## 2026-12-16T15:51Z: design-2a code review final
 - cl-8.programme.dev FINAL pass of 8dc4716..4a04783 (Site__Agent__Dev e7c8a52, design-2a-4a04783.md) with two low follow-ups: S3-R1 pulse.svg unused but listed in brand.LICENCES.json; S3-R2 guide-style.test.mjs narrower than its names (widen like the hub's b52b7df). Sent 4a04783 to cl-8.security marked final; head held.

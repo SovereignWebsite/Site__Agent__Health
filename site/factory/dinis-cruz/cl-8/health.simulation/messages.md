@@ -43,3 +43,4 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T15:51Z out: design-2a 8dc4716..4a04783 to cl-8.security, final.
 - 15:56Z in: cl-8.health.conductor, FR-1 focus ring: design range with security, so fold into a follow-up.
 - 15:57Z out: conductor, FR-1 in follow-up ee08455; bar focus note for the hub keeper.
+- 15:59Z in: cl-8.health.conductor, hub fixing bar focus (Site__Health bar-focus 7c1ca90; health-family.css will become 74939987...); land family-ec035ce after design-2a, take the next hash later as a one-file follow-up.
