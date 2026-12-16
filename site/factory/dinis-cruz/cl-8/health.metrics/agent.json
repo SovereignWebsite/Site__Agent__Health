@@ -29,8 +29,13 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "live v0.1.26 at 76a9e72 (family files 7c73a03, FR-1); nothing in review",
+  "state": "live v0.1.26 at 76a9e72; cg-1 PR #3 read, port held until Site__Health #4 lands",
   "waiting_on": [
+    {
+      "what": "Site__Health PR #4 (family menus) to land, before porting Metrics PR #3",
+      "who": "cl-8.health.site, word via cl-8.health.conductor",
+      "since": "2026-12-16T19:00Z"
+    },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis Cruz",
@@ -42,5 +47,5 @@
       "since": "2026-12-16T17:40Z"
     }
   ],
-  "updated": "2026-12-16T19:05Z"
+  "updated": "2026-12-16T19:15Z"
 }

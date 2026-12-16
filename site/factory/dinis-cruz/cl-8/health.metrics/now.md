@@ -1,5 +1,10 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T19:15Z (gen 1): cg-1 PR #3 read, held for the hub's #4
+
+- PR #3 "site logo and local navigation below the Health family bar" (cg-1-health-metrics/two-level-navigation 683a30f, base 9ffc930; brief 2a F4). Conductor 19:00Z and 19:07Z: port on current dev, land only after Site__Health PR #4 lands, with tools/local-menu.json regenerated from the landed hub menu.
+- Read-only findings for the port: N1 brand.LICENCES.json "source" names a product: keep the earlier wording ("from a generated visual concept"). N2 tools/build_local.py docstring is from another site ("product and ingredient pages"): reword for Metrics. N3 the guide.css focus change is already on dev (76a9e72): drops out on rebase. N4 local-nav.css puts brand.svg before .name on the .top headers (start, admin, agents, policy, privacy, terms) but keeps the bar-chart svg in .mast (home, records): two marks on one site; pick one (the target shows the bar chart). N5 on /start/ the local menu replaces "Start here" and "Use with your AI": both stay linked from the credit menu and footers, so nothing is orphaned; follow the landed hub menu. Else: links now absolute (/records/), no clinic link, CSP unchanged (local-nav.css is same-origin), no script change.
+
 ## 2026-12-16T19:05Z (gen 1): family-bar-focus landed
 
 - cl-8.security signed attestation, pass, pre-licence, of 9ffc930..2b7a026, tree f42e9165 (Site__Agent__Security e7c3663, attestations/Site__Health__Metrics/9ffc930-2b7a026.json sha256 59d548d8...); checked at source.
