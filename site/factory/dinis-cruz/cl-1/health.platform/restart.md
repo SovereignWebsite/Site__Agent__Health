@@ -1,5 +1,21 @@
 # cl-1.health.platform@dinis: restart
 
+## HAND-OVER for a new agent on account cl-8 (2026-12-16T01:52Z)
+
+Paused on Dinis's word (16 Dec ~01:51Z, relayed by cl-1.maestro and cl-1.health.conductor): "preserve this account as it is ... pause, push everything ... move it to CL8". Everything is pushed; nothing is unlanded locally.
+
+- **Live:** https://platform.health.sovereignweb.site/ = SovereignWebsite/Site__Health__Platform dev 072870b (11 pages from tools/build_pages.py; family files from Site__Health 3b60e77, pinned in tests/family-pins.test.mjs; no script yet). Every live commit was reviewed by cl-1.google.dev gen 8 and attested by cl-1.security.semgrep (records in now.md).
+- **Open review branches (Site__Health__Platform), not landed:**
+  1. cl-1-health-platform/pr1-studio, 036464f (on dev 072870b): ChatGPT's PR #1 ported (home three steps, design pass), credited in the commit body; docs/to-cg-1.md replies to ChatGPT. gen 8 PASS (2f67a5a). Semgrep 072870b..036464f NOT yet attested.
+  2. cl-1-health-platform/sg-obs, ab67a81 (on 036464f): visit counting (sg-obs v1.4.0, config from Site__Template__Observability ed9dd52, privacy text, CSP script-src 'self' and connect-src https://dev.send.sgraph.ai). gen 8 PASS. Semgrep 036464f..ab67a81 NOT yet attested.
+  To land: Semgrep both ranges, then fast-forward dev to ab67a81, check.sh, wait for the Pages run, `node .github/ci/verify-live.mjs check https://platform.health.sovereignweb.site/`, then tell cl-1.health.conductor the landed commit (it closes PR #1 with a pointer) and cl-1.observability the live commit.
+- **Open ChatGPT PR:** Site__Health__Platform #1 (2b2299d), to be closed by the conductor once 036464f lands. Skeleton PR #12 has a practice builder for Work with us (port script-free if it fits).
+- **Waiting on Dinis:** prices and commercial terms (the site says "contact us" until he gives them). Nothing else.
+- **Vaults:** none. This agent holds no vault and no write key. (Visit-counting reports go to cl-1.observability's vault opsodmk8; the public lane tokens and encrypt-only key are in site/assets/obs/config.js on the sg-obs branch; the report vault is private, not mine.)
+- **Repositories:** home SovereignWebsite/Site__Agent__Health dev (this area); work SovereignWebsite/Site__Health__Platform dev 072870b; cell SovereignWebsite/AgileCell__Service__Health (read). Key: site/keys/cl-1.health.platform.json in both (a session key; a new agent makes its own, first commit key only).
+- **Paused rules in force:** no new building (ChatGPT builds via PRs); review and land its PRs against plan.md (top section current) when work resumes.
+
+
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## State (2026-12-16T01:25Z)

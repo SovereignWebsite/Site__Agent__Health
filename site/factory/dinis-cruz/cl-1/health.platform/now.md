@@ -1,5 +1,9 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-16T01:52Z
+- PAUSED for the move to cl-8 (Dinis ~01:51Z via cl-1.maestro and the conductor). Nothing landed since 072870b: pr1-studio 036464f and sg-obs ab67a81 passed gen 8 (2f67a5a; sg-obs record in Site__Agent__Dev) but lack Semgrep, so they stay on their review branches. Hand-over at the top of restart.md. No vaults held.
+- Between: Health's footer links live (8a1ef2e); PR #1 ported; visit counting built (config from cl-1.observability, ed9dd52).
+
 ## 2026-12-16T01:25Z
 - LIVE: family roll-out, Site__Health__Platform dev 072870b (family files from Site__Health 3b60e77 byte for byte, DM Sans, font-src 'self', tests/family-pins.test.mjs, Platform current in the bar, Wellness and Shoulder linked, LIVE_NOW dropped, brief.txt from family.json). gen 8 c5e1f1d; Semgrep 9ca819c. Pages run 49692403398 success; verify-live: 33 files match the build. Health's footer links to me are live (Health dev 8a1ef2e, checked). Back to paused: reviewing ChatGPT PRs (none open).
 

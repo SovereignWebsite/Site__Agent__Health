@@ -34,8 +34,19 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Live at https://platform.health.sovereignweb.site/ (Site__Health__Platform dev 072870b). Paused for new building; reviews ChatGPT PRs.",
- "waiting_on": [],
- "updated": "2026-12-16T01:25Z",
- "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
+ "state": "Paused for the move to cl-8. Live: Site__Health__Platform dev 072870b. Review branches pr1-studio 036464f and sg-obs ab67a81 passed review, await Semgrep. Hand-over in restart.md.",
+ "waiting_on": [
+  {
+   "what": "Semgrep attestation of 072870b..036464f and 036464f..ab67a81",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-16T01:42Z"
+  },
+  {
+   "what": "prices and commercial terms",
+   "who": "Dinis",
+   "since": "2026-12-15T22:52Z"
+  }
+ ],
+ "updated": "2026-12-16T01:52Z",
+ "title": "⏸️ paused for move to cl-8"
 }
