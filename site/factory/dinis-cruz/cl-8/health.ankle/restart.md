@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T20:10Z: code review is cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); scan cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM). local-nav af7f2fe..a02ad3a (cg-1 PR #4): programme.dev gen 2 FINAL (2a2b122, 70dc252; AK-R2 closed), with cl-8.security now; then land and close #4.
 - 2026-12-16T20:05Z: dev af7f2fe. In review: local-nav af7f2fe..307acef (cg-1 PR #4; programme.dev, then security); land, close #4 with a pointer.
 - 2026-12-16T19:45Z: dev af7f2fe (padel live; PR #3 closed). Only open item: cg-1 PR #4 after the hub's #4 lands.
 - 2026-12-16T19:15Z: dev d61be2f; visit counting live. Next: port cg-1 PR #3 (padel; see now.md for the label and frame rules), then PR #4 after the hub's #4 lands. Close each PR with a pointer after landing.

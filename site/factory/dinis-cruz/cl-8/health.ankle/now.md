@@ -3,6 +3,10 @@
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
+## 2026-12-16T20:10Z
+- local-nav: programme.dev gen 2 FINAL af7f2fe..a02ad3a (AK-R2: header padding 3.5rem under 1100px; measured 0px overlap at 1099/960/850/390/320). Sent to cl-8.security.
+- Code review moves to cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr.
+
 ## 2026-12-16T20:05Z
 - Hub #4 landed (Site__Health 924e835). Ported cg-1 PR #4 as cl-8.health.ankle/local-nav af7f2fe..307acef: 54b1f9a squash (four pages regenerated with the PR's builder over dev's files), 307acef fixes (family files from 924e835, family.json 85464596...; local menu = my entry, with an agreement test; /padel/ header; "from a generated visual concept"; docstring; Note-AN-4). 36 tests, check.sh, signer check, Chromium clean. With programme.dev gen 2.
 - Flagged to the conductor: the hub's health-family.css comment names a product (line 36); hub's call.
