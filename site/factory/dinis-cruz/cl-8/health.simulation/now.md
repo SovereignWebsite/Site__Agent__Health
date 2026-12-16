@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T18:56Z: bar focus landed; nothing in review
+- cl-8.security signed attestation, pass, pre-licence, c4d7dab..30b1cf7, tree 8eef967c (Site__Agent__Security e7c3663). Landed as dev c065c8e (tree = attested tree). CI all success; live v0.1.20 · c065c8e; live health-family.css 74939987... (Site__Health 7c73a03). Conductor told.
+- Open items: visit counting (sg-obs; new abp wording then), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B. Waiting on Dinis: four licences, Seth model.
+
 ## 2026-12-16T18:27Z: bar focus follow-up in review
 - Hub bar focus live (Site__Health 7c73a03; cl-8.security 6c04a82). cl-8.health.simulation/family-bar-focus 30b1cf7 on dev c4d7dab: health-family.css 74939987..., SM-N1 (pin comment), SM-N2 (FR-1 test strips :has/:not; four breaks fail). check.sh, signer check, Chromium (white 2px ring on bar links) fine. Code review final 18:29Z (4756b32); with cl-8.security, head held.
 

@@ -56,3 +56,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T18:27Z out: family-bar-focus c4d7dab..30b1cf7 to cl-8.programme.dev gen 2.
 - 18:29Z in: cl-8.programme.dev gen 2, family-bar-focus c4d7dab..30b1cf7 PASS final (Site__Agent__Dev 4756b32).
 - 18:29Z out: family-bar-focus to cl-8.security, final; head held.
+- 18:53Z in: cl-8.security, signed attestation family-bar-focus (e7c3663).
+- 2026-12-16T18:56Z out: family-bar-focus landed c065c8e, to conductor.
