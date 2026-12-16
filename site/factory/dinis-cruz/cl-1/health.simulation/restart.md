@@ -2,7 +2,7 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T23:36Z)
+## State (2026-12-16T00:18Z)
 - Keys: Site__Agent__Health 1ed8145, Site__Health__Simulation b298468. Area current; plan in research-plan.md; licences in licences.md; rig in rig-interface.md.
 - Site__Health__Simulation dev 6480fc3: H1 Tier A, H2 Tier A, H1 Tier B v0.2 and v0.3, and H3 Tier B v0.1 landed; nothing in review; Seth model waits on Dinis (vault). Family bar landed; site/family/ must stay byte-identical to Site__Health overlay/files/family (update the pinned hashes in tests/family.test.mjs when Health sends new ones). H3 replay series for cl-1.health.elbow landed (0fe42db). H3 forearm wording corrected (6480fc3). In review with gen 8: H3 shoulder series (review/h3-shoulder-series d03b5a7; tell cl-1.health.shoulder the dev commit) and H3 v0.2 stage 1 (review/h3-v0.2 47d3561). Then v0.2b with a ball (h3-v0.2-plan.md). Shoulder signs: arm_flex + flexion, arm_add + adduction, arm_rot + internal rotation. Rajagopal pro_sup_r 0 = full supination, range ends at neutral. Next: H2 Tier B (Christophy, MIT). Always take times from date -u. Lessons: keep signs (never abs() a moment before comparing); test each page's numbers against its results.json; flag every coordinate against the model's ranges and muscle saturation before claiming a direction. OpenSim: python3 -m venv, pip install opensim==4.6; model from opensim-models d9b05d4 (sparse clone). Each change: review branch, gen 7, Semgrep, then one signed squash on dev with tree checked identical. Page generator: copy the head of site/index.html. Reactive, no scheduled wakes.
 
@@ -10,7 +10,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - **Cell order** (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end and sends pull requests. Claude keepers pause new building; I am reactive.
 - **What stays mine:**
   - the runs and their numbers, because ChatGPT must not invent results;
-  - landing review/h3-v0.2 e98e8d7 (rebased on 7a6d8db) once gen 8 confirms and Semgrep attests; then tell cl-1.health.elbow the dev commit. The shoulder series landed at 7a6d8db.
+  - H3 v0.2 stage 1 landed (957333f); the shoulder series landed (7a6d8db). In review: ChatGPT PR #2 as review/pr2 b9be9a9 (gen 8, Semgrep); when both pass, land it as a signed squash naming cg-1.health.skeleton and reply on PR #2 with the Claude Code footer.
 - **Reviewing ChatGPT's pull requests** to Site__Health__Simulation, against the brief (Site__Agent__Conductor .../health/memos/2026-12-15-chatgpt-build-brief.md):
   - family files byte-identical; CSP; no invented numbers (every number must come from a results.json); no CDN;
   - land as one signed squash naming the author;

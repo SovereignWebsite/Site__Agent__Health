@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 7a6d8db; review/h3-v0.2 e98e8d7 (rebased; gen 8 passed d56689f); https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev 957333f; review/pr2 b9be9a9 (ChatGPT PR #2 merged with keeper fixes); https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Paused (cell order). The shoulder series landed (7a6d8db); Shoulder keeper told. H3 v0.2 stage 1 rebased to e98e8d7: waiting for gen 8 to confirm and Semgrep to attest 7a6d8db..e98e8d7, then land.",
+ "state": "Paused for new building (cell order). H3 v0.2 stage 1 landed (957333f); Elbow keeper told. Reviewing ChatGPT PR #2 (review/pr2 b9be9a9): gen 8 and Semgrep asked (it adds a script, mode.mjs).",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -63,16 +63,16 @@
    "since": "2026-12-15T23:10Z"
   },
   {
-   "what": "confirmation that the pass carries to rebased review/h3-v0.2 e98e8d7",
+   "what": "review of PR #2 as review/pr2 b9be9a9",
    "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-15T23:39Z"
+   "since": "2026-12-16T00:18Z"
   },
   {
-   "what": "Semgrep attestation of 7a6d8db..e98e8d7",
+   "what": "Semgrep attestation of 957333f..b9be9a9",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:39Z"
+   "since": "2026-12-16T00:18Z"
   }
  ],
- "updated": "2026-12-15T23:39Z",
+ "updated": "2026-12-16T00:18Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
