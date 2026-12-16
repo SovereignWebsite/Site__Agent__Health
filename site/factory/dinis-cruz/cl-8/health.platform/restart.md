@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T03:19Z: sg-obs branch a92544f..de5ee7d waits on the cb4d6b9 override and Dinis's answer on abp.json's "tracking" line. Review order: programme.dev final first, then cl-8.security on the same head; never move a head under a running scan.
 - 2026-12-16T03:14Z: tracking decided (go live). Next after the override: cl-8.health.platform/sg-obs a92544f..8ea386a, signer check locally, then both reviewers, then land.
 - 2026-12-16T03:05Z: 🔴 Site__Health__Platform dev a92544f (PL-R1 merge) is refused by the signer check (cb4d6b9 based before my key reached dev); live still 0ddf686. Waiting for an infra override (IaC org/signer-overrides.json) or Dinis's word to reset dev. Do not push to Platform dev until cleared. Always branch from current dev.
 - 2026-12-16T02:56Z: LIVE Site__Health__Platform dev 0ddf686 (pr1-studio landed; both cl-8 passes). In review: cl-8.health.platform/pl-r1 036464f..cb4d6b9. PR #1 to close with a pointer (conductor, or me with Dinis's word). sg-obs ab67a81 held for the tracking decision.

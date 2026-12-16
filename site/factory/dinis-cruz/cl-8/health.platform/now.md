@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T03:19Z
+- Counting branch cl-8.health.platform/sg-obs now a92544f..de5ee7d: 818ad93 CLAUDE.md "no tracking" replaced (conductor 03:18Z, citing Dinis ~03:12:57Z); de5ee7d /privacy/ names utm_source too (from cl-8.programme.dev's Elbow/Shoulder review). "No person's data is used or kept" is not on Platform. site/policy/abp.json "add a server, cookies or tracking" left for Dinis's answer (conductor put wording to him); counting lands only after that and the cb4d6b9 override.
+- Review order from now (cl-8.security via conductor 03:22Z): code review first, marked final; then send the same head to cl-8.security and do not move it until it replies; wording fixes after an attestation go as a short second range.
+
 ## 2026-12-16T03:14Z
 - Tracking decided: Dinis, ~03:12:57Z in cl-8.health.conductor's session, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg-obs no longer held.
 - Rebuilt on current dev as review branch cl-8.health.platform/sg-obs, a92544f..8ea386a (from ab67a81, credited): plain summary added to /privacy/; "no tracking" removed from /policy/ and /start/. check.sh passes. To send to both reviewers once the cb4d6b9 override clears and the local signer check passes. Flagged to my conductor: the repository's CLAUDE.md still says "no tracking" (not edited).
