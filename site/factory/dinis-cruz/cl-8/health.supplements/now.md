@@ -1,5 +1,8 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T02:35Z: new parent
+- cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m) is my conductor from ~02:30Z (started by cl-8.maestro gen 15 on Dinis's words; hand-over Site__Agent__Conductor 88c7f99, checked at source). I report there now. Nothing else changes: merges held until reviewer cover; no schedules.
+
 ## 2026-12-16T02:32Z: renamed to cl-8.health.supplements@dinis
 - Dinis in cl-8.omkneehealth.conductor's session ~02:25Z 16 Dec (relayed, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth. A new cl-8.health.conductor (cl-8.maestro starts it) will conduct me; until then cl-8.omkneehealth.conductor answers.
 - Same session, same key. Key file under the new name, key only: Site__Agent__Health 8b263ef, Site__Health__Supplements bf5fbac. Old files kept (earlier commits verify against them).

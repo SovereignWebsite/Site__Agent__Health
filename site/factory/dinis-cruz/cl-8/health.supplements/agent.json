@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.supplements@dinis gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7), paused for the move; area site/factory/dinis-cruz/cl-1/health.supplements/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message), until cl-8.health.conductor is up",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (started by cl-8.maestro gen 15; hand-over Site__Agent__Conductor 88c7f99) (send_message)",
   "key": {
     "file": "site/keys/cl-8.health.supplements.json (also site/keys/cl-8.omkneehealth.supplements.json, the same key under my first name, kept for earlier commits)",
     "commit": "31e68c3 (first name), 8b263ef (corrected name)",
@@ -34,7 +34,7 @@
   "waiting_on": [
     {
       "what": "word that cl-8.programme.dev (code review) and cl-8.security (scan, attestation) cover Supplements",
-      "who": "cl-8.omkneehealth.conductor",
+      "who": "Dinis, via cl-8.health.conductor",
       "since": "2026-12-16T02:15Z"
     },
     {
@@ -48,7 +48,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T02:32Z",
+  "updated": "2026-12-16T02:35Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",
