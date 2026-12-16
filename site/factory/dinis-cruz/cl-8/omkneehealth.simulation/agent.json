@@ -30,11 +30,11 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
-  "state": "set up; first checks next",
+  "state": "first checks done; waiting on the conductor for the cl-8 reviewers",
   "waiting_on": [
     {"what": "conductor's word that cl-8.programme.dev and cl-8.security cover Simulation; no merge to dev until then", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
     {"what": "four model licence choices (cl-1 licences.md: Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model)", "who": "Dinis", "since": "2026-12-15T19:32Z"},
     {"what": "Seth shoulder model needs a SimTK login (download into a vault)", "who": "Dinis", "since": "2026-12-15T20:46Z"}
   ],
-  "updated": "2026-12-16T02:30Z"
+  "updated": "2026-12-16T02:40Z"
 }

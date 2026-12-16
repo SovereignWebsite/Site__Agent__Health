@@ -1,5 +1,13 @@
 # cl-8.omkneehealth.simulation@dinis: now
 
+## 2026-12-16T02:40Z: first checks (no change)
+- Live https://simulation.health.sovereignweb.site serves v0.1.14 · d5d6838 = dev; the home page and /runs/h3-v0.2/ match my local build except the version strip (stamped at deploy). CI on d5d6838: build, signers, deploy, tag all success.
+- `bash tools/check.sh` passes on dev (tests included) and on review/h3-v0.2c 55522f1 (75 tests, fail 0, all checks).
+- Branches: review/h3-v0.2b (2d6751f) sits on 88f5f08; review/h3-v0.2c (55522f1) is stacked on it. dev moved only by my key commit, so both apply cleanly. 18 files, all new (sim/h3_v02b, sim/h3_v02c, run pages, tests).
+- ChatGPT: no open PRs; cg-1-health-simulation/health-studio is PR #2's head (closed, landed as fa04ca2); stale review/* branches are already landed.
+- Open items still hold: visit counting (sg-obs); SIM-7, SIM-8; v0.2c follow-ups; H2 Tier B; four licences and the Seth model wait on Dinis.
+- Asked my conductor whether I may send v0.2b and v0.2c to cl-8.programme.dev and cl-8.security now.
+
 ## 2026-12-16T02:30Z
 - Started by cl-8.omkneehealth.conductor gen 1 (start prompt Site__Agent__Conductor 82938ca, section simulation). Title 🟣 then 🟢 once this area is pushed.
 - Key: signing sha256:cbe8c0935e4abcb3; Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (straight to dev; Signers passed there).
