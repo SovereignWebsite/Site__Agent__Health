@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.omkneehealth.simulation@dinis",
+  "account": "cl-8",
+  "cell": "OmKneeHealth",
+  "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
+  "at": "2026-12-16T02:30Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "417ad43", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 417ad43", "out": "cl-8.omkneehealth.simulation@dinis"}, "note": "Title: 🟣 ▶️ 🧪 cl-8.omkneehealth.simulation@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU", "path": "site/factory/dinis-cruz/cl-8/omkneehealth.simulation/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.omkneehealth.simulation.json", "commit": "417ad43"}, "note": "signing sha256:cbe8c0935e4abcb3; same key in Site__Health__Simulation d5d6838 (Signers workflow success there)."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "417ad43"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Health__Simulation", "commit": "d5d6838"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/omkneehealth.simulation/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

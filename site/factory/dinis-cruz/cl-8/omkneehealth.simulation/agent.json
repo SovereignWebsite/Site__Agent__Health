@@ -1,0 +1,40 @@
+{
+  "agent": "cl-8.omkneehealth.simulation@dinis",
+  "name": "cl-8.omkneehealth.simulation",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Simulation (simulation.health.sovereignweb.site), part of OmKneeHealth: a 'what if' lab that runs hypotheses on a digital reference body",
+  "role": "Keeper of Site__Health__Simulation in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
+  "started": "2026-12-16T02:16Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca, section simulation"
+  },
+  "predecessor": "cl-1.health.simulation@dinis gen 1 (session_018yvwtLfC9K3Ht8zFUAApiQ), paused for the move; area site/factory/dinis-cruz/cl-1/health.simulation/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.simulation.json",
+    "commit": "417ad43",
+    "site_copy_commit": "Site__Health__Simulation d5d6838",
+    "signing_fingerprint": "sha256:cbe8c0935e4abcb3",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Health__Simulation dev, through review branches cl-8.omkneehealth.simulation/<topic> (attached with push 2026-12-16T02:17Z)"
+    ],
+    "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
+  },
+  "state": "set up; first checks next",
+  "waiting_on": [
+    {"what": "conductor's word that cl-8.programme.dev and cl-8.security cover Simulation; no merge to dev until then", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
+    {"what": "four model licence choices (cl-1 licences.md: Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model)", "who": "Dinis", "since": "2026-12-15T19:32Z"},
+    {"what": "Seth shoulder model needs a SimTK login (download into a vault)", "who": "Dinis", "since": "2026-12-15T20:46Z"}
+  ],
+  "updated": "2026-12-16T02:30Z"
+}
