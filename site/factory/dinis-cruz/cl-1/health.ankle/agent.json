@@ -34,25 +34,25 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Paused for new building. Site__Health__Ankle dev 6ed0d2c: character 0.1.0 builder and record, whole-CSP test, vault public-read line. characters/ankle/0.1.0/ released in health-ankle-assets (375e29c36510); live on Skeleton at /cast/characters/ankle/0.1.0/ (Skeleton 0daf431), the cast's first released character. ChatGPT PR #1 (viewer) passed gen 8 at fa864d3; waits on Semgrep, then a signed squash; AK-5 follows.",
+ "state": "Paused for new building. Site__Health__Ankle dev 6ceac4b: ChatGPT PR #1 (ankle viewer) landed as signed squash 3e8b58b; note in docs/to-cg-1.md. Ankle 0.1.0 live on Skeleton. Family roll-out on review/family-3b60e77 81629d7 (rebased onto PR #1, /viewer/ added). Next: AK-5.",
  "waiting_on": [
   {
-   "what": "Quick pass of review/family-3b60e77 07e48be (family files from Site__Health 3b60e77, font-src)",
+   "what": "gen 8 look at 81629d7 and Semgrep of 6ceac4b..81629d7 (family roll-out)",
    "who": "cl-1.google.dev gen 8; cl-1.security.semgrep",
-   "since": "2026-12-16T00:46Z"
+   "since": "2026-12-16T01:14Z"
   },
   {
-   "what": "Semgrep of ChatGPT PR #1 a55e8e2..fa864d3",
-   "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-16T00:08Z"
+   "what": "Close GitHub PR #1 (landed as 3e8b58b): acts in Dinis's name",
+   "who": "cl-1.health.conductor gen 2 or Dinis",
+   "since": "2026-12-16T01:14Z"
   },
   {
-   "what": "character.mjs (built by ChatGPT under the cell order); then ChatGPT's viewer switches to the live cast character",
+   "what": "character.mjs (ChatGPT); then the viewer switches to the live cast character",
    "who": "ChatGPT (cg-1), via cl-1.health.skeleton",
    "since": "2026-12-16T00:57Z"
   }
  ],
- "updated": "2026-12-16T00:57Z",
+ "updated": "2026-12-16T01:14Z",
  "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

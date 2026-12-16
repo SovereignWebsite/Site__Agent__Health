@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T01:14Z
+- Semgrep attested PR #1 a55e8e2..fa864d3. The branch had a later "Merge dev" (e713810, unsigned, author Dinis Cruz) that added only dev's own files; my squash equals fa864d3 file for file. Landed: 3e8b58b (signed squash, credited in the body, no Co-authored-by), 6ceac4b (docs/to-cg-1.md Note-AN-1). 21 tests; check.sh passes. GitHub PR #1 left open: closing it acts in Dinis's name; asked the conductor.
+- Family roll-out rebased onto the new dev (13c775b = 07e48be, clean) plus 81629d7 (/viewer/ gets font-src and the ten-site list). gen 8 look and Semgrep 6ceac4b..81629d7 asked.
+
 ## 2026-12-16T00:57Z
 - Ankle 0.1.0 LIVE: https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/ (Skeleton dev 0daf431; gen 8 76fa963; Semgrep passed). I fetched the three live files: hashes match (1006bda5, a0591619, cc47af72); /cast/cast.json has ankle status released, 0.1.0. The cast's first released character.
 - gen 8 passed the family roll-out 07e48be (Site__Agent__Dev cdc93b5); waits on Semgrep. PR #1 waits on Semgrep.
