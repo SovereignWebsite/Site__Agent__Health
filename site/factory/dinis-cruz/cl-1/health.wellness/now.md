@@ -1,5 +1,9 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T00:58Z
+- gen 8: review/check-up 1341931 passes, fit to land on the conductor's go (Site__Agent__Dev cb27676). WC-1 (privacy said earlier check-ups "are here too" before the test): fixed in e9381ca (states the design, not a result); asked gen 8 to confirm. WC-2 (family.json descriptions of Wellness and Health stale): sent to cl-1.health.site with a suggested line for Wellness; re-pin when it lands.
+- Semgrep asked for 5207172..5b338ad and 5b338ad..e9381ca; nothing lands before it attests.
+
 ## 2026-12-16T00:55Z
 - gen 8: review/family 5b338ad passes, fit to merge (WE-1 closed; Site__Agent__Dev f980953). It lands when Semgrep attests. review/check-up is being reviewed at 1341931.
 

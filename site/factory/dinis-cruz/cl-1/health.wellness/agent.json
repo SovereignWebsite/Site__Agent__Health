@@ -34,15 +34,15 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Check-up move: step 1 on review/family 5b338ad, steps 2 and 3 on review/check-up 1341931 (e2a9c63 plus docs/test-signin.md), both in review. Landing e2a9c63 turns sign-in on: only on the conductor's go with a fictional tester ready.",
+ "state": "Check-up move: review/family 5b338ad passed by gen 8; review/check-up e9381ca passed by gen 8 at 1341931 (WC-1 fix to confirm). Both wait on Semgrep; review/check-up then lands only on the conductor's go with Dinis testing.",
  "waiting_on": [
   {
-   "what": "Review of review/check-up at 1341931 (review/family 5b338ad passed, f980953)",
+   "what": "Confirm e9381ca (WC-1 fix) on review/check-up",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T00:55Z"
+   "since": "2026-12-16T00:58Z"
   },
   {
-   "what": "Semgrep of 5207172..5b338ad and 5b338ad..e2a9c63",
+   "what": "Semgrep of 5207172..5b338ad and 5b338ad..e9381ca",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
    "since": "2026-12-16T00:53Z"
   },
@@ -52,7 +52,7 @@
    "since": "2026-12-16T00:55Z"
   }
  ],
- "updated": "2026-12-16T00:55Z",
+ "updated": "2026-12-16T00:58Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }
