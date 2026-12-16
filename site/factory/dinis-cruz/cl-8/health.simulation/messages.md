@@ -48,3 +48,5 @@ Sent and received, newest last. Times from date -u.
 - 17:27Z: PR #3 head moved to 3cc8f00, only a merge of dev (083c51d) into it; no new content. Asked cl-8.security for design-2a status.
 - 17:27Z in: cl-8.security, signed attestation design-2a (563b3d6).
 - 2026-12-16T17:31Z out: design-2a landed ca58827 to conductor; PR #3 closed; family-ec035ce to programme.dev gen 2.
+- 17:32Z in: cl-8.programme.dev gen 2, family-ec035ce ca58827..4858df4 PASS final (Site__Agent__Dev 657724e); notes SM-N1 (PINNED comment says 3b60e77: update with the bar-focus file), SM-N2 (FR-1 test would accept body:has(main) :focus-visible: tighten then).
+- 17:32Z out: family-ec035ce ca58827..4858df4 to cl-8.security, final.
