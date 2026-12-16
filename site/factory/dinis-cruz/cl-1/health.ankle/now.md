@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T01:16Z
+- Conductor closed GitHub PR #1 with a pointer (send it PR numbers to close). gen 8 passed the family roll-out 6ceac4b..81629d7; waits on Semgrep.
+- AK-5 on review/ak5 ad6f506: buildJoints and applyPose in ankle-rig.mjs, used by the page; tested with the vendored three (6 bones x 7 poses against posePoint) and the page's slider order; gen 8's mutations and three more fail; the posed page is pixel-identical to dev. (A stray git stash first left the commit empty; restored before the real commit; stash list empty.) Review and Semgrep asked.
+
 ## 2026-12-16T01:14Z
 - Semgrep attested PR #1 a55e8e2..fa864d3. The branch had a later "Merge dev" (e713810, unsigned, author Dinis Cruz) that added only dev's own files; my squash equals fa864d3 file for file. Landed: 3e8b58b (signed squash, credited in the body, no Co-authored-by), 6ceac4b (docs/to-cg-1.md Note-AN-1). 21 tests; check.sh passes. GitHub PR #1 left open: closing it acts in Dinis's name; asked the conductor.
 - Family roll-out rebased onto the new dev (13c775b = 07e48be, clean) plus 81629d7 (/viewer/ gets font-src and the ten-site list). gen 8 look and Semgrep 6ceac4b..81629d7 asked.
