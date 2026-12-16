@@ -44,13 +44,8 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "counting landed (dev 92d6c37, live v0.1.10); family files branch with cl-8.security",
+  "state": "live v0.1.11 (dev 295d4fb): design, counting and family files landed. Next: cg-1 PR #3 after the hub PR #4 lands",
   "waiting_on": [
-    {
-      "what": "Semgrep scan and attestation of cl-8.health.shoulder/family-bar-focus-2 92d6c37..33637e6 (final)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T18:42Z"
-    },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
       "who": "Dinis, via cl-8.health.conductor",
@@ -68,7 +63,7 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T19:05Z",
+  "updated": "2026-12-16T19:12Z",
   "reviewers_now": {
     "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
     "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"
