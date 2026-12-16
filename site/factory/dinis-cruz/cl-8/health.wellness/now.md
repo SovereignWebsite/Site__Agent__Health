@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:00Z
+- Hub TN-1 (via programme.dev and the conductor): answered cl-8.health.site (session_015gaHdb8BwL5yunyNuBVroz). Now: Wellness's menu in family.json stays as it is ("Check-up" to Health's /check-up/, Start here, Use with your AI). After check-up lands: links Start a check-up /google/, How it works /how-it-works/, Privacy /privacy/, clinic unchanged (as Health's menu and Wellness's check-up masthead). I tell the hub the landed commit when check-up lands.
+
 ## 2026-12-16T19:55Z
 - cl-8.programme.dev gen 2: PASS, FINAL for check-up-2 9ea1c2f..f3a3be2 (Site__Agent__Dev ec50821).
 - Conductor ~19:00Z: do not land a home that loses the designed look; carry it onto the check-up home myself. Done in b3a5a81 on check-up-2: PR #2's hero in overlay/pages/check-up.html (google-login door kept), the sync links guide.css and sets header.mast.guide-head on the home only, guide.css's Motion Lab block in the dark generator's own-block form (the generated sheet had turned it back to light), .cta band excluded from guide.css link/h2 rules (axe contrast). 58 tests, check.sh (axe clean both themes); signer 7 accepted. Sent f3a3be2..b3a5a81 to cl-8.programme.dev; then cl-8.security for 9ea1c2f..b3a5a81.

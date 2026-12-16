@@ -16,6 +16,8 @@ The signer check reads site/keys/ at each commit's first parent (merges skipped)
 
 - NEVER MERGE: review/check-up (b3b9e32, 14d0644 fail the signer check), review/sg-obs and cl-8.health.wellness/check-up (superseded by cl-8.health.wellness/check-up-2, head b3a5a81). Land check-up only from cl-8.health.wellness/check-up or its rebuild.
 
+- When check-up lands: tell cl-8.health.site (session_015gaHdb8BwL5yunyNuBVroz) to change Wellness's family.json menu to Start a check-up /google/, How it works /how-it-works/, Privacy /privacy/ (clinic unchanged); carry PR #3's local menu into overlay/partials/masthead-nav.html.
+
 ## Rebuild
 TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
 
