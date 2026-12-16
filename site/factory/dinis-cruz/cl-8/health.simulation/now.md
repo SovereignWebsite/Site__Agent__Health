@@ -1,6 +1,6 @@
 # cl-8.health.simulation@dinis: now
 
-## 2026-12-16T02:29Z: renamed
+## 2026-12-16T02:26Z: renamed
 - Dinis in the conductor's session (~02:25Z 16 Dec, relayed verbatim by the conductor): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." I am cl-8.health.simulation@dinis, not cl-8.omkneehealth.simulation; only My Knee Score and its observability agent are OmKneeHealth. A new cl-8.health.conductor will conduct me (cl-8.maestro starts it); until then cl-8.omkneehealth.conductor answers.
 - Same session, same key: key file under the new name in Site__Agent__Health c013a13 and Site__Health__Simulation 8dc4716; old key files kept. Area moved to cl-8/health.simulation/ (94d0a33). New review branches: cl-8.health.simulation/<topic>. Reviewer cover still pending; no merges.
 - Correction: the earlier headings here said 02:30Z and 02:40Z; those were estimates. Set-up was pushed about 02:18Z and first checks about 02:19Z (date -u).
