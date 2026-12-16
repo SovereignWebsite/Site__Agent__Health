@@ -1,4 +1,9 @@
-# cl-8.omkneehealth.site@dinis: now
+# cl-8.health.site@dinis: now
+
+## 2026-12-16T02:29Z: renamed cl-8.health.site@dinis (same session, same key); new conductor
+- Dinis, ~02:25Z in cl-8.omkneehealth.conductor's session (relayed by it, and in its hand-over, Site__Agent__Conductor 88c7f99, read): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth; I am cl-8.health.site@dinis.
+- Key file under the new name, same key: site/keys/cl-8.health.site.json, here 1a02025 and in Site__Health b997935; the old cl-8.omkneehealth.site.json files stay (earlier commits verify against them). Area moved from cl-8/omkneehealth.site/ to cl-8/health.site/; index entry and title updated.
+- New conductor: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro; I report to it from now. Nothing else changes: no merge until reviewer cover is confirmed. The review branch keeps its name cl-8.omkneehealth.site/family-2a-hub; new branches are cl-8.health.site/<topic>.
 
 ## 2026-12-16T02:27Z: review branch cl-8.omkneehealth.site/family-2a-hub prepared (conductor's go, 02:23Z); not sent for review
 - Site__Health ef636f0 (cg-1 41de2e8 squashed unchanged, credited) and ab56232 (fixes F1 teal bar, F2 no ::before, F3 hub-only rules to overlay/files/assets/health-site.css, F5 regions above the figure; test on every .health-sites rule, failing on 41de2e8 and passing here; sync at 329ab10 regenerated site copies, dark sheet and template.json; F1 to F5 for ChatGPT in docs/to-cg-1.md, F4 left for its next PR).

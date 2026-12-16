@@ -114,10 +114,10 @@
           "path": "/factory/dinis-cruz/cl-8/health.simulation/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.site@dinis",
+          "agent": "cl-8.health.site@dinis",
           "account": "cl-8",
-          "project": "Health hub: health.sovereignweb.site, part of OmKneeHealth; How are you feeling today?, Digital Me and the check-up, records in the person's own Drive; family.json for the health family (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.site)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.site/agent.json"
+          "project": "Health hub: health.sovereignweb.site, the hub of the health family; How are you feeling today?, Digital Me and the check-up, records in the person's own Drive; family.json for the health family (keeper, under cl-8.health.conductor; took over from cl-1.health.site)",
+          "path": "/factory/dinis-cruz/cl-8/health.site/agent.json"
         },
         {
           "agent": "cl-8.health.supplements@dinis",
