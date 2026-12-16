@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev fa04ca2 (ChatGPT PR #2 landed); review/family-v2 18fc2d6 (rebased); https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev 88f5f08 (family roll-out landed, after ChatGPT PR #2 fa04ca2); https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Paused for new building. ChatGPT PR #2 landed (fa04ca2) and closed with a comment. Family roll-out rebased to 18fc2d6: gen 8 to confirm, Semgrep to attest.",
+ "state": "Paused for new building. ChatGPT PR #2 landed (fa04ca2) and closed with a comment. Family roll-out landed (88f5f08). Nothing in review.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -51,23 +51,8 @@
    "what": "Seth shoulder model: SimTK download needs a login (an account I cannot create); choose an alternative or provide the file through a vault",
    "who": "Dinis (put by cl-1.health.conductor 20:46Z): download into a vault",
    "since": "2026-12-15T20:46Z"
-  },
-  {
-   "what": "Semgrep attestations of 957333f..434d195 (PR #2) and 957333f..ce1b354 (family)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-16T00:46Z"
-  },
-  {
-   "what": "confirmation for rebased review/family-v2 18fc2d6",
-   "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-16T01:06Z"
-  },
-  {
-   "what": "Semgrep attestation of fa04ca2..18fc2d6",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-16T01:06Z"
   }
  ],
- "updated": "2026-12-16T01:06Z",
+ "updated": "2026-12-16T01:24Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }

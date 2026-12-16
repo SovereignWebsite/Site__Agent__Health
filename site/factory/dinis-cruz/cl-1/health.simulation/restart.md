@@ -10,7 +10,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - **Cell order** (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end and sends pull requests. Claude keepers pause new building; I am reactive.
 - **What stays mine:**
   - the runs and their numbers, because ChatGPT must not invent results;
-  - H3 v0.2 stage 1 landed (957333f); the shoulder series landed (7a6d8db). ChatGPT PR #2 landed (fa04ca2) and closed with a comment. In review: family roll-out from Site__Health 3b60e77 (review/family-v2 18fc2d6). ChatGPT credit goes in the commit body ('From cg-1.health.skeleton@dinis PR #N'), never in a Co-authored-by trailer.
+  - H3 v0.2 stage 1 landed (957333f); the shoulder series landed (7a6d8db). ChatGPT PR #2 landed (fa04ca2) and closed with a comment. Family roll-out from Site__Health 3b60e77 landed (88f5f08). Nothing in review. ChatGPT credit goes in the commit body ('From cg-1.health.skeleton@dinis PR #N'), never in a Co-authored-by trailer.
 - **Reviewing ChatGPT's pull requests** to Site__Health__Simulation, against the brief (Site__Agent__Conductor .../health/memos/2026-12-15-chatgpt-build-brief.md):
   - family files byte-identical; CSP; no invented numbers (every number must come from a results.json); no CDN;
   - land as one signed squash naming the author;

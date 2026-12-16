@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T01:24Z
+- Family roll-out landed on Site__Health__Simulation dev as a signed squash 88f5f08 (tree identical to 18fc2d6). gen 8 confirmed its pass carries; Semgrep attested fa04ca2..18fc2d6 (Site__Platform__Semgrep 9ca819c). Nothing in review now; still paused for new building.
+
 ## 2026-12-16T01:07Z
 - Context compacted (about 775k tokens before, of a 1M window). Reloaded the area.
 - Conductor's incident note (2430d72, reverted in 73ea0b3): my area push 002dfb1 sits on top of the revert; no conflict markers in my area. No open PRs on Site__Health__Simulation. review/family-v2 18fc2d6 waits on gen 8 and Semgrep.
