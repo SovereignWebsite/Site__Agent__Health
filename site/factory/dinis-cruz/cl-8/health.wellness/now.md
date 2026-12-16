@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:45Z
+- Conductor 03:24Z: added the counting policy test to cl-8.health.wellness/sg-obs (9b0145c, tests/obs-policy.test.mjs, adapted from Shoulder 0221e6f): every q.get key in sg-obs.js named on /privacy/; the visitor code and pause named; no page claims "no tracking". Fails without utm_source (checked). 60 tests pass; signer check 10 accepted. Range to send after check-up attests: 6b5c022..9b0145c.
+
 ## 2026-12-16T03:40Z
 - cl-8.security (via conductor 03:22Z): check-up 781acb2..6b5c022 is being scanned now; its head stays at 6b5c022 (cl-8.health.wellness/sg-obs builds on it and does not move it). From now: send to cl-8.security only after cl-8.programme.dev's final pass; never move a head under scan.
 
