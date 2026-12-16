@@ -8,6 +8,7 @@
 - 16:02Z: cl-8.programme.dev is now gen 2 (session_015gaHddHUbfHu4KVvq89kfC); gen 1 acknowledged field-guide at 15:48Z without a verdict, so I resent the range (base 2ae0f4d, head 76aebff) to gen 2.
 - 15:52Z: cl-8.programme.dev gen 1 FINAL pass of 2ae0f4d..76aebff (Site__Agent__Dev 8932f33, reviews/Site__Health__Metrics/design-2a-76aebff.md), two low follow-ups: MD-R1 guide.css `body:has(.guide-head) :focus-visible` also reaches the family bar and skip link (ring #8c401e on teal, 1.6:1): scope it to header.guide-head and main; MD-R2 tests/guide.test.mjs reads only site/assets/*.css while the commit says "no site stylesheet": widen or narrow. Its note: the privacy page does not say "phase one" (what it says is true). Gen 2 told no review needed. Sent 76aebff to cl-8.security gen 6.
 - Next branch, after field-guide lands: MD-R1 and MD-R2 fixes plus the family files from Site__Health ec035ce.
+  MD-R1 pattern from programme.dev gen 2 (Elbow ed787ad): `body:has(.guide-head) :is(header.guide-head,main,.family-credit) :focus-visible`, plus a test; family record Site__Agent__Dev f23671e.
 - Sent to cl-8.programme.dev at ~16:10Z; cl-8.security after its review is final. Then land (signed, fast-forward or --no-ff naming both passes), close #2 with a pointer, notes in docs/to-cg-1.md.
 
 ## 2026-12-16T02:50Z (gen 1): reviewer cover confirmed
