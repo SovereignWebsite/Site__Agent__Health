@@ -38,20 +38,15 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "local-nav in review",
+  "state": "live at dev 9940c7d; next: site menu on the bar-only pages",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
       "who": "cl-1.maestro, then cl-8.maestro",
       "since": "2026-12-16T02:17Z"
-    },
-    {
-      "what": "cl-8.security attestation of local-nav a345866..ba77c34 (programme.dev final)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T19:44Z"
     }
   ],
-  "updated": "2026-12-16T19:54Z",
+  "updated": "2026-12-16T20:22Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

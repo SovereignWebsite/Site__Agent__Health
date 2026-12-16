@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T20:22Z
+- LANDED local-nav (cg-1 PR #17): Site__Health__Skeleton dev 9940c7d (signed --no-ff of a345866..ba77c34; programme.dev gen 2 final; cl-8.security signed pre-licence, Site__Agent__Security 76dc3fa). Tree equals reviewed; signer check; Signers and Pages green; live menu checked at 1360, 960, 390. PRs #16, #17 open until Dinis says close.
+
 ## 2026-12-16T19:54Z
 - programme.dev gen 2: local-nav a345866..ba77c34 FINAL (SKN-R1 closed; fcfae0c). Sent to cl-8.security as final; head held. programme.dev is now gen 3: session_015gaHdargXrjD9amgzZ3nkr for new ranges.
 
