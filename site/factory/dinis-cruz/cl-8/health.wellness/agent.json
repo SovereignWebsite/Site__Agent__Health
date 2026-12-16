@@ -31,12 +31,12 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "design: cl-8.health.wellness/design-2a-fr1 a20446b (cg-1 PR #2 + W2-1, W2-2, FR-1), code review FINAL for 781acb2..a20446b; with cl-8.security; lands first. check-up: cl-8.health.wellness/check-up 6b5c022, code review passed, scan dropped (to be rebuilt on dev after design-2a, then reviewed and rescanned), needs Dinis's sign-in test; must be rebuilt on dev after the design lands. sg-obs: cl-8.health.wellness/sg-obs 027b609 ready (abp.json line per Dinis 17:25Z), lands after check-up. Later: WC-R4, WC-R5",
+  "state": "design LANDED (dev 58e0b15, live v0.1.9). Next: family files (waiting for the hub's bar-focus version), then check-up rebuilt on dev with the look in overlay/ (needs both reviewers and Dinis's sign-in test), then sg-obs (027b609, rebuilt on check-up). Later: WC-R4, WC-R5",
   "waiting_on": [
     {
-      "what": "signed attestation of design-2a-fr1 781acb2..a20446b",
-      "who": "cl-8.security gen 6",
-      "since": "2026-12-16T16:22Z"
+      "what": "the hub's notice of the bar-focus family files (health-family.css 74939987...)",
+      "who": "cl-8.health.site via cl-8.health.conductor",
+      "since": "2026-12-16T16:14Z"
     },
     {
       "what": "signed attestation of 781acb2..6b5c022",
@@ -54,7 +54,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T17:35Z",
+  "updated": "2026-12-16T17:50Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

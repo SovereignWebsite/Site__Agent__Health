@@ -1,5 +1,11 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T17:50Z: design LANDED
+- cl-8.security gen 6: signed attestation PASS, pre-licence, 781acb2..a20446b, tree a25d7918 (Site__Agent__Security 563b3d6, attestations/Site__Health__Wellness/781acb2-a20446b.json sha256 c62203c6..., .sig bd5b665d...; checked at source; one accepted WARNING in the test's own regex).
+- Landed: Site__Health__Wellness dev 58e0b15, signed --no-ff merge of cl-8.health.wellness/design-2a-fr1 naming both passes. Signers and Pages green; live v0.1.9 · 58e0b15; live Chromium 1360 light and 390 dark clean (teal bar, white links, no generated text, no errors).
+- PR #2 closed with a pointer comment (issuecomment-7779779936). Reported to the conductor.
+- Next: family files (wait for the hub's bar-focus notice, health-family.css 74939987...), then check-up rebuilt on 58e0b15 with the look moved into overlay/ (WD-R2, WD-R4, dark sheet), then sg-obs 027b609 rebuilt on it.
+
 ## 2026-12-16T17:38Z
 - Conductor 17:37Z: keep the order (design, family files, check-up rebuilt, sg-obs); no seed-page counting port unless Dinis asks. cl-8.security gen 6 is handing over; gen 7 (cl-8.maestro starts it) takes the queue in order; session id to follow. Heads held: design-2a-fr1 a20446b.
 
