@@ -1,5 +1,11 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T17:32Z
+- LANDED PR #2 port: Site__Health__Platform dev d2b76e0 (signed --no-ff of cl-8.health.platform/field-guide a92544f..819843d; tree identical to the attested 7eb69821). Code review cl-8.programme.dev gen 2 final PASS (Site__Agent__Dev 38d1ed0); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security 24ac41a; signature verified). Signers and Pages success; live serves the new home (verify-live 39 files). PR #2 closed with a pointer. Conductor told.
+- In review: cl-8.health.platform/pl-r2 819843d..6337ae3 (PL-R2 wider bar test, PL-R3 focus ring off the bar): code review final PASS (c912881); sent to cl-8.security.
+- Counting branch cl-8.health.platform/sg-obs updated: Dinis's abp.json wording (~17:25Z, "use the proposed abp.json wording on every site") in abp.json and quality.mjs (6b4b98c); sg-obs v1.4.1 from Site__Template__Observability f393b7a (9a68f2e). To rebuild on dev after pl-r2 and the family-files copy.
+- Family files: wait for the hub's notice of the 7c1ca90 version (bar focus ring), then one branch.
+
 ## 2026-12-16T15:49Z: unblocked
 - Signer override for cb4d6b9 read at source (SovereignWebsite__IaC dev 5e36473, org/signer-overrides.json; Dinis merged #19). Re-ran Signers 49706859122 and Pages 49706859055 on dev a92544f: both success; live serves a92544f (PL-R1 visible on /proof/, verify-live matches). Title 🟢.
 - PR #2 (cg-1, brief 2a, a0017c2) goes before counting (conductor 15:45Z). Read-only review against the target design (Site__Agent__Maestro family-overview.jpg) and the hub's family-2a-hub lessons (Site__Health ec035ce). Ported on branch cl-8.health.platform/field-guide, a92544f..819843d: 8fb31e1 squash (credited), ef2be13 fix (family bar no longer restyled: F1, F2; tests/family-bar.test.mjs; arrow), 819843d docs/to-cg-1.md. check.sh passes; 4/4 site tests; signer check offline passes (SIGNERS_LOCAL=1 with SIGNERS_KEYS_FILE and SIGNERS_OVERRIDES_FILE from an IaC dev clone). Sent to cl-8.programme.dev; cl-8.security after its final verdict, same head. Then land, close #2 with a pointer.

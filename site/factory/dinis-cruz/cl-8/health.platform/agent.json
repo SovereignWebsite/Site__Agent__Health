@@ -31,12 +31,17 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (read)"
   },
-  "state": "live at Site__Health__Platform dev a92544f; PR #2 port in review",
+  "state": "live at Site__Health__Platform dev d2b76e0 (PR #2 port); pl-r2 with cl-8.security",
   "waiting_on": [
     {
-      "what": "review of cl-8.health.platform/field-guide a92544f..819843d (PR #2 port)",
-      "who": "cl-8.programme.dev, then cl-8.security",
-      "since": "2026-12-16T15:49Z"
+      "what": "cl-8.security attestation of cl-8.health.platform/pl-r2 819843d..6337ae3",
+      "who": "cl-8.security",
+      "since": "2026-12-16T17:32Z"
+    },
+    {
+      "what": "the hub's notice of family files at Site__Health 7c1ca90",
+      "who": "cl-8.health.site via cl-8.health.conductor",
+      "since": "2026-12-16T17:32Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -44,6 +49,6 @@
       "since": "2026-12-15T23:00Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T15:49Z",
+  "updated": "2026-12-16T17:32Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }
