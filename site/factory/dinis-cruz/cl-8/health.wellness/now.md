@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:50Z
+- Hub's cut-over family.json prepared and held: Site__Health cl-8.health.site/wellness-cutover-family 96ba7c6 (on 924e835); checked: Wellness menu and about correct; family.json sha256 c464d249a6f8372d... (hub confirms the landed hash). Lands on the conductor's go and my word; then I copy it into check-up-2.
+
 ## 2026-12-16T20:45Z
 - Conductor: hub #4 landed (Site__Health 924e835, family.json 85464596...); go for PR #3's seed-only port. Built cl-8.health.wellness/nav-3, head 9ef209c on dev 9ea1c2f: b5b85c7 = PR #3 unchanged; 9ef209c = P3-1 licence wording, P3-2 docstring, P3-3 menu from landed family.json + family.json 924e835 pinned + menu test, P3-4 build_local.py on header.top only; docs/to-cg-1.md notes. 8 tests, check.sh pass; Chromium clean; signer 2 accepted. Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after. Check-up-2 held: the conductor has put the sign-in test order to Dinis.
 
