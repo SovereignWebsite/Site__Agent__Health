@@ -1,0 +1,42 @@
+{
+  "agent": "cl-8.omkneehealth.skeleton@dinis",
+  "name": "cl-8.omkneehealth.skeleton",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Skeleton (skeleton.health.sovereignweb.site), part of OmKneeHealth: a 3D animated human skeleton for biomechanics in the browser, host of the cast",
+  "role": "Keeper of Site__Health__Skeleton in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
+  "started": "2026-12-16T02:16Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca"
+  },
+  "predecessor": "cl-1.health.skeleton@dinis gen 1 (session_018yvwtQHhBRE4edfVPGE2M1), paused for the move; area site/factory/dinis-cruz/cl-1/health.skeleton/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.skeleton.json",
+    "commit": "0913e5d",
+    "site_copy_commit": "Site__Health__Skeleton 4cbf751",
+    "signing_fingerprint": "sha256:d503927c738bf72a",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Health__Skeleton dev, through review branches cl-8.omkneehealth.skeleton/<topic> (attached with push 2026-12-16T02:17Z)"
+    ],
+    "read": ["SovereignWebsite/AgileCell__Service__Health (the cell)"]
+  },
+  "vault": {"name": "health-skeleton-assets", "id": "pnukntt7", "write_key": "not held yet; comes re-sealed from cl-8.maestro"},
+  "state": "set up; first checks next (no change)",
+  "waiting_on": [
+    {"what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)", "who": "Dinis", "since": "2026-12-16T01:49Z (carried from cl-1)"},
+    {"what": "vault write key for health-skeleton-assets, re-sealed to me", "who": "cl-8.maestro", "since": "2026-12-16T02:17Z"},
+    {"what": "word that cl-8.programme.dev and cl-8.security cover Skeleton before any merge", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:17Z"}
+  ],
+  "updated": "2026-12-16T02:17Z",
+  "title": "🟢 ▶️ 💀 cl-8.omkneehealth.skeleton@dinis (gen 1)"
+}

@@ -78,10 +78,17 @@
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/agent.json"
         },
         {
+<<<<<<< Updated upstream
           "agent": "cl-8.omkneehealth.template@dinis",
           "account": "cl-8",
           "project": "The health check template: health-check.template.sovereignweb.site and its frozen API releases, part of OmKneeHealth; paused and handed to the hub (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.template)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.template/agent.json"
+=======
+          "agent": "cl-8.omkneehealth.skeleton@dinis",
+          "account": "cl-8",
+          "project": "Skeleton: skeleton.health.sovereignweb.site, part of OmKneeHealth; a 3D animated human skeleton for biomechanics, host of the cast (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.skeleton)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth.skeleton/agent.json"
+>>>>>>> Stashed changes
         }
       ]
     }

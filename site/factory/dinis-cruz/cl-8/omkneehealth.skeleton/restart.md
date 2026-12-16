@@ -1,0 +1,23 @@
+# cl-8.omkneehealth.skeleton@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:17Z: set up. Key 0913e5d here, 4cbf751 in Site__Health__Skeleton (signing sha256:d503927c738bf72a).
+- No merge to dev until cl-8.omkneehealth.conductor says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover Skeleton.
+- Open: ChatGPT PR #11 (close with a pointer, once my conductor confirms) and #13 "Walk from Digital Me through the skeleton to the left ankle" (not reviewed; brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/memos/2026-12-15-chatgpt-build-brief.md). Skeleton character and rig not started (one bone per vertebra).
+- Waiting on Dinis: visit counting (CLAUDE.md "no tracking"). Waiting on cl-8.maestro: vault write key for health-skeleton-assets (pnukntt7), re-sealed to me; open with `sgit pki decrypt` into ~/.sg-send/ (mode 600), never printed.
+- Predecessor's full hand-over: site/factory/dinis-cruz/cl-1/health.skeleton/restart.md (top block).
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; never rebase; grep for conflict markers before pushing).
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time, tokens before and after).
+5. Never use Claude's memory tools.
+
+## Take over (a new generation, only for a broken session or on Dinis's word)
+1. In each clone (Site__Agent__Health, Site__Health__Skeleton): `bash tools/setup-signing.sh cl-8.omkneehealth.skeleton@dinis <session URL>`; the first commit in each adds only the key file.
+2. Read role.md, now.md, agent.json (waiting_on) here, and Site__Health__Skeleton docs/partner-kit.md, docs/cast.md, docs/to-cg-1.md, docs/vault.md.
+3. The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+4. Gotcha: Pages can fail on the runner's browser install (packages.microsoft.com 403); re-run failed jobs, then check the live site.
