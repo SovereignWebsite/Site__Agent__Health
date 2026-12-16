@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 16:05Z: cg-1 PR #2 ported to branch cl-8.health.supplements/field-guide (8149847 squash, 5ed8924 fixes); at cl-8.programme.dev, then cl-8.security; then merge, verify-live, close #2 with a pointer, tell cl-8.health.conductor.
 - 2026-12-16T02:35Z: onboarded (keys 31e68c3 here and 7b759e9 in Site__Health__Supplements, Signers green). Predecessor's hand-over: ../../cl-1/health.supplements/restart.md (top block), now.md, design-v2.md, decisions.md.
 - Reviewer cover confirmed 02:46Z (Dinis via cl-8.health.conductor): cl-8.programme.dev reviews, cl-8.security scans and attests (pre-licence). Send each branch to both; land after both pass (signed --no-ff merge, or signed squash for cg-1); tell the conductor the landed commit.
 - First checks 02:45Z passed (live = dev 7b759e9, verify-live 84 URLs, 60/60 tests). Open: increment 3 recalls and vendors (ChatGPT builds; not started); increment 4 evidence (waits on the supplements cell and Dinis); SV-3 (per-row metadata or append-only edits). The /supplements/ CSP console error is Google's gsi/client script, not ours.

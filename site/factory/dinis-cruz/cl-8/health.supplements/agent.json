@@ -30,8 +30,13 @@
       "SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.health.supplements/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "onboarded; reviewer cover confirmed (02:46Z); no review branch open; idle until there is work",
+  "state": "reviewing cg-1 PR #2 (branch cl-8.health.supplements/field-guide 5ed8924, at cl-8.programme.dev)",
   "waiting_on": [
+    {
+      "what": "code review of cl-8.health.supplements/field-guide bf5fbac..5ed8924, then the cl-8.security scan",
+      "who": "cl-8.programme.dev, then cl-8.security",
+      "since": "2026-12-16T16:05Z"
+    },
     {
       "what": "whether the Supplement Stack demo's product notes may be public",
       "who": "Dinis (decisions first)",
@@ -43,7 +48,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T02:50Z",
+  "updated": "2026-12-16T16:05Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",
