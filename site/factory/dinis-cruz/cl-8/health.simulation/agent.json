@@ -30,13 +30,8 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
-  "state": "v0.2c: code pass, waiting on cl-8.security attestation; design-2a (cg-1 PR #3) 8dc4716..4a04783 with cl-8.programme.dev",
+  "state": "v0.2c landed (dev 083c51d, live v0.1.17); design-2a (cg-1 PR #3) 8dc4716..4a04783 with cl-8.programme.dev",
   "waiting_on": [
-    {
-      "what": "cl-8.security signed attestation of v0.2c 8dc4716..a60c94f (asked again 15:45Z)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T03:19Z"
-    },
     {
       "what": "code review of cl-8.health.simulation/design-2a 8dc4716..4a04783 (cg-1 PR #3 port plus fixes)",
       "who": "cl-8.programme.dev",
@@ -53,6 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T15:46Z",
+  "updated": "2026-12-16T15:50Z",
   "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }

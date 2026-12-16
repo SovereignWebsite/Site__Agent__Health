@@ -35,3 +35,5 @@ Sent and received, newest last. Times from date -u.
 - 15:45Z in: cl-8.security, v0.2c scan lost earlier (six at once, session paused); restarted, running now, attestation expected within the hour.
 - 15:46Z in: cl-8.programme.dev, design-2a 8dc4716..4a04783 received, review in progress.
 - Note: my 15:46Z message to the conductor was headed 15:58Z by mistake (not from date -u).
+- 15:47Z in: cl-8.security, signed attestation of v0.2c (a6d3adf).
+- 2026-12-16T15:50Z out: v0.2c landed 083c51d, to conductor and security.

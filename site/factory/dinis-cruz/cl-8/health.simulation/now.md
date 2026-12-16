@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T15:50Z: v0.2c landed
+- cl-8.security signed attestation, pass, pre-licence, 8dc4716..a60c94f, tree 990896d3 (Site__Agent__Security a6d3adf). Landed as a signed --no-ff merge: Site__Health__Simulation dev 083c51d (tree equal to the attested tree), naming both passes. CI all success; live v0.1.17 · 083c51d, /runs/h3-v0.2c/ 200. Conductor and security told.
+- Next: design-2a (PR #3) code review, then security, then land and close #3 with a pointer.
+
 ## 2026-12-16T15:46Z: woke on the conductor's 15:45Z message
 - v0.2c: no attestation from cl-8.security yet (none under Site__Agent__Security attestations/ for Simulation); asked again 15:45Z. Head a60c94f unchanged.
 - cg-1 PR #3 (opened 02:36Z, after my 02:21Z check; missed): ported as cl-8.health.simulation/design-2a. 77adfe2 = PR head 9fcaa4b squashed unchanged onto 8dc4716; 4a04783 fixes S3-1 (guide.css restyled the teal family bar and generated "Sovereign " text; removed, as hub F1/F2) and S3-2 (list markup), with tests/guide-style.test.mjs. check.sh, signer check and Chromium (1360 light, 390 dark) clean. Sent to cl-8.programme.dev; security after its final. Close #3 with a pointer after landing.
