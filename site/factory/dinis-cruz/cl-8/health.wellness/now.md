@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T16:20Z
+- cl-8.security: had not started Wellness; took it out of its queue. Once cl-8.programme.dev confirms FR-1, send 781acb2..a20446b marked FINAL (front of its queue). Matches the conductor's 16:10Z rule (not yet with security: fold the fix in).
+
 ## 2026-12-16T16:18Z
 - cl-8.programme.dev gen 2: FR-1 (low; gen 1's pass stands; Site__Agent__Dev f23671e): guide.css's bare body:has(.guide-head) :focus-visible ringed the family bar's links in rust (~1.6:1 on teal). Fixed in a20446b on cl-8.health.wellness/design-2a-fr1 (stacked on 1da75da, so the head sent to cl-8.security is untouched): scoped as Elbow ed787ad, plus a test that fails on 1da75da. 7 tests, check.sh pass; signer 3 accepted. Sent 1da75da..a20446b to gen 2 for a final; told cl-8.security to scan 781acb2..a20446b if not started, else 1da75da..a20446b as a second range. Land from design-2a-fr1.
 
