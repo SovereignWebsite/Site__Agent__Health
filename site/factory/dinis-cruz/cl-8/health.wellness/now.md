@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:00Z
+- cl-8.programme.dev gen 2: PASS, FINAL for nav-3 9ea1c2f..9ef209c (Site__Agent__Dev 8e904eb), WN-R1 low (credit menu over For clinics at 960 on admin, agents, start) and a UTF-8 note. Not yet with cl-8.security, so folded in: 12a60bf (padding-top 3.5rem below 1100px; encoding='utf-8'); Chromium 5 pages x 6 widths: no overlap after (three before). Sent 9ef209c..12a60bf for a final; then 9ea1c2f..12a60bf to cl-8.security.
+
 ## 2026-12-16T20:52Z
 - Hub: the held cut-over branch now also removes a product name from a comment in health-family.css (60eaf7b). At the cut-over copy BOTH family.json (c464d249...) and health-family.css (cacf305f2d064d68...) into check-up-2 (overlay/files/family/ and site/family/), pins moved; health-family.mjs unchanged. The hub confirms the landed hashes.
 
