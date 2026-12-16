@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T20:24Z
+- menu-everywhere 9940c7d..a88e712: a slim Skeleton strip under the family bar on the app-header pages (atlas, atlas-01, plan, family, padel), built by tools/build_local.py; test extended; checked in Chromium. Sent to programme.dev gen 3.
+
 ## 2026-12-16T20:22Z
 - LANDED local-nav (cg-1 PR #17): Site__Health__Skeleton dev 9940c7d (signed --no-ff of a345866..ba77c34; programme.dev gen 2 final; cl-8.security signed pre-licence, Site__Agent__Security 76dc3fa). Tree equals reviewed; signer check; Signers and Pages green; live menu checked at 1360, 960, 390. PRs #16, #17 open until Dinis says close.
 
