@@ -38,14 +38,14 @@
  "state": "Paused for new building; reviewing ChatGPT's PRs. Site__Health__Shoulder dev 94d8850, live over HTTPS. Waiting on Semgrep for review/family-csp 530dfa7 and review/viewer-v0.1 69293e5 (gen 8 passed), then ChatGPT PR #1 squash review/cg1-pr1 9c9e521 (gen 8 and Semgrep).",
  "waiting_on": [
   {
-   "what": "Semgrep attestation 94d8850..530dfa7, 530dfa7..69293e5, 69293e5..9c9e521",
+   "what": "Semgrep attestation 94d8850..530dfa7, 530dfa7..69293e5, 69293e5..d744a85",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-16T00:02Z"
   },
   {
-   "what": "gen 8 review of review/cg1-pr1 69293e5..9c9e521 (ChatGPT PR #1)",
+   "what": "gen 8 quick look at review/cg1-pr1 9c9e521..d744a85 (9c9e521 passed, ea981a7)",
    "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-16T00:02Z"
+   "since": "2026-12-16T00:09Z"
   },
   {
    "what": "family files version (hub A3, family.json 06db6865) and hashes",
@@ -58,7 +58,7 @@
    "since": "2026-12-15T23:23Z"
   }
  ],
- "updated": "2026-12-16T00:02Z",
+ "updated": "2026-12-16T00:09Z",
  "title": "⏸️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",
