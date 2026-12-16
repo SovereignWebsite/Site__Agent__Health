@@ -32,8 +32,8 @@
   "state": "family-bar-focus 9ffc930..2b7a026 (family files 7c73a03, FR-1, MD-R2) with cl-8.programme.dev gen 2; live v0.1.24 at a562e34",
   "waiting_on": [
     {
-      "what": "code review of family-bar-focus 9ffc930..2b7a026, then cl-8.security",
-      "who": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), then cl-8.security gen 6",
+      "what": "cl-8.security scan and attestation of family-bar-focus 9ffc930..2b7a026 (code review passed, Site__Agent__Dev 4756b32)",
+      "who": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
       "since": "2026-12-16T18:40Z"
     },
     {
@@ -42,5 +42,5 @@
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
     }
   ],
-  "updated": "2026-12-16T18:40Z"
+  "updated": "2026-12-16T18:45Z"
 }

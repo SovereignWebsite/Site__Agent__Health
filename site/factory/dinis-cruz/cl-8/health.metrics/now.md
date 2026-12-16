@@ -2,6 +2,8 @@
 
 ## 2026-12-16T18:40Z (gen 1): family files and FR-1 in review
 
+- cl-8.programme.dev gen 2: PASS, FINAL of 9ffc930..2b7a026 (Site__Agent__Dev 4756b32, reviews/Site__Health__Metrics/family-bar-focus-2b7a026.md). Note MT-N1, no action: the FR-1 test splits on commas inside :is() and would accept `body:has(main) :focus-visible`; Simulation's 30b1cf7 strips :has()/:not() first, for a stricter version later. Sent to cl-8.security gen 6.
+
 - Conductor 18:28Z: the hub's bar focus is live (Site__Health 7c73a03; cl-8.security 6c04a82); health-family.css 74939987... supersedes 7317dc5a.
 - Review branch cl-8.health.metrics/family-bar-focus, 9ffc930..2b7a026 (one commit): site/family/ byte for byte from 7c73a03 (only health-family.css changes), pins moved; FR-1/MD-R1 focus rule scoped as Elbow ed787ad, with a test that fails on a562e34; MD-R2 test reads every own stylesheet. npm test 77/77, check.sh passed, signer check locally passes 2b7a026. Sent to cl-8.programme.dev gen 2 ~18:40Z; cl-8.security after it is final.
 
