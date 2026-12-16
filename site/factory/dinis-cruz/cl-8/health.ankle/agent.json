@@ -38,12 +38,12 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 6ad6183 (design-2a live; PR #2 closed). Fixes in review; then family; then sg-obs with Dinis's abp wording.",
+ "state": "Site__Health__Ankle dev 0d045f5 (design-2a and its fixes live). Family in review; then sg-obs v1.4.1.",
  "waiting_on": [
   {
-   "what": "Review of design-2a-fixes 6ad6183..92f9653 (AD-R1..R3, FR-1)",
+   "what": "Review of family-ec035ce 0d045f5..d1201f2",
    "who": "cl-8.programme.dev gen 2, then cl-8.security",
-   "since": "2026-12-16T17:38Z"
+   "since": "2026-12-16T18:07Z"
   },
   {
    "what": "Hub's bar focus ring family file (Site__Health 7c1ca90) to fold into family-ec035ce",
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T17:40Z",
+ "updated": "2026-12-16T18:08Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

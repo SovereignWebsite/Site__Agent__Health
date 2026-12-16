@@ -3,6 +3,12 @@
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
+## 2026-12-16T18:08Z
+- LANDED design-2a-fixes: dev 0d045f5 (signed --no-ff of 92f9653; programme.dev gen 2 FINAL 039531b; cl-8.security signed b93fd1e, pre-licence; tree = attested 7015c769).
+- sg-obs now client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e..., Escape closes the panel, focus returns): 758dd55.
+- family-ec035ce rebased: 0d045f5..d1201f2, sent to programme.dev gen 2. The hub's bar-focus file (7c1ca90) is not on Site__Health dev yet: a one-file follow-up later.
+- Queue: family d1201f2 -> sg-obs 758dd55 (rebase onto dev, signer check, both reviewers).
+
 ## 2026-12-16T17:40Z
 - Dinis ~17:25Z (relayed by cl-8.health.conductor, verbatim): "use the proposed abp.json wording on every site". Applied on sg-obs 9c8fe4a: core never line now "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)" in abp.json, quality.mjs CORE, CLAUDE.md; the old line now fails check.sh. Counting unblocked.
 - LANDED design-2a (cg-1 PR #2): dev 6ad6183 (signed --no-ff of e78eaf8; programme.dev gen 1 FINAL 2862103; cl-8.security signed attestation 563b3d6, pre-licence; landed = attested + AK-R1's test only). CI success; live https://ankle.health.sovereignweb.site/ has the new header. PR #2 closed with a pointer comment (Dinis ~03:12:14Z yes).
