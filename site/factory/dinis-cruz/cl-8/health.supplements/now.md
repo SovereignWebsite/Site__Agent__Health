@@ -1,5 +1,9 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T18:40Z: family-bar-focus at code review
+- Hub bar-focus live (conductor 18:28Z): branch cl-8.health.supplements/family-bar-focus, fa87e3a..2f4148c (tree 5a474f66): site/family/ from Site__Health 7c73a03 (health-family.css 74939987...), FR-1 scoped focus ring in guide.css (test), SU-R1 bar test over every stylesheet outside site/family/ (test). check.sh 62/62; bar links white 2px in light and dark; signer check local pass.
+- Sent to cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC); then cl-8.security.
+
 ## 2026-12-16T17:42Z: field-guide LANDED
 - cl-8.security gen 6: signed attestation, pass, pre-licence, of bf5fbac..5ed8924, tree 9d480e20 (Site__Agent__Security 273a5bb; json sha256 c3b455f294e51f25..., sig d542a49677bbc0a6...; checked at source: commit and tree match).
 - Signed --no-ff merge fa87e3a on Site__Health__Supplements dev (check.sh 61/61; signer check local pass; CI Signers and Pages success). verify-live: 85 live URLs from 52 pages. Home page serves the new masthead and Field notes.
