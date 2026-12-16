@@ -6,7 +6,8 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - 2026-12-16T02:20Z: onboarded gen 1 (keys af328b6 here and 9dca988 in Site__Health, Signers green on both).
 - Live at hand-over (16 Dec 02:20Z): Site__Health dev 706333f (hub A1 to A3, ten-site family.json 06db6865, footer platform links, template API v0.9 at 329ab10, sg-obs v1.4.0 with the visitor id). Agent access, its demo and doctor sharing off.
 - Reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c): code review cl-8.programme.dev (gen 2, session_015gaHddHUbfHu4KVvq89kfC since 16 Dec ~16:00Z; gen 1 was session_015gaHddYgPjLynyU1ku7kua), scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM; pre-licence). Send each branch to both myself; one branch at a time; land only after both pass; tell cl-8.health.conductor the landed commit.
-- Then: cl-8.health.site/abp-counting 2b7fe24 (abp.json core line on Dinis's ~17:25Z word; quality.mjs is IaC-seeded, flagged for infra).
+- Then: cl-8.health.site/abp-counting 2b7fe24 (abp.json core line on Dinis's ~17:25Z word; infra: no refresh risk).
+- Then: cl-8.health.site/sg-obs-141 75745ce (sg-obs client v1.4.1, sha256 00243a8e...).
 - After it: cl-8.health.site/bar-focus 7c1ca90 (white focus ring on the family bar; new family hash 74939987... to every keeper once landed).
 - Next branch: cl-8.health.site/privacy-no-signin b997935..52df75a (programme.dev passed, final; cl-8.security scanning b997935..f44b0a0, then f44b0a0..52df75a as a second range; never move a head under a scan) (privacy page: what this browser keeps without sign-in); send to both reviewers once family-2a-hub lands.
 - cg-1's field-guide-motion-lab moved on to 17a604f (brand.svg, licence file, 10 CSS lines): review separately before taking it.

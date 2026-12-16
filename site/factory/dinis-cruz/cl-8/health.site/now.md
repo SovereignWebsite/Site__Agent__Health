@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T17:30Z: sg-obs v1.4.1 prepared (sg-obs-141 75745ce), queued fourth
+- cl-8.infra (via the conductor): quality.mjs is not a managed seed file; no refresh risk. cl-8.security stays gen 6; my privacy ranges are next after Platform.
+- Site__Health cl-8.health.site/sg-obs-141 75745ce on ec035ce: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e...4223) byte for byte; test pin, config.js and overlay/README.md updated; CSP unchanged ('self'). Chromium: Escape closes the panel, focus returns. check.sh 56/56.
+- Queue: privacy-no-signin (cl-8.security), bar-focus, abp-counting, sg-obs-141.
+
 ## 2026-12-16T17:27Z: abp.json core line prepared (abp-counting 2b7fe24), queued third
 - Dinis, ~17:25Z in cl-8.health.conductor's session (relayed): "use the proposed abp.json wording on every site". Site__Health cl-8.health.site/abp-counting 2b7fe24 on ec035ce: abp.json and quality.mjs CORE now "add a server or cookies, or tracking beyond the visit counting described at /privacy/#counting (a random visitor code, nothing identifying)"; CLAUDE.md and policy/index.html match. check.sh 56/56. Flagged: quality.mjs is IaC-seeded; the seed needs the same line.
 - Queue: privacy-no-signin (waiting on cl-8.security; no attestation yet at 2026-12-16T17:27Z), then bar-focus, then abp-counting.
