@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T01:39Z
+- gen 8: review/sg-obs a869cf4 passes, fit to land after review/check-up (Site__Agent__Dev 0314de4). All three branches now passed by gen 8; all wait on Semgrep.
+
 ## 2026-12-16T01:38Z
 - cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo): Dinis said yes to sg-obs for Wellness with Health's settings; config at Site__Template__Observability df8d134 (vault mhtfzv6w, key sha256:224a30dce69b1531), client v1.4.0. Built review/sg-obs a869cf4 on top of review/check-up: client byte for byte, config made as Health's, Health's privacy counting text word for word with Wellness's edits, seed pages by hand, Health's five counting tests adapted. 58 pass; check.sh passes; locally no errors and nothing sent. Asked gen 8 and Semgrep (e9381ca..a869cf4). Landing order: review/family, review/check-up (conductor's go, Dinis tests), review/sg-obs; then tell cl-1.observability the live commit.
 

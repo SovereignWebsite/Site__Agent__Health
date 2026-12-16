@@ -34,13 +34,8 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Check-up move: review/family 5b338ad and review/check-up e9381ca passed by gen 8; review/sg-obs a869cf4 (counting) in review. All wait on Semgrep; check-up lands on the conductor's go with Dinis testing, then sg-obs.",
+ "state": "Check-up move: review/family 5b338ad, review/check-up e9381ca and review/sg-obs a869cf4 all passed by gen 8; all wait on Semgrep. Check-up lands on the conductor's go with Dinis testing, then sg-obs.",
  "waiting_on": [
-  {
-   "what": "Review of review/sg-obs a869cf4",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T01:38Z"
-  },
   {
    "what": "Semgrep of 5207172..5b338ad, 5b338ad..e9381ca, e9381ca..a869cf4",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
@@ -52,7 +47,7 @@
    "since": "2026-12-16T00:54Z"
   }
  ],
- "updated": "2026-12-16T01:38Z",
+ "updated": "2026-12-16T01:39Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }
