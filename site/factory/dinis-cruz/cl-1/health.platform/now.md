@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-16T02:22Z
+- Paused. Semgrep passed sg-obs 036464f..ab67a81 after its rescan. Both review branches now have both passes; held for the cl-8 keeper (conductor ~02:13Z: do not land while paused).
+
 ## 2026-12-16T02:12Z
 - Paused. Semgrep: PR #1 port 072870b..036464f PASS (074b388); sg-obs 036464f..ab67a81 reviewed, rescan running. Nothing landed while paused; restart.md updated.
 
