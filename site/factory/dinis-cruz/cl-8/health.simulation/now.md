@@ -55,6 +55,6 @@
 - Taken over from cl-1 (all on Site__Health__Simulation; nothing landed after the pause):
   - review/h3-v0.2b 2d6751f: inconclusive; passed on cl-1 (no Semgrep). Needs a fresh cl-8 pass.
   - review/h3-v0.2c 55522f1 (stacked on v0.2b): fit with a caveat (sizes are upper bounds; direction is the robust part). Unreviewed. The start prompt's "H3 v0.2c approved, not run" is out of date: the predecessor ran it at 02:13Z.
-  - Open: visit counting (sg-obs), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B.
+  - Open: visit counting (sg-obs), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B. When counting is turned on: abp.json, quality.mjs and CLAUDE.md take the new core line (Dinis ~17:25Z via the conductor).
 - No merge to dev until my conductor says the cl-8 reviewers cover Simulation.
 - Next: first checks (live site against dev, check.sh and tests, open items), report to my parent.

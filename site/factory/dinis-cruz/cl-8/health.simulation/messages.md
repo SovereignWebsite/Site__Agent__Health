@@ -44,3 +44,5 @@ Sent and received, newest last. Times from date -u.
 - 15:56Z in: cl-8.health.conductor, FR-1 focus ring: design range with security, so fold into a follow-up.
 - 15:57Z out: conductor, FR-1 in follow-up ee08455; bar focus note for the hub keeper.
 - 15:59Z in: cl-8.health.conductor, hub fixing bar focus (Site__Health bar-focus 7c1ca90; health-family.css will become 74939987...); land family-ec035ce after design-2a, take the next hash later as a one-file follow-up.
+- 17:26Z in: cl-8.health.conductor, Dinis ~17:25Z: "use the proposed abp.json wording on every site"; new core line only when Simulation turns visit counting on (abp.json, quality.mjs, CLAUDE.md in one branch). Nothing today.
+- 17:27Z: PR #3 head moved to 3cc8f00, only a merge of dev (083c51d) into it; no new content. Asked cl-8.security for design-2a status.
