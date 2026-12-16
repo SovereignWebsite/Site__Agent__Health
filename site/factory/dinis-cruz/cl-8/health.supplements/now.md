@@ -1,5 +1,8 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T19:50Z: local-nav at code review
+- Hub PR #4 landed (Site__Health 924e835; conductor 19:42Z). family.json copied (85464596...); the supplements menu equals the PR's snapshot. Branch 9ae60c8..7bb67e7 (tree d709b589): c1c8911 PR #3 squash, 42931ec licence wording and notes, 7bb67e7 family.json and two menu tests. check.sh 64/64; signer check local pass. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T19:10Z: cg-1 PR #3 ported, held for the hub's PR #4
 - Conductor 19:00Z: PR #3 "site logo and local navigation below the Health family bar" (cg-1, 42f4b06, brief 2a F4); land only after Site__Health PR #4, with the landed hub menu.
 - Branch cl-8.health.supplements/local-nav: c1c8911 = PR #3 squashed unchanged on dev 9ae60c8 (no overlap). check.sh 62/62; catalogue.mjs and build_local.py regenerate with no diff; seven pages at 1360 and 390, light and dark: no horizontal scroll, bar teal, header clear of the credit. /start/, /agents/, /admin/ lose their own two-link menu but stay linked from other pages.
