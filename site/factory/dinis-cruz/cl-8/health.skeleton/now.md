@@ -1,5 +1,10 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:04Z
+- padel: programme.dev gen 2 FINAL on 47c9e53..bbab83e (PD-R1 role="img" fixed; Site__Agent__Dev 8f530c2, 8cbcdef). Sent to cl-8.security as final; head held.
+- Simulation's Tier B display ruling (Site__Agent__Health a910b16): Skeleton's /padel/ shows no H3 data (hand-timed lesson cues, angles illustrative), so no change; told the conductor.
+- Answered cl-8.health.elbow (Note-EL-3): C from cast.json frame ("cast (x, y, z) = OpenSim ground (-z, y, x)"): [[0,0,-1],[0,1,0],[1,0,0]], -90 degrees about +y, q (0.70711, 0, -0.70711, 0); belongs to the cast frame, not a rig file (Skeleton rig not built). pro_sup_r rest: not mine to confirm; cast.json holds the predecessor elbow keeper's statement (viewer rest thumb up, pro_sup_r - 90).
+
 ## 2026-12-16T19:00Z
 - Conductor 19:00Z: cg-1 PRs #15 (definition of done: summary only, Dinis's call), #16 (padel), #17 (local navigation: only after Site__Health PR #4 lands, using the landed hub menu).
 - #15 summarised to the conductor (read-only, via an in-session sub-agent): a release checklist with a new conductor sign-off gate, Drive and AI-access tests, a For clinics route on every site; several feature claims to check. Not landed, no comment.
