@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T17:27Z: abp.json core line prepared (abp-counting 2b7fe24), queued third
+- Dinis, ~17:25Z in cl-8.health.conductor's session (relayed): "use the proposed abp.json wording on every site". Site__Health cl-8.health.site/abp-counting 2b7fe24 on ec035ce: abp.json and quality.mjs CORE now "add a server or cookies, or tracking beyond the visit counting described at /privacy/#counting (a random visitor code, nothing identifying)"; CLAUDE.md and policy/index.html match. check.sh 56/56. Flagged: quality.mjs is IaC-seeded; the seed needs the same line.
+- Queue: privacy-no-signin (waiting on cl-8.security; no attestation yet at 2026-12-16T17:27Z), then bar-focus, then abp-counting.
+
 ## 2026-12-16T16:25Z: never merge cl-8.omkneehealth.site/family-2a-hub
 - NEVER MERGE Site__Health branch cl-8.omkneehealth.site/family-2a-hub (head efef8e4): its parent lacks site/keys/cl-8.health.site.json, so the signer check would refuse it. Its content landed as ec035ce. Not deleted (needs Dinis's word). Conductor's check (16:30Z): live = ec035ce; only 5dfff17 and 854f4e9 carry the old trailer on dev, both under the IaC override (5e36473).
 - Before each merge: check every new commit's Agent: trailer against the key files in its parent (privacy-no-signin sits on b997935; bar-focus on ec035ce).
