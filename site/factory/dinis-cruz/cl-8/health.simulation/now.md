@@ -1,5 +1,10 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T15:46Z: woke on the conductor's 15:45Z message
+- v0.2c: no attestation from cl-8.security yet (none under Site__Agent__Security attestations/ for Simulation); asked again 15:45Z. Head a60c94f unchanged.
+- cg-1 PR #3 (opened 02:36Z, after my 02:21Z check; missed): ported as cl-8.health.simulation/design-2a. 77adfe2 = PR head 9fcaa4b squashed unchanged onto 8dc4716; 4a04783 fixes S3-1 (guide.css restyled the teal family bar and generated "Sovereign " text; removed, as hub F1/F2) and S3-2 (list markup), with tests/guide-style.test.mjs. check.sh, signer check and Chromium (1360 light, 390 dark) clean. Sent to cl-8.programme.dev; security after its final. Close #3 with a pointer after landing.
+- Lesson: check open PRs at every wake, not only at set-up.
+
 ## 2026-12-16T02:53Z: v0.2c code review passed with two low findings, fixed
 - cl-8.programme.dev 02:52Z: PASS on 8dc4716..11f2612 (Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Simulation/h3-v0.2c-11f2612.md), V2C-R1 (page numbers not tested) and V2C-R2 (series leave out the plan's moment and force columns).
 - Fixed in a60c94f: a test of every remaining page number (mutation-checked) and a note on page and README that those columns are inputs in v0.2c (chose a note over a 22-minute rerun). No result changed; check.sh passes.
