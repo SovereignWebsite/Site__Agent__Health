@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T17:40Z: dev 6ad6183 (family, AK-5, AK-R1, design-2a landed; PR #2 closed). Queue: design-2a-fixes 6ad6183..92f9653 (programme.dev gen 2 session_015gaHddHUbfHu4KVvq89kfC) -> family-ec035ce (fold in the hub's next health-family.css) -> sg-obs 9c8fe4a (Dinis's abp wording applied; counting unblocked). Never merge cl-8.omkneehealth.ankle/ak5 fcabd9b.
 - 2026-12-16T16:05Z: dev 6e6b0f7. Queue: AK-R1 49896a8 (waits on security) -> design-2a e78eaf8 (PR #2 port; programme.dev reviewing; close #2 with pointer after landing) -> sg-obs 745a0e7 (held for Dinis's abp.json wording). Security gets a range only after programme.dev's final; do not move a head while security scans.
 - 2026-12-16T03:35Z: dev 6e6b0f7 (family 1663daf, AK-5 6e6b0f7 landed). In review: AK-R1 49896a8. Built, next: sg-obs 9780fd0 (rebase onto dev after AK-R1, signer check locally with SIGNERS_KEYS_FILE from an IaC clone, then both reviewers).
 - 2026-12-16T03:08Z: family landed dev 1663daf. AK-5 = cl-8.health.ankle/ak5 8823c9e (1663daf..8823c9e) with both reviewers; fcabd9b is superseded (parent lacks my key; never land it). Then AK-R1 cl-8.health.ankle/family-list-test 7d757ef. Every branch must sit on a dev that has my key file.
