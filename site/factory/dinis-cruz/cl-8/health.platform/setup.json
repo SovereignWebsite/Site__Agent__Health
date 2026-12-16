@@ -5,8 +5,8 @@
  "generation": 1,
  "account": "cl-8",
  "parent": {
-  "agent": "cl-8.omkneehealth.conductor@dinis (gen 1)",
-  "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m"
  },
  "started_at": "2026-12-16T02:16:31Z",
  "basis": {
@@ -83,5 +83,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:28Z"
+ "updated_at": "2026-12-16T02:29Z"
 }

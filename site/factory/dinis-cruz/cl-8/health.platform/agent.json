@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.platform@dinis gen 1 (session_018yvwtPPSgYTJyhMKWrvKSx), paused for the move; area site/factory/dinis-cruz/cl-1/health.platform/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.health.conductor@dinis, session_015gaHdaLJvJANmZJqrkDf5m (send_message), from 02:30Z; started by cl-8.maestro gen 15 (Site__Agent__Maestro 281ccdc); hand-over Site__Agent__Conductor 88c7f99",
   "key": {
     "file": "site/keys/cl-8.health.platform.json",
     "commit": "e747d49",
@@ -35,15 +35,20 @@
   "waiting_on": [
     {
       "what": "word that cl-8.programme.dev and cl-8.security cover Site__Health__Platform",
-      "who": "cl-8.omkneehealth.conductor until cl-8.health.conductor is up",
+      "who": "Dinis, via cl-8.health.conductor",
       "since": "2026-12-16T02:18Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
       "who": "Dinis",
       "since": "2026-12-15T23:00Z (carried from cl-1)"
+    },
+    {
+      "what": "Dinis's tracking decision for the cell (sg-obs ab67a81 held)",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:28Z",
+  "updated": "2026-12-16T02:29Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }

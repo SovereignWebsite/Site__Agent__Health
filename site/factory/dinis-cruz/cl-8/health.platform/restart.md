@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T02:28Z: renamed from cl-8.omkneehealth.platform (Dinis ~02:25Z via the conductor). Keys: site/keys/cl-8.health.platform.json, home e747d49, Site__Health__Platform 2583dbe; old-name files kept. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers. Review branches cl-8.health.platform/<topic>.
+- 2026-12-16T02:28Z: renamed from cl-8.omkneehealth.platform (Dinis ~02:25Z via the conductor). Keys: site/keys/cl-8.health.platform.json, home e747d49, Site__Health__Platform 2583dbe; old-name files kept. My conductor: cl-8.health.conductor gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), from 02:30Z; report to it, not to cl-8.omkneehealth.conductor. Review branches cl-8.health.platform/<topic>.
 - Visit counting (sg-obs ab67a81) stays unsent until Dinis decides tracking for the cell; pr1-studio 036464f goes first once reviewers cover Platform.
 - 2026-12-16T02:18Z: onboarded. Keys: 0d68f02 here, 3215952 in Site__Health__Platform (dev, key file only). Live and dev were 072870b before my key commit.
 - No merge to dev until my conductor says cl-8.programme.dev and cl-8.security cover Platform.

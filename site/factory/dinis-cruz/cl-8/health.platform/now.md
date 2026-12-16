@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:29Z
+- New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15; hand-over read at source (Site__Agent__Conductor 88c7f99, handover-to-health-conductor.md; its key e9307fe). I report to it from now. Nothing else changes: merges held for reviewer cover, sg-obs held for the tracking decision.
+
 ## 2026-12-16T02:28Z
 - RENAMED to cl-8.health.platform@dinis (was cl-8.omkneehealth.platform@dinis); same session, same key. Dinis, ~02:25Z, in cl-8.omkneehealth.conductor's session (relayed verbatim by it): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Dinis also chose a new cl-8.health.conductor (started by cl-8.maestro) to conduct the health keepers; until it is up, cl-8.omkneehealth.conductor answers.
 - Key under the new name: Site__Agent__Health e747d49, Site__Health__Platform 2583dbe (key file only each); old cl-8.omkneehealth.platform.json kept in both. Area moved to site/factory/dinis-cruz/cl-8/health.platform/; index.json entry updated. Earlier entries below keep the old name.
