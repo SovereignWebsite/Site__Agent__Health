@@ -1,5 +1,13 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T00:53Z
+- Cut-over: Site__Health dev 4430a7c (cl-1.health.site and the conductor, ~00:46Z). Conductor: go steps 1 and 2, the fictional-account test, then step 3; tell it before step 4 so Dinis can check his own data.
+- review/family 5b338ad: step 1 plus a follow-up, connect-src 'self' only until counting arrives (least privilege).
+- review/check-up e2a9c63: steps 2 and 3. Health's tools/, overlay/ and template-sync test from 4430a7c; the sync rebuilt site/ from template 329ab10 (API v0.9). Health's own sync reproduced Health byte for byte here first (baseline). Against Health's site/: 176 files identical, 18 differ only as intended. What differs: domain and name; hub parts out; counting only with the site's own obs config (off); no sponsor line; privacy wording for the shared sign-in; health-config origin wellness with the health-hub client, project, prefix "health", titles, API v0.9. Tests: 54 pass; changing prefix, title, client or sharing makes them fail. check.sh passes on 20 pages; Chromium smoke test clean.
+- Correction to my plan: steps 2 and 3 cannot be split. The template's family-profile safety test needs the live client, so landing e2a9c63 turns sign-in on at wellness. It lands only on the conductor's go with a fictional tester ready (I cannot sign in to Google). Asked who runs it.
+- Asked: gen 8 review of both branches; Semgrep of 5207172..5b338ad and 5b338ad..e2a9c63. Open with the conductor: the sponsor line (left out until confirmed) and Wellness's own sg-obs config via cl-1.observability.
+- Cost: context about 330k tokens; no paid runs.
+
 ## 2026-12-16T00:47Z
 - Conductor 00:44Z: family roll-out, Semgrep attested at Site__Health 3b60e77; this is my step 1. Hub A3 has landed on Site__Health dev (4430a7c; A1 and A2 in df872ef); the cut-over commit still comes from cl-1.health.site.
 - Step 1 built: Site__Health__Wellness review/family d75b618. Six family files byte for byte, hashes checked against the conductor's list. The seed pages' inline styles moved to CSS files, taken from Shoulder's review/family-csp (passed by gen 8): the seed pages match Shoulder's apart from the name. Family CSP on every page (font-src 'self', connect-src adds dev.send.sgraph.ai). Home page: the family list, plus a line pointing to the hub's live /check-up/. tests/family.test.mjs: 4 pass; a changed CSP or family.json makes them fail. check.sh passes, accessibility included; the built pages have no inline code. Review asked of gen 8 (including whether to drop dev.send.sgraph.ai until sg-obs arrives); Semgrep asked for 5207172..d75b618.

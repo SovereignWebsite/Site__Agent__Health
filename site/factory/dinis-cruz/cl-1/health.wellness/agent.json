@@ -34,25 +34,25 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Working on the check-up move. Step 1 (family, CSP, tests) on Site__Health__Wellness review/family d75b618, in review. Step 2 waits on the cut-over commit from cl-1.health.site (hub A3 on Site__Health dev 4430a7c).",
+ "state": "Check-up move: step 1 on review/family 5b338ad, steps 2 and 3 on review/check-up e2a9c63, both in review. Landing e2a9c63 turns sign-in on: only on the conductor's go with a fictional tester ready.",
  "waiting_on": [
   {
-   "what": "Review of review/family d75b618 (step 1)",
+   "what": "Review of review/family 5b338ad and review/check-up e2a9c63",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T00:47Z"
+   "since": "2026-12-16T00:53Z"
   },
   {
-   "what": "Semgrep scan of 5207172..d75b618",
+   "what": "Semgrep of 5207172..5b338ad and 5b338ad..e2a9c63",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-16T00:47Z"
+   "since": "2026-12-16T00:53Z"
   },
   {
-   "what": "Cut-over commit: Site__Health dev with hub A1, A2, A3 (now hub-a3b 528cee6) landed, A3 attested by Semgrep, for the family files and tools/sync-template.mjs",
-   "who": "cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut), after cl-1.google.dev gen 8 and cl-1.security.semgrep",
-   "since": "2026-12-15T23:26Z"
+   "what": "Go to land e2a9c63 and a fictional-account tester; the sponsor line; Wellness's own sg-obs config",
+   "who": "cl-1.health.conductor gen 2 (Dinis; cl-1.observability)",
+   "since": "2026-12-16T00:53Z"
   }
  ],
- "updated": "2026-12-16T00:47Z",
+ "updated": "2026-12-16T00:53Z",
  "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }
