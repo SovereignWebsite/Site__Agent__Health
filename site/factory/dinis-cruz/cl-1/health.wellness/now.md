@@ -1,5 +1,10 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T01:47Z
+- Semgrep attested 5207172..5b338ad and 5b338ad..e9381ca (first baseline for Wellness; 84 hits carried from Health's and the template's triage, 3 new ones triaged). Step 1 landed: Wellness dev 5b338ad, deploy succeeded, live (bar, font-src 'self', family.json 200). Unblocked: title 🟢.
+- review/check-up e9381ca: clear on both reviews; waits only for the conductor's go with Dinis ready. review/sg-obs a869cf4: Semgrep scan of e9381ca..a869cf4 still to come.
+- WL-1 (info): one client, two origins; recorded in plan.md (the origin stays while the hub reads at stage B; Dinis decides).
+
 ## 2026-12-16T01:40Z
 - Conductor: sent Semgrep the three ranges directly with the other waiting ones; if it cannot scan before its hand-over, the conductor takes it to Dinis. Still 🔴 until the attestations arrive.
 

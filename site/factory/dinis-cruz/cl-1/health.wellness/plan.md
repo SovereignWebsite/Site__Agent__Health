@@ -49,3 +49,6 @@ For the question set's owner (Wellness) to weigh once the check-up runs here; no
 - Tell a missing answer apart from an explicit one (for example "none" or "prefer not to say") in history and comparisons.
 - When an imported value (for example sleep duration from a CSV) is compared with a self-report, keep the date and source of each.
 - The hub keeps a short entry point and a recent summary next to Digital Me (the hub's part; with cl-1.health.site at hub stage B).
+
+## Semgrep WL-1 (info, 16 Dec 2026): one client, two origins
+health-hub now serves both health.sovereignweb.site and wellness.health.sovereignweb.site, by design. Semgrep suggests removing Health's origin once Health stops signing people in. But hub stage B (Digital Me reading Wellness's data) needs Health to sign in with the same client, so the origin stays while the hub reads people's check-ups. Dinis decides at stage B.
