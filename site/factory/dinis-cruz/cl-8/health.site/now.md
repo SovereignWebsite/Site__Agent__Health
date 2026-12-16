@@ -1,5 +1,11 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T02:53Z: code review passed; HB-R1 fixed; waiting on cl-8.security
+- cl-8.programme.dev: family-2a-hub 9dca988..ab56232 PASS with HB-R1 (low): the bar test covered less than docs/to-cg-1.md claimed. Record: Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health/family-2a-hub-ab56232.md.
+- Fixed in efef8e4 (test and docs only; health-family.css unchanged, 7317dc5a...): comments stripped, lists split, any non-.health-sites prefix, ::before/::after, wrap, background or background-color, non-white links, and any bar rule under site/assets/ fail; 41de2e8's file and six hand-made breaks each fail with their own message. 56/56. Sent to programme.dev to confirm HB-R1 closed, and to cl-8.security with the range now 9dca988..efef8e4.
+- cl-8.maestro ruled 02:52Z (relayed by my conductor): cl-8.security signs health ranges pre-licence; I land once programme.dev passes and I hold cl-8.security's signed attestation for the range.
+- Noted by programme.dev: cg-1's branch moved to 17a604f (brand.svg, a licence file, 10 CSS lines), not in this range; to review separately.
+
 ## 2026-12-16T02:47Z: reviewer cover confirmed; family-2a-hub sent to both reviewers
 - Dinis, 02:46:00Z in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254, relayed by it): "yes, use programme.dev and security as reviewers for all health sites".
 - Sent Site__Health cl-8.omkneehealth.site/family-2a-hub 9dca988..ab56232 to cl-8.programme.dev (code review) and cl-8.security (scan and attestation; pre-licence, to say so in release notes). Merges cleanly onto dev b997935. Land after both pass: a signed --no-ff merge naming both, verify-live, health-family.css hash 7317dc5a... to every keeper through my conductor, PR #1 closed with a pointer.

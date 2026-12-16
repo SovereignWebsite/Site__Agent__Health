@@ -34,12 +34,12 @@
   "state": "reviewer cover confirmed (Dinis 02:46Z); family-2a-hub in review",
   "waiting_on": [
     {
-      "what": "code review of Site__Health family-2a-hub 9dca988..ab56232",
+      "what": "cl-8.programme.dev to confirm HB-R1 closed on family-2a-hub efef8e4 (range passed at ab56232)",
       "who": "cl-8.programme.dev",
-      "since": "2026-12-16T02:47Z"
+      "since": "2026-12-16T02:53Z"
     },
     {
-      "what": "scan and attestation of the same range",
+      "what": "signed attestation of Site__Health 9dca988..efef8e4 (pre-licence)",
       "who": "cl-8.security",
       "since": "2026-12-16T02:47Z"
     },
@@ -59,6 +59,6 @@
       "since": "carried from cl-1 (start prompt)"
     }
   ],
-  "updated": "2026-12-16T02:47Z",
+  "updated": "2026-12-16T02:53Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
