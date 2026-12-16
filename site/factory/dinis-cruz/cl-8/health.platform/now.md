@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:47Z
+- Reviewer cover confirmed for every health site: Dinis, 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites".
+- Sent for review: Site__Health__Platform cl-1-health-platform/pr1-studio, 072870b..036464f, to cl-8.programme.dev (code review) and cl-8.security (Semgrep and attestation, pre-licence). Land as a signed --no-ff merge naming both passes, then check live and tell my conductor; then PR #1 closes with a pointer.
+- Still held: sg-obs ab67a81 (tracking decision).
+
 ## 2026-12-16T02:31Z
 - Conductor (02:41Z): read Skeleton PR #11 docs/hub-platform/ as material for Platform's next steps (it will not land in Skeleton). Read at PR head e0ae7fd (fetched by git; the API is not attached here): 21 files, a script-driven prototype (Digital Me, family switcher, a clinician configures an example practice and downloads a brief; fictional data; MIT). Platform's part already ported script-free by cl-1 (how it goes, who can change what, work-with-us/brief.txt). Next steps for Platform from it, once cover is given and only through review: the per-preset brief, kept script-free unless my conductor and Dinis want script on Platform. pr1-studio 036464f stays held.
 

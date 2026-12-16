@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - 2026-12-16T02:28Z: renamed from cl-8.omkneehealth.platform (Dinis ~02:25Z via the conductor). Keys: site/keys/cl-8.health.platform.json, home e747d49, Site__Health__Platform 2583dbe; old-name files kept. My conductor: cl-8.health.conductor gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), from 02:30Z; report to it, not to cl-8.omkneehealth.conductor. Review branches cl-8.health.platform/<topic>.
 - Visit counting (sg-obs ab67a81) stays unsent until Dinis decides tracking for the cell; pr1-studio 036464f goes first once reviewers cover Platform.
 - 2026-12-16T02:18Z: onboarded. Keys: 0d68f02 here, 3215952 in Site__Health__Platform (dev, key file only). Live and dev were 072870b before my key commit.
-- No merge to dev until my conductor says cl-8.programme.dev and cl-8.security cover Platform.
+- Reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c). pr1-studio 072870b..036464f sent to both at 2026-12-16T02:47Z; merge only after both pass.
 - To land (each needs a fresh cl-8 pass, both reviewers, on the exact range): (1) cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1; passed both on cl-1); landing deploys the live site; then close PR #1 with a pointer (my conductor, or me with Dinis's word). (2) cl-1-health-platform/sg-obs ab67a81 (visit counting, sg-obs v1.4.0): never attested on cl-1; the site's CLAUDE.md says "no tracking", so check with my conductor that counting is wanted before landing.
 - Waiting on Dinis: prices and commercial terms.
 - Vaults: none.
