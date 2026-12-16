@@ -1,0 +1,29 @@
+# cl-8.omkneehealth.ankle@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:18Z: set up as gen 1. Keys: Site__Agent__Health cedd68d, Site__Health__Ankle 704fe57 (signing sha256:47e1d0d6e334de36).
+- Site__Health__Ankle dev 704fe57 (6ceac4b plus my key file). Open review branches from cl-1 (each passed cl-1.google.dev gen 8 and cl-1.security.semgrep 074b388; each needs a fresh cl-8 pass before landing): review/family-3b60e77 81629d7 first (fast-forward), then review/ak5 ad6f506 (rebase onto the family head; it touches only site/assets/ankle-rig.mjs, site/assets/ankle.mjs, tests/viewer.test.mjs). review/sg-obs 7a89985 is not wired and waits on Dinis.
+- No merge until my conductor says cl-8.programme.dev and cl-8.security gen 6 cover this site.
+- Waiting on Dinis: the tracking policy (a) counting is not "tracking", /policy/ says so citing him; (b) visitor false here; (c) reword the core rule via IaC.
+- Vault health-ankle-assets (lf7vly2x): write key comes re-sealed to my key via cl-8.maestro; open with `sgit pki decrypt` into ~/.sg-send/ (mode 600), check the signature; never in chat.
+- Hand-over from cl-1: site/factory/dinis-cruz/cl-1/health.ankle/restart.md (top block) and plan.md.
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; never rebase; grep for conflict markers before pushing).
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time, tokens before and after).
+5. Never use Claude's memory tools.
+
+## Take over (a new generation)
+1. Attach Site__Health__Ankle with push (add_repo) and clone it beside this home; clone Site__Health__Skeleton read only.
+2. In each clone: `bash tools/setup-signing.sh cl-8.omkneehealth.ankle@dinis <session URL>`; the new key goes in by the swap below.
+3. Read role.md, now.md, agent.json (waiting_on) here; the predecessor's plan.md; Site__Health__Ankle CLAUDE.md, docs/.
+4. Parent: cl-8.omkneehealth.conductor (session_015gaHdeZbVtPaFzEk2KeRWq). Reviewers: cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM).
+
+## Key swap
+1. The successor makes its key, then `git checkout site/keys/cl-8.omkneehealth.ankle.json` (the script overwrites it), and sends the outgoing generation its public key file only.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.ankle-gen1.json`, in one commit, in both repositories.
+3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.

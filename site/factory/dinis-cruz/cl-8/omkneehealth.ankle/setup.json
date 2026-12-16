@@ -1,0 +1,37 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.omkneehealth.ankle@dinis",
+ "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "started_at": "2026-12-16T02:16:09Z",
+ "basis": {
+  "words": "Okay, I want to actually start moving all of the health sessions here ... you actually need a dedicated conductor just for the Omni Health projects. Let me give you the correct spelling. https://www.omkneehealth.com/ is where the MyKneeScore is part of. you onboard this agent and make sure that you can do everything else.",
+  "where": "cl-8.maestro's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": "2026-12-16T01:50:00Z",
+  "event": "9e5a587a",
+  "also": "2026-12-16T02:13:17Z, event 22f9b1b1-3539-43fa-98bb-e76acd15e903: 'And you're going to start them all, right? Where you start first the conductor, and then the conductor starts all the sub-agents, correct? This is focused on the health.'",
+  "seen": "relayed in my start prompt (Site__Agent__Conductor 82938ca) by cl-8.omkneehealth.conductor; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca), section ankle",
+ "predecessor": {"agent": "cl-1.health.ankle@dinis gen 1", "session": "https://claude.ai/code/session_018yvwtMSJ2QcALRZwheCWGJ", "state": "paused, not archived", "area": "site/factory/dinis-cruz/cl-1/health.ankle/ (hand-over 03669e7)"},
+ "lane": "Keep Site__Health__Ankle (https://ankle.health.sovereignweb.site): the zoomed-in 3D ankle and foot for biomechanics, sister of Site__Health__Skeleton, and the Ankle character of the health family's cast.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/omkneehealth.ankle/", "access": "push", "push_works": "cedd68d"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Health__Ankle", "branch": "dev", "role": "the site I keep (review branches cl-8.omkneehealth.ankle/*)", "access": "push", "push_needed": true, "checked": "704fe57"}
+ ],
+ "cell": {"repo": "SovereignWebsite/AgileCell__Service__Health", "access": "read (membership only through my conductor)"},
+ "key": {"file": "site/keys/cl-8.omkneehealth.ankle.json", "commits": {"Site__Agent__Health": "cedd68d", "Site__Health__Ankle": "704fe57"}, "signing_fingerprint": "sha256:47e1d0d6e334de36", "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.ankle.json, a different name)"},
+ "vault": {"name": "health-ankle-assets", "id": "lf7vly2x", "server": "https://dev.send.sgraph.ai", "read_key": "public, in Site__Health__Ankle docs/vault.md", "write_key": "not held; comes re-sealed to my key via cl-8.maestro (start prompt step 7)"},
+ "title": "🟢 ▶️ 🦶 cl-8.omkneehealth.ankle@dinis (gen 1)",
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"},
+ "recycle": {"rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word (start prompt)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"},
+ "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-16T02:18Z"
+}
