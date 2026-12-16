@@ -1,5 +1,8 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T18:31Z: family-bar-focus code review FINAL pass
+- cl-8.programme.dev gen 2: pass, final (Site__Agent__Dev 17f331b); FR-1 and SU-R1 closed; SP-N1 note only (no action). Sent to cl-8.security.
+
 ## 2026-12-16T18:40Z: family-bar-focus at code review
 - Hub bar-focus live (conductor 18:28Z): branch cl-8.health.supplements/family-bar-focus, fa87e3a..2f4148c (tree 5a474f66): site/family/ from Site__Health 7c73a03 (health-family.css 74939987...), FR-1 scoped focus ring in guide.css (test), SU-R1 bar test over every stylesheet outside site/family/ (test). check.sh 62/62; bar links white 2px in light and dark; signer check local pass.
 - Sent to cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC); then cl-8.security.

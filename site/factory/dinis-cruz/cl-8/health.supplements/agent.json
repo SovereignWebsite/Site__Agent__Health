@@ -30,12 +30,12 @@
       "SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.health.supplements/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "family-bar-focus (family files 7c73a03, FR-1, SU-R1) at code review",
+  "state": "family-bar-focus passed code review; at cl-8.security",
   "waiting_on": [
     {
-      "what": "code review of family-bar-focus fa87e3a..2f4148c, then the cl-8.security scan",
-      "who": "cl-8.programme.dev gen 2, then cl-8.security",
-      "since": "2026-12-16T18:40Z"
+      "what": "cl-8.security scan and attestation of family-bar-focus fa87e3a..2f4148c (code review FINAL pass, Site__Agent__Dev 17f331b)",
+      "who": "cl-8.security",
+      "since": "2026-12-16T18:31Z"
     },
     {
       "what": "whether the Supplement Stack demo's product notes may be public",
@@ -48,7 +48,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T18:40Z",
+  "updated": "2026-12-16T18:31Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",

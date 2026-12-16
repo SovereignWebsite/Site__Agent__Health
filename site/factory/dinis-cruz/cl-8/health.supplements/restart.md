@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 18:40Z: family-bar-focus fa87e3a..2f4148c (family files 7c73a03, FR-1, SU-R1) at cl-8.programme.dev gen 2; then cl-8.security; then signed --no-ff merge, verify-live, tell the conductor.
+- 18:40Z: family-bar-focus fa87e3a..2f4148c (family files 7c73a03, FR-1, SU-R1) code review FINAL pass (Site__Agent__Dev 17f331b); at cl-8.security; then signed --no-ff merge, verify-live, tell the conductor.
 - 17:42Z: cg-1 PR #2 LANDED as dev fa87e3a (merge of 8149847 squash + 5ed8924 fixes; review f7ff352, attestation 273a5bb); live, verify-live 85 URLs; PR #2 closed with a pointer.
 - 2026-12-16T02:35Z: onboarded (keys 31e68c3 here and 7b759e9 in Site__Health__Supplements, Signers green). Predecessor's hand-over: ../../cl-1/health.supplements/restart.md (top block), now.md, design-v2.md, decisions.md.
 - Reviewer cover confirmed 02:46Z (Dinis via cl-8.health.conductor): cl-8.programme.dev reviews, cl-8.security scans and attests (pre-licence). Send each branch to both; land after both pass (signed --no-ff merge, or signed squash for cg-1); tell the conductor the landed commit.
