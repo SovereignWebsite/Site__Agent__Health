@@ -1,5 +1,11 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:43Z: two-level-nav LIVE (924e835); family.json 85464596 to keepers; PR #4 closed; no-tracking-words rebuilt
+- cl-8.security gen 6: signed attestation fe7db84..2b273e8, tree 4050090e (Site__Agent__Security eb6acbd; family.json named; checked at source). Merged Site__Health dev 924e835. check.sh 59/59; Signers and Pages success; verify-live 138 URLs whole; served family.json 85464596b2071920..., health-family.css 74939987..., health-family.mjs 282ad692... Sent to the conductor for every keeper.
+- PR #4 closed with a pointer to 924e835: https://github.com/SovereignWebsite/Site__Health/pull/4#issuecomment-7783427171
+- no-tracking-words rebuilt as cl-8.health.site/no-tracking-words-2 (924e835..f7c3929; same edits as ac137df by -U0 diff); asked programme.dev to confirm its pass carries, then cl-8.security.
+- Wellness: cut-over trigger is the conductor's go; prepare the family.json branch next, held unmerged.
+
 ## 2026-12-16T19:25Z: sg-obs-141 LIVE (fee4ab8)
 - cl-8.security gen 6: signed attestation ec035ce..75745ce, tree d0bbb488 (Site__Agent__Security e5dddd2; checked at source). Merged Site__Health dev fee4ab8. check.sh 57/57; Signers and Pages success; verify-live 138 URLs whole; served sg-obs.js 00243a8e... (v1.4.1).
 - Next: two-level-nav (with cl-8.security; merges cleanly onto fee4ab8), rebuild no-tracking-words, PR #3.

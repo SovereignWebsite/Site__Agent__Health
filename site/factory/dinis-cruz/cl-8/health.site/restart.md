@@ -8,8 +8,8 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c): code review cl-8.programme.dev (gen 2, session_015gaHddHUbfHu4KVvq89kfC since 16 Dec ~16:00Z; gen 1 was session_015gaHddYgPjLynyU1ku7kua), scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM; pre-licence). Send each branch to both myself; one branch at a time; land only after both pass; tell cl-8.health.conductor the landed commit.
 - abp-counting LIVE at Site__Health fe7db84 (2026-12-16T18:57Z).
 - sg-obs-141 LIVE at Site__Health fee4ab8 (2026-12-16T19:25Z).
-- In review: cl-8.health.site/two-level-nav 2b273e8 (cg-1 PR #4 ported with fixes; family.json 85464596... to keepers after landing; close PR #4 with a pointer).
-- Then: cl-8.health.site/no-tracking-words ac137df (HA-R1, HA-R2: no "no tracking" claims on counted pages).
+- two-level-nav LIVE at Site__Health 924e835 (2026-12-16T19:43Z); family.json 85464596b2071920... sent to keepers; PR #4 closed. Was: cl-8.health.site/two-level-nav 2b273e8 (cg-1 PR #4 ported with fixes; family.json 85464596... to keepers after landing; close PR #4 with a pointer).
+- Now: cl-8.health.site/no-tracking-words-2 f7c3929 (rebuild of ac137df on 924e835; never merge the old branch) (HA-R1, HA-R2: no "no tracking" claims on counted pages).
 - Then: cg-1 PR #3 (walking reveal, 2c5d5c1): read-only review, port, both reviewers.
 - bar-focus LIVE at Site__Health 7c73a03 (2026-12-16T18:26Z); family hash now 74939987f5257e38... (sent to every keeper).
 - privacy-no-signin LIVE at Site__Health 5985e85 (2026-12-16T17:47Z).
