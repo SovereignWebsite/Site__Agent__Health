@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T19:30Z
+- cg-1 PR #3 "site logo and local navigation below the Health family bar" (15b4d67 on 58e0b15; brief 2a F4): reviewed read-only. Seed pages, assets/local-nav.css, tools/build_local.py, tools/local-menu.json (snapshot of Site__Health PR #4). No bar rules; tests pass on its tree. To fix on port: P3-1 licence names a product (keep "from a generated visual concept"), P3-2 build_local.py docstring copied from another site, P3-3 regenerate local-menu.json from the hub's landed #4. P3-4: after check-up, the menu belongs in overlay/partials/masthead-nav.html (sync owns those pages; "Check-up" link becomes "/").
+- Plan sent to the conductor: port onto dev (seed pages) once the hub's #4 lands, both reviewers, close #3 with a pointer. Waiting for the hub's #4.
+
 ## 2026-12-16T19:20Z
 - Check-up rebuilt: cl-8.health.wellness/check-up-2, head f3a3be2 on dev 9ea1c2f. 34558c8 merges cl-8.health.wellness/check-up 6b5c022 (one conflict, site/index.html: the sync owns it, check-up's taken). f3a3be2: overlay family css = hub 7c73a03 (74939987); guide.css, brand.svg, pulse.svg, brand.LICENCES.json into overlay/files/assets/ (staged, unused by the check-up home; dark sheet written by the sync); one-row bar test from hub 7c73a03; focus test scoped to own sheets plus a white-ring test (WD-R4); README note. 58 tests, check.sh pass; Chromium on 4 pages, 2 widths, clean; signer 6 accepted.
 - Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after. Lands only after both AND Dinis's sign-in test. Product point to the conductor: landing replaces the designed seed home with the check-up home until cg-1 restyles it.
