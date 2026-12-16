@@ -29,7 +29,7 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "renamed to cl-8.health.metrics; set up, first checks passed; no change; waiting for reviewers to cover this site",
+  "state": "reviewer cover confirmed (Dinis 02:46:00Z); nothing ready to land; live v0.1.23 at 2ae0f4d",
   "waiting_on": [
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
@@ -37,10 +37,10 @@
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
     },
     {
-      "what": "word that cl-8.programme.dev and cl-8.security cover this site, before any merge to dev",
-      "who": "Dinis Cruz (reviewer cover for the family sites), passed on by cl-8.health.conductor",
-      "since": "2026-12-16T02:15Z"
+      "what": "the design roll-out (brief 2a) for the inner pages",
+      "who": "cg-1 (ChatGPT)",
+      "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:40Z"
+  "updated": "2026-12-16T02:50Z"
 }

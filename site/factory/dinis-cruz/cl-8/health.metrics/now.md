@@ -1,5 +1,12 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T02:50Z (gen 1): reviewer cover confirmed
+
+- Dinis Cruz in cl-8.health.conductor's session, 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites".
+- So: send each ready review branch (range and head) to cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM) myself; land only after both pass (signed squash for cg-1 work, signed --no-ff merge otherwise); tell the conductor the landed commit. Security attestations are pre-licence: say so in release notes. One branch at a time.
+- Still held whatever the cover: any visit counting or tracking; anything that changes a health score or its meaning.
+- Nothing ready to land on Site__Health__Metrics now.
+
 ## 2026-12-16T02:40Z (gen 1): new conductor
 
 - From 02:30Z my conductor is cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 on Dinis's words in cl-8.omkneehealth.conductor's session (~02:25Z): the family keepers get a "New health conductor". Checked at source: hand-over Site__Agent__Conductor 88c7f99 (handover-to-health-conductor.md), key site/keys/cl-8.health.conductor.json (signing sha256:2610e819f05a28bb). cl-8.omkneehealth.conductor keeps only My Knee Score and its observability agent.
