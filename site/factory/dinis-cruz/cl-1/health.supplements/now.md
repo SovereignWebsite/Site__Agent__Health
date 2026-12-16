@@ -2,7 +2,7 @@
 
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
-Updated 2026-12-15T22:23Z. Live (Site__Health__Supplements dev c75a958): public catalogue; product link and expert briefing; the Health family bar on every page and a Health family section on the home page; strict CSP on every page. Next: increment 3 (recalls FSA/MHRA, vendors).
+Updated 2026-12-16T00:19Z. PAUSED for building (cell order 15 Dec ~23:31Z: ChatGPT builds, keepers review and merge). Live (Site__Health__Supplements dev 3703ab0): catalogue, product link, expert briefing, Health family bar and section, strict CSP, and ChatGPT's Digital Me home page (PR #1, landed). Waiting for: more ChatGPT PRs; the family-files hash from the conductor.
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 
