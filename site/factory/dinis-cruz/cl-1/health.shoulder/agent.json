@@ -35,20 +35,9 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Paused for new building; reviewing ChatGPT's PRs. Site__Health__Shoulder dev d744a85: viewer v0.1 with the arm sliders (ChatGPT PR #1 with keeper fixes). review/family-v2 cb3b094 waits on Semgrep.",
- "waiting_on": [
-  {
-   "what": "Semgrep attestation d744a85..cb3b094 (family files 3b60e77; gen 8 passed cdc93b5)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-16T00:46Z"
-  },
-  {
-   "what": "whether to close ChatGPT PR #1 (landed as d744a85)",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-16T01:05Z"
-  }
- ],
- "updated": "2026-12-16T01:05Z",
+ "state": "Paused for new building; reviewing ChatGPT's PRs as they come. Site__Health__Shoulder dev cb3b094: family bar (3b60e77, DM Sans), CSP, tests, docs/vault.md, viewer v0.1 with arm sliders (ChatGPT PR #1). Nothing in review, no open PRs.",
+ "waiting_on": [],
+ "updated": "2026-12-16T01:24Z",
  "title": "⏸️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",
