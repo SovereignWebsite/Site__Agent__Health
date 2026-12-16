@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T16:00Z
+- identity 6c7c16f..6ca16a6: programme.dev gen 2 FINAL (FR-1 closed; Site__Agent__Dev 364a1fa); cl-8.security will attest that head (not started; no follow-up needed). Land after its attestation.
+- Conductor 16:14Z: the hub's family files change again (bar-focus 7c1ca90; health-family.css to be 74939987...). Wait for the hub's notice and copy that version: one family-files branch, not two.
+
 ## 2026-12-16T15:57Z
 - programme.dev gen 2: FR-1 (low; guide.css focus ring on the family bar links). Fixed in 6ca16a6 (scoped selector, tests/guide.test.mjs); identity range now 6c7c16f..6ca16a6, sent to cl-8.security as final (it had just received 54b4370) and to gen 2 to confirm.
 
