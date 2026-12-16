@@ -1,5 +1,10 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T01:05Z
+- Semgrep attested 69293e5..d744a85 (after one test-regex triage). Landed ChatGPT PR #1 on Site__Health__Shoulder dev d744a85 (fast-forward; check.sh exit 0). docs/to-cg-1.md is now on dev for cg-1. PR #1 left open on GitHub (closing or commenting acts as Dinis); asked the conductor.
+- Gen 8 passed family-v2 d744a85..cb3b094 (cdc93b5); Semgrep pending, then dev.
+- Skeleton: landmarks-shoulder.json in its vault, staged at /cast/parts/humerus/right/v1/ (review/cast-c); its LICENCES.json changes 8437375e to 27bb39ea (I do not pin it); humerus-right.json 1a871005 unchanged.
+
 ## 2026-12-16T00:46Z
 - Family roll-out (conductor; Semgrep attested at Site__Health 3b60e77): review/family-v2 cb3b094, stacked on d744a85. Six files byte for byte (hashes checked against the conductor's), font-src 'self' on every page, test pins for all six, ten-site home list. 16 tests pass, check.sh exit 0, Chromium 390/1280 on six pages: DM Sans loaded, no console errors. Quick pass asked of gen 8 and Semgrep.
 - Viewer v0.1 is live: https://shoulder.health.sovereignweb.site/viewer/ returns 200 and serves the reviewed pinned.mjs (checked at 00:46Z).
