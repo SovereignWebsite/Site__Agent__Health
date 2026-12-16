@@ -31,12 +31,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (read)"
   },
-  "state": "live at Site__Health__Platform dev 9f7d7fd; counting in review",
+  "state": "live at Site__Health__Platform dev 91f612c (counting on); PR #3 next",
   "waiting_on": [
     {
-      "what": "review of counting, cl-8.health.platform/sg-obs-2 82ad681..656a973",
-      "who": "cl-8.programme.dev, then cl-8.security",
-      "since": "2026-12-16T18:55Z"
+      "what": "the hub's Site__Health PR #4 (menu) to land, before Platform PR #3 lands",
+      "who": "cl-8.health.site via cl-8.health.conductor",
+      "since": "2026-12-16T19:17Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -44,6 +44,6 @@
       "since": "2026-12-15T23:00Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T18:55Z",
+  "updated": "2026-12-16T19:17Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }

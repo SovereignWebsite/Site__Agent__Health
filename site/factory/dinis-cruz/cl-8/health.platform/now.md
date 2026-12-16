@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T19:17Z
+- LANDED visit counting: Site__Health__Platform dev 91f612c (signed --no-ff of sg-obs-2 82ad681..ce55e15; tree identical to the attested 8e7ca015). Code review cl-8.programme.dev gen 2 final PASS (8577303, ed78618; PL-R5 "with no health data and nothing that names you", PL-R6 llms.txt); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security 3ad8c8a; signature verified). Signers and Pages success; live serves sg-obs v1.4.1 (00243a8e...); verify-live 41 files; live browser load: no console errors, panel rendered, one note sent. Vault opsodmk8 (in config); no cl-8 drain yet (with my conductor). Conductor told.
+- Next: ChatGPT PR #3 (3fd6cbc, two-level navigation): read-only review done; port on current dev with the landed hub #4 menu (keep "from a generated visual concept" in brand.LICENCES.json; tidy import), land after the hub's #4, both reviewers, close #3 with a pointer.
+
 ## 2026-12-16T18:55Z
 - LANDED family files: Site__Health__Platform dev 9f7d7fd (signed --no-ff of family-7c73a03 039cb0e..82ad681; tree identical to the attested 5b907dc4). Code review final PASS (e87dae1); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security e7c3663; signature verified). Signers and Pages success; live health-family.css 74939987...; verify-live 39 files. Conductor told.
 - In review: counting, cl-8.health.platform/sg-obs-2 82ad681..656a973, sent to cl-8.programme.dev gen 2; cl-8.security after its final verdict.
