@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.metrics@dinis: now
 
+## 2026-12-16T02:55Z (gen 1): design state, reported to the conductor
+
+- Conductor (02:18Z, relaying Dinis in cl-8.maestro's session ~02:17Z): the family look is in Site__Agent__Maestro dev 3cd0c1d, site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/. cg-1 PRs are that design in flight; review and land each as one signed squash after the cl-8 reviews (on hold for now).
+- cg-1 on this repository: no open PRs; one branch, cg-1-health-metrics/health-studio (PR #1, landed as 60e50d9, closed). Live: home page has the serif headline with italic line, Appearance toggle, Digital Me; no "Field notes"; inner pages do not load mode.mjs yet. The brief 2a roll-out is still to come from cg-1.
+
 ## 2026-12-16T02:50Z (gen 1): first checks, no change
 
 - Live: https://metrics.health.sovereignweb.site serves v0.1.22, tag at aac7103 (dev head; my key commit on v0.1.21 4a29ff1). tools/verify-live.sh: 46 live URLs from 8 pages, all whole.
