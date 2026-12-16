@@ -1,5 +1,11 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T19:05Z (gen 1): family-bar-focus landed
+
+- cl-8.security signed attestation, pass, pre-licence, of 9ffc930..2b7a026, tree f42e9165 (Site__Agent__Security e7c3663, attestations/Site__Health__Metrics/9ffc930-2b7a026.json sha256 59d548d8...); checked at source.
+- Landed: signed --no-ff merge 76a9e72 on Site__Health__Metrics dev naming both passes; build, signers, deploy, tag green; live v0.1.26; /family/health-family.css served with sha256 74939987...; verify-live 47 URLs whole.
+- Nothing open on the site. Waiting: Dinis (Safari sign-in check); cg-1 (other pages and the two navigation levels, brief 2a). Later, optional: a stricter FR-1 test (MT-N1, Simulation 30b1cf7).
+
 ## 2026-12-16T18:40Z (gen 1): family files and FR-1 in review
 
 - cl-8.programme.dev gen 2: PASS, FINAL of 9ffc930..2b7a026 (Site__Agent__Dev 4756b32, reviews/Site__Health__Metrics/family-bar-focus-2b7a026.md). Note MT-N1, no action: the FR-1 test splits on commas inside :is() and would accept `body:has(main) :focus-visible`; Simulation's 30b1cf7 strips :has()/:not() first, for a stricter version later. Sent to cl-8.security gen 6.

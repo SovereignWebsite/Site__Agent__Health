@@ -29,18 +29,18 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "family-bar-focus 9ffc930..2b7a026 (family files 7c73a03, FR-1, MD-R2) with cl-8.programme.dev gen 2; live v0.1.24 at a562e34",
+  "state": "live v0.1.26 at 76a9e72 (family files 7c73a03, FR-1); nothing in review",
   "waiting_on": [
-    {
-      "what": "cl-8.security scan and attestation of family-bar-focus 9ffc930..2b7a026 (code review passed, Site__Agent__Dev 4756b32)",
-      "who": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
-      "since": "2026-12-16T18:40Z"
-    },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis Cruz",
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
+    },
+    {
+      "what": "the rest of the design roll-out (other pages, two navigation levels, brief 2a)",
+      "who": "cg-1 (ChatGPT)",
+      "since": "2026-12-16T17:40Z"
     }
   ],
-  "updated": "2026-12-16T18:45Z"
+  "updated": "2026-12-16T19:05Z"
 }
