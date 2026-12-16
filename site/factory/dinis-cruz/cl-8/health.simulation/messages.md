@@ -58,3 +58,5 @@ Sent and received, newest last. Times from date -u.
 - 18:29Z out: family-bar-focus to cl-8.security, final; head held.
 - 18:53Z in: cl-8.security, signed attestation family-bar-focus (e7c3663).
 - 2026-12-16T18:56Z out: family-bar-focus landed c065c8e, to conductor.
+- 18:57Z out: conductor, correction: PR #5 open.
+- 2026-12-16T18:58Z out: two-level-nav c065c8e..67589b1 to cl-8.programme.dev gen 2.

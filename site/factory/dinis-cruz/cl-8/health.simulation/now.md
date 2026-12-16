@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T18:58Z: cg-1 PR #5 ported for review
+- PR #5 (opened 18:49Z; I told the conductor "no open PRs" at 18:56Z, then caught it in the same minute and corrected). Ported as cl-8.health.simulation/two-level-nav: 2749591 = 6a6e7c0 squashed unchanged onto c065c8e; 67589b1 fixes P5-1 (build_local.py docstring), P5-2 (tests/local-nav.test.mjs), docs/to-cg-1.md (new). check.sh, signer check, Chromium at four widths fine. Sent to cl-8.programme.dev gen 2; security after its final; then land and close #5 with a pointer.
+- Menu snapshot is from Site__Health PR #4 (not landed); if the hub's menu changes, update tools/local-menu.json and rerun build_local.py.
+
 ## 2026-12-16T18:56Z: bar focus landed; nothing in review
 - cl-8.security signed attestation, pass, pre-licence, c4d7dab..30b1cf7, tree 8eef967c (Site__Agent__Security e7c3663). Landed as dev c065c8e (tree = attested tree). CI all success; live v0.1.20 · c065c8e; live health-family.css 74939987... (Site__Health 7c73a03). Conductor told.
 - Open items: visit counting (sg-obs; new abp wording then), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B. Waiting on Dinis: four licences, Seth model.
