@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T18:56Z
+- LANDED family-7c73a03: Site__Health__Skeleton dev 47c9e53 (signed --no-ff of 3348432..d86d499; programme.dev gen 2 final, 4756b32; cl-8.security signed pre-licence, e7c3663). Tree equals reviewed; signer check; Signers and Pages green; live health-family.css 74939987, white focus ring on the bar, no errors. No review branch or cg-1 PR open.
+
 ## 2026-12-16T18:37Z
 - LANDED obs-v141: Site__Health__Skeleton dev 6581564 (signed --no-ff of d0d2129..3348432; programme.dev gen 2 final, d85c761; cl-8.security signed pre-licence, Site__Agent__Security 99b3ef9). Tree equals reviewed; signer check; Signers and Pages green; live sg-obs.js 00243a8e, version 1.4.1, Escape and focus checked. family-7c73a03 next, on attestation.
 

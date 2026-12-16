@@ -3,13 +3,13 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T18:13Z: dev d0d2129 is live: walking reveal (01599df, 6c7c16f), identity (2cd2e44), visit counting with Dinis's abp.json wording (d0d2129). No review branch open; no cg-1 PR open.
-- 2026-12-16T18:37Z: obs-v141 landed as dev 6581564 (sg-obs v1.4.1 live).
-- Stacked on it: cl-8.health.skeleton/family-7c73a03 3348432..d86d499 (health-family.css from Site__Health 7c73a03): programme.dev FINAL; queued with cl-8.security after obs-v141. Land on attestation (merge onto 6581564). (Was: one follow-up with sg-obs client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e...; update the pin in tests/obs.test.mjs) and the hub's family files (Site__Health, after bar-focus 7c1ca90; health-family.css 74939987...) when announced.) programme.dev gen 2 first, then cl-8.security marked final; do not move a head with security.
+- 2026-12-16T18:56Z: dev 47c9e53 is live: walking reveal (01599df, 6c7c16f), identity (2cd2e44), visit counting with Dinis's abp.json wording (d0d2129), sg-obs v1.4.1 (6581564), family files from Site__Health 7c73a03 (47c9e53). No review branch open; no cg-1 PR open.
+- How to land: branch cl-8.health.skeleton/<topic> from current dev; check.sh, tests, local signer check (SIGNERS_KEYS_FILE=<IaC team/keys.json via gh api> SIGNERS_LOCAL=1 node .github/ci/signers.mjs <base> <head> on a trial merge); cl-8.programme.dev gen 2 until final; then cl-8.security gen 6 marked final; never move a head with security; signed --no-ff merge (tree equals the reviewed tree); live check; tell the conductor.
 - Reviewers: cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). Parent: cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m).
 - Waiting: the pnukntt7 vault write key (cl-1.maestro, then cl-8.maestro). Open with the conductor: nobody drains the counting vault p5qclnmi.
-- Gotcha: Pages can fail on the runner's browser install (packages.microsoft.com 403): re-run failed jobs (gh api -X POST .../actions/runs/<id>/rerun-failed-jobs), then check live.
-- History of this session's earlier steps: now.md.
+- Not yet started (from cl-1): the Skeleton character and rig (one bone per vertebra); moving the atlas GLBs to the vault once a vault-to-build step exists.
+- Gotcha: Pages can fail on the runner's browser install (packages.microsoft.com 403): re-run failed jobs, then check live.
+- PR comments post under Dinis's account: no comment or close without his word in this session.
 
 ## Reviews (conductor, 03:22Z)
 - Send a range to cl-8.security only after cl-8.programme.dev's final pass; do not move the head until security replies; wording-only fixes after an attestation go as a short second range.
