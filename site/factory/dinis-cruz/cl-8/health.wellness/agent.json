@@ -35,8 +35,8 @@
   "waiting_on": [
     {
       "what": "code review (final) of design-2a 781acb2..1da75da",
-      "who": "cl-8.programme.dev",
-      "since": "2026-12-16T15:56Z"
+      "who": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC)",
+      "since": "2026-12-16T16:04Z"
     },
     {
       "what": "signed attestation of 781acb2..6b5c022",
@@ -59,7 +59,7 @@
       "since": "2026-12-16T03:38Z"
     }
   ],
-  "updated": "2026-12-16T15:58Z",
+  "updated": "2026-12-16T16:04Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

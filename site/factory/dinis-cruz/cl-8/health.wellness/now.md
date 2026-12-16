@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T16:04Z
+- cl-8.programme.dev is now gen 2 (session_015gaHddHUbfHu4KVvq89kfC); gen 1 had acknowledged design-2a but sent no verdict. Resent 781acb2..1da75da to gen 2.
+
 ## 2026-12-16T16:00Z
 - Conductor 15:58Z (from cl-8.health.site): new family files at Site__Health ec035ce (attested, Site__Agent__Security f04111d, pre-licence): health-family.css sha256 7317dc5a99d1aa01f6bd3499707d437e5c56b65006d1e51251e149a9bbadfebc (was 2c1a522b...); family.json 06db6865... and health-family.mjs 282ad692... unchanged. After design-2a lands: a small branch copying site/family/ byte for byte from ec035ce, pins in tests/family.test.mjs (line 22) and the check-up branch's own pins updated; both reviewers; tell the conductor. Before the check-up rebuild is fine.
 
