@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T20:30Z: two-level nav landed
+- Code review FINAL a20e61f..70e6d69 (cl-8.programme.dev gen 2, 8e904eb and fcfae0c; EN-R1 and EN-R2 fixed in 70e6d69). cl-8.security signed pass, pre-licence, tree 998a32c1 (f83aef7). Merged --no-ff as Site__Health__Elbow e070241; Signers and Pages success; live v0.1.16: family.json 85464596..., menu on six pages, no credit-box overlap, light/dark clean, bar focus ring. PR #4 commented and closed.
+- Code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr).
+- Idle until ChatGPT's PR #3 revision or v0.3 PR.
+
 ## 2026-12-16T20:10Z: PR #4 ported
 - Hub #4 landed (Site__Health 924e835; family.json 85464596...). Site__Health__Elbow cl-8.health.elbow/two-level-nav: 8cff04c PR #4 squashed; 52f21b9 fixes (family.json from 924e835; build_local.py reads the elbow menu from family.json, snapshot removed; local-nav test; licence wording without product names; ED-R3 and EV-N1 closed; Note-EL-5). check.sh, 57/57, signer check pass. Sent to cl-8.programme.dev gen 2.
 

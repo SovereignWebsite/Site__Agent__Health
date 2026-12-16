@@ -37,13 +37,8 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "PR #4 ported (two-level-nav 52f21b9), in code review; PR #3 and v0.3 wait on ChatGPT",
+  "state": "live v0.1.16 (e070241): design-2a, counting, family files 924e835, two-level nav. Open: PR #3 revision and v0.3 from ChatGPT. Idle.",
   "waiting_on": [
-    {
-      "what": "Code review of cl-8.health.elbow/two-level-nav a20e61f..52f21b9 (ChatGPT PR #4 ported); then cl-8.security marked final",
-      "who": "cl-8.programme.dev gen 2, then cl-8.security",
-      "since": "2026-12-16T20:10Z"
-    },
     {
       "what": "Revision of ChatGPT PR #3 per Note-EL-3 (8446c76)",
       "who": "cg-1 (ChatGPT)",
@@ -66,7 +61,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T20:10Z",
+  "updated": "2026-12-16T20:30Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",
