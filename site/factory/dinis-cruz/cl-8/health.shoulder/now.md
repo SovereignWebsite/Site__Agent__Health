@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T20:12Z
+- two-level-nav passed code review (gen 2, 8e904eb) with SHN-R1 (credit over "For clinics" at 960 px) and a note (the test wrote into site/). Both fixed in d1fec2f; checked at eight widths; gen 2 confirmed final (c932f67). Sent to cl-8.security final. Code review moves to gen 3 for new ranges.
+
 ## 2026-12-16T19:59Z
 - Hub PR #4 landed (Site__Health 924e835). PR #3 ported on dev 295d4fb: squash 37cd8d7 (same diff), fixes 4750ba0 (family.json 85464596..., menu from it, snapshot removed, licence wording kept, docstring, SC-N1, nav test). 29 tests, check.sh exit 0, signer check; Chromium six pages both schemes fine. Sent to cl-8.programme.dev gen 2.
 

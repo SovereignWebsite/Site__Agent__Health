@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 20:12Z: two-level-nav now 295d4fb..d1fec2f (SHN-R1 padding 3.5rem and build_local.py --check in d1fec2f). Code review PASS final (gen 2, Site__Agent__Dev 8e904eb, c932f67). With cl-8.security, final. Code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr).
 - 19:59Z: cg-1 PR #3 ported as cl-8.health.shoulder/two-level-nav 295d4fb..4750ba0 (37cd8d7 squash; 4750ba0 fixes: family.json from hub 924e835, menu read from it, licence wording, SC-N1, tests/nav.test.mjs). With cl-8.programme.dev gen 2; then security final; land; close #3 with a pointer; tell the conductor.
 - 19:12Z: family files LANDED, dev 295d4fb (signed --no-ff, tree 08a75215 as attested by cl-8.security ed44f6a), live v0.1.11, health-family.css 74939987... served. Nothing in review. Next: cg-1 PR #3 port once the hub's PR #4 lands (plan below).
 - 19:05Z: cg-1 PR #3 "site logo and local navigation below the Health family bar" (184132d on 92d6c37, brief 2a F4) reviewed read-only. Port after family-bar-focus-2 lands AND the hub's Site__Health PR #4 lands: squash unchanged, then fixes (brand.LICENCES.json keeps the earlier source wording, no product names; build_local.py docstring for Shoulder; tools/local-menu.json from the landed hub family.json, rebuilt with the script; a test for the menu on every page). Both reviewers, land, close #3 with a pointer, tell the conductor.

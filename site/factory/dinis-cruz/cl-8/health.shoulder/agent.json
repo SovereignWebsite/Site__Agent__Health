@@ -47,9 +47,9 @@
   "state": "live v0.1.11 (295d4fb); cg-1 PR #3 ported as two-level-nav, in code review",
   "waiting_on": [
     {
-      "what": "code review of cl-8.health.shoulder/two-level-nav 295d4fb..4750ba0 (cg-1 PR #3)",
-      "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T19:58Z"
+      "what": "Semgrep scan and attestation of cl-8.health.shoulder/two-level-nav 295d4fb..d1fec2f (final)",
+      "who": "cl-8.security",
+      "since": "2026-12-16T20:12Z"
     },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
@@ -63,9 +63,9 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T19:59Z",
+  "updated": "2026-12-16T20:12Z",
   "reviewers_now": {
-    "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
-    "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"
+    "code": "cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr",
+    "scan": "cl-8.security gen 6, session_015gaHdcmssPiGHn7Ky1YQHM"
   }
 }
