@@ -11,3 +11,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:21Z in: conductor, not yet: reviewers agreed for My Knee Score only; keep v0.2b/v0.2c ready; they go first for Simulation once cover is confirmed.
 - 2026-12-16T02:25Z in: conductor, RENAME to cl-8.health.simulation (Dinis ~02:25Z); key file, area move, report.
 - 2026-12-16T02:27Z out: to conductor, rename done (keys c013a13, Simulation 8dc4716; area 94d0a33, 1a6a4b7).
+- 02:27Z in: cl-8.health.conductor gen 1, now my parent; asked for rename status.
+- 2026-12-16T02:28Z out: to cl-8.health.conductor, rename status and state.

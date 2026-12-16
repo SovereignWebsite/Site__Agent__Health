@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.simulation@dinis gen 1 (session_018yvwtLfC9K3Ht8zFUAApiQ), paused for the move; area site/factory/dinis-cruz/cl-1/health.simulation/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis (session_015gaHdeZbVtPaFzEk2KeRWq) until the new cl-8.health.conductor is up",
+  "reports_to": "cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m) (send_message); hand-over Site__Agent__Conductor 88c7f99",
   "key": {
     "file": "site/keys/cl-8.health.simulation.json",
     "commit": "c013a13",
@@ -34,7 +34,7 @@
   "waiting_on": [
     {
       "what": "conductor's word that cl-8.programme.dev and cl-8.security cover Simulation; no merge to dev until then",
-      "who": "cl-8.omkneehealth.conductor",
+      "who": "cl-8.health.conductor (Dinis confirms reviewer cover)",
       "since": "2026-12-16T02:16Z"
     },
     {
@@ -48,6 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T02:26Z",
+  "updated": "2026-12-16T02:28Z",
   "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }
