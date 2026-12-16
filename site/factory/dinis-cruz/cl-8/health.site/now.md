@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:11Z: override asked of cl-8.infra; privacy-no-signin sent to both reviewers
+- cl-8.health.conductor (03:11Z): overrides for 5dfff17 and 854f4e9 asked of cl-8.infra (joining the Platform override branch; Dinis merges). No push to Site__Health dev until cleared.
+- cl-8.programme.dev: its pass carries to b997935..b52b7df (addendum to family-2a-hub-ab56232.md).
+- Sent cl-8.health.site/privacy-no-signin b997935..54b8a22 to cl-8.programme.dev and cl-8.security (signer-safe: new trailer, parent holds the key file; merges cleanly onto ec035ce). Lands after the block clears.
+
 ## 2026-12-16T03:10Z: family-2a-hub merged (ec035ce) but the deploy is blocked: 🔴
 - cl-8.security gen 6: signed attestation, pass, pre-licence, 9dca988..efef8e4, tree 3bfeb68f (Site__Agent__Security f04111d, site/factory/dinis-cruz/cl-8/security/attestations/Site__Health/9dca988-efef8e4.json sha256 dbe08c9d8c99d850..., .sig d01e5d098aa7e8e3...; checked at source). One new WARNING accepted (quadratic regex in the test over our own CSS).
 - Merged Site__Health dev ec035ce (signed --no-ff of b52b7df); tree dd5ff0b4 differs from the attested tree only by site/keys/cl-8.health.site.json. check.sh 56/56.

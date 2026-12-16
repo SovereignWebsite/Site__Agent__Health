@@ -35,8 +35,13 @@
   "waiting_on": [
     {
       "what": "signer overrides for Site__Health 5dfff1718777886c34b5da6e1cf82128e6fd720c and 854f4e9392899aefbb587645aed6ebdc471614ba (old Agent: trailer after the rename); every deploy of Site__Health blocked until then",
-      "who": "infra, via cl-8.health.conductor",
+      "who": "cl-8.infra (override branch; Dinis merges), asked by cl-8.health.conductor 03:11Z",
       "since": "2026-12-16T03:10Z"
+    },
+    {
+      "what": "code review and signed attestation of Site__Health privacy-no-signin b997935..54b8a22",
+      "who": "cl-8.programme.dev and cl-8.security",
+      "since": "2026-12-16T03:11Z"
     },
     {
       "what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account",
@@ -54,6 +59,6 @@
       "since": "carried from cl-1 (start prompt)"
     }
   ],
-  "updated": "2026-12-16T03:10Z",
+  "updated": "2026-12-16T03:11Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
