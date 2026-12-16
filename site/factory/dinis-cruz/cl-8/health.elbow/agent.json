@@ -37,8 +37,13 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "cl-8.health.elbow/obs 5f8bbbb..35a3f75: code review PASS (cl-8.programme.dev, Site__Agent__Dev obs-3fcd171.md addendum); scan pending; merge waits on Dinis for abp.json",
+  "state": "design-2a (PR #2) in code review; obs 35a3f75 code review passed, scan sent 03:2xZ with no reply yet, merge waits on Dinis for abp.json",
   "waiting_on": [
+    {
+      "what": "Code review of cl-8.health.elbow/design-2a 5f8bbbb..5afc42b (ChatGPT PR #2 ported, with fixes); then cl-8.security scan marked final",
+      "who": "cl-8.programme.dev, then cl-8.security",
+      "since": "2026-12-16T16:05Z"
+    },
     {
       "what": "Dinis's answer on the core never-line in site/policy/abp.json (EL-R2); cl-8.health.elbow/obs lands only after it",
       "who": "Dinis, via cl-8.health.conductor",
@@ -56,7 +61,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T03:24Z",
+  "updated": "2026-12-16T16:05Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",

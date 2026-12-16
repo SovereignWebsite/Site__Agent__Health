@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T16:05Z: ChatGPT PR #2 ported for review
+- PR #2 (cg-1.health.skeleton, 2497d77, opened 02:36Z, after my 02:21Z PR check: missed until my conductor's 15:45Z note). Ported on Site__Health__Elbow cl-8.health.elbow/design-2a: e615334 the PR squashed unchanged; 5afc42b my fixes (the hub's F1/F2: guide.css no longer restyles the teal family bar or generates "Sovereign " text; pulse.svg dropped; tests/guide.test.mjs; docs/to-cg-1.md Note-EL-2). check.sh, 38/38, local signer check pass; light and dark at 1280 and 390 checked.
+- Sent to cl-8.programme.dev; cl-8.security once final. Then land, close PR #2 with a pointer, report.
+- obs: cl-8.security has not replied on 5f8bbbb..35a3f75 (sent final ~03:20Z). Both branches sit on 5f8bbbb; whichever lands second gets rebuilt on the new dev.
+
 ## 2026-12-16T03:24Z
 - cl-8.programme.dev: 5f8bbbb..35a3f75 PASS (EL-R1, EL-R3 closed; record Site__Agent__Dev reviews/Site__Health__Elbow/obs-3fcd171.md addendum). Waiting: cl-8.security scan; Dinis on abp.json.
 
