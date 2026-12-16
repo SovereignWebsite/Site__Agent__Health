@@ -39,8 +39,8 @@
       "since": "2026-12-16T03:10Z"
     },
     {
-      "what": "confirmation of 52df75a (programme.dev; passed to f44b0a0) and signed attestation (cl-8.security) of Site__Health privacy-no-signin b997935..52df75a",
-      "who": "cl-8.programme.dev and cl-8.security",
+      "what": "signed attestation of Site__Health privacy-no-signin b997935..f44b0a0 (scanning), then f44b0a0..52df75a (code review passed, final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T03:11Z"
     },
     {

@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:19Z: privacy branch passed code review to 52df75a; scan in two ranges
+- programme.dev: b997935..52df75a passes (final). cl-8.security is scanning b997935..f44b0a0 (new rule: one head per scan, do not move it); f44b0a0..52df75a goes to it as a short second range, marked final, after it replies. Branch frozen until then.
+
 ## 2026-12-16T03:19Z: privacy branch: utm_source named (52df75a)
 - programme.dev confirmed its pass covers b997935..f44b0a0.
 - From programme.dev's review of the counting branches (via my conductor): the policy named only ?via= and utm_campaign; sg-obs.js line 39 also reads utm_source. Fixed in 52df75a. "No person's data is used or kept..." is on no hub page. abp.json's "never" line is Dinis's; untouched.
