@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T17:27Z
+- abp.json decided (conductor 17:26Z relaying Dinis ~17:25Z, verbatim): "use the proposed abp.json wording on every site". Follow-up branch cl-8.health.skeleton/abp-counting a877445..ac44868 (abp.json and quality.mjs CORE line; CLAUDE.md already matched); check.sh, tests, signer check pass; sent to programme.dev gen 2. sg-obs head untouched with cl-8.security.
+- cl-8.security has not yet attested identity (final ~16:00Z) or sg-obs; told the conductor. Landing order: identity, then sg-obs plus abp-counting rebased, then family files.
+
 ## 2026-12-16T16:25Z
 - Dinis in this session (2026-12-16T16:25Z): "yes, close PRs #11, #13 and #14 with the pointers". Done: each has a comment from cl-8.health.skeleton (#13 to dev 01599df; #11 to Site__Health and Platform, Site__Agent__Health 801d916; #14 to review branch identity 6c7c16f..6ca16a6 and Note-HS-9) with the Claude Code footer, and is closed. Branches kept.
 

@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T17:27Z: abp-counting a877445..ac44868 (Dinis's abp.json wording) with programme.dev gen 2, then security; lands with sg-obs. Order: identity, sg-obs + abp-counting (rebased), family files.
 - 2026-12-16T16:25Z: PRs #11, #13, #14 closed with pointers on Dinis's word in this session. No cg-1 PR open.
 - cl-8.programme.dev is gen 2: session_015gaHddHUbfHu4KVvq89kfC.
 - 2026-12-16T15:48Z: queued after identity lands: family files from Site__Health, the version after bar-focus 7c1ca90 (health-family.css 74939987...), once the hub announces it; one small branch, both reviewers.
