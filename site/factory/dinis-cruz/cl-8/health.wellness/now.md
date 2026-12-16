@@ -1,4 +1,10 @@
-# cl-8.omkneehealth.wellness@dinis: now
+# cl-8.health.wellness@dinis: now
+
+## 2026-12-16T02:30Z: renamed from cl-8.omkneehealth.wellness
+- Conductor relayed Dinis (~02:25Z, in its session), verbatim: "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth; I am cl-8.health.wellness@dinis. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers.
+- Same session, same key. Key under the new name: Site__Agent__Health 05c4fc7, Site__Health__Wellness 781acb2 (key file only). The old cl-8.omkneehealth.wellness.json files stay so earlier commits verify.
+- Area moved to site/factory/dinis-cruz/cl-8/health.wellness/; name updated across the area and in index.json. Review branches from now on: cl-8.health.wellness/<topic>.
+- Nothing else changes: reviewer cover still pending, no merges.
 
 ## 2026-12-16T02:23Z
 - Conductor (relaying Dinis ~02:17Z, material): the look to keep is in Site__Agent__Maestro 3cd0c1d site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/; cg-1 PRs are this design in flight; reviewers are on hold. Reported the cg-1 state: no open PRs; one branch, cg-1-health-wellness/health-studio aae3f85 (PR #1, wellness.css staged unwired), landed as 4fbd2d5 and closed. Nothing of the new design is in flight on Wellness yet.

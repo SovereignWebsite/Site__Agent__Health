@@ -72,10 +72,10 @@
           "path": "/factory/dinis-cruz/cl-1/health.shoulder/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.wellness@dinis",
+          "agent": "cl-8.health.wellness@dinis",
           "account": "cl-8",
-          "project": "Wellness: wellness.health.sovereignweb.site, part of OmKneeHealth; \"How are you feeling today?\", the check-up and its history, answers kept in the person's own Drive (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.wellness)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.wellness/agent.json"
+          "project": "Wellness: wellness.health.sovereignweb.site, part of the Sovereignty Health family; \"How are you feeling today?\", the check-up and its history, answers kept in the person's own Drive (keeper, under cl-8.health.conductor; took over from cl-1.health.wellness)",
+          "path": "/factory/dinis-cruz/cl-8/health.wellness/agent.json"
         },
         {
           "agent": "cl-8.omkneehealth.mykneescore@dinis",
