@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T17:31Z: design-2a landed (ca58827); PR #3 closed. In review: family-ec035ce ca58827..4858df4 (family css ec035ce, S3-R1, S3-R2, FR-1) with programme.dev gen 2, then security. Later: next health-family.css hash. Check open PRs at every wake.
+- 2026-12-16T18:06Z: nothing in review. dev c4d7dab (live v0.1.19): v0.2c 083c51d, design-2a ca58827 (PR #3 closed), family ec035ce c4d7dab. Next: hub bar-focus health-family.css (74939987...) as a one-file branch with SM-N1, SM-N2. Check open PRs at every wake.
 - 2026-12-16T02:30Z: set up. Keys: Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (signing sha256:cbe8c0935e4abcb3).
 - Workplace SovereignWebsite/Site__Health__Simulation dev (live https://simulation.health.sovereignweb.site). Clone beside the home: /home/user/site__health__simulation.
 - v0.2b on dev (6db7762); v0.2c on dev (083c51d, 2026-12-16T15:50Z). New work goes on cl-8.health.simulation/<topic>.

@@ -30,12 +30,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
-  "state": "design-2a landed (dev ca58827, live v0.1.18); PR #3 closed; follow-up family-ec035ce ca58827..4858df4 with cl-8.programme.dev gen 2",
+  "state": "idle; nothing in review. dev c4d7dab live v0.1.19 (v0.2c, design-2a, family ec035ce). Next: the hub bar-focus health-family.css as a one-file follow-up",
   "waiting_on": [
     {
-      "what": "code review of cl-8.health.simulation/family-ec035ce ca58827..4858df4, then cl-8.security",
-      "who": "cl-8.programme.dev gen 2, cl-8.security",
-      "since": "2026-12-16T17:31Z"
+      "what": "the hub landing its bar-focus health-family.css (Site__Health 7c1ca90, sha256 74939987...)",
+      "who": "cl-8.health.site",
+      "since": "2026-12-16T15:59Z"
     },
     {
       "what": "four model licence choices (cl-1 licences.md: Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model)",
@@ -48,6 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T17:31Z",
+  "updated": "2026-12-16T18:06Z",
   "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }

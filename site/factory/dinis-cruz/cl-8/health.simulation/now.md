@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T18:06Z: family-ec035ce landed; nothing in review
+- cl-8.security signed attestation, pass, pre-licence, ca58827..4858df4, tree 3413fa90 (Site__Agent__Security b93fd1e). Landed as dev c4d7dab (tree = attested tree). CI all success; live v0.1.19 · c4d7dab; live health-family.css 7317dc5a...; pulse.svg 404.
+- Next: when the hub lands bar focus (health-family.css 74939987...), a one-file follow-up with SM-N1 (pin comment) and SM-N2 (tighten the FR-1 test). Other open items: visit counting (sg-obs, new abp wording then), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B; Dinis: four licences, Seth model.
+
 ## 2026-12-16T17:31Z: design-2a landed; PR #3 closed
 - cl-8.security signed attestation, pass, pre-licence, 8dc4716..4a04783, tree 172a34b8 (Site__Agent__Security 563b3d6). Landed as a signed --no-ff merge onto 083c51d: dev ca58827 (adds exactly the attested change). CI all success; live v0.1.18 · ca58827.
 - PR #3 closed with a pointer comment (issuecomment-7779773351, Claude Code footer). Its head had moved to 3cc8f00, only a merge of dev, no new content.
