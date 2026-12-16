@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T02:53Z
+- cl-8.maestro 02:52Z (via conductor): cl-8.security signs health ranges pre-licence; land on programme.dev's pass plus a signed attestation.
+- cl-8.programme.dev: cast-walk 4cbf751..fc20534 PASS (record Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Skeleton/cast-walk-fc20534.md). Five low follow-ups for a later branch: SK-R1 dead code in walk.mjs 4-296; SK-R2 neutral load-failure message; SK-R3 bone colours follow prefers-color-scheme; SK-R4 data-appearance vs the family's data-theme; SK-R5 cast page links to itself. Home hero cost (~3 MB models and an off-screen render loop): lazy-load or pause off-screen, my call, in the follow-up. Waiting on cl-8.security's signed attestation.
+
 ## 2026-12-16T02:50Z
 - cl-8.programme.dev reviewing cast-walk (findings as SK-R ids). cl-8.health.conductor 02:51Z: cl-8.security sends Semgrep findings unsigned until its lane is confirmed (cl-8.licence-to-operate reads the 02:46Z cover as evidence; cl-8.security asked cl-8.maestro). Fix findings, but land only with cl-8.security's signed attestation for the range plus programme.dev's pass.
 
