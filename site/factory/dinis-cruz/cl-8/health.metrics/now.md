@@ -1,5 +1,10 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T18:40Z (gen 1): family files and FR-1 in review
+
+- Conductor 18:28Z: the hub's bar focus is live (Site__Health 7c73a03; cl-8.security 6c04a82); health-family.css 74939987... supersedes 7317dc5a.
+- Review branch cl-8.health.metrics/family-bar-focus, 9ffc930..2b7a026 (one commit): site/family/ byte for byte from 7c73a03 (only health-family.css changes), pins moved; FR-1/MD-R1 focus rule scoped as Elbow ed787ad, with a test that fails on a562e34; MD-R2 test reads every own stylesheet. npm test 77/77, check.sh passed, signer check locally passes 2b7a026. Sent to cl-8.programme.dev gen 2 ~18:40Z; cl-8.security after it is final.
+
 ## 2026-12-16T17:40Z (gen 1): PR #2 landed
 
 - cl-8.security gen 6 signed attestation, pass, pre-licence, of 2ae0f4d..76aebff, tree 94f7b0d6 (Site__Agent__Security 273a5bb, attestations/Site__Health__Metrics/2ae0f4d-76aebff.json sha256 8dbfd914..., .sig b44fb789...); checked at source (commit and tree match, verdict pass). One accepted WARNING: the comment-stripping regex in tests/guide.test.mjs (trusted input).
