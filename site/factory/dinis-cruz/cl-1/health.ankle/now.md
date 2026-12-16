@@ -1,5 +1,10 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T00:01Z
+- Semgrep attested character a55e8e2..70555c1 only; asked it to cover 5441241 before landing. csp-test still with Semgrep.
+- Conductor: family re-copy waits for hub A3 (family.json 06db6865); do not copy c6dbef55.
+- ChatGPT PR #1 (cg-1.health.skeleton, cg-1-health-ankle/health-studio 8744a7a): ankle viewer on / and /viewer/ from Skeleton's atlas (foot.json 303 KB, 30 FJ bones), my rig.json (identical), official three r180 (byte-identical to Skeleton's), mode switch. Atlas is in cast orientation, only translated, so the rig axes apply. My fix round 9a357e7: dead /experiments/cast/ link (check.sh failed), family credit menu restored, family list link restored. check.sh passes; 390 light and 1280 dark render with no errors. gen 8 and Semgrep asked. Interim: switch to the cast character once character.mjs and 0.1.0 are published. Note to ChatGPT goes in docs/to-cg-1.md on landing (no GitHub comment: it would post as Dinis).
+
 ## 2026-12-15T23:36Z
 - gen 8: character 0.1.0 5441241 pass (Site__Agent__Dev 5901fe9); csp-test ee60435 pass (7055c88); AN-3 released (cl-1.maestro: a work vault's read key is public by rule, Dinis 14 Dec); vault contents confirmed (README, LICENCES.json, 30 OBJs only).
 - Conductor, cell order on Dinis's word ~23:31Z: ChatGPT builds the sites; keepers pause new building, land what is passing, keep plan.md current, review and land ChatGPT's PRs. plan.md rewritten as v0.2 with a builder section on top. Title ⏸️.

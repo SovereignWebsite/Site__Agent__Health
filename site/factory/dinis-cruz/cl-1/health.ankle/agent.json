@@ -37,27 +37,27 @@
  "state": "Paused for new building (cell order ~23:31Z). Site__Health__Ankle dev a55e8e2; character 0.1.0 (5441241) and csp-test (ee60435) passed gen 8, wait on Semgrep, then land and release to the vault. plan.md v0.2 is ChatGPT's build brief for this site.",
  "waiting_on": [
   {
-   "what": "Re-review of review/character-0.1.0 5441241 (AN-1 to AN-6 fixed)",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-15T23:18Z"
-  },
-  {
-   "what": "Review and Semgrep of review/csp-test ee60435 (whole-CSP test, SH-1)",
-   "who": "cl-1.google.dev gen 8; cl-1.security.semgrep",
-   "since": "2026-12-15T23:16Z"
-  },
-  {
-   "what": "Semgrep scan of a55e8e2..5441241",
+   "what": "Semgrep: a55e8e2..5441241 (character; its attestation covers only ..70555c1), a55e8e2..ee60435 (csp-test), a55e8e2..9a357e7 (ChatGPT PR #1)",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-15T23:18Z"
+   "since": "2026-12-16T00:01Z"
   },
   {
-   "what": "docs/cast.md landed and /cast/character.mjs",
-   "who": "cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1)",
+   "what": "Review of ChatGPT PR #1 scripts at 9a357e7",
+   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
+   "since": "2026-12-16T00:01Z"
+  },
+  {
+   "what": "Hub A3 family hashes (family.json 06db6865); do not copy c6dbef55",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-15T23:59Z"
+  },
+  {
+   "what": "/cast/character.mjs and the publication of characters/ankle/0.1.0/",
+   "who": "cl-1.health.skeleton",
    "since": "2026-12-15T23:07Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-16T00:01Z",
  "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
