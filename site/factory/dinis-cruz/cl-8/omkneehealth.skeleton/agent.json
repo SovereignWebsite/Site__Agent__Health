@@ -28,15 +28,33 @@
     "work": [
       "SovereignWebsite/Site__Health__Skeleton dev, through review branches cl-8.omkneehealth.skeleton/<topic> (attached with push 2026-12-16T02:17Z)"
     ],
-    "read": ["SovereignWebsite/AgileCell__Service__Health (the cell)"]
+    "read": [
+      "SovereignWebsite/AgileCell__Service__Health (the cell)"
+    ]
   },
-  "vault": {"name": "health-skeleton-assets", "id": "pnukntt7", "write_key": "not held yet; comes re-sealed from cl-8.maestro"},
-  "state": "set up; first checks next (no change)",
+  "vault": {
+    "name": "health-skeleton-assets",
+    "id": "pnukntt7",
+    "write_key": "not held yet; comes re-sealed from cl-8.maestro"
+  },
+  "state": "set up; first checks passed (live serves dev 4cbf751); waiting on reviewer cover and the vault key",
   "waiting_on": [
-    {"what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)", "who": "Dinis", "since": "2026-12-16T01:49Z (carried from cl-1)"},
-    {"what": "vault write key for health-skeleton-assets, re-sealed to me", "who": "cl-8.maestro", "since": "2026-12-16T02:17Z"},
-    {"what": "word that cl-8.programme.dev and cl-8.security cover Skeleton before any merge", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:17Z"}
+    {
+      "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
+      "who": "Dinis",
+      "since": "2026-12-16T01:49Z (carried from cl-1)"
+    },
+    {
+      "what": "vault write key for health-skeleton-assets, re-sealed to me",
+      "who": "cl-8.maestro",
+      "since": "2026-12-16T02:17Z"
+    },
+    {
+      "what": "word that cl-8.programme.dev and cl-8.security cover Skeleton before any merge",
+      "who": "cl-8.omkneehealth.conductor",
+      "since": "2026-12-16T02:17Z"
+    }
   ],
-  "updated": "2026-12-16T02:17Z",
+  "updated": "2026-12-16T02:19Z",
   "title": "🟢 ▶️ 💀 cl-8.omkneehealth.skeleton@dinis (gen 1)"
 }
