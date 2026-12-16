@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.omkneehealth.wellness@dinis",
+  "account": "cl-8",
+  "cell": "OmKneeHealth",
+  "session": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP",
+  "at": "2026-12-16T02:40Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "2cfc1d5", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 2cfc1d5", "out": "cl-8.omkneehealth.wellness@dinis"}, "note": "Title: 🟣 ▶️ 🌿 cl-8.omkneehealth.wellness@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP", "path": "site/factory/dinis-cruz/cl-8/omkneehealth.wellness/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.omkneehealth.wellness.json", "commit": "2cfc1d5"}, "note": "signing sha256:0b0e419b11d9c471; same key in Site__Health__Wellness 0d92147 (Signers workflow success)."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "2cfc1d5"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Health__Wellness", "commit": "0d92147"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/omkneehealth.wellness/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

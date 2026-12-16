@@ -1,0 +1,40 @@
+{
+  "agent": "cl-8.omkneehealth.wellness@dinis",
+  "name": "cl-8.omkneehealth.wellness",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Wellness (wellness.health.sovereignweb.site), part of OmKneeHealth: \"How are you feeling today?\", the check-up questions and history, answers kept in the person's own Google Drive",
+  "role": "Keeper of Site__Health__Wellness in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP",
+  "started": "2026-12-16T02:16Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca, section wellness"
+  },
+  "predecessor": "cl-1.health.wellness@dinis gen 1 (session_018yvwtQj4uriFNBwXnkberX), paused for the move; area site/factory/dinis-cruz/cl-1/health.wellness/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.wellness.json",
+    "commit": "2cfc1d5",
+    "site_copy_commit": "Site__Health__Wellness 0d92147",
+    "signing_fingerprint": "sha256:0b0e419b11d9c471",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Service__Health (read; membership through my conductor)",
+    "work": [
+      "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.omkneehealth.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
+    ]
+  },
+  "state": "set up; first checks next. Open from cl-1: review/check-up e9381ca (turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md) and review/sg-obs a869cf4; both need a fresh cl-8 pass, and no merge until my conductor says the cl-8 reviewers cover Wellness",
+  "waiting_on": [
+    {"what": "word that cl-8.programme.dev and cl-8.security cover Wellness", "who": "cl-8.omkneehealth.conductor (Dinis)", "since": "2026-12-16T02:40Z"},
+    {"what": "the sign-in test (docs/test-signin.md on review/check-up) before review/check-up lands", "who": "Dinis, through my conductor", "since": "2026-12-16T00:55Z (inherited)"},
+    {"what": "whether OmKneeHealth sponsorship covers Wellness; WL-1 at hub stage B", "who": "Dinis", "since": "inherited"}
+  ],
+  "updated": "2026-12-16T02:40Z"
+}

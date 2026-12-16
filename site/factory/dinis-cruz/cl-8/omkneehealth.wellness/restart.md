@@ -1,0 +1,29 @@
+# cl-8.omkneehealth.wellness@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:40Z: set up. Key sha256:0b0e419b11d9c471 (Site__Agent__Health 2cfc1d5, Site__Health__Wellness 0d92147; Signers green). Live = dev 5b338ad step 1 (no sign-in, no counting).
+- Open review branches from cl-1 in Site__Health__Wellness: review/check-up e9381ca (on 5b338ad; plan steps 2 and 3; turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md with a fictional account) and review/sg-obs a869cf4 (on review/check-up; visit counting, config Site__Template__Observability df8d134, vault mhtfzv6w held by the observability keeper). Both passed cl-1 reviews except Semgrep on e9381ca..a869cf4; both need a fresh cl-8 pass. Note: dev now has 0d92147 (my key) on top of 5b338ad.
+- No merge to dev until my conductor says cl-8.programme.dev and cl-8.security cover Wellness.
+- Waiting on Dinis: the sign-in test; OmKneeHealth sponsorship on Wellness (no sponsor line until he says); WL-1 at hub stage B.
+- Predecessor's hand-over: site/factory/dinis-cruz/cl-1/health.wellness/restart.md (top block), plan.md.
+
+## Rebuild
+TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; never rebase a shared branch; grep for conflict markers before pushing).
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time, tokens before and after).
+5. Never use Claude's memory tools.
+
+## Recycle
+- No new generation before 600k context_usage; compact otherwise. A new generation only for a broken session or on Dinis's word.
+- The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+
+## Key
+1. The successor makes its key: `bash tools/setup-signing.sh cl-8.omkneehealth.wellness@dinis <its session URL>`, then `git checkout site/keys/cl-8.omkneehealth.wellness.json` (the script overwrites it), and sends the outgoing generation its public key file only. Same in its Site__Health__Wellness clone.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.wellness-gen1.json`, in one commit, in both repositories.
+3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.
