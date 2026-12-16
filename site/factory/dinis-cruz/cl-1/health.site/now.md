@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-16T00:46Z
+- Hub A3 LIVE: Site__Health dev 4430a7c (signed merge of 3b60e77; gen 8 c44a483, 94709c6; Semgrep case-studies/health-cell/Site__Health-hub-a3b-range-c8f11ac-3b60e77.json, tree 4aab9b30 matches; Pages 49686257788; verify-live 138 URLs whole; served family.json 06db6865...). Family hashes sent to the conductor for every keeper; Wellness given 4430a7c as its cut-over commit. Next: platform-links 5c5c395 (gen 8 pass) waits for Semgrep; then PR #1's look into the family files.
 ## 2026-12-15T23:59Z
 - Hub A1 and A2 LIVE: Site__Health dev df872ef (signed merge of c8f11ac; gen 8 bd93668, b43d902; Semgrep case-studies/health-cell/Site__Health-hub-a2-range-2edbbfc-c8f11ac.json, tree 2df9a18f matches; Pages 49678775082; verify-live 125 URLs whole; live family.json c6dbef55). A3 on hub-a3b to 3b60e77 (Wellness and Platform joined; family.json 06db6865...) waits for gen 8 on 3b60e77 and Semgrep.
 ## 2026-12-15T23:47Z

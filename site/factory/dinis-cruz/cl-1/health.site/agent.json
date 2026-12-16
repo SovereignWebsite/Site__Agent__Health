@@ -35,12 +35,12 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Paused (2026-12-15T23:35Z) on Dinis's cell order (~23:31Z, conductor decisions.md): ChatGPT builds the health sites; I review and merge its PRs in Site__Health and keep sign-in and data. Live: Site__Health dev df872ef (hub A1 and A2). In flight: A3 on cl-1-health-site/hub-a3b (to 3b60e77), reviewed to 528cee6 (gen 8 c44a483); waiting for gen 8 on 3b60e77 and Semgrep; then merge, verify live, send the conductor family.json 06db6865...",
+ "state": "Paused (2026-12-16T00:46Z) for new building; I review and merge ChatGPT PRs. Live: Site__Health dev 4430a7c (hub A1 to A3: hub first screen, site-wide Light/Dark, ten-site family). In flight: platform-links 5c5c395 (gen 8 pass, Semgrep pending). Next: PR #1's look into overlay/family/ (brief 2a), crediting cg-1.health.skeleton in the message body.",
  "waiting_on": [
   {
-   "what": "Semgrep attestation of hub A3 (c8f11ac..3b60e77 on cl-1-health-site/hub-a3b; family.json 06db6865...) and gen 8 on 3b60e77; then merge on dev, verify-live, send the conductor the family.json hash. A1 and A2 live (df872ef).",
+   "what": "Semgrep on platform-links 3b60e77..5c5c395 (footer links to the platform); then merge on dev, verify-live",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-15T23:28Z"
+   "since": "2026-12-16T00:46Z"
   },
   {
    "what": "Dinis: delete the old remote branch cl-1-health-site/hub-a3 (superseded by hub-a3b; carries a person's name in 155b694); force-push was refused by my permission mode",
@@ -53,11 +53,6 @@
    "since": "2026-12-15T23:35Z"
   },
   {
-   "what": "platform.health.sovereignweb.site live, then 'For clinics' (/work-with-us/#clinicians) and 'Build your own' links",
-   "who": "cl-1.health.platform",
-   "since": "2026-12-15T22:55Z"
-  },
-  {
    "what": "Wellness cut-over: the dev commit where A1 to A3 land; sign-in moves only after Dinis adds the Wellness origin to the OAuth client and a fictional account proves the same files are read",
    "who": "cl-1.health.wellness, Dinis",
    "since": "2026-12-15T23:25Z"
@@ -65,5 +60,5 @@
  ],
  "updated": "2026-12-15T23:07Z",
  "title": "⏸️ 🩺 cl-1.health.site@dinis (gen 1)",
- "updated_at": "2026-12-15T23:59Z"
+ "updated_at": "2026-12-16T00:46Z"
 }
