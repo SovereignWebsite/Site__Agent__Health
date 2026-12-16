@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:52Z: cut-over branch passed code review with CF-1; order changed
+- programme.dev gen 2: wellness-cutover-family 924e835..60eaf7b PASS, final (Site__Agent__Dev 8e904eb), CF-1: land WITH or JUST AFTER Wellness's check-up-2; keepers must not copy it before. Sent to cl-8.security (final).
+- New order proposed to Wellness and the conductor: Wellness copies family.json and health-family.css from 60eaf7b into check-up-2, lands on the conductor's go, tells me; then I land the hub at once and confirm served hashes; only then do keepers get them.
+
 ## 2026-12-16T19:49Z: cut-over branch gains the comment fix (60eaf7b); PR #3 ported locally without videos
 - Conductor (19:45Z, from Ankle): "(ChatGPT)" removed from the credit comments in family/health-family.css and the hub's health-site.css, folded into the held branch: wellness-cutover-family 924e835..60eaf7b. At the cut-over keepers copy family.json c464d249a6f8372d... and health-family.css cacf305f2d064d68.... Wellness checked its lines.
 - PR #3: conductor put the video exception to Dinis; port without videos: LOCAL branch cl-8.health.site/walking-reveal (5ba5ee4 port, d55e037 test); tests 60/60, check.sh fails on the two missing videos by design, so not pushed. If lost, rebuild: apply PR #3's diff from fe7db84 minus template.json and the videos onto dev, append the PR's CSS block after dev's health-site.css, sync, add the film test. To fix with the videos: dark sheet makes the film letterbox light.
