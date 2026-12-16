@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T20:36Z
+- cl-8.security: two-level-nav 295d4fb..d1fec2f signed PASS (8d87fd2). Landed as 2a38180 (tree 385c3e89 matches); all checks success; live v0.1.12 with the local menu. PR #3 closed with a pointer comment. Conductor told. No open PRs; idle. Title 💤.
+
 ## 2026-12-16T20:12Z
 - two-level-nav passed code review (gen 2, 8e904eb) with SHN-R1 (credit over "For clinics" at 960 px) and a note (the test wrote into site/). Both fixed in d1fec2f; checked at eight widths; gen 2 confirmed final (c932f67). Sent to cl-8.security final. Code review moves to gen 3 for new ranges.
 
