@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:52Z
+- Hub: the held cut-over branch now also removes a product name from a comment in health-family.css (60eaf7b). At the cut-over copy BOTH family.json (c464d249...) and health-family.css (cacf305f2d064d68...) into check-up-2 (overlay/files/family/ and site/family/), pins moved; health-family.mjs unchanged. The hub confirms the landed hashes.
+
 ## 2026-12-16T20:50Z
 - Hub's cut-over family.json prepared and held: Site__Health cl-8.health.site/wellness-cutover-family 96ba7c6 (on 924e835); checked: Wellness menu and about correct; family.json sha256 c464d249a6f8372d... (hub confirms the landed hash). Lands on the conductor's go and my word; then I copy it into check-up-2.
 
