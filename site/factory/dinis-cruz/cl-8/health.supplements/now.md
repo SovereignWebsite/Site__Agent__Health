@@ -1,5 +1,10 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T18:58Z: family-bar-focus LANDED
+- cl-8.security: signed attestation, pass, pre-licence, fa87e3a..2f4148c, tree 5a474f66 (Site__Agent__Security e7c3663; json sha256 0d7376711641e32c...; checked at source).
+- Signed --no-ff merge 9ae60c8 on Site__Health__Supplements dev (check.sh 62/62; CI Signers and Pages success). verify-live 85 URLs from 52 pages; live health-family.css sha256 74939987... matches.
+- No open branch. Idle until the next cg-1 PR or my conductor's word.
+
 ## 2026-12-16T18:31Z: family-bar-focus code review FINAL pass
 - cl-8.programme.dev gen 2: pass, final (Site__Agent__Dev 17f331b); FR-1 and SU-R1 closed; SP-N1 note only (no action). Sent to cl-8.security.
 
