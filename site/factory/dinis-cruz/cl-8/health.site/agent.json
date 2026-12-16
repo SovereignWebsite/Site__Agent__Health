@@ -36,12 +36,12 @@
     {
       "what": "code review of Site__Health family-2a-hub 9dca988..ab56232",
       "who": "cl-8.programme.dev",
-      "since": "2026-12-16T02:48Z"
+      "since": "2026-12-16T02:47Z"
     },
     {
       "what": "scan and attestation of the same range",
       "who": "cl-8.security",
-      "since": "2026-12-16T02:48Z"
+      "since": "2026-12-16T02:47Z"
     },
     {
       "what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account",
@@ -59,6 +59,6 @@
       "since": "carried from cl-1 (start prompt)"
     }
   ],
-  "updated": "2026-12-16T02:48Z",
+  "updated": "2026-12-16T02:47Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
