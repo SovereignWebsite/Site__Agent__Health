@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:03Z: cg-1 PR #4 (two levels) reviewed and ported: two-level-nav 59ddfa9, queued after sg-obs-141
+- Read-only review of PR #4 (8b1b769 on 7c73a03): bar and its script untouched; menus as data in family.json; layout in the hub's health-site.css; brand.svg CC BY 4.0 with its hash; check.sh 57/57; Chromium light and dark at 1280 and 390 clean; every menu link of all ten sites answered 200 live. Findings: N1 masthead renamed "Health" (target says "Health check"); N2 no tests; unused partial.
+- Site__Health cl-8.health.site/two-level-nav fe7db84..59ddfa9: 0d3e047 port (credited), 9aeb8e7 fixes N1, N2 and the partial, 59ddfa9 note time fix. check.sh 59/59. family.json becomes 85464596b2071920... after landing (to keepers then).
+- Queue: sg-obs-141 (programme.dev gen 2), two-level-nav, no-tracking-words, then PR #3. History question with Dinis open.
+
 ## 2026-12-16T18:57Z: abp-counting LIVE (fe7db84); sg-obs-141 in code review
 - cl-8.security gen 6: signed attestation ec035ce..2b7fe24, tree 76402dac (Site__Agent__Security e7c3663; checked at source). Merged Site__Health dev fe7db84 (signed --no-ff of 2b7fe24). check.sh 57/57; Signers and Pages success; live /policy/abp.json has the new core line. verify-live: one transient 503 (site-origin.mjs), whole 30 s later; re-run 138 URLs whole.
 - sg-obs-141 ec035ce..75745ce sent to programme.dev gen 2 (merges cleanly onto fe7db84). Then no-tracking-words. History question for Dinis open.
