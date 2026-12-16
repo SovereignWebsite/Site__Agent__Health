@@ -54,3 +54,4 @@
   - Open: visit counting (sg-obs), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B.
 - No merge to dev until my conductor says the cl-8 reviewers cover Simulation.
 - Next: first checks (live site against dev, check.sh and tests, open items), report to my parent.
+- 15:53Z: prepared locally (not pushed) cl-8.health.simulation/family-ec035ce 45fe452 on design-2a: family css from Site__Health ec035ce (pin), S3-R1 (pulse.svg removed), S3-R2 (test widened, break-checked). Rebase onto dev after design-2a lands, then programme.dev gen 2, then security.
