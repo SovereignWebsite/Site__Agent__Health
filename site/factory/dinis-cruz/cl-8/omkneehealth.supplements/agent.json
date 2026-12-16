@@ -1,0 +1,38 @@
+{
+  "agent": "cl-8.omkneehealth.supplements@dinis",
+  "name": "cl-8.omkneehealth.supplements",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Supplements (supplements.health.sovereignweb.site), part of OmKneeHealth: a person's supplements, daily log and label photos in their own Google Drive; a public catalogue of products and ingredients (never who takes them)",
+  "role": "Keeper of Site__Health__Supplements in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHdeQBhgL8A6Xhi3hGXs",
+  "started": "2026-12-16T02:15Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca, section supplements"
+  },
+  "predecessor": "cl-1.health.supplements@dinis gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7), paused for the move; area site/factory/dinis-cruz/cl-1/health.supplements/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.supplements.json",
+    "commit": "31e68c3",
+    "site_copy_commit": "Site__Health__Supplements 7b759e9",
+    "signing_fingerprint": "sha256:1604da9b5a18750b",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Service__Health (read; membership through my conductor)",
+    "work": ["SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.omkneehealth.supplements/<topic> (attached with push 2026-12-16T02:16Z)"]
+  },
+  "state": "onboarded; reading and checking only; no merge until my conductor says the cl-8 reviewers cover this site",
+  "waiting_on": [
+    {"what": "word that cl-8.programme.dev (code review) and cl-8.security (scan, attestation) cover Supplements", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:15Z"},
+    {"what": "whether the Supplement Stack demo's product notes may be public", "who": "Dinis (decisions first)", "since": "2026-12-14"},
+    {"what": "starting the supplements cell (increment 4, evidence)", "who": "Dinis", "since": "2026-12-14"}
+  ],
+  "updated": "2026-12-16T02:35Z"
+}
