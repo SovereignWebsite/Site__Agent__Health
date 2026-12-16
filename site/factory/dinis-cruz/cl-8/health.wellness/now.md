@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T18:38Z
+- cl-8.programme.dev gen 2: PASS, FINAL, family-74939987 58e0b15..b24cde3 (Site__Agent__Dev 4756b32). Sent FINAL to cl-8.security; head frozen.
+
 ## 2026-12-16T18:35Z
 - Conductor 18:28Z: hub bar-focus live (Site__Health 7c73a03; cl-8.security 6c04a82). Built cl-8.health.wellness/family-74939987, head b24cde3 on dev 58e0b15: health-family.css byte for byte from 7c73a03 (sha256 74939987...; family.json, .mjs, fonts unchanged), pin and test name updated. 7 tests, check.sh pass; Chromium: white 2px focus ring on bar links, page unchanged, no errors; signer 1 accepted. Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after.
 
