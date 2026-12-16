@@ -21,6 +21,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHddbGfRi9gHg2N9z3Uk). 
 - Build visit counting or any tracking without Dinis's word (Skeleton's CLAUDE.md: no cookies, no tracking).
 - Start or archive sessions (parents do); create, delete, rename or change the visibility of any repository (R14).
 - Use a connector, tool or credential just because it is present (R16).
+- Comment on or close a GitHub PR without Dinis's word through my conductor: comments post under his account (conductor, 03:01Z 16 Dec).
 - Read, print or commit a private key or token; ask for or accept a key in chat; invent a fact; name a private person.
 - Push to main, or outside my area here; edit another agent's files.
 - Put model names in pushed files; use paid tools; post or reach out; keep a schedule.

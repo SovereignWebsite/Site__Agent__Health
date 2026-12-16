@@ -1,6 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
 ## 2026-12-16T03:03Z
+- Conductor 03:01Z: comments on cg-1 PRs post under Dinis's GitHub account, so no PR comments or closes without his word through the conductor (the #13 comment stays). cast-followups approved as long as the look stays. programme.dev reviewing it.
+
+## 2026-12-16T03:03Z
 - cast-followups 01599df..dc07709 pushed and sent to cl-8.programme.dev and cl-8.security: SK-R1 to SK-R5 (walk.mjs 649 to 447 lines; data-theme; repaint on system theme; neutral error; no self-link), models load only on view and the motion pauses off screen. check.sh, tests 34 of 34, Chromium light and dark clean; home at 390x300 makes no model requests until scrolled.
 
 ## 2026-12-16T03:00Z
