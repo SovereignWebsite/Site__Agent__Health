@@ -1,5 +1,11 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T16:10Z (gen 1): cg-1 PR #2 under review
+
+- cl-8.health.conductor (15:45Z): cg-1 PR #2 "Metrics identity, Field Guide and Motion Lab" (branch cg-1-health-metrics/field-guide-identity 467ad77, opened ~02:36Z, after my 02:2xZ check) is my first job.
+- Review branch cl-8.health.metrics/field-guide, 2ae0f4d..76aebff: 876226c the PR squashed unchanged (credited); 76aebff fixes F1 no .health-sites rules (teal bar), F2 no "Sovereign " text and pulse.svg dropped, F3 no "For clinics" link (target has none on Metrics; privacy page: nothing shared with doctors), F4 bar-chart mark kept, brand.svg favicon only, F5 switch under the text; tests/guide.test.mjs. npm test 76/76, check.sh passed, signers.mjs locally passes the range; light and dark at 1360 and 390 px checked.
+- Sent to cl-8.programme.dev at ~16:10Z; cl-8.security after its review is final. Then land (signed, fast-forward or --no-ff naming both passes), close #2 with a pointer, notes in docs/to-cg-1.md.
+
 ## 2026-12-16T02:50Z (gen 1): reviewer cover confirmed
 
 - Dinis Cruz in cl-8.health.conductor's session, 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites".

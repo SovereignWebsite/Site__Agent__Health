@@ -29,18 +29,18 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "reviewer cover confirmed (Dinis 02:46:00Z); nothing ready to land; live v0.1.23 at 2ae0f4d",
+  "state": "in review: cl-8.health.metrics/field-guide 2ae0f4d..76aebff (cg-1 PR #2 plus fixes) with cl-8.programme.dev; cl-8.security next",
   "waiting_on": [
+    {
+      "what": "code review of field-guide 2ae0f4d..76aebff, then cl-8.security scan and attestation",
+      "who": "cl-8.programme.dev, then cl-8.security",
+      "since": "2026-12-16T16:10Z"
+    },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis Cruz",
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
-    },
-    {
-      "what": "the design roll-out (brief 2a) for the inner pages",
-      "who": "cg-1 (ChatGPT)",
-      "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:50Z"
+  "updated": "2026-12-16T16:10Z"
 }
