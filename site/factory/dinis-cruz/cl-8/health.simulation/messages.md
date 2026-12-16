@@ -27,3 +27,4 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:53Z out: fixes a60c94f to programme.dev; range 8dc4716..a60c94f to cl-8.security.
 - 02:54Z in: cl-8.programme.dev, 11f2612..a60c94f PASS; full range 8dc4716..a60c94f passes code review (addendum in h3-v0.2c-11f2612.md). Waiting on cl-8.security's signed attestation.
 - 03:06Z in: cl-8.health.conductor, lesson from Platform: every review commit's parent must hold my key. Checked v0.2c: 11f2612 and a60c94f both have parents with site/keys/cl-8.health.simulation.json; dev is still 8dc4716.
+- 03:11Z in: cl-8.health.conductor, second signer trap (old and new key names). Ran .github/ci/signers.mjs locally (team keys from a local copy): 11f2612 and a60c94f pass as cl-8.health.simulation@dinis; 8dc4716, 6db7762, d5d6838, 88f5f08 pass; fa04ca2 (already deployed) refused only because my shallow clone lacks its parent.
