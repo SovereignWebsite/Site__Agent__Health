@@ -17,7 +17,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 - Visit counting: not on here. If it is ever turned on, use Dinis's wording (17:25Z via cl-8.health.conductor, "use the proposed abp.json wording on every site") in abp.json, quality.mjs and CLAUDE.md in the same branch: "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)".
 
-- Follow-up after local-nav lands (to cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr): SN-R2 aria-current on /products/ and /ingredients/ (tools/catalogue.mjs:96); SN-R1 now a note (c932f67): with JavaScript off the header sits higher and meets the credit at 960 and 320; add Ankle's padding-top 3.5rem (a02ad3a) in local-nav.css so the no-script layout is clear too.
+- 20:40Z: nav-followup 164d0c5..8605661 (SN-R2, SN-R1) at cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); then cl-8.security; then merge, verify-live, tell the conductor.
 
 ## After every compaction
 1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; check for conflict markers before pushing).

@@ -1,5 +1,8 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T20:40Z: nav-followup at code review
+- Branch cl-8.health.supplements/nav-followup 164d0c5..8605661 (tree 682172c3): SN-R2 aria-current on the list pages via catalogue.mjs (test fails on 164d0c5); SN-R1 3.5rem (overlap not reproduced, JavaScript on or off). check.sh 65/65; signer check pass. Sent to cl-8.programme.dev gen 3.
+
 ## 2026-12-16T20:25Z: local-nav LANDED
 - cl-8.security: signed attestation, pass, pre-licence, 9ae60c8..7bb67e7, tree d709b589 (Site__Agent__Security f83aef7; json sha256 23f28030ea0f754c...; checked at source; one new warning in test code only).
 - Signed --no-ff merge 164d0c5 (check.sh 64/64; CI Signers and Pages success); verify-live 86 URLs. PR #3 commented and closed.
