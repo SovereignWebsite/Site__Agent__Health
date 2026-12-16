@@ -1,5 +1,10 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T19:20Z
+- Check-up rebuilt: cl-8.health.wellness/check-up-2, head f3a3be2 on dev 9ea1c2f. 34558c8 merges cl-8.health.wellness/check-up 6b5c022 (one conflict, site/index.html: the sync owns it, check-up's taken). f3a3be2: overlay family css = hub 7c73a03 (74939987); guide.css, brand.svg, pulse.svg, brand.LICENCES.json into overlay/files/assets/ (staged, unused by the check-up home; dark sheet written by the sync); one-row bar test from hub 7c73a03; focus test scoped to own sheets plus a white-ring test (WD-R4); README note. 58 tests, check.sh pass; Chromium on 4 pages, 2 widths, clean; signer 6 accepted.
+- Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after. Lands only after both AND Dinis's sign-in test. Product point to the conductor: landing replaces the designed seed home with the check-up home until cg-1 restyles it.
+- Records only, never merge: review/check-up, review/sg-obs, cl-8.health.wellness/check-up.
+
 ## 2026-12-16T18:58Z: family files LANDED
 - cl-8.security: signed PASS, pre-licence, 58e0b15..b24cde3, tree 25312db2 (Site__Agent__Security e7c3663, 58e0b15-b24cde3.json sha256 4e07c28b...; checked at source).
 - Landed: dev 9ea1c2f (signed --no-ff naming both passes). Signers, Pages green; live v0.1.10 · 9ea1c2f; live health-family.css sha256 74939987.... Reported to the conductor.
