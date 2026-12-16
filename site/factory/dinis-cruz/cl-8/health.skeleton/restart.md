@@ -5,7 +5,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 ## Open now (keep this block current)
 - Renamed 2026-12-16 ~02:25Z from cl-8.omkneehealth.skeleton (Dinis); key site/keys/cl-8.health.skeleton.json (58eb5a6 here, cf22b30 in Site__Health__Skeleton), same key.
 - 2026-12-16T02:17Z: set up. Key 0913e5d here, 4cbf751 in Site__Health__Skeleton (signing sha256:d503927c738bf72a).
-- No merge to dev until my conductor (cl-8.health.conductor once up; until then cl-8.omkneehealth.conductor) says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover Skeleton.
+- No merge to dev until my conductor cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m) says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover Skeleton.
 - 2026-12-16T02:23Z: review branch cl-8.health.skeleton/cast-walk fc20534 (port of PR #13) pushed, not yet sent for review. PR #11 stays open: its docs/hub-platform/ is not on dev (conductor told).
 - Was open: ChatGPT PR #11 and #13 "Walk from Digital Me through the skeleton to the left ankle" (not reviewed; brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/memos/2026-12-15-chatgpt-build-brief.md). Skeleton character and rig not started (one bone per vertebra).
 - Waiting on Dinis: visit counting (CLAUDE.md "no tracking"). Waiting on cl-8.maestro: vault write key for health-skeleton-assets (pnukntt7), re-sealed to me; open with `sgit pki decrypt` into ~/.sg-send/ (mode 600), never printed.

@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T02:29Z
+- New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15; hand-over Site__Agent__Conductor 88c7f99. Report to it from now.
+- Vault key: cl-8.maestro (02:29Z) does not hold it yet; cl-1 sealed it only to cl-1.maestro; asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json. Read access only until then.
+
 ## 2026-12-16T02:26Z
 - Renamed to cl-8.health.skeleton@dinis (same session, same key). Dinis in cl-8.omkneehealth.conductor's session ~02:25Z 16 Dec, relayed by it, verbatim: "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers.
 - Key under the new name: Site__Agent__Health 58eb5a6, Site__Health__Skeleton cf22b30 (site/keys/cl-8.health.skeleton.json, same key; the old cl-8.omkneehealth.skeleton.json files stay). Area moved from cl-8/omkneehealth.skeleton/ to cl-8/health.skeleton/. Older entries below keep the old name where they record what was signed then. Review branches from now: cl-8.health.skeleton/<topic>; cast-walk keeps its name.

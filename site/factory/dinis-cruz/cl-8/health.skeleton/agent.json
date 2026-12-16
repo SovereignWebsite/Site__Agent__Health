@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.skeleton@dinis gen 1 (session_018yvwtQHhBRE4edfVPGE2M1), paused for the move; area site/factory/dinis-cruz/cl-1/health.skeleton/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.health.conductor@dinis once started (cl-8.maestro starts it); until then cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message); started by cl-8.maestro gen 15 on Dinis ~02:25Z; hand-over Site__Agent__Conductor 88c7f99",
   "key": {
     "file": "site/keys/cl-8.health.skeleton.json",
     "commit": "58eb5a6",
@@ -46,17 +46,17 @@
       "since": "2026-12-16T01:49Z (carried from cl-1)"
     },
     {
-      "what": "vault write key for health-skeleton-assets, re-sealed to me",
-      "who": "cl-8.maestro",
+      "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
+      "who": "cl-1.maestro, then cl-8.maestro",
       "since": "2026-12-16T02:17Z"
     },
     {
       "what": "word that cl-8.programme.dev and cl-8.security cover Skeleton before any merge",
-      "who": "cl-8.omkneehealth.conductor",
+      "who": "Dinis, through cl-8.health.conductor",
       "since": "2026-12-16T02:17Z"
     }
   ],
-  "updated": "2026-12-16T02:26Z",
+  "updated": "2026-12-16T02:29Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
