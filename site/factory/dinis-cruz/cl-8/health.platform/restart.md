@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T18:55Z: LIVE 9f7d7fd (family files 7c73a03). In review: sg-obs-2 82ad681..656a973 (counting): programme.dev, then security on the same head; then land, report. The blocks below are older.
 - 2026-12-16T18:35Z: LIVE 039cb0e. Queue: family-7c73a03 039cb0e..82ad681 (code review passed; with cl-8.security; head held) -> sg-obs-2 82ad681..656a973 (counting, ready; send to programme.dev after the family branch lands, then security). The blocks below are older.
 - 2026-12-16T18:05Z: LIVE 039cb0e (PR #2 port and PL-R2/R3). Queue: family files from Site__Health 7c1ca90 (wait for the notice) -> sg-obs rebuilt on dev (has abp.json wording and v1.4.1). The blocks below are older.
 - 2026-12-16T17:32Z: LIVE d2b76e0 (PR #2 port, closed). Queue: pl-r2 819843d..6337ae3 (code review passed; with cl-8.security) -> family files from Site__Health 7c1ca90 (wait for the notice) -> sg-obs rebuilt on dev (has abp.json wording and v1.4.1). The blocks below are older.
