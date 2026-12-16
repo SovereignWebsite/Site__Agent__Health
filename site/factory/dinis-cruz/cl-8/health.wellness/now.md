@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:38Z
+- Conductor 03:20Z (from cl-8.programme.dev on Elbow and Shoulder): utm_source fixed in the privacy text (b1398c5 on cl-8.health.wellness/sg-obs); "No person's data is used or kept" not present on Wellness; site/policy/abp.json "never" line ("add a server, cookies or tracking") waits on Dinis's wording, and counting lands only after his answer. Range to send after check-up attests: 6b5c022..b1398c5 (local signer check: 9 accepted).
+
 ## 2026-12-16T03:33Z
 - Conductor 03:19Z: yes, change Wellness CLAUDE.md. Done on cl-8.health.wellness/sg-obs a3674c2: keeps "no cookies"; "no tracking" becomes visits counted with a random visitor code holding no identifiable data, stated on /privacy/, citing Dinis 03:12:57Z. Local signer check 781acb2..a3674c2: 8 accepted. Range to send after check-up attests: 6b5c022..a3674c2.
 
