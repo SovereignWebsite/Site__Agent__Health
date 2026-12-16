@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.wellness@dinis: now
 
+## 2026-12-16T02:23Z
+- Conductor (relaying Dinis ~02:17Z, material): the look to keep is in Site__Agent__Maestro 3cd0c1d site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/; cg-1 PRs are this design in flight; reviewers are on hold. Reported the cg-1 state: no open PRs; one branch, cg-1-health-wellness/health-studio aae3f85 (PR #1, wellness.css staged unwired), landed as 4fbd2d5 and closed. Nothing of the new design is in flight on Wellness yet.
+- Before every push here: fetch dev, `python3 -m json.tool site/factory/index.json`, grep for conflict markers.
+
 ## 2026-12-16T02:50Z: first checks (no change made)
 - Live serves dev 0d92147 (v0.1.7; Pages and Signers green). All 23 files in site/ match live byte for byte except the 5 HTML pages, which differ only by the deploy's stamps (asset ?v= hashes, the version bar, the build footer naming 0d92147).
 - dev: `node --test`: 4 pass; `bash tools/check.sh` passes.
