@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T19:59Z
+- Hub PR #4 landed (Site__Health 924e835). PR #3 ported on dev 295d4fb: squash 37cd8d7 (same diff), fixes 4750ba0 (family.json 85464596..., menu from it, snapshot removed, licence wording kept, docstring, SC-N1, nav test). 29 tests, check.sh exit 0, signer check; Chromium six pages both schemes fine. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T19:12Z
 - cl-8.security: family-bar-focus-2 signed PASS (ed44f6a). Landed as 295d4fb (tree 08a75215 matches); live v0.1.11 with the hub's family CSS. Conductor told. Waiting on the hub's PR #4 for PR #3.
 
