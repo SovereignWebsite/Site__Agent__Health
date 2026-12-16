@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T00:46Z
+- PR #2: gen 8 passed with SI-1 (Platform link over HTTPS directly), fixed in 434d195, confirmed (Site__Agent__Dev 107c9d5). Waiting on Semgrep. Conductor: credit ChatGPT in the commit body, not with a trailer.
+- Family roll-out (Site__Health 3b60e77, ten sites, DM Sans): files, pins, font-src 'self' and the home list on review/family-v2 ce1b354. Fonts load in Chromium without CSP errors. gen 8 and Semgrep asked.
+
 ## 2026-12-16T00:18Z
 - Semgrep attested 7a6d8db..e98e8d7; H3 v0.2 stage 1 landed on dev 957333f (tree identical to e98e8d7); Elbow keeper told.
 - ChatGPT PR #2 (cg-1.health.skeleton): a squat study on the home page reusing H1 Tier A's page.mjs (no new numbers), a light/dark switch (mode.mjs), surface.css, a run navigation bar, a Platform link. Merged onto dev with keeper fixes (the same on /runs/h3-v0.2/; the no-data sentence kept) as review/pr2 b9be9a9. Tests and check.sh pass; Chromium at 390 and 1360 px, light and dark, clean. Asked gen 8 and Semgrep; will land as a signed squash naming cg-1.health.skeleton and reply on the PR.

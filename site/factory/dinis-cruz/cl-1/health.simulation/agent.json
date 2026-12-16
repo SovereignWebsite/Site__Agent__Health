@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 957333f; review/pr2 b9be9a9 (ChatGPT PR #2 merged with keeper fixes); https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev 957333f; review/pr2 434d195 (gen 8 pass); review/family-v2 ce1b354; https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Paused for new building (cell order). H3 v0.2 stage 1 landed (957333f); Elbow keeper told. Reviewing ChatGPT PR #2 (review/pr2 b9be9a9): gen 8 and Semgrep asked (it adds a script, mode.mjs).",
+ "state": "Paused for new building. In review: ChatGPT PR #2 (434d195, gen 8 passed; Semgrep pending) and the family roll-out from Site__Health 3b60e77 (ce1b354; gen 8 and Semgrep asked). ChatGPT credit goes in the commit body ('From cg-1.health.skeleton@dinis PR #N'), not a Co-authored-by trailer.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -53,26 +53,16 @@
    "since": "2026-12-15T20:46Z"
   },
   {
-   "what": "new family.json hash with simulation live:true once HTTPS works",
-   "who": "cl-1.health.site",
-   "since": "2026-12-15T22:00Z"
-  },
-  {
-   "what": "new family.json hash to copy (after Health's A2 attests)",
-   "who": "cl-1.health.conductor",
-   "since": "2026-12-15T23:10Z"
-  },
-  {
-   "what": "review of PR #2 as review/pr2 b9be9a9",
-   "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-16T00:18Z"
-  },
-  {
-   "what": "Semgrep attestation of 957333f..b9be9a9",
+   "what": "Semgrep attestations of 957333f..434d195 (PR #2) and 957333f..ce1b354 (family)",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-16T00:18Z"
+   "since": "2026-12-16T00:46Z"
+  },
+  {
+   "what": "review of review/family-v2 ce1b354",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-16T00:46Z"
   }
  ],
- "updated": "2026-12-16T00:18Z",
+ "updated": "2026-12-16T00:46Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
