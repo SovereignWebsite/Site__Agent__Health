@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T17:30Z
+- design-2a: code review FINAL 5f8bbbb..ed787ad (gen 1 2a56618 with ED-R1, ED-R2 low, fixed in ed787ad; gen 2 re-check f4522c4; ED-R3 note: the focus test would not catch `body a:focus-visible`, later). Sent to cl-8.security 15:56Z (final); no reply yet.
+- abp.json: Dinis Cruz, in cl-8.health.conductor's session, ~17:25Z, relayed verbatim: "use the proposed abp.json wording on every site". After design-2a lands: rebuild obs on dev, replace the core line in site/policy/abp.json and .github/ci/quality.mjs CORE with "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)", add the query-key test, both reviewers, land.
+- Family files: wait for the hub's bar-focus notice (health-family.css 74939987...).
+
 ## 2026-12-16T16:05Z: ChatGPT PR #2 ported for review
 - PR #2 (cg-1.health.skeleton, 2497d77, opened 02:36Z, after my 02:21Z PR check: missed until my conductor's 15:45Z note). Ported on Site__Health__Elbow cl-8.health.elbow/design-2a: e615334 the PR squashed unchanged; 5afc42b my fixes (the hub's F1/F2: guide.css no longer restyles the teal family bar or generates "Sovereign " text; pulse.svg dropped; tests/guide.test.mjs; docs/to-cg-1.md Note-EL-2). check.sh, 38/38, local signer check pass; light and dark at 1280 and 390 checked.
 - Sent to cl-8.programme.dev; cl-8.security once final. Then land, close PR #2 with a pointer, report.
