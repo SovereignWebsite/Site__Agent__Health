@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T22:25Z
+- cl-8.programme.dev gen 3: PASS, FINAL for check-up-3 3b7dc22..75cc443 (Site__Agent__Dev 0eefdba; merge re-made with merge-tree; family files byte for byte 60eaf7b; 9 pages x 5 widths, JS on and off, clean). Sent FINAL to cl-8.security; head frozen. Still held for the go.
+
 ## 2026-12-16T22:15Z
 - check-up-3 prepared (held, not to land before the conductor's go): cl-8.health.wellness/check-up-3, head 75cc443 on dev 3b7dc22. a9c0f4c merges check-up-2 b3a5a81 (site/index.html to the sync; docs notes both kept). 75cc443: the hub's cut-over family.json and health-family.css (60eaf7b, attested f83aef7) in overlay and pinned; local-menu.json regenerated, build_local.py on the 4 seed pages; the sync builds the masthead menu from family.json (as hub 924e835; aria-label kept; For clinics); masthead-nav partial removed; menu CSS in health-site.css; local-nav.css and nav-3's licence in overlay; tests. 60 tests, check.sh (axe) pass; Chromium 9 pages x 6 widths clean; signer 8 accepted. Sent to cl-8.programme.dev gen 3 (final asked); cl-8.security after.
 
