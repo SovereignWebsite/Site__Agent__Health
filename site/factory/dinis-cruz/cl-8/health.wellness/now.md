@@ -1,5 +1,10 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T18:58Z: family files LANDED
+- cl-8.security: signed PASS, pre-licence, 58e0b15..b24cde3, tree 25312db2 (Site__Agent__Security e7c3663, 58e0b15-b24cde3.json sha256 4e07c28b...; checked at source).
+- Landed: dev 9ea1c2f (signed --no-ff naming both passes). Signers, Pages green; live v0.1.10 · 9ea1c2f; live health-family.css sha256 74939987.... Reported to the conductor.
+- Next: check-up rebuilt on 9ea1c2f with the look moved into overlay/ (WD-R2, WD-R4, guide.css dark sheet; keep FR-1), both reviewers, then Dinis's sign-in test.
+
 ## 2026-12-16T18:38Z
 - cl-8.programme.dev gen 2: PASS, FINAL, family-74939987 58e0b15..b24cde3 (Site__Agent__Dev 4756b32). Sent FINAL to cl-8.security; head frozen.
 
