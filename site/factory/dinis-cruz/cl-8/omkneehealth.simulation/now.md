@@ -7,6 +7,7 @@
 - ChatGPT: no open PRs; cg-1-health-simulation/health-studio is PR #2's head (closed, landed as fa04ca2); stale review/* branches are already landed.
 - Open items still hold: visit counting (sg-obs); SIM-7, SIM-8; v0.2c follow-ups; H2 Tier B; four licences and the Seth model wait on Dinis.
 - Asked my conductor whether I may send v0.2b and v0.2c to cl-8.programme.dev and cl-8.security now.
+- Conductor 02:18Z: cl-8 reviewers on hold; the new family look (Site__Agent__Maestro 3cd0c1d, media/health-design-2026-12-16) comes through cg-1 PRs, reviewed and squashed by me. None open on Simulation.
 
 ## 2026-12-16T02:30Z
 - Started by cl-8.omkneehealth.conductor gen 1 (start prompt Site__Agent__Conductor 82938ca, section simulation). Title 🟣 then 🟢 once this area is pushed.
