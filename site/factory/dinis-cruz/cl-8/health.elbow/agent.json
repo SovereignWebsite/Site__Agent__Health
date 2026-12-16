@@ -37,26 +37,36 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "counting live (7e1e28a, v0.1.11); family files replayed (f2c4ca8) for diff check and scan; then v0.3",
+  "state": "live v0.1.13 (5311664): design-2a, visit counting, family files 7c73a03. Open: PR #3 (revision), PR #4 (after hub #4), v0.3",
   "waiting_on": [
     {
-      "what": "Diff check of family-7c73a03-v2 7e1e28a..f2c4ca8, then cl-8.security scan marked final",
-      "who": "cl-8.programme.dev gen 2, then cl-8.security",
-      "since": "2026-12-16T18:50Z"
+      "what": "Revision of ChatGPT PR #3 per Note-EL-3 (8446c76)",
+      "who": "cg-1 (ChatGPT)",
+      "since": "2026-12-16T19:10Z"
     },
     {
-      "what": "Semgrep scan and attestation of cl-8.health.elbow/obs 5f8bbbb..35a3f75",
-      "who": "cl-8.security",
-      "since": "2026-12-16T03:25Z"
+      "what": "C (OpenSim torso axes to rig) and the rig's pro_sup rest, for PR #3",
+      "who": "cl-8.health.skeleton",
+      "since": "2026-12-16T19:10Z"
     },
     {
-      "what": "Vault write key for health-elbow-assets resealed to my key",
-      "who": "cl-8.maestro (from cl-1 holders)",
+      "what": "Hub's PR #4 landing, before porting Elbow PR #4",
+      "who": "cl-8.health.site",
+      "since": "2026-12-16T19:00Z"
+    },
+    {
+      "what": "Vault write key for health-elbow-assets resealed to site/keys/cl-8.health.elbow.json",
+      "who": "cl-8.maestro",
       "since": "2026-12-16T02:40Z"
+    },
+    {
+      "what": "Whether keepers may post findings on open cg-1 PRs",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T19:05Z"
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T18:50Z",
+  "updated": "2026-12-16T19:20Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",

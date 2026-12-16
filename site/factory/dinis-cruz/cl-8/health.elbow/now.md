@@ -1,5 +1,9 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T19:20Z: family files landed
+- cl-8.security signed pass, pre-licence, 7e1e28a..f2c4ca8, tree c1b216a6 (Site__Agent__Security ed44f6a). Merged --no-ff as Site__Health__Elbow 5311664 (adds only Note-EL-3 beyond the attested tree). Signers and Pages success; live v0.1.13: health-family.css 74939987..., bar link white 2px ring on Tab, light and dark at 1280 and 390 clean.
+- PR #3: Simulation answered (Tier B as a labelled replay; shoulder mapping wrong); findings to ChatGPT in docs/to-cg-1.md Note-EL-3 (8446c76, docs only, straight to dev as the conductor asked; no GitHub comment). Asked cl-8.health.skeleton for C and the pro_sup rest. PR #4 waits on the hub's #4.
+
 ## 2026-12-16T18:50Z: visit counting landed
 - cl-8.security signed pass, pre-licence, e5ba881..c9ce000, tree 0bad6993 (Site__Agent__Security 99b3ef9). Merged --no-ff as Site__Health__Elbow 7e1e28a; Signers and Pages success; live v0.1.11: sg-obs.js v1.4.1 served, policy summary, abp.json wording; browser on /viewer/: one sealed note POSTed to dev.send.sgraph.ai, visitor code stored, no console errors, Escape returns focus. Counts wait in vault ipg03cri for a cl-8 drain.
 - Family files replayed on 7e1e28a: cl-8.health.elbow/family-7c73a03-v2 f2c4ca8 (diff identical to the passed 509da33), sent for the reviewer's diff check, then cl-8.security.
