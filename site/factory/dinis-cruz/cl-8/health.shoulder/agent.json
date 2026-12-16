@@ -47,9 +47,9 @@
   "state": "counting rebuilt on dev 6511a75 as cl-8.health.shoulder/counting (in code review); family files wait for the hub notice",
   "waiting_on": [
     {
-      "what": "code review of cl-8.health.shoulder/counting 6511a75..6137040 (counting, sg-obs v1.4.1, SH-R2 wording)",
-      "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T18:20Z"
+      "what": "Semgrep scan and attestation of cl-8.health.shoulder/counting 6511a75..6137040 (final)",
+      "who": "cl-8.security",
+      "since": "2026-12-16T18:24Z"
     },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
@@ -63,7 +63,7 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T18:21Z",
+  "updated": "2026-12-16T18:24Z",
   "reviewers_now": {
     "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
     "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"

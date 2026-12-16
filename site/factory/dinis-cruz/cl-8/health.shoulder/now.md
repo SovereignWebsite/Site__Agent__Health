@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T18:24Z
+- cl-8.programme.dev gen 2: counting 6511a75..6137040 PASS, final (Site__Agent__Dev ad227ce). SC-N1 (low): site/assets/obs/config.js line 4 comment still says v1.4.0; fix when next touched (head not moved for security). Sent to cl-8.security, final.
+
 ## 2026-12-16T18:21Z
 - Counting rebuilt on dev 6511a75: cl-8.health.shoulder/counting. a8af73e, c308cc4 and 656deb0 are the obs commits replayed (both sides kept in the heads of / and /viewer/). a169f7b is sg-obs v1.4.1 (f393b7a, 00243a8e...). 6137040 is Dinis's core-line wording in abp.json, quality.mjs and CLAUDE.md. 26 tests, check.sh exit 0, signer check passes; Chromium: panel Escape returns focus, no errors. Sent to cl-8.programme.dev gen 2.
 
