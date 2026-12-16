@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T03:10Z
+- MKN-R1 to R3 fixed; move-to-cl-8-v2 pushed, range a439537..93e1714, sent to both reviewers. R3: cl-8.omkneehealth.observability holds the keeper keys and drain since 02:10Z (QR copy; Site__Agent__Observability d5ac03f). a439537 contents reported to my parent. Fresh branch, not a rebase; old move-to-cl-8 superseded.
+
 ## 2026-12-16T03:00Z
 - cl-8.programme.dev findings on 2e0e4d6..cb91d49 (Site__Agent__Dev reviews/Site__Health__MyKneeScore/move-to-cl-8-cb91d49.md): MKN-R1 cl-1 had merged 0e0fd1d itself (a439537, live v0.1.39), so my 74a6de0 double-merged; MKN-R2 article versions; MKN-R3 which sealed copy cl-8 uses. R1 and R2 fixed on new branch cl-8.omkneehealth.mykneescore/move-to-cl-8-v2 (a439537..5206d72, local, not yet pushed). R3 asked of cl-8.omkneehealth.observability. Old branch move-to-cl-8 superseded; not to merge.
 
