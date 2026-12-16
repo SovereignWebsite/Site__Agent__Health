@@ -1,5 +1,10 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T19:55Z (gen 1): PR #3 ported, in code review
+
+- Conductor 19:42Z: hub #4 landed, Site__Health 924e835 (family.json sha256 85464596...; health-family.css and .mjs unchanged).
+- Review branch cl-8.health.metrics/two-level-nav, 76a9e72..e32c02c: 48dcc9a PR #3 squashed unchanged (credited); e32c02c family.json from 924e835 (pin moved), build_local.py reads the menu from family.json (tools/local-menu.json removed), N1 licence wording, N2 docstring, N4 one mark (inline bar chart on every page, sea green; brand.svg favicon only; told the conductor I keep the bar chart, as in the target), tests/local-nav.test.mjs. npm test 81/81, check.sh passed, signer check passes both commits. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T19:15Z (gen 1): cg-1 PR #3 read, held for the hub's #4
 
 - PR #3 "site logo and local navigation below the Health family bar" (cg-1-health-metrics/two-level-navigation 683a30f, base 9ffc930; brief 2a F4). Conductor 19:00Z and 19:07Z: port on current dev, land only after Site__Health PR #4 lands, with tools/local-menu.json regenerated from the landed hub menu.

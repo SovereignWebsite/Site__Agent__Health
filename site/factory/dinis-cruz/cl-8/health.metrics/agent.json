@@ -29,12 +29,12 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "live v0.1.26 at 76a9e72; cg-1 PR #3 read, port held until Site__Health #4 lands",
+  "state": "two-level-nav 76a9e72..e32c02c (cg-1 PR #3 plus fixes) with cl-8.programme.dev gen 2; live v0.1.26",
   "waiting_on": [
     {
-      "what": "Site__Health PR #4 (family menus) to land, before porting Metrics PR #3",
-      "who": "cl-8.health.site, word via cl-8.health.conductor",
-      "since": "2026-12-16T19:00Z"
+      "what": "code review of two-level-nav 76a9e72..e32c02c, then cl-8.security",
+      "who": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), then cl-8.security gen 6",
+      "since": "2026-12-16T19:55Z"
     },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
@@ -47,5 +47,5 @@
       "since": "2026-12-16T17:40Z"
     }
   ],
-  "updated": "2026-12-16T19:15Z"
+  "updated": "2026-12-16T19:55Z"
 }
