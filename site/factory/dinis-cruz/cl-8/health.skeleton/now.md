@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:54Z
+- programme.dev gen 2: local-nav a345866..ba77c34 FINAL (SKN-R1 closed; fcfae0c). Sent to cl-8.security as final; head held. programme.dev is now gen 3: session_015gaHdargXrjD9amgzZ3nkr for new ranges.
+
 ## 2026-12-16T19:53Z
 - programme.dev gen 2: local-nav a345866..4ee53f3 PASS final (8e904eb), one low SKN-R1 (credit box over "Use with your AI" at 960 on /admin/, /agents/, /start/). Fixed in ba77c34 (scoped padding below 1100px, as Ankle a02ad3a); no overlap at 13 widths. Asked to confirm a345866..ba77c34, then security.
 - Follow-up noted (pre-existing): /experiments/atlas/, atlas-01, its plan, /experiments/family/ and /padel/ have the bar but no site menu: a small branch after local-nav lands.

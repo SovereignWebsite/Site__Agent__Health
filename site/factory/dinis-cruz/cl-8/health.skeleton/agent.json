@@ -46,12 +46,12 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "programme.dev to confirm local-nav a345866..ba77c34, then cl-8.security",
-      "who": "cl-8.programme.dev, cl-8.security",
+      "what": "cl-8.security attestation of local-nav a345866..ba77c34 (programme.dev final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T19:44Z"
     }
   ],
-  "updated": "2026-12-16T19:53Z",
+  "updated": "2026-12-16T19:54Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
