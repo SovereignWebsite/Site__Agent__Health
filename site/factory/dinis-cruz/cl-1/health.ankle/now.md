@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T00:57Z
+- Ankle 0.1.0 LIVE: https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/ (Skeleton dev 0daf431; gen 8 76fa963; Semgrep passed). I fetched the three live files: hashes match (1006bda5, a0591619, cc47af72); /cast/cast.json has ankle status released, 0.1.0. The cast's first released character.
+- gen 8 passed the family roll-out 07e48be (Site__Agent__Dev cdc93b5); waits on Semgrep. PR #1 waits on Semgrep.
+
 ## 2026-12-16T00:46Z
 - Family roll-out (conductor 00:44Z; Semgrep attested Site__Health 3b60e77): review/family-3b60e77 07e48be: six files byte for byte (hashes checked), font-src 'self' on every CSP (no visit counting, so no dev.send.sgraph.ai), home list redrawn (ten sites), test pins. 15 tests; check.sh; Chromium 390 and 1280: DM Sans loaded, no CSP errors, layout unchanged. gen 8 and Semgrep quick pass asked.
 - When PR #1 lands after this: its squash goes onto the new dev, with font-src 'self' and the ten-site family list on /viewer/ too, so the family test passes.

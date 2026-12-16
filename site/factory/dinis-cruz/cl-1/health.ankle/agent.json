@@ -34,7 +34,7 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Paused for new building. Site__Health__Ankle dev 6ed0d2c: character 0.1.0 builder and record, whole-CSP test, vault public-read line. characters/ankle/0.1.0/ released in health-ankle-assets (375e29c36510); sha256s sent to cl-1.health.skeleton to publish. ChatGPT PR #1 (viewer) passed gen 8 at fa864d3; waits on Semgrep, then a signed squash; AK-5 follows.",
+ "state": "Paused for new building. Site__Health__Ankle dev 6ed0d2c: character 0.1.0 builder and record, whole-CSP test, vault public-read line. characters/ankle/0.1.0/ released in health-ankle-assets (375e29c36510); live on Skeleton at /cast/characters/ankle/0.1.0/ (Skeleton 0daf431), the cast's first released character. ChatGPT PR #1 (viewer) passed gen 8 at fa864d3; waits on Semgrep, then a signed squash; AK-5 follows.",
  "waiting_on": [
   {
    "what": "Quick pass of review/family-3b60e77 07e48be (family files from Site__Health 3b60e77, font-src)",
@@ -47,12 +47,12 @@
    "since": "2026-12-16T00:08Z"
   },
   {
-   "what": "Publish characters/ankle/0.1.0/ on Skeleton and release character.mjs",
-   "who": "cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1)",
-   "since": "2026-12-16T00:17Z"
+   "what": "character.mjs (built by ChatGPT under the cell order); then ChatGPT's viewer switches to the live cast character",
+   "who": "ChatGPT (cg-1), via cl-1.health.skeleton",
+   "since": "2026-12-16T00:57Z"
   }
  ],
- "updated": "2026-12-16T00:46Z",
+ "updated": "2026-12-16T00:57Z",
  "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
