@@ -44,11 +44,6 @@
       "since": "2026-12-16T19:04Z"
     },
     {
-      "what": "code review of Site__Health no-tracking-words 7c73a03..ac137df",
-      "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T19:05Z"
-    },
-    {
       "what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account",
       "who": "Dinis",
       "since": "2026-12-15T23:20Z (carried from cl-1)"
@@ -62,8 +57,13 @@
       "what": "History 'Google access was cancelled': did Try again open History without a Google window (race) or ask again and fail (refusal)?",
       "who": "Dinis, via cl-8.health.conductor",
       "since": "2026-12-16T18:37Z"
+    },
+    {
+      "what": "the family's name: \"Sovereign Health\" or \"Sovereignty Health\"",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T19:07Z"
     }
   ],
-  "updated": "2026-12-16T19:05Z",
+  "updated": "2026-12-16T19:07Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }

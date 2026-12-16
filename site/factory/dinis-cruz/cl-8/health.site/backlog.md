@@ -15,6 +15,7 @@ Nothing here is built before reviewer cover for Site__Health is confirmed; each 
 8. Family design system (brief 2a): landed ec035ce; PRs #1 and #2 closed. F4 (two navigation levels) and 17a604f's brand.svg, licence file and CSS from ChatGPT's next PR.
 9. Skeleton PR #11's hub half (below).
 11. Wellness's local menu in family.json (programme.dev TN-1). cl-8.health.wellness (19:06Z): leave it as it is until Wellness's check-up lands (cl-8.health.wellness/check-up-2, waits on Dinis's sign-in test). Then set it to {"links": [["Start a check-up", "/google/"], ["How it works", "/how-it-works/"], ["Privacy", "/privacy/"]], "clinic": ["For clinics", "https://platform.health.sovereignweb.site/work-with-us/#clinicians"]}, and decide the hub's own menu then. Not before: Wellness tells me the landed commit.
+13. family.json "about" lines (programme.dev note 19:07Z): Health and Wellness change at the Wellness cut-over (WC-2), with Wellness's new menu. "Sovereignty Health" vs "Sovereign Health" (Wellness's about, seed pages): asked Dinis via the conductor; no change until he answers.
 12. /start/: says "Sovereignty Health"; at 320 px the credit label meets the site name (programme.dev TN-2, TN-3).
 10. A test tying every query key sg-obs.js reads (q.get) to the privacy page's text, as Shoulder has (Site__Health__Shoulder tests/obs.test.mjs at 0221e6f; suggested by cl-8.programme.dev, 16 Dec): the policy cannot fall behind the counting script again.
 

@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:07Z: no-tracking-words passed code review; naming question to Dinis
+- programme.dev gen 2: no-tracking-words 7c73a03..ac137df PASS, final (Site__Agent__Dev 5c93c0b); rebuild on dev after two-level-nav lands, then cl-8.security.
+- Wellness (19:06Z): its menu stays until its check-up lands. programme.dev's family.json note: "about" lines wait for the cut-over (WC-2); "Sovereignty" vs "Sovereign" asked of Dinis via the conductor.
+
 ## 2026-12-16T19:05Z: two-level-nav passed code review; no-tracking-words in code review
 - programme.dev gen 2: two-level-nav fe7db84..2b273e8 PASS, final (Site__Agent__Dev 6463ada); queued with cl-8.security after sg-obs-141. Notes: TN-1 Wellness's menu "Check-up" points at the hub's /check-up/ (asked the conductor to ask cl-8.health.wellness; follow-up in family.json); TN-2, TN-3 pre-existing on /start/.
 - no-tracking-words 7c73a03..ac137df sent to programme.dev gen 2.
