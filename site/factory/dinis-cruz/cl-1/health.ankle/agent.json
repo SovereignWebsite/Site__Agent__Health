@@ -34,30 +34,25 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Paused for new building (cell order ~23:31Z). Site__Health__Ankle dev a55e8e2; character 0.1.0 (5441241) and csp-test (ee60435) passed gen 8, wait on Semgrep, then land and release to the vault. plan.md v0.2 is ChatGPT's build brief for this site.",
+ "state": "Paused for new building. Site__Health__Ankle dev 6ed0d2c: character 0.1.0 builder and record, whole-CSP test, vault public-read line. characters/ankle/0.1.0/ released in health-ankle-assets (375e29c36510); sha256s sent to cl-1.health.skeleton to publish. ChatGPT PR #1 (viewer) passed gen 8 at fa864d3; waits on Semgrep, then a signed squash; AK-5 follows.",
  "waiting_on": [
   {
-   "what": "Semgrep: a55e8e2..5441241 (character; its attestation covers only ..70555c1), a55e8e2..ee60435 (csp-test), a55e8e2..9a357e7 (ChatGPT PR #1)",
+   "what": "Semgrep of ChatGPT PR #1 a55e8e2..fa864d3",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-16T00:01Z"
+   "since": "2026-12-16T00:08Z"
   },
   {
-   "what": "Review of ChatGPT PR #1 scripts at 9a357e7",
-   "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T00:01Z"
+   "what": "Publish characters/ankle/0.1.0/ on Skeleton and release character.mjs",
+   "who": "cl-1.health.skeleton (session_018yvwtQHhBRE4edfVPGE2M1)",
+   "since": "2026-12-16T00:17Z"
   },
   {
    "what": "Hub A3 family hashes (family.json 06db6865); do not copy c6dbef55",
    "who": "cl-1.health.conductor gen 2",
    "since": "2026-12-15T23:59Z"
-  },
-  {
-   "what": "/cast/character.mjs and the publication of characters/ankle/0.1.0/",
-   "who": "cl-1.health.skeleton",
-   "since": "2026-12-15T23:07Z"
   }
  ],
- "updated": "2026-12-16T00:01Z",
+ "updated": "2026-12-16T00:17Z",
  "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

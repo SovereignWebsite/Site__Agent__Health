@@ -1,5 +1,10 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T00:17Z
+- Semgrep attested character a55e8e2..5441241 and csp-test a55e8e2..ee60435. Landed on Site__Health__Ankle dev 6ed0d2c: 70555c1, 5441241 (fast-forward), 7c69c27 (ee60435 cherry-picked, identical diff), 6ed0d2c (docs/vault.md public-read line, AN-3 released). 15 tests; check.sh passes.
+- Released characters/ankle/0.1.0/ to health-ankle-assets, vault commit 375e29c36510: model.glb 1006bda5...b531, rig.json a0591619...a483, LICENCES.json cc47af72...e287; rig and licence byte-identical to the repository record; a read-only pull matches. Sent to cl-1.health.skeleton to publish and pin in cast.json.
+- ChatGPT PR #1: gen 8 pass at fa864d3 (8a9e5d9) after my fix rounds 9a357e7 (links, credit menu) and fa864d3 (AK-1 pure ankle-rig.mjs with tests; AK-3; AK-4). AK-5 low (page wiring untested) follows the squash. Waits on Semgrep.
+
 ## 2026-12-16T00:01Z
 - Semgrep attested character a55e8e2..70555c1 only; asked it to cover 5441241 before landing. csp-test still with Semgrep.
 - Conductor: family re-copy waits for hub A3 (family.json 06db6865); do not copy c6dbef55.
