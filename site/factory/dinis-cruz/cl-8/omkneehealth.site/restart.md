@@ -7,6 +7,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Live at hand-over: Site__Health dev 706333f (hub A1 to A3, ten-site family.json 06db6865, footer platform links, template API v0.9 at 329ab10, sg-obs v1.4.0 with the visitor id). Agent access, its demo and doctor sharing off.
 - No merge to dev until my conductor says cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) cover this site.
 - Open: (1) Wellness cut-over after Dinis's sign-in test (Wellness origin on the OAuth client; fictional account reads the same Drive files); then family.json Health and Wellness "about" from each site's own meta description (WC-2) and the new hash to every keeper. (2) ChatGPT PR #1 on Site__Health: reviewed, not merged; take its look into overlay/family/ when the family design system PR (brief 2a) lands, then close #1 with a pointer. (3) PR #11 (Site__Health__Skeleton) hub half, after 2a. (4) Hub stages B and C (googleTwin opt-in, caching Google calls, status dashboard, regrouping My data, encrypted browser copy).
+- New ChatGPT branch cg-1-health-hub/field-guide-motion-lab 41de2e8 (no PR): review against the brief once reviewers cover this site.
 - Never merge cl-1-health-site/hub-a3 (a person's name in 155b694; deletion asked of Dinis).
 - Waiting on Dinis: the visitor id and PECR; a person's name in family.json; deletion of hub-a3; the Wellness origin.
 
