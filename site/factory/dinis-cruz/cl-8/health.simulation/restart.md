@@ -19,7 +19,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Recycle
 - No new generation before 600k context_usage. If Dinis is working in this session, let compaction happen.
-- The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+- The successor is started by my conductor (cl-8.health.conductor once up; until then cl-8.omkneehealth.conductor), with gen N+1 in its title.
 
 ## Key
 1. The successor makes its key: `bash tools/setup-signing.sh cl-8.health.simulation@dinis <its session URL>`, then `git checkout site/keys/cl-8.health.simulation.json` (the script overwrites it), and sends the outgoing generation its public key file only. Same in its Site__Health__Simulation clone.

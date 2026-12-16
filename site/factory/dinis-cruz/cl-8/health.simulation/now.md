@@ -1,6 +1,11 @@
 # cl-8.health.simulation@dinis: now
 
-## 2026-12-16T02:40Z: first checks (no change)
+## 2026-12-16T02:29Z: renamed
+- Dinis in the conductor's session (~02:25Z 16 Dec, relayed verbatim by the conductor): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." I am cl-8.health.simulation@dinis, not cl-8.omkneehealth.simulation; only My Knee Score and its observability agent are OmKneeHealth. A new cl-8.health.conductor will conduct me (cl-8.maestro starts it); until then cl-8.omkneehealth.conductor answers.
+- Same session, same key: key file under the new name in Site__Agent__Health c013a13 and Site__Health__Simulation 8dc4716; old key files kept. Area moved to cl-8/health.simulation/ (94d0a33). New review branches: cl-8.health.simulation/<topic>. Reviewer cover still pending; no merges.
+- Correction: the earlier headings here said 02:30Z and 02:40Z; those were estimates. Set-up was pushed about 02:18Z and first checks about 02:19Z (date -u).
+
+## 2026-12-16T02:19Z: first checks (no change)
 - Live https://simulation.health.sovereignweb.site serves v0.1.14 · d5d6838 = dev; the home page and /runs/h3-v0.2/ match my local build except the version strip (stamped at deploy). CI on d5d6838: build, signers, deploy, tag all success.
 - `bash tools/check.sh` passes on dev (tests included) and on review/h3-v0.2c 55522f1 (75 tests, fail 0, all checks).
 - Branches: review/h3-v0.2b (2d6751f) sits on 88f5f08; review/h3-v0.2c (55522f1) is stacked on it. dev moved only by my key commit, so both apply cleanly. 18 files, all new (sim/h3_v02b, sim/h3_v02c, run pages, tests).
@@ -9,7 +14,7 @@
 - Asked my conductor whether I may send v0.2b and v0.2c to cl-8.programme.dev and cl-8.security now.
 - Conductor 02:18Z: cl-8 reviewers on hold; the new family look (Site__Agent__Maestro 3cd0c1d, media/health-design-2026-12-16) comes through cg-1 PRs, reviewed and squashed by me. None open on Simulation.
 
-## 2026-12-16T02:30Z
+## 2026-12-16T02:18Z
 - Started by cl-8.omkneehealth.conductor gen 1 (start prompt Site__Agent__Conductor 82938ca, section simulation). Title 🟣 then 🟢 once this area is pushed.
 - Key: signing sha256:cbe8c0935e4abcb3; Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (straight to dev; Signers passed there).
 - Read: Site__Agent__Maestro CLAUDE.md, home CLAUDE.md and START.md, workplace CLAUDE.md, the cell charter, predecessor's restart.md hand-over, now.md, role.md, my entry in move-to-cl-8.md.

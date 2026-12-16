@@ -15,11 +15,11 @@
   },
   "predecessor": "cl-1.health.simulation@dinis gen 1 (session_018yvwtLfC9K3Ht8zFUAApiQ), paused for the move; area site/factory/dinis-cruz/cl-1/health.simulation/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis (session_015gaHdeZbVtPaFzEk2KeRWq) until the new cl-8.health.conductor is up",
   "key": {
     "file": "site/keys/cl-8.health.simulation.json",
-    "commit": "417ad43",
-    "site_copy_commit": "Site__Health__Simulation d5d6838",
+    "commit": "c013a13",
+    "site_copy_commit": "Site__Health__Simulation 8dc4716",
     "signing_fingerprint": "sha256:cbe8c0935e4abcb3",
     "note": "A session key: it ends with this session."
   },
@@ -48,5 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T02:22Z"
+  "updated": "2026-12-16T02:29Z",
+  "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }

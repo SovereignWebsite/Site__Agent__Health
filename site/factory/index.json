@@ -108,10 +108,10 @@
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.ankle/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.simulation@dinis",
+          "agent": "cl-8.health.simulation@dinis",
           "account": "cl-8",
-          "project": "Simulation: simulation.health.sovereignweb.site, part of OmKneeHealth; a 'what if' lab running hypotheses on a digital reference body (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.simulation)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.simulation/agent.json"
+          "project": "Simulation: simulation.health.sovereignweb.site, in the health family; a 'what if' lab running hypotheses on a digital reference body (keeper, under the cl-8 health conductor; took over from cl-1.health.simulation)",
+          "path": "/factory/dinis-cruz/cl-8/health.simulation/agent.json"
         },
         {
           "agent": "cl-8.omkneehealth.site@dinis",
