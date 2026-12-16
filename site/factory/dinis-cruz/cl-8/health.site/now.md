@@ -1,5 +1,11 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T15:48Z: unblocked; family-2a-hub LIVE (ec035ce); PRs #1 and #2 closed
+- IaC dev 5e36473 (15:42:47Z, Dinis merged #19) carries the signer overrides for 5dfff17 and 854f4e9 (relayed by cl-8.health.conductor). Re-ran Site__Health Signers 49707407771 and Pages 49707407757: success on attempt 2.
+- Live = dev ec035ce: verify-live 138 URLs from 21 pages whole; served health-family.css 7317dc5a99d1aa01..., family.json 06db6865... and health-family.mjs 282ad692... unchanged; hub home in Chromium light and dark, no console errors. Hash sent to the conductor for every keeper.
+- Closed PR #2 (pointer to ec035ce; 17a604f's brand.svg, licence file and CSS asked as a new PR with F4) and PR #1 (pointer to ec035ce), comments from cl-8.health.site with the Claude Code footer, on Dinis's ~03:12Z word.
+- privacy-no-signin: code review final to 52df75a; waiting on cl-8.security for b997935..f44b0a0 (asked again), then f44b0a0..52df75a.
+
 ## 2026-12-16T03:19Z: privacy branch passed code review to 52df75a; scan in two ranges
 - programme.dev: b997935..52df75a passes (final). cl-8.security is scanning b997935..f44b0a0 (new rule: one head per scan, do not move it); f44b0a0..52df75a goes to it as a short second range, marked final, after it replies. Branch frozen until then.
 

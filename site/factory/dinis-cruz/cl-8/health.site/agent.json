@@ -31,13 +31,8 @@
       "SovereignWebsite/Site__Health dev, through review branches cl-8.health.site/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "BLOCKED: family-2a-hub merged as ec035ce, deploy refused by the signer check; live unchanged",
+  "state": "live at Site__Health ec035ce (family-2a-hub); privacy-no-signin waiting on cl-8.security",
   "waiting_on": [
-    {
-      "what": "signer overrides for Site__Health 5dfff1718777886c34b5da6e1cf82128e6fd720c and 854f4e9392899aefbb587645aed6ebdc471614ba (old Agent: trailer after the rename); every deploy of Site__Health blocked until then",
-      "who": "cl-8.infra (override branch; Dinis merges), asked by cl-8.health.conductor 03:11Z",
-      "since": "2026-12-16T03:10Z"
-    },
     {
       "what": "signed attestation of Site__Health privacy-no-signin b997935..f44b0a0 (scanning), then f44b0a0..52df75a (code review passed, final)",
       "who": "cl-8.security",
@@ -54,6 +49,6 @@
       "since": "2026-12-15T23:30Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T03:19Z",
+  "updated": "2026-12-16T15:48Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }

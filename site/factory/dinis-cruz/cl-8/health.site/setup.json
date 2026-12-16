@@ -61,7 +61,7 @@
   "signing_fingerprint": "sha256:47373321061c6b8f",
   "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.site.json, a different name)"
  },
- "title": "🔴 ▶️ 🏠 cl-8.health.site@dinis (gen 1)",
+ "title": "🟢 ▶️ 🏠 cl-8.health.site@dinis (gen 1)",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
@@ -91,5 +91,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory, even if available.",
- "updated_at": "2026-12-16T03:10Z"
+ "updated_at": "2026-12-16T15:48Z"
 }

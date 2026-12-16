@@ -12,9 +12,9 @@ Nothing here is built before reviewer cover for Site__Health is confirmed; each 
 
 ## Carried from cl-1.health.site
 7. Wellness cut-over after Dinis's sign-in test; then family.json Health and Wellness "about" (WC-2) and the new hash to every keeper.
-8. Family design system (brief 2a): review branch cl-8.omkneehealth.site/family-2a-hub ready; F4 (two navigation levels) from ChatGPT's next PR; close PR #1 with a pointer after landing.
+8. Family design system (brief 2a): landed ec035ce; PRs #1 and #2 closed. F4 (two navigation levels) and 17a604f's brand.svg, licence file and CSS from ChatGPT's next PR.
 9. Skeleton PR #11's hub half (below).
-10. A test tying every query key sg-obs.js reads (q.get) to the privacy page's text, as Shoulder has (suggested by cl-8.programme.dev, 16 Dec): the policy cannot fall behind the counting script again.
+10. A test tying every query key sg-obs.js reads (q.get) to the privacy page's text, as Shoulder has (Site__Health__Shoulder tests/obs.test.mjs at 0221e6f; suggested by cl-8.programme.dev, 16 Dec): the policy cannot fall behind the counting script again.
 
 ## Material: Skeleton PR #11, docs/hub-platform/ (cg-1-health-skeleton/hub-platform, head e0ae7fd, 21 files, ~105 KB; docs only, will not land in Skeleton), read 16 Dec ~02:31Z
 A prototype of the hub and the Platform from one page (Health-Hub.html and Health-Platform.html are built by build.py, which downloads and hash-checks external assets; not for deployment). What the hub can take from it, each through review and in the hub's own code (no inline script or style, no CDN, CSP as now):
