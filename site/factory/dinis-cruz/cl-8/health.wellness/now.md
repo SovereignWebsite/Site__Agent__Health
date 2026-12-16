@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T16:08Z
+- cl-8.programme.dev gen 1: FINAL pass, design-2a 781acb2..1da75da (Site__Agent__Dev reviews/Site__Health__Wellness/design-2a-1da75da.md). Notes: WD-R1 landing before check-up is mostly wasted (check-up's sync replaces site/index.html; its dark-sheet test 52 then fails on guide.css; four files unused); WD-R2 pulse.svg and stage/views/figs rules unused; WD-R3 no licensor for CC BY 4.0 (asked of cg-1); WD-R4 bar test narrow. Gen 2 told to drop the resend.
+- Asked the conductor: send to cl-8.security now (my recommendation: design first, as check-up waits on Dinis's test; fix WD-R1, R2, R4 when the look moves to overlay/ at the check-up rebuild) or hold until check-up lands.
+
 ## 2026-12-16T16:04Z
 - cl-8.programme.dev is now gen 2 (session_015gaHddHUbfHu4KVvq89kfC); gen 1 had acknowledged design-2a but sent no verdict. Resent 781acb2..1da75da to gen 2.
 
