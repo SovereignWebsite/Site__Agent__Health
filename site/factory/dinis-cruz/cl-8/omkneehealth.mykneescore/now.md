@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T02:50Z
+- cl-8.security: signed attestation PASS for 2e0e4d6..cb91d49 (Site__Agent__Security f1ce689, attestations/Site__Health__MyKneeScore/2e0e4d6-cb91d49.json; tree 67b109b5). One INFO robots-denied on the new admin/changes page, same as the other admin pages, no fix. Head is now 4e5e7a6, so the extra commit needs its scan (asked). Code review waits on the budget cap.
+
 ## 2026-12-16T02:45Z
 - Range now 2e0e4d6..4e5e7a6 (4e5e7a6: cl-8.programme.dev record path in HANDOVER.md section 3, at its ask). cl-8.programme.dev starts once cl-8.accountant sets a cap for this lane (asked of cl-8.maestro).
 
