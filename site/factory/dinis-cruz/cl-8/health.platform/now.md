@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T15:49Z: unblocked
+- Signer override for cb4d6b9 read at source (SovereignWebsite__IaC dev 5e36473, org/signer-overrides.json; Dinis merged #19). Re-ran Signers 49706859122 and Pages 49706859055 on dev a92544f: both success; live serves a92544f (PL-R1 visible on /proof/, verify-live matches). Title 🟢.
+- PR #2 (cg-1, brief 2a, a0017c2) goes before counting (conductor 15:45Z). Read-only review against the target design (Site__Agent__Maestro family-overview.jpg) and the hub's family-2a-hub lessons (Site__Health ec035ce). Ported on branch cl-8.health.platform/field-guide, a92544f..819843d: 8fb31e1 squash (credited), ef2be13 fix (family bar no longer restyled: F1, F2; tests/family-bar.test.mjs; arrow), 819843d docs/to-cg-1.md. check.sh passes; 4/4 site tests; signer check offline passes (SIGNERS_LOCAL=1 with SIGNERS_KEYS_FILE and SIGNERS_OVERRIDES_FILE from an IaC dev clone). Sent to cl-8.programme.dev; cl-8.security after its final verdict, same head. Then land, close #2 with a pointer.
+- Counting branch cl-8.health.platform/sg-obs (a92544f..e96fe6b) waits behind field-guide, and on Dinis's answer on abp.json's "tracking" line; it will need rebuilding on dev after field-guide lands (footer text conflict expected).
+
 ## 2026-12-16T03:19Z
 - Counting branch cl-8.health.platform/sg-obs now a92544f..de5ee7d: 818ad93 CLAUDE.md "no tracking" replaced (conductor 03:18Z, citing Dinis ~03:12:57Z); de5ee7d /privacy/ names utm_source too (from cl-8.programme.dev's Elbow/Shoulder review). "No person's data is used or kept" is not on Platform. site/policy/abp.json "add a server, cookies or tracking" left for Dinis's answer (conductor put wording to him); counting lands only after that and the cb4d6b9 override.
 - Review order from now (cl-8.security via conductor 03:22Z): code review first, marked final; then send the same head to cl-8.security and do not move it until it replies; wording fixes after an attestation go as a short second range.

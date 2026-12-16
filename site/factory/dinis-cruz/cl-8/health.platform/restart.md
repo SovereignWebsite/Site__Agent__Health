@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T15:49Z: LIVE a92544f (override in IaC 5e36473). In review: cl-8.health.platform/field-guide a92544f..819843d (PR #2 port), programme.dev first, then security on the same head; then land, close #2. Next: rebuild sg-obs on the new dev; it also waits on Dinis for abp.json's "tracking" line. Signer check offline: SIGNERS_LOCAL=1 SIGNERS_KEYS_FILE=<IaC>/team/keys.json SIGNERS_OVERRIDES_FILE=<IaC>/org/signer-overrides.json node .github/ci/signers.mjs <base> HEAD.
 - 2026-12-16T03:19Z: sg-obs branch a92544f..de5ee7d waits on the cb4d6b9 override and Dinis's answer on abp.json's "tracking" line. Review order: programme.dev final first, then cl-8.security on the same head; never move a head under a running scan.
 - 2026-12-16T03:14Z: tracking decided (go live). Next after the override: cl-8.health.platform/sg-obs a92544f..8ea386a, signer check locally, then both reviewers, then land.
 - 2026-12-16T03:05Z: 🔴 Site__Health__Platform dev a92544f (PL-R1 merge) is refused by the signer check (cb4d6b9 based before my key reached dev); live still 0ddf686. Waiting for an infra override (IaC org/signer-overrides.json) or Dinis's word to reset dev. Do not push to Platform dev until cleared. Always branch from current dev.
