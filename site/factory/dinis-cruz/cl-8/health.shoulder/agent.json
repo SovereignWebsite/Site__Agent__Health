@@ -44,17 +44,22 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "reviewer cover confirmed (Dinis 02:46:00Z); nothing ready to review: review/obs (sg-obs) is held for the tracking decision",
+  "state": "cl-8.health.shoulder/obs (visit counting, policy wording) in review with cl-8.programme.dev and cl-8.security",
   "waiting_on": [
+    {
+      "what": "code review of cl-8.health.shoulder/obs ae39e41..77d6728",
+      "who": "cl-8.programme.dev",
+      "since": "2026-12-16T03:25Z"
+    },
+    {
+      "what": "Semgrep scan and attestation of cl-8.health.shoulder/obs ae39e41..77d6728",
+      "who": "cl-8.security",
+      "since": "2026-12-16T03:25Z"
+    },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
       "who": "Dinis, via cl-8.health.conductor",
       "since": "2026-12-16T02:20Z"
-    },
-    {
-      "what": "tracking decision for sg-obs branches (review/obs 6ed3c77)",
-      "who": "Dinis, via cl-8.health.conductor",
-      "since": "2026-12-16T02:35Z"
     },
     {
       "what": "vault write key aba3brld sealed to site/keys/cl-8.health.shoulder.json",
@@ -63,5 +68,5 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T02:48Z"
+  "updated": "2026-12-16T03:26Z"
 }

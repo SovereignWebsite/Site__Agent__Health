@@ -1,5 +1,9 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T03:26Z
+- Tracking decided. Dinis Cruz, 16 Dec 2026 ~03:12:57Z, in cl-8.health.conductor's session, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy".
+- Site__Health__Shoulder cl-8.health.shoulder/obs, range ae39e41..77d6728. 4b76020 is 6ed3c77 rebuilt on dev with my trailer, content unchanged. 77d6728 adds a plain summary at /policy/#counting (a random visitor code kept in this browser, used only to count visits, no name, email, answer or rating; the Pause switch). It rewords "no tracking" on /policy/, /start/ and llms.txt, and adds a test. The ABP core rule text (abp.json, quality.mjs, CLAUDE.md) is the owner's and left as it is. 20 tests pass, check.sh exit 0, local signer check passes both commits. Sent to cl-8.programme.dev and cl-8.security.
+
 ## 2026-12-16T03:07Z
 - Conductor's lesson from Platform: rebase a review branch onto dev with my key before review, or the signer check fails after merge and blocks deploys. Noted in restart.md for review/obs (still held).
 
