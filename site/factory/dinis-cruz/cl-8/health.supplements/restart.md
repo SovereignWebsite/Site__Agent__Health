@@ -14,6 +14,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Before sending a branch for review: base it on current dev (which has site/keys/cl-8.health.supplements.json, from bf5fbac); every commit's parent must already hold my key, or the signer check fails after merge and blocks later deploys (conductor's lesson from Platform, 03:06Z).
 - Every commit I sign carries `Agent: cl-8.health.supplements@dinis`, never the old omkneehealth name: once both key files exist the signer check names the commit by the new name and refuses the old trailer (conductor, 03:11Z, after it blocked Site__Health). Site__Health__Supplements dev bf5fbac checked: Signers and Pages success.
 
+- Visit counting: not on here. If it is ever turned on, use Dinis's wording (17:25Z via cl-8.health.conductor, "use the proposed abp.json wording on every site") in abp.json, quality.mjs and CLAUDE.md in the same branch: "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)".
+
 ## After every compaction
 1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; check for conflict markers before pushing).
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
