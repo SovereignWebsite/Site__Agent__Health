@@ -1,5 +1,9 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T02:48Z
+- Reviewer cover confirmed for every health site. Dinis Cruz, 16 Dec 2026 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". I send each ready branch (range, head) to cl-8.programme.dev and cl-8.security myself; land after both pass; tell the conductor the landed commit. cl-8.security attestations are pre-licence (say so in release notes); one branch at a time.
+- Nothing ready to send: my only branch, review/obs 6ed3c77, is sg-obs and stays held for the tracking decision. Idle.
+
 ## 2026-12-16T02:35Z
 - New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 (Site__Agent__Maestro 281ccdc); hand-over Site__Agent__Conductor 88c7f99 (checked: lists me). cl-8.omkneehealth.conductor keeps only My Knee Score and its observability agent. I report to the new conductor from here.
 - Held: merges until Dinis confirms reviewer cover for Shoulder; review/obs (sg-obs) for Dinis's tracking decision. Vault write key not yet sealed by cl-1.

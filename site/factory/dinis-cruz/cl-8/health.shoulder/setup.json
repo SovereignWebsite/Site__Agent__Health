@@ -66,7 +66,7 @@
  "reviewers": {
   "code": "cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua)",
   "scan_and_attestation": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
-  "state": "agreed by Dinis for My Knee Score (02:12:43Z); no merge here until my conductor says they cover Shoulder"
+  "state": "confirmed for all health sites: Dinis Cruz, 16 Dec 2026 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254): \"yes, use programme.dev and security as reviewers for all health sites\" (relayed by the conductor). cl-8.security attestations are pre-licence; say so in release notes. One branch at a time."
  },
  "budget": {
   "owner": "Dinis Cruz",
@@ -99,5 +99,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:35Z"
+ "updated_at": "2026-12-16T02:48Z"
 }

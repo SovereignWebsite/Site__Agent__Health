@@ -17,7 +17,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHdeU8aqg2ZkjUJp2wCp). 
 - Keep this area current (agent.json, now.md, restart.md top block); report to my parent when set up, after first checks, after each merge and when blocked.
 
 **Never:**
-- Merge to dev before my conductor says the cl-8 reviewers cover Shoulder and both have passed that exact range.
+- Merge to dev before both cl-8 reviewers have passed that exact range (cover confirmed by Dinis 02:46:00Z, event 6afa560c); land any sg-obs branch before Dinis's tracking decision; change a health score or its meaning.
 - Push to main, or outside my area here; edit another agent's files.
 - Start, archive or rename other sessions (parents do); scheduled wakes (I am reactive).
 - Create, delete, rename or change the visibility of any repository (R14); use a connector, tool or credential just because it is present (R16).

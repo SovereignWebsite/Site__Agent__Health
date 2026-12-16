@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 - 2026-12-16T02:20Z: set up. Site__Health__Shoulder dev 168eb65 (my key on cb3b094), live v0.1.7. Nothing in review on cl-8 yet.
-- review/obs 6ed3c77 (on cb3b094): visit counting, sg-obs v1.4.0 on /, /viewer/, /start/, /policy/. cl-1 gen 8 passed; held for Dinis's tracking decision (all sg-obs branches); then a fresh cl-8 pass (programme.dev and security) once reviewer cover for Shoulder is confirmed; land as a signed --no-ff merge naming both, then tell the observability keeper the live commit.
+- review/obs 6ed3c77 (on cb3b094): visit counting, sg-obs v1.4.0 on /, /viewer/, /start/, /policy/. cl-1 gen 8 passed; held for Dinis's tracking decision (all sg-obs branches); then a fresh cl-8 pass (programme.dev and security; cover confirmed 02:46:00Z); land as a signed --no-ff merge naming both, then tell the observability keeper the live commit.
 - ChatGPT's next PR: SH4-1 (0 is the scanned pose; compose about the rest orientation) and SH4-2 (pure pose() with the pivot, tested by elbow and pivot positions) come before setPose or the H3 replay (Simulation dev 7a6d8db). Notes: Site__Health__Shoulder docs/to-cg-1.md.
 - Clinical shoulder ranges: no source read yet; none on the page until one is.
 - Vault health-shoulder-assets (aba3brld): write key to come resealed via cl-8.maestro (start prompt step 7); open with sgit pki decrypt into ~/.sg-send/ (0600), check the signature, never print.

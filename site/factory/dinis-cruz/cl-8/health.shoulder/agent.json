@@ -44,7 +44,7 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "renamed and set up; no merges: reviewer cover for Shoulder waits on Dinis; review/obs (sg-obs) held for Dinis's tracking decision",
+  "state": "reviewer cover confirmed (Dinis 02:46:00Z); nothing ready to review: review/obs (sg-obs) is held for the tracking decision",
   "waiting_on": [
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
@@ -63,5 +63,5 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T02:35Z"
+  "updated": "2026-12-16T02:48Z"
 }
