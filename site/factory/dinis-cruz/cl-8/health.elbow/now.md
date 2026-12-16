@@ -1,5 +1,8 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T03:24Z
+- cl-8.programme.dev: 5f8bbbb..35a3f75 PASS (EL-R1, EL-R3 closed; record Site__Agent__Dev reviews/Site__Health__Elbow/obs-3fcd171.md addendum). Waiting: cl-8.security scan; Dinis on abp.json.
+
 ## 2026-12-16T03:22Z: code review findings
 - cl-8.programme.dev reviewed 5f8bbbb..3fcd171 (record Site__Agent__Dev d14a625, reviews/Site__Health__Elbow/obs-3fcd171.md): EL-R1 policy must list utm_source; EL-R3 home and viewer "No person's data is used or kept" untrue with counting; both fixed in 35a3f75, sent back to both reviewers (range 5f8bbbb..35a3f75). EL-R2: site/policy/abp.json core never-line "add a server, cookies or tracking" is Dinis's; proposed wording sent via my conductor, who says the merge waits for his answer. EL-R4: panel focus and Escape, upstream in Site__Template__Observability.
 
