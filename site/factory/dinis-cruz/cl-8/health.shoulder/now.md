@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T18:21Z
+- Counting rebuilt on dev 6511a75: cl-8.health.shoulder/counting. a8af73e, c308cc4 and 656deb0 are the obs commits replayed (both sides kept in the heads of / and /viewer/). a169f7b is sg-obs v1.4.1 (f393b7a, 00243a8e...). 6137040 is Dinis's core-line wording in abp.json, quality.mjs and CLAUDE.md. 26 tests, check.sh exit 0, signer check passes; Chromium: panel Escape returns focus, no errors. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T18:08Z
 - cl-8.security: field-guide ae39e41..d8ed235 signed PASS, pre-licence (Site__Agent__Security b93fd1e, attestations/Site__Health__Shoulder/ae39e41-d8ed235.json). Landed as signed --no-ff merge 6511a75 (tree de307312 matches). Signers, build, deploy, tag all success; live v0.1.9. PR #2 closed with a pointer comment (Dinis ~03:12:14Z).
 

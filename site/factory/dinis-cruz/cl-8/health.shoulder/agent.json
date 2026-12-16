@@ -44,8 +44,13 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "field-guide (cg-1 PR #2) landed: Site__Health__Shoulder dev 6511a75, live v0.1.9; PR #2 closed with a pointer. Next: obs rebuilt on dev (sg-obs v1.4.1, abp wording), then family files after the hub notice",
+  "state": "counting rebuilt on dev 6511a75 as cl-8.health.shoulder/counting (in code review); family files wait for the hub notice",
   "waiting_on": [
+    {
+      "what": "code review of cl-8.health.shoulder/counting 6511a75..6137040 (counting, sg-obs v1.4.1, SH-R2 wording)",
+      "who": "cl-8.programme.dev gen 2",
+      "since": "2026-12-16T18:20Z"
+    },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
       "who": "Dinis, via cl-8.health.conductor",
@@ -58,7 +63,7 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T18:08Z",
+  "updated": "2026-12-16T18:21Z",
   "reviewers_now": {
     "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
     "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"
