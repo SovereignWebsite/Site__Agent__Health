@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T19:53Z
+- PR #3 port: cl-8.health.platform/two-level-nav 91f612c..3fe291b (2ff5282 squash, credited; 3fe291b family.json from Site__Health 924e835 (85464596...), menu read from Platform's family.json entry, snapshot removed, licence wording, tests/local-menu.test.mjs, docs/to-cg-1.md). Code review final PASS (Site__Agent__Dev 8e904eb); with cl-8.security, head held.
+- Follow-up cl-8.health.platform/pn-r1 3fe291b..a06c623 (PN-R1 order tested, PN-R2 Home visible on "/", More focus ring): sent to cl-8.programme.dev; to cl-8.security after the main range lands.
+
 ## 2026-12-16T19:17Z
 - LANDED visit counting: Site__Health__Platform dev 91f612c (signed --no-ff of sg-obs-2 82ad681..ce55e15; tree identical to the attested 8e7ca015). Code review cl-8.programme.dev gen 2 final PASS (8577303, ed78618; PL-R5 "with no health data and nothing that names you", PL-R6 llms.txt); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security 3ad8c8a; signature verified). Signers and Pages success; live serves sg-obs v1.4.1 (00243a8e...); verify-live 41 files; live browser load: no console errors, panel rendered, one note sent. Vault opsodmk8 (in config); no cl-8 drain yet (with my conductor). Conductor told.
 - Next: ChatGPT PR #3 (3fd6cbc, two-level navigation): read-only review done; port on current dev with the landed hub #4 menu (keep "from a generated visual concept" in brand.LICENCES.json; tidy import), land after the hub's #4, both reviewers, close #3 with a pointer.
