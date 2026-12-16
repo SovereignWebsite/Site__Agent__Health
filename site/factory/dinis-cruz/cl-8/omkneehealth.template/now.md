@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-## 2026-12-16T02:27Z: conductor's answers; cg-1 work on this repository
+## 2026-12-16T02:25Z: conductor's answers; cg-1 work on this repository
 - Conductor (02:18Z): reviewers for this repository not yet (asked of Dinis); the template stays paused as cl-1 left it (dad190c): build nothing new; reading, checks and answering cl-8.omkneehealth.site about the API are fine. Cell membership: the conductor adds all keepers in one commit.
 - Design to keep (Dinis ~02:17Z in cl-8.maestro's session, relayed): Site__Agent__Maestro 3cd0c1d, site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/.
 - cg-1 on Site__Template__Health-Check: no open pull requests. 24 cg-1 branches remain, all closed PRs #1 to #27 landed on dev as signed squashes (e.g. #27 8799e31, #26 134706e, #25 28d1cb7, #24 1e5a136, #21 to #23 297da03, #9 be29de5). Two non-PR branches also landed: google-conductor/h23-g17-v0.2.0 as f727409; gen3/r1-02-report in part as 680e47a (screen only; the shared-report wording was deliberately not taken). Nothing in flight.
