@@ -1,5 +1,11 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T17:42Z: field-guide LANDED
+- cl-8.security gen 6: signed attestation, pass, pre-licence, of bf5fbac..5ed8924, tree 9d480e20 (Site__Agent__Security 273a5bb; json sha256 c3b455f294e51f25..., sig d542a49677bbc0a6...; checked at source: commit and tree match).
+- Signed --no-ff merge fa87e3a on Site__Health__Supplements dev (check.sh 61/61; signer check local pass; CI Signers and Pages success). verify-live: 85 live URLs from 52 pages. Home page serves the new masthead and Field notes.
+- PR #2 commented (pointer, footer) and closed.
+- Next: one branch with the hub's bar-focus family files (wait for its notice), FR-1 and SU-R1; to cl-8.programme.dev gen 2, then cl-8.security.
+
 ## 2026-12-16T15:53Z: field-guide code review FINAL pass
 - cl-8.programme.dev gen 1: pass of bf5fbac..5ed8924 (Site__Agent__Dev f7ff352, reviews/Site__Health__Supplements/design-2a-5ed8924.md). SU-R1 (low): docs/to-cg-1.md says any site stylesheet, the test reads only site/assets/*.css; fix in the next branch (family-ec035ce). Sent to cl-8.security for scan and attestation.
 - Clock note: my earlier entries said 16:05Z; date -u then read ~15:47Z. Times below this line are from date -u.
