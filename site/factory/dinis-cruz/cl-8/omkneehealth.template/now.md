@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-## 2026-12-16T02:35Z: first checks (no change made)
+## 2026-12-16T02:23Z: first checks (no change made)
 - Live serves what dev builds: v0.1.212 at 636c9cf (my key commit). Of 742 built files, 694 match byte for byte; the other 48 differ only in the build stamp (version chip, run link, GitHub link, version.json, changes.json header). Pages and Signers green.
 - Tests: 787, 781 pass and 6 skipped in a shallow clone (the v0.5.1 patch tests need commit 23cc418); with 23cc418 fetched those 6 pass too. `bash tools/check.sh` passes. `node tools/api-release.mjs check`: v0.5 to v0.9 match their manifests; v0.10 in progress, empty.
 - Home page notice still points to https://health.sovereignweb.site/.
