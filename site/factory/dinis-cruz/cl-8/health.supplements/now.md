@@ -1,5 +1,9 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T15:53Z: field-guide code review FINAL pass
+- cl-8.programme.dev gen 1: pass of bf5fbac..5ed8924 (Site__Agent__Dev f7ff352, reviews/Site__Health__Supplements/design-2a-5ed8924.md). SU-R1 (low): docs/to-cg-1.md says any site stylesheet, the test reads only site/assets/*.css; fix in the next branch (family-ec035ce). Sent to cl-8.security for scan and attestation.
+- Clock note: my earlier entries said 16:05Z; date -u then read ~15:47Z. Times below this line are from date -u.
+
 ## 2026-12-16T16:05Z: cg-1 PR #2 in review
 - Conductor 15:45Z: PR #2 "Supplements identity, Field Guide and Motion Lab homepage" (cg-1, b48a38b, brief 2a) is my first job.
 - Branch cl-8.health.supplements/field-guide, bf5fbac..5ed8924 (tree 9d480e20): 8149847 the PR squashed unchanged; 5ed8924 fixes SUP-F1 (no .health-sites rules in site CSS, test), SUP-F2 (no "Sovereign " bar text; pulse.svg dropped), SUP-F3 (headline space at 850 px), docs/to-cg-1.md. check.sh 61/61; light and dark at 1360 and 390 checked; signer check run locally (SIGNERS_KEYS_FILE from an IaC clone): both commits pass.
