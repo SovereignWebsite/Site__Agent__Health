@@ -38,7 +38,7 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "obs-v141 in review",
+  "state": "live at dev 6581564; family-7c73a03 with cl-8.security",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
@@ -46,17 +46,12 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "cl-8.security attestation of obs-v141 d0d2129..3348432 (programme.dev final)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T18:15Z"
-    },
-    {
       "what": "cl-8.security attestation of family-7c73a03 3348432..d86d499 (programme.dev final)",
       "who": "cl-8.security",
       "since": "2026-12-16T18:27Z"
     }
   ],
-  "updated": "2026-12-16T18:29Z",
+  "updated": "2026-12-16T18:37Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
