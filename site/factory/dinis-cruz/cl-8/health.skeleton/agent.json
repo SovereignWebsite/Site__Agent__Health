@@ -38,7 +38,7 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "cast-followups landed 6c7c16f; sg-obs next",
+  "state": "sg-obs in review",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
@@ -49,9 +49,14 @@
       "what": "approval in this session to comment on and close Skeleton PRs #13 and #11 (auto mode refused the relayed order)",
       "who": "Dinis",
       "since": "2026-12-16T03:12Z"
+    },
+    {
+      "what": "code review and scan of sg-obs 6c7c16f..3efb366",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-16T03:21Z"
     }
   ],
-  "updated": "2026-12-16T03:19Z",
+  "updated": "2026-12-16T03:21Z",
   "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

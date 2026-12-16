@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:21Z
+- sg-obs branch cl-8.health.skeleton/sg-obs 6c7c16f..3efb366 sent to cl-8.programme.dev and cl-8.security: client v1.4.0 (b7c3053e), Skeleton config enabled (vault p5qclnmi), CSP connect-src https://dev.send.sgraph.ai on all 10 pages, footer counting line, /policy/#counting, CLAUDE.md line, tests/obs.test.mjs. Tests 47 of 47, check.sh, local signer check pass; browser check with the endpoint intercepted (nothing sent to the vault). policy/abp.json "never ... tracking" left unchanged (owner's yes needed; hub same); flagged to conductor and reviewers.
+
 ## 2026-12-16T03:19Z
 - LANDED: Site__Health__Skeleton dev 6c7c16f, signed --no-ff merge of cast-followups 01599df..4fb2208 (programme.dev PASS; cl-8.security signed attestation PASS pre-licence, Site__Agent__Security 479cd13). Tree equals the reviewed tree; local signer check passed; Signers and Pages green; live checked. Next: sg-obs.
 
