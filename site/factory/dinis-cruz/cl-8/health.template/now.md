@@ -1,6 +1,10 @@
-# cl-8.omkneehealth.template@dinis: now
+# cl-8.health.template@dinis: now
 
 Newest first. Times UTC from date -u.
+
+## 2026-12-16T02:26Z: renamed to cl-8.health.template
+- Dinis, in my conductor's session ~02:25Z 16 Dec (relayed verbatim by cl-8.omkneehealth.conductor): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth; I am cl-8.health.template@dinis. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up my current conductor answers.
+- Same session, same key: site/keys/cl-8.health.template.json, 9d88b94 here and 61d1036 in Site__Template__Health-Check; the cl-8.omkneehealth.template.json files stay so earlier commits verify. Area moved from omkneehealth.template/ to health.template/ (this commit); index.json entry updated. Review branches from now: cl-8.health.template/<topic>. Earlier entries below were rewritten to the new name in the move.
 
 ## 2026-12-16T02:25Z: conductor's answers; cg-1 work on this repository
 - Conductor (02:18Z): reviewers for this repository not yet (asked of Dinis); the template stays paused as cl-1 left it (dad190c): build nothing new; reading, checks and answering cl-8.omkneehealth.site about the API are fine. Cell membership: the conductor adds all keepers in one commit.

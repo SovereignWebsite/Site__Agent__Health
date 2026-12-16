@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.health.template@dinis",
+  "account": "cl-8",
+  "cell": "Sovereignty Health",
+  "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
+  "at": "2026-12-16T02:20Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "4b9cbbf", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 4b9cbbf", "out": "cl-8.health.template@dinis"}, "note": "Title: 🟣 ▶️ 🧩 cl-8.health.template@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq", "path": "site/factory/dinis-cruz/cl-8/health.template/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.health.template.json", "commit": "9d88b94"}, "note": "signing sha256:43f8d3ce5efb1c26; same key in Site__Template__Health-Check 636c9cf."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "4b9cbbf"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Template__Health-Check", "commit": "636c9cf"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/health.template/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

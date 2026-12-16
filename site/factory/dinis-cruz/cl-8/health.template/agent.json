@@ -1,11 +1,11 @@
 {
-  "agent": "cl-8.omkneehealth.template@dinis",
-  "name": "cl-8.omkneehealth.template",
+  "agent": "cl-8.health.template@dinis",
+  "name": "cl-8.health.template",
   "generation": 1,
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "The health check template (health-check.template.sovereignweb.site) and its frozen API releases, part of OmKneeHealth; paused and handed to the hub (health.sovereignweb.site)",
-  "role": "Keeper of Site__Template__Health-Check in the OmKneeHealth cell; role.md",
+  "project": "The health check template (health-check.template.sovereignweb.site) and its frozen API releases, in the Sovereignty Health family (not OmKneeHealth: Dinis, ~02:25Z 16 Dec); paused and handed to the hub (health.sovereignweb.site)",
+  "role": "Keeper of Site__Template__Health-Check in the Sovereignty Health cell; role.md",
   "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
   "started": "2026-12-16T02:15Z",
   "started_by": {
@@ -17,15 +17,16 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
   "key": {
-    "file": "site/keys/cl-8.omkneehealth.template.json",
-    "commit": "4b9cbbf",
-    "site_copy_commit": "Site__Template__Health-Check 636c9cf",
+    "file": "site/keys/cl-8.health.template.json",
+    "commit": "9d88b94",
+    "site_copy_commit": "Site__Template__Health-Check 61d1036",
+    "earlier_name": "site/keys/cl-8.omkneehealth.template.json (4b9cbbf here, 636c9cf there): same key, kept so earlier commits verify",
     "signing_fingerprint": "sha256:43f8d3ce5efb1c26",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-    "work": ["SovereignWebsite/Site__Template__Health-Check dev, through review branches cl-8.omkneehealth.template/<topic> (attached with push 2026-12-16T02:16Z)"],
+    "work": ["SovereignWebsite/Site__Template__Health-Check dev, through review branches cl-8.health.template/<topic> (attached with push 2026-12-16T02:16Z)"],
     "read_only": ["SovereignWebsite/AgileCell__Product__Health-Check", "SovereignWebsite/AgileCell__Template__Health-Check"]
   },
   "state": "onboarded; first checks passed; template paused and handed to the hub; reading and checking only; no building without my conductor's word; no merge until my conductor says the cl-8 reviewers cover this repository",
@@ -34,5 +35,5 @@
     {"what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:16Z"},
     {"what": "Encrypted browser copy (B19); sovereignweb.org ownership", "who": "Dinis", "since": "2026-12-15 (carried from cl-1)"}
   ],
-  "updated": "2026-12-16T02:25Z"
+  "updated": "2026-12-16T02:26Z"
 }
