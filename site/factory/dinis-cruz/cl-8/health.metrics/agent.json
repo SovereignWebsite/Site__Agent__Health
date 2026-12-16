@@ -29,12 +29,12 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "two-level-nav 76a9e72..e32c02c (cg-1 PR #3 plus fixes) with cl-8.programme.dev gen 2; live v0.1.26",
+  "state": "live v0.1.27 at 01efdd1 (cg-1 PR #2 and #3 landed with fixes; family files 924e835); nothing in review",
   "waiting_on": [
     {
-      "what": "cl-8.security scan and attestation of two-level-nav 76a9e72..e32c02c (code review passed, Site__Agent__Dev 2a2b122)",
-      "who": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
-      "since": "2026-12-16T19:55Z"
+      "what": "how MN-R1 (credit box overlap) was measured; not reproduced here",
+      "who": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr)",
+      "since": "2026-12-16T20:20Z"
     },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
@@ -47,5 +47,5 @@
       "since": "2026-12-16T17:40Z"
     }
   ],
-  "updated": "2026-12-16T20:00Z"
+  "updated": "2026-12-16T20:20Z"
 }
