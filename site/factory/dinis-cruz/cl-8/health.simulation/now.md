@@ -1,5 +1,10 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T17:31Z: design-2a landed; PR #3 closed
+- cl-8.security signed attestation, pass, pre-licence, 8dc4716..4a04783, tree 172a34b8 (Site__Agent__Security 563b3d6). Landed as a signed --no-ff merge onto 083c51d: dev ca58827 (adds exactly the attested change). CI all success; live v0.1.18 · ca58827.
+- PR #3 closed with a pointer comment (issuecomment-7779773351, Claude Code footer). Its head had moved to 3cc8f00, only a merge of dev, no new content.
+- Follow-up rebased onto ca58827 and pushed: cl-8.health.simulation/family-ec035ce 4858df4 (same change as ee08455). Sent to cl-8.programme.dev gen 2; security after its final. Later: one-file follow-up for the hub's next health-family.css (74939987..., Site__Health 7c1ca90).
+
 ## 2026-12-16T15:57Z: follow-up branch prepared (local)
 - cl-8.health.simulation/family-ec035ce ee08455 on design-2a, not pushed: family css from Site__Health ec035ce (pin), S3-R1 (pulse.svg removed), S3-R2 (test widened, break-checked), FR-1 (focus ring scoped off the family bar, Site__Agent__Dev f23671e; test). Rebase onto dev after design-2a lands, then programme.dev gen 2, then security.
 - Told the conductor: the bar's own focus style (family file) is weak on teal; for the hub keeper.. Hub fixing it (Site__Health 7c1ca90); later a one-file follow-up with the new health-family.css hash (74939987...).

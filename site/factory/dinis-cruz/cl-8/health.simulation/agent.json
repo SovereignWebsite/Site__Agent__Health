@@ -30,12 +30,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
-  "state": "design-2a (cg-1 PR #3) 8dc4716..4a04783: code review final, with cl-8.security; then family files from Site__Health ec035ce plus S3-R1/R2 on a new branch",
+  "state": "design-2a landed (dev ca58827, live v0.1.18); PR #3 closed; follow-up family-ec035ce ca58827..4858df4 with cl-8.programme.dev gen 2",
   "waiting_on": [
     {
-      "what": "cl-8.security signed attestation of design-2a 8dc4716..4a04783",
-      "who": "cl-8.security",
-      "since": "2026-12-16T15:51Z"
+      "what": "code review of cl-8.health.simulation/family-ec035ce ca58827..4858df4, then cl-8.security",
+      "who": "cl-8.programme.dev gen 2, cl-8.security",
+      "since": "2026-12-16T17:31Z"
     },
     {
       "what": "four model licence choices (cl-1 licences.md: Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model)",
@@ -48,6 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T15:51Z",
+  "updated": "2026-12-16T17:31Z",
   "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }
