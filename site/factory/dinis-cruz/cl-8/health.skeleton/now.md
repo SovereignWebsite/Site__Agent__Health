@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:53Z
+- programme.dev gen 2: local-nav a345866..4ee53f3 PASS final (8e904eb), one low SKN-R1 (credit box over "Use with your AI" at 960 on /admin/, /agents/, /start/). Fixed in ba77c34 (scoped padding below 1100px, as Ankle a02ad3a); no overlap at 13 widths. Asked to confirm a345866..ba77c34, then security.
+- Follow-up noted (pre-existing): /experiments/atlas/, atlas-01, its plan, /experiments/family/ and /padel/ have the bar but no site menu: a small branch after local-nav lands.
+
 ## 2026-12-16T19:44Z
 - Hub PR #4 landed (Site__Health 924e835). cg-1 PR #17 ported: cl-8.health.skeleton/local-nav a345866..4ee53f3 (family.json from 924e835, sha256 85464596; build_local.py reads Skeleton's menu from it, no snapshot; local-nav.css; 6 headers rebuilt; tests/local-nav.test.mjs; brand.LICENCES.json wording kept; padel link kept; Note-HS-11). check.sh, tests, signer check, Chromium clean. With programme.dev gen 2.
 

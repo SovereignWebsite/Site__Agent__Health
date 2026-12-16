@@ -46,12 +46,12 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "code review then scan of local-nav a345866..4ee53f3 (cg-1 PR #17)",
+      "what": "programme.dev to confirm local-nav a345866..ba77c34, then cl-8.security",
       "who": "cl-8.programme.dev, cl-8.security",
       "since": "2026-12-16T19:44Z"
     }
   ],
-  "updated": "2026-12-16T19:44Z",
+  "updated": "2026-12-16T19:53Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
