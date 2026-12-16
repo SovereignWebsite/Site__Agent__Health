@@ -1,5 +1,10 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T02:50Z: reviewer cover confirmed
+- Dinis in cl-8.health.conductor's session, 16 Dec 2026 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed: "yes, use programme.dev and security as reviewers for all health sites". Code review cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), Semgrep scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM, pre-licence: say so in release notes). I send each ready branch (range, head) to both; land only after both pass; tell my conductor the landed commit. One branch at a time.
+- Still held: sg-obs or visit counting (none here), anything that changes what a total means.
+- No review branch open; nothing to send. Idle.
+
 ## 2026-12-16T02:35Z: new parent
 - cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m) is my conductor from ~02:30Z (started by cl-8.maestro gen 15 on Dinis's words; hand-over Site__Agent__Conductor 88c7f99, checked at source). I report there now. Nothing else changes: merges held until reviewer cover; no schedules.
 

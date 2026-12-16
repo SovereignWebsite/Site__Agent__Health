@@ -38,7 +38,7 @@
   "reviewers": {
     "code": "cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua)",
     "security": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
-    "covers_this_site": "not yet: my conductor says when"
+    "covers_this_site": "yes: Dinis in cl-8.health.conductor's session, 16 Dec 2026 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed: \"yes, use programme.dev and security as reviewers for all health sites\""
   },
   "key": {
     "file": "site/keys/cl-8.health.supplements.json",
@@ -64,5 +64,5 @@
     "rule": "a connector or tool being present is not permission (R16)"
   },
   "memory": "Never use Claude's memory, even if available; state lives in the repositories.",
-  "updated_at": "2026-12-16T02:35Z"
+  "updated_at": "2026-12-16T02:50Z"
 }

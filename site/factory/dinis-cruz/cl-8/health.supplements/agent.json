@@ -30,13 +30,8 @@
       "SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.health.supplements/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "onboarded; reading and checking only; no merge until my conductor says the cl-8 reviewers cover this site",
+  "state": "onboarded; reviewer cover confirmed (02:46Z); no review branch open; idle until there is work",
   "waiting_on": [
-    {
-      "what": "word that cl-8.programme.dev (code review) and cl-8.security (scan, attestation) cover Supplements",
-      "who": "Dinis, via cl-8.health.conductor",
-      "since": "2026-12-16T02:15Z"
-    },
     {
       "what": "whether the Supplement Stack demo's product notes may be public",
       "who": "Dinis (decisions first)",
@@ -48,7 +43,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T02:35Z",
+  "updated": "2026-12-16T02:50Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",

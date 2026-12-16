@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 - 2026-12-16T02:35Z: onboarded (keys 31e68c3 here and 7b759e9 in Site__Health__Supplements, Signers green). Predecessor's hand-over: ../../cl-1/health.supplements/restart.md (top block), now.md, design-v2.md, decisions.md.
-- No merge to dev until cl-8.health.conductor says cl-8.programme.dev and cl-8.security cover this site. Until then: read, check, prepare review branches `cl-8.health.supplements/<topic>`, push branches only.
+- Reviewer cover confirmed 02:46Z (Dinis via cl-8.health.conductor): cl-8.programme.dev reviews, cl-8.security scans and attests (pre-licence). Send each branch to both; land after both pass (signed --no-ff merge, or signed squash for cg-1); tell the conductor the landed commit.
 - First checks 02:45Z passed (live = dev 7b759e9, verify-live 84 URLs, 60/60 tests). Open: increment 3 recalls and vendors (ChatGPT builds; not started); increment 4 evidence (waits on the supplements cell and Dinis); SV-3 (per-row metadata or append-only edits). The /supplements/ CSP console error is Google's gsi/client script, not ours.
 - Waiting on Dinis: whether the demo's product notes stay out of public files (kept out); starting the supplements cell.
 - Predecessor's branches: all merged or superseded (land-pr1, v1, vault-demo can be deleted; not mine to delete without word).
