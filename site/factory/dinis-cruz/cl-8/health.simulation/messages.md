@@ -60,3 +60,6 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T18:56Z out: family-bar-focus landed c065c8e, to conductor.
 - 18:57Z out: conductor, correction: PR #5 open.
 - 2026-12-16T18:58Z out: two-level-nav c065c8e..67589b1 to cl-8.programme.dev gen 2.
+- 18:57Z in: cl-8.health.conductor, land #5 only after the hub lands #4, with the landed menu.
+- 18:58Z in: cl-8.health.conductor, no product names in brand.LICENCES.json; reword build_local.py docstring.
+- 2026-12-16T19:00Z out: programme.dev, range now c065c8e..e023ca3.

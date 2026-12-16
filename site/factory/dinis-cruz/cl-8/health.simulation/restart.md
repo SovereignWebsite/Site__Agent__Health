@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T18:58Z: in review: two-level-nav c065c8e..67589b1 (cg-1 PR #5). dev c065c8e (live v0.1.20): v0.2c 083c51d, design-2a ca58827 (PR #3 closed), family files at Site__Health 7c73a03 (ec035ce c4d7dab, bar focus c065c8e). Check open PRs at every wake.
+- 2026-12-16T18:58Z: in review: two-level-nav c065c8e..e023ca3 (cg-1 PR #5); lands only after Site__Health PR #4, with tools/local-menu.json regenerated from the landed hub menu. dev c065c8e (live v0.1.20): v0.2c 083c51d, design-2a ca58827 (PR #3 closed), family files at Site__Health 7c73a03 (ec035ce c4d7dab, bar focus c065c8e). Check open PRs at every wake.
 - 2026-12-16T02:30Z: set up. Keys: Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (signing sha256:cbe8c0935e4abcb3).
 - Workplace SovereignWebsite/Site__Health__Simulation dev (live https://simulation.health.sovereignweb.site). Clone beside the home: /home/user/site__health__simulation.
 - v0.2b on dev (6db7762); v0.2c on dev (083c51d, 2026-12-16T15:50Z). New work goes on cl-8.health.simulation/<topic>.
