@@ -1,5 +1,12 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:30Z
+- Tracking decision, Dinis Cruz ~03:12:57Z in cl-8.health.conductor's session (relayed, verbatim): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg-obs no longer held; lands after check-up.
+- Built cl-8.health.wellness/sg-obs, head d15f1fd, on cl-8.health.wellness/check-up 6b5c022: d8d448a = a869cf4 replayed (author credited; differs only by the WC-R1/WC-R2 text and the regenerated template.json); d15f1fd = the visitor code in the without-sign-in sentence, and "no tracking" claims removed from the home card, policy/ and start/. 58 tests, check.sh pass; local signer check 781acb2..d15f1fd: 7 accepted.
+- To send to both reviewers (6b5c022..d15f1fd) once cl-8.security attests check-up. review/sg-obs a869cf4 is now a record only.
+- Asked the conductor: Wellness CLAUDE.md rule line "no tracking" (a rule file; left for Dinis).
+- Counting vault mhtfzv6w: nobody on cl-8 drains it yet (conductor's open item); landing is fine.
+
 ## 2026-12-16T03:22Z
 - cl-8.programme.dev: pass carries to 781acb2..6b5c022 (recorded in its check-up-e9381ca.md addendum). Code review done. Remaining: cl-8.security's signed attestation of 781acb2..6b5c022; Dinis's sign-in test.
 

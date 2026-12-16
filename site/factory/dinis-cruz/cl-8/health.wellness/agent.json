@@ -31,7 +31,7 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "cl-8.health.wellness/check-up 6b5c022 (= review/check-up 14d0644 rebuilt on dev 781acb2 for the signer check): code review PASSED for 781acb2..6b5c022; waiting on cl-8.security's signed attestation of 781acb2..6b5c022 and Dinis's sign-in test. review/check-up is a record only. review/sg-obs a869cf4 held for the tracking decision. Later: WC-R4, WC-R5",
+  "state": "check-up: cl-8.health.wellness/check-up 6b5c022, code review PASSED, waiting on cl-8.security's attestation and Dinis's sign-in test. sg-obs: cl-8.health.wellness/sg-obs d15f1fd ready (tracking decided by Dinis 03:12:57Z), to send after check-up attests. review/* branches are records only. Later: WC-R4, WC-R5",
   "waiting_on": [
     {
       "what": "signed attestation of 781acb2..6b5c022",
@@ -44,17 +44,17 @@
       "since": "2026-12-16T00:55Z (inherited)"
     },
     {
-      "what": "the tracking decision; review/sg-obs a869cf4 is held until then",
-      "who": "Dinis",
-      "since": "2026-12-16T02:30Z"
-    },
-    {
       "what": "whether OmKneeHealth sponsorship covers Wellness; WL-1 at hub stage B",
       "who": "Dinis",
       "since": "inherited"
+    },
+    {
+      "what": "whether Wellness CLAUDE.md's \"no tracking\" rule line changes after the tracking decision",
+      "who": "Dinis, through cl-8.health.conductor",
+      "since": "2026-12-16T03:30Z"
     }
   ],
-  "updated": "2026-12-16T03:22Z",
+  "updated": "2026-12-16T03:30Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }
