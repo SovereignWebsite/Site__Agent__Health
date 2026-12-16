@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:20Z: check-up-2 fully reviewed, NOT landed
+- cl-8.security: signed PASS, pre-licence, 9ea1c2f..b3a5a81, tree c9be3fda (Site__Agent__Security 3032863, 9ea1c2f-b3a5a81.json sha256 ff1976cd...; checked at source). Bounded hand read; not a review of the sign-in flow nor the go-live.
+- docs/test-signin.md runs on the live site after landing, so the order is: Dinis ready and the conductor's go; the hub's family.json change copied into check-up-2 (short range, both reviewers); land (sign-in on at Wellness); Dinis's test; on failure a signed revert to v0.1.10. Sent to the conductor (to put to Dinis) and the hub (trigger corrected). Holding.
+
 ## 2026-12-16T20:10Z
 - cl-8.health.site: family.json's Wellness and Health "about" lines must change no later than check-up lands. Agreed order (restart.md): after Dinis's test, the hub lands one family.json change (menu, Wellness about = home meta description, Health about), then I copy it into check-up-2 (short range, both reviewers), then land. Sent the meta description.
 
