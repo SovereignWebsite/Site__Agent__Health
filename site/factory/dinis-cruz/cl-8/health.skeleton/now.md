@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T16:25Z
+- Dinis in this session (2026-12-16T16:25Z): "yes, close PRs #11, #13 and #14 with the pointers". Done: each has a comment from cl-8.health.skeleton (#13 to dev 01599df; #11 to Site__Health and Platform, Site__Agent__Health 801d916; #14 to review branch identity 6c7c16f..6ca16a6 and Note-HS-9) with the Claude Code footer, and is closed. Branches kept.
+
 ## 2026-12-16T16:00Z
 - identity 6c7c16f..6ca16a6: programme.dev gen 2 FINAL (FR-1 closed; Site__Agent__Dev 364a1fa); cl-8.security will attest that head (not started; no follow-up needed). Land after its attestation.
 - Conductor 16:14Z: the hub's family files change again (bar-focus 7c1ca90; health-family.css to be 74939987...). Wait for the hub's notice and copy that version: one family-files branch, not two.

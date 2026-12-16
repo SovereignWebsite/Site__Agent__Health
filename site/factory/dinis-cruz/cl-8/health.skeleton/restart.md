@@ -3,9 +3,10 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T16:25Z: PRs #11, #13, #14 closed with pointers on Dinis's word in this session. No cg-1 PR open.
 - cl-8.programme.dev is gen 2: session_015gaHddHUbfHu4KVvq89kfC.
 - 2026-12-16T15:48Z: queued after identity lands: family files from Site__Health, the version after bar-focus 7c1ca90 (health-family.css 74939987...), once the hub announces it; one small branch, both reviewers.
-- 2026-12-16T15:47Z: identity 6c7c16f..6ca16a6 (part of cg-1 PR #14; FR-1 fixed): programme.dev FINAL; with cl-8.security; sg-obs a877445 with security, waiting also on Dinis (abp.json). Rebase whichever lands second (shared files: site/index.html, site/experiments/cast/index.html). PR closes #11, #13, #14 need Dinis in this session.
+- 2026-12-16T15:47Z: identity 6c7c16f..6ca16a6 (part of cg-1 PR #14; FR-1 fixed): programme.dev FINAL; with cl-8.security; sg-obs a877445 with security, waiting also on Dinis (abp.json). Rebase whichever lands second (shared files: site/index.html, site/experiments/cast/index.html).
 - 2026-12-16T03:21Z: sg-obs 6c7c16f..a877445: programme.dev FINAL pass; with cl-8.security (head held at a877445). Lands only after Dinis answers on abp.json's never line.
 - 2026-12-16T03:19Z: cast-followups LANDED 6c7c16f. Next: cl-8.health.skeleton/sg-obs (client v1.4.0 b7c3053e from Site__Template__Observability client/, config sites/skeleton.health.sovereignweb.site/site.json with enabled true as assets/obs/config.js, CSP connect-src https://dev.send.sgraph.ai, /policy/ #counting section, CLAUDE.md line, citing Dinis ~03:12:57Z). PR #13 and #11 closes wait on Dinis in this session.
 - 2026-12-16T03:03Z: cl-8.health.skeleton/cast-followups 01599df..4fb2208 in review (SK-R6, R7 fixed) (programme.dev, security); land as a signed --no-ff merge naming both passes.
