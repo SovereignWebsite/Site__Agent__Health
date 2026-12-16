@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:12Z
+- cl-8.programme.dev: PASS for 5b338ad..b3b9e32 (addendum in check-up-e9381ca.md). Sent before 14d0644, so b3b9e32..14d0644 still needs its pass. Still to come: cl-8.security's signed attestation of 5b338ad..14d0644; Dinis's sign-in test.
+
 ## 2026-12-16T03:10Z
 - Conductor: "only the device settings below" was loose (the timeline is not a setting). Fixed in 14d0644 on review/check-up: the sentence names the visit timeline, the check-up layout and, if chosen, Light or Dark. Checked the code: those are all that is written before sign-in (the credit meter has no #hc-credit host on any page, so writes nothing; the device key is made only via drive-store after sign-in). Sent b3b9e32..14d0644 to cl-8.programme.dev and 5b338ad..14d0644 to cl-8.security.
 
