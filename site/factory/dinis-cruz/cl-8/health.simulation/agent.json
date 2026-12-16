@@ -1,11 +1,11 @@
 {
-  "agent": "cl-8.omkneehealth.simulation@dinis",
-  "name": "cl-8.omkneehealth.simulation",
+  "agent": "cl-8.health.simulation@dinis",
+  "name": "cl-8.health.simulation",
   "generation": 1,
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "Simulation (simulation.health.sovereignweb.site), part of OmKneeHealth: a 'what if' lab that runs hypotheses on a digital reference body",
-  "role": "Keeper of Site__Health__Simulation in the OmKneeHealth cell; role.md",
+  "project": "Simulation (simulation.health.sovereignweb.site), in the health family: a 'what if' lab that runs hypotheses on a digital reference body",
+  "role": "Keeper of Site__Health__Simulation in the health family; role.md",
   "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
   "started": "2026-12-16T02:16Z",
   "started_by": {
@@ -17,7 +17,7 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
   "key": {
-    "file": "site/keys/cl-8.omkneehealth.simulation.json",
+    "file": "site/keys/cl-8.health.simulation.json",
     "commit": "417ad43",
     "site_copy_commit": "Site__Health__Simulation d5d6838",
     "signing_fingerprint": "sha256:cbe8c0935e4abcb3",
@@ -26,7 +26,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health__Simulation dev, through review branches cl-8.omkneehealth.simulation/<topic> (attached with push 2026-12-16T02:17Z)"
+      "SovereignWebsite/Site__Health__Simulation dev, through review branches cl-8.health.simulation/<topic> (attached with push 2026-12-16T02:17Z)"
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
