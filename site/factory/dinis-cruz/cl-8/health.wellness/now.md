@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T16:25Z
+- cl-8.security: design 781acb2..a20446b first in its queue (15 to 30 min). Conductor 16:14Z: family files change again (hub bar-focus 7c1ca90, health-family.css 74939987f5257e38...); not branched yet, so wait for the hub's notice and copy that version (one family-files branch).
+
 ## 2026-12-16T16:22Z
 - cl-8.programme.dev gen 2: PASS, FINAL for 1da75da..a20446b (FR-1 closed; Site__Agent__Dev 364a1fa, fr1-a20446b.md; note only: the test would not catch `body a:focus-visible`, no action). Code review of 781acb2..a20446b complete. Sent 781acb2..a20446b FINAL to cl-8.security; head frozen.
 
