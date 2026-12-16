@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T00:46Z
+- Family roll-out (conductor 00:44Z; Semgrep attested Site__Health 3b60e77): review/family-3b60e77 07e48be: six files byte for byte (hashes checked), font-src 'self' on every CSP (no visit counting, so no dev.send.sgraph.ai), home list redrawn (ten sites), test pins. 15 tests; check.sh; Chromium 390 and 1280: DM Sans loaded, no CSP errors, layout unchanged. gen 8 and Semgrep quick pass asked.
+- When PR #1 lands after this: its squash goes onto the new dev, with font-src 'self' and the ten-site family list on /viewer/ too, so the family test passes.
+
 ## 2026-12-16T00:18Z
 - Skeleton verified 0.1.0 (hashes match; Khronos validator 0 errors, 0 warnings) and staged it at /cast/characters/ankle/0.1.0/ with cast.json pins (review/ankle-0.1.0, with gen 8 and Semgrep).
 - Known issue for the next character version: two nodes named calcn_l/FMA45098 (the two left sesamoids, FJ3266 and FJ3270, share one FMA id). 0.1.0 stays; select by extras.fj; next version names repeated FMAs by FJ.
