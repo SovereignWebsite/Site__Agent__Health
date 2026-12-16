@@ -1,5 +1,12 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:10Z: family-2a-hub merged (ec035ce) but the deploy is blocked: 🔴
+- cl-8.security gen 6: signed attestation, pass, pre-licence, 9dca988..efef8e4, tree 3bfeb68f (Site__Agent__Security f04111d, site/factory/dinis-cruz/cl-8/security/attestations/Site__Health/9dca988-efef8e4.json sha256 dbe08c9d8c99d850..., .sig d01e5d098aa7e8e3...; checked at source). One new WARNING accepted (quadratic regex in the test over our own CSS).
+- Merged Site__Health dev ec035ce (signed --no-ff of b52b7df); tree dd5ff0b4 differs from the attested tree only by site/keys/cl-8.health.site.json. check.sh 56/56.
+- Signers and Pages failed (runs 49707407771, 49707407757): 5dfff17 and 854f4e9 refused, "signed by cl-8.health.site@dinis, Agent: cl-8.omkneehealth.site@dinis". Cause: both key files hold the same key; the check's allowed-signers list names the key as cl-8.health.site first, so a commit with the old trailer and both files in its parent fails. My rebase re-signed but kept the old trailers. Lesson: rewrite the trailer when rebasing pre-rename commits.
+- Live unchanged (b997935; served health-family.css still 2c1a522b...). Every Site__Health deploy is blocked until infra adds signer overrides (IaC org/signer-overrides.json) for 5dfff1718777886c34b5da6e1cf82128e6fd720c and 854f4e9392899aefbb587645aed6ebdc471614ba. Asked via cl-8.health.conductor; the warning sent for every renamed keeper.
+- Holding until it deploys: verify-live, the hash to keepers, closing PR #1, sending privacy-no-signin.
+
 ## 2026-12-16T03:07Z: family-2a-hub rebased for the signer check; code review fully passed
 - cl-8.programme.dev: HB-R1 closed; 9dca988..efef8e4 passes.
 - Conductor's 03:06Z lesson (Platform): the signer check reads site/keys/ at each commit's parent, so efef8e4 (Agent: cl-8.health.site) would fail: its parent had no cl-8.health.site.json. Rebased onto dev b997935 as cl-8.health.site/family-2a-hub b997935..b52b7df: 5dfff17 = ef636f0, 854f4e9 = ab56232, b52b7df = efef8e4, each differing only by that key file. check.sh 56/56; health-family.css still 7317dc5a.... The old branch cl-8.omkneehealth.site/family-2a-hub is not to be merged.
