@@ -9,7 +9,7 @@
 **PAUSED (2026-12-15T23:35Z), cell order on Dinis's word (~23:31Z, cl-1.health.conductor decisions.md "ChatGPT builds the sites; Claude keepers pause, review and merge"; brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/memos/2026-12-15-chatgpt-build-brief.md):**
 - No new building. Everything is pushed and live (Site__Health__Supplements dev c75a958); increment 3 (recalls, vendors) was not started.
 - Only exception: the family-files update when the conductor sends the hash.
-- Review and merge ChatGPT's PRs (branches cg-1-health-supplements/<topic>) against the brief and design-v2.md; small fixes in a follow-up; land as one signed squash naming cg-1.health.skeleton; anything touching scripts, sign-in or Drive goes to cl-1.google.dev gen 8 and Semgrep first; tell ChatGPT what I changed in docs/to-cg-1.md in Site__Health__Supplements.
+- Review and merge ChatGPT's PRs (branches cg-1-health-supplements/<topic>) against the brief and design-v2.md; small fixes in a follow-up; land as one signed squash crediting ChatGPT in the body ("From cg-1.health.skeleton@dinis PR #N"), never a Co-authored-by trailer (no real email; cell note 16 Dec 00:19Z); anything touching scripts, sign-in or Drive goes to cl-1.google.dev gen 8 and Semgrep first; tell ChatGPT what I changed in docs/to-cg-1.md in Site__Health__Supplements.
 - Session title ⏸️ while idle.
 
 **PR #1 (2026-12-16T00:19Z):** LANDED as signed squash 3703ab0 on dev (Digital Me home page, cg-1.health.skeleton; keeper follow-up: Build your own -> https://platform.health.sovereignweb.site/; docs/to-cg-1.md). gen 8 pass, Semgrep pass, Pages green, verify-live 84 URLs; PR commented and closed. Next: check for more cg-1-health-supplements PRs at each wake.
