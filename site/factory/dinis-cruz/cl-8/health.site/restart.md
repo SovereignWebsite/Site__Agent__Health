@@ -8,6 +8,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c): code review cl-8.programme.dev (gen 2, session_015gaHddHUbfHu4KVvq89kfC since 16 Dec ~16:00Z; gen 1 was session_015gaHddYgPjLynyU1ku7kua), scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM; pre-licence). Send each branch to both myself; one branch at a time; land only after both pass; tell cl-8.health.conductor the landed commit.
 - In review: cl-8.health.site/abp-counting 2b7fe24 (abp.json core line on Dinis's ~17:25Z word; infra: no refresh risk).
 - Then: cl-8.health.site/sg-obs-141 75745ce (sg-obs client v1.4.1, sha256 00243a8e...).
+- Then: cl-8.health.site/no-tracking-words ac137df (HA-R1, HA-R2: no "no tracking" claims on counted pages).
 - bar-focus LIVE at Site__Health 7c73a03 (2026-12-16T18:26Z); family hash now 74939987f5257e38... (sent to every keeper).
 - privacy-no-signin LIVE at Site__Health 5985e85 (2026-12-16T17:47Z).
 - cg-1's field-guide-motion-lab moved on to 17a604f (brand.svg, licence file, 10 CSS lines): review separately before taking it.

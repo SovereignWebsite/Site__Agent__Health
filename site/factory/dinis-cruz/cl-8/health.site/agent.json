@@ -34,8 +34,8 @@
   "state": "live at Site__Health 7c73a03; abp-counting in code review; sg-obs-141 queued",
   "waiting_on": [
     {
-      "what": "code review of Site__Health abp-counting ec035ce..2b7fe24",
-      "who": "cl-8.programme.dev gen 2",
+      "what": "signed attestation of Site__Health abp-counting ec035ce..2b7fe24 (code review passed, final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T18:26Z"
     },
     {
@@ -49,6 +49,6 @@
       "since": "2026-12-15T23:30Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T18:26Z",
+  "updated": "2026-12-16T18:28Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
