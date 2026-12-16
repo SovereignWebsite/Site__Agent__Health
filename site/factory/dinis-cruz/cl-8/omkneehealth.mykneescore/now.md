@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T19:54Z
+- Code review moved to cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr (from ~19:54Z, via my conductor). HANDOVER.md sections 3 and 7 to name it on my next branch.
+
 ## 2026-12-16T18:09Z
 - Merged sg-obs-1.4.1 94b868e: dev 7dd5911 (signed --no-ff; tree c1117dd7 = attested). Passes: cl-8.programme.dev gen 2 Site__Agent__Dev 07140d0; cl-8.security pre-licence Site__Agent__Security b93fd1e (f967b22-94b868e.json). Live v0.1.41: Pages and Signers green, verify-live 162 files, v1.4.1 served, Escape closes the panel live. Open (low): MK-N1, article wording on focus return in Safari; fix in the next release article. Nothing in review.
 
