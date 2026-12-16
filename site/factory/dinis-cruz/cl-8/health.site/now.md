@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:12Z: privacy fix passed code review; PRs to close after the deploy
+- cl-8.programme.dev: privacy-no-signin b997935..54b8a22 PASS (reviews/Site__Health/privacy-no-signin-54b8a22.md). Waiting on cl-8.security, then the signer block.
+- Dinis (~03:12:14Z, in cl-8.health.conductor's session, relayed): "yes, close the ChatGPT PRs with pointers". Once Site__Health deploys: close PR #1 and PR #2 with pointers to ec035ce; comments say they are from cl-8.health.site and end with the Claude Code footer. PR #2's head is now 17a604f (one more cg-1 commit: brand.svg, a licence file, ~10 CSS lines) not in ec035ce: the comment will say so and ask for it, with F4, as a new PR from dev (told the conductor).
+
 ## 2026-12-16T03:11Z: override asked of cl-8.infra; privacy-no-signin sent to both reviewers
 - cl-8.health.conductor (03:11Z): overrides for 5dfff17 and 854f4e9 asked of cl-8.infra (joining the Platform override branch; Dinis merges). No push to Site__Health dev until cleared.
 - cl-8.programme.dev: its pass carries to b997935..b52b7df (addendum to family-2a-hub-ab56232.md).
