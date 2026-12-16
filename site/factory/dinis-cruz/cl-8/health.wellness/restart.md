@@ -14,6 +14,8 @@ The signer check reads site/keys/ at each commit's first parent (merges skipped)
 
 - 2026-12-16T15:56Z: order is design-2a (cg-1 PR #2 port, 1da75da, in review), then family files from the hub's next notice (bar-focus 7c1ca90, health-family.css 74939987...; not ec035ce's 7317dc5a; one small branch, both reviewers), then check-up (rebuild it on dev after the design lands: site/index.html conflicts; move the look into overlay/, fix WD-R2, WD-R4, handle guide.css's dark sheet with a reason), then sg-obs. Close PR #2 with a pointer after landing.
 
+- NEVER MERGE: review/check-up (b3b9e32, 14d0644 fail the signer check) and review/sg-obs (superseded). Land check-up only from cl-8.health.wellness/check-up or its rebuild.
+
 ## Rebuild
 TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
 
