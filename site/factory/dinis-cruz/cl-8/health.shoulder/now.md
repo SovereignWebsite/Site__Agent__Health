@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T17:28Z
+- SH-R2 decided (Dinis ~17:25Z, relayed: "use the proposed abp.json wording on every site"); counting unblocked. Goes into obs after field-guide lands. field-guide still waits on cl-8.security (sent 16:15Z).
+
 ## 2026-12-16T16:16Z
 - field-guide passed code review: gen 1 passed ae39e41..f3e07e3 with SD-R1 (the bar test did not walk all of site/), fixed f7cf759. Gen 2 (new session) added SD-R2 (rust focus ring on the teal bar links), fixed d8ed235 as Elbow did; whole range final (c912881). Sent ae39e41..d8ed235 to cl-8.security, final.
 - Conductor: copy the family files from Site__Health ec035ce after field-guide lands (separate branch, both reviewers).

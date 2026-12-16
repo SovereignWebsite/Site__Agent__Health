@@ -60,15 +60,10 @@
       "what": "vault write key aba3brld sealed to site/keys/cl-8.health.shoulder.json",
       "who": "cl-1 via cl-8.maestro",
       "since": "2026-12-16T02:20Z"
-    },
-    {
-      "what": "SH-R2: abp.json core rule 'add a server, cookies or tracking' vs counting; reword or a policy line citing his decision",
-      "who": "Dinis, via cl-8.health.conductor",
-      "since": "2026-12-16T03:23Z"
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T16:16Z",
+  "updated": "2026-12-16T17:28Z",
   "reviewers_now": {
     "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
     "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"
