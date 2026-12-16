@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-16T00:24Z
+- LIVE: Site__Health__Platform dev 6cddbbc (fast-forward from 77879bb): pages v0.1 to v0.3 and the seed-page CSP. Reviews: gen 8 ba6fc94, 4b945be, 9f2ed75, 1f5cbc7. Semgrep: ce6660f (77879bb..98494be) and 98494be..6cddbbc (00:16Z). Pages run 49681870414 success; verify-live on the root: 29 files match the build; 11 pages, brief.txt, share card answer 200. cl-1.health.site told to add the footer links. Next: re-copy family files from Health hub A3 (family.json 06db6865, ten sites incl. Platform) when the conductor sends hashes; re-sync brief.txt; drop LIVE_NOW once Simulation is live there.
+
 ## 2026-12-15T23:47Z
 - Site__Health__Platform branch cl-1-health-platform/pages-v0.3 head 6cddbbc (contains v0.1, v0.2, the PR #11 port, and the strict CSP on the seed pages): every commit passed gen 8 (ba6fc94, 4b945be, 9f2ed75, 1f5cbc7). Semgrep attested 77879bb..98494be (Site__Platform__Semgrep ce6660f); 98494be..6cddbbc asked. Merge to dev when attested. Re-copy family files when Site__Health's hub branch lands (Semgrep nit 2). No open ChatGPT PRs on Site__Health__Platform at 2026-12-15T23:47Z; check at every wake.
 

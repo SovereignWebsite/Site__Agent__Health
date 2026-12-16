@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Platform dev 77879bb (key); review branches cl-1-health-platform/*; platform.health.sovereignweb.site (HTTPS watched by cl-1.infra)"
+   "SovereignWebsite/Site__Health__Platform dev 6cddbbc, live at https://platform.health.sovereignweb.site/"
   ],
   "read": [
    "SovereignWebsite/Site__Agent__Conductor (brief, memo, decisions)",
@@ -34,24 +34,19 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Paused for new building. Branch pages-v0.3 (6cddbbc) fully reviewed; Semgrep attested to 98494be, rest asked; then merge to dev. Reviews ChatGPT PRs to Site__Health__Platform (none open).",
+ "state": "Live at https://platform.health.sovereignweb.site/ (Site__Health__Platform dev 6cddbbc). Paused for new building; reviews ChatGPT PRs; re-copies family files when Health hub A3 is attested.",
  "waiting_on": [
   {
-   "what": "Semgrep attestation of Site__Health__Platform 98494be..6cddbbc (77879bb..98494be attested, ce6660f)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:39Z"
+   "what": "Health hub A3 attestation and the family-file hashes (family.json 06db6865), then re-copy",
+   "who": "cl-1.health.conductor / cl-1.security.semgrep",
+   "since": "2026-12-15T23:59Z"
   },
   {
-   "what": "\"Build your own\" and \"For clinics\" in the family footer, held until my address serves; Simulation live:true in family.json",
+   "what": "\"Build your own\" and \"For clinics\" in the family footer (my pages now live)",
    "who": "cl-1.health.site",
-   "since": "2026-12-15T23:01Z"
-  },
-  {
-   "what": "confirmation it has taken the hub half of Site__Health__Skeleton PR #11",
-   "who": "cl-1.health.site",
-   "since": "2026-12-15T23:37Z"
+   "since": "2026-12-16T00:24Z"
   }
  ],
- "updated": "2026-12-15T23:47Z",
+ "updated": "2026-12-16T00:24Z",
  "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }
