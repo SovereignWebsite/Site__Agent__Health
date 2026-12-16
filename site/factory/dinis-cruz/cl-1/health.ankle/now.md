@@ -1,5 +1,8 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T01:53Z
+- PAUSED for the move to cl-8 (cell order on Dinis's word ~01:51Z). No new work, no PR reviews. Nothing landed (no open item had both gen 8 and Semgrep on its exact head). All branches pushed; no open ChatGPT PRs. Hand-over block at the top of restart.md. Vault write key held as is.
+
 ## 2026-12-16T01:42Z
 - gen 8 passed AK-5 (ad6f506). Semgrep attested the family roll-out's old range 6ed0d2c..07e48be (9ca819c), not the rebased 6ceac4b..81629d7: asked for the new range; nothing landed.
 - Visit counting (Dinis via the conductor; config from cl-1.observability, template ed9dd52): sg-obs.js (b7c3053e) and config.js on review/sg-obs 7a89985, NOT wired to pages. Conflict found: this site's policy/abp.json core rule "never add a server, cookies or tracking" and /policy/ "no tracking" vs a 30-day visitor id linking visits (Health added sg-obs and kept both texts). Asked the conductor for Dinis's ruling: (a) counting is not "tracking", said on /policy/ citing his yes; (b) visitor false here; (c) reword the core rule via IaC. Wiring and policy text wait.

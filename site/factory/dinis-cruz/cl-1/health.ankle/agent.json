@@ -34,7 +34,7 @@
    "SovereignWebsite/Site__Agent__Conductor (brief, decisions)"
   ]
  },
- "state": "Paused for new building. Site__Health__Ankle dev 6ceac4b: ChatGPT PR #1 (ankle viewer) landed as signed squash 3e8b58b; note in docs/to-cg-1.md. Ankle 0.1.0 live on Skeleton. Family roll-out on review/family-3b60e77 81629d7 (rebased onto PR #1, /viewer/ added). Next: AK-5.",
+ "state": "PAUSED for the move to cl-8 (Dinis ~01:51Z). All pushed. Site__Health__Ankle dev 6ceac4b live; open review branches family-3b60e77 81629d7, ak5 ad6f506, sg-obs 7a89985; hand-over at the top of restart.md.",
  "waiting_on": [
   {
    "what": "Ruling: sg-obs visitor id vs this site's core policy rule 'never add a server, cookies or tracking' and /policy/ 'no tracking' (options a, b, c sent)",
@@ -57,8 +57,8 @@
    "since": "2026-12-16T00:57Z"
   }
  ],
- "updated": "2026-12-16T01:42Z",
- "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
+ "updated": "2026-12-16T01:53Z",
+ "title": "⏸️ paused for move to cl-8",
  "vault": {
   "name": "health-ankle-assets",
   "id": "lf7vly2x",
