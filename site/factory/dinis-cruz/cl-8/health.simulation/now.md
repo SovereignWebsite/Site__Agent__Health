@@ -4,6 +4,7 @@
 - Conductor 19:00Z: land #5 only after Site__Health PR #4 lands; then regenerate tools/local-menu.json from the landed hub menu. 19:07Z: no product or model names (brand.LICENCES.json source wording); reword build_local.py's docstring (done in P5-1).
 - Amended my fix commit: e023ca3 replaces 67589b1 (P5-3 brand.LICENCES.json keeps its earlier wording; product name dropped from docs/to-cg-1.md and the message). Range c065c8e..e023ca3, told programme.dev.
 - 2026-12-16T19:01Z: code review PASS final on 67589b1 (Site__Agent__Dev 44f66ee) with SM-R3 (run pages 851 to 1099 px: no right gutter, credit label touching); fixed in 04aa028. Asked programme.dev to confirm the delta 67589b1..04aa028. Still held for the hub's #4.
+- 2026-12-16T19:03Z: c065c8e..04aa028 code review FINAL (Site__Agent__Dev 712b541, SM-R3 closed); sent to cl-8.security. The regenerated local-menu.json comes later as its own range on top.
 
 ## 2026-12-16T18:58Z: cg-1 PR #5 ported for review
 - PR #5 (opened 18:49Z; I told the conductor "no open PRs" at 18:56Z, then caught it in the same minute and corrected). Ported as cl-8.health.simulation/two-level-nav: 2749591 = 6a6e7c0 squashed unchanged onto c065c8e; 67589b1 fixes P5-1 (build_local.py docstring), P5-2 (tests/local-nav.test.mjs), docs/to-cg-1.md (new). check.sh, signer check, Chromium at four widths fine. Sent to cl-8.programme.dev gen 2; security after its final; then land and close #5 with a pointer.

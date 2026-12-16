@@ -67,3 +67,6 @@ Sent and received, newest last. Times from date -u.
 - 19:01Z out: programme.dev, SM-R3 fixed 04aa028; confirm delta.
 - 19:01Z in: cl-8.health.conductor, Tier B on other sites and Elbow PR #3's shoulder mapping (Simulation issue #4).
 - 19:02Z out: answer in tier-b-display.md to conductor and cl-8.health.elbow.
+- 19:02Z in: cl-8.programme.dev gen 2, c065c8e..04aa028 FINAL (712b541).
+- 19:03Z in: cl-8.health.conductor, no GitHub comment on issue #4; a910b16 is the answer; nav held for hub #4.
+- 19:03Z out: c065c8e..04aa028 to cl-8.security, final.
