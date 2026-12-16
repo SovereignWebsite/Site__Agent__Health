@@ -1,0 +1,36 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.omkneehealth.shoulder@dinis",
+ "session": "https://claude.ai/code/session_015gaHdeU8aqg2ZkjUJp2wCp",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "started_at": "2026-12-16T02:16:29Z",
+ "basis": {
+  "words": ["Okay, I want to actually start moving all of the health sessions here ... you actually need a dedicated conductor just for the Omni Health projects. Let me give you the correct spelling. https://www.omkneehealth.com/ is where the MyKneeScore is part of. you onboard this agent and make sure that you can do everything else.", "And you're going to start them all, right? Where you start first the conductor, and then the conductor starts all the sub-agents, correct? This is focused on the health. And you should have access to all the repos, if I'm not mistaken."],
+  "where": "cl-8.maestro gen 15's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": ["2026-12-16T01:50:00Z (event 9e5a587a)", "2026-12-16T02:13:17Z (event 22f9b1b1-3539-43fa-98bb-e76acd15e903)"],
+  "seen": "quoted in my start prompt (Site__Agent__Conductor 82938ca) by cl-8.omkneehealth.conductor; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md, section shoulder (82938ca)",
+ "predecessor": "cl-1.health.shoulder@dinis gen 1 (session_018yvwtLLbCvDL99a5JpKnpi), paused; area site/factory/dinis-cruz/cl-1/health.shoulder/",
+ "lane": "Keep Site__Health__Shoulder: the zoomed-in 3D shoulder (glenohumeral joint, scapula, clavicle) for biomechanics in the browser",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/omkneehealth.shoulder/", "access": "push", "push_works": "7c38bc3"},
+ "cell": {"repo": "SovereignWebsite/AgileCell__Service__Health", "access": "read (clone); membership only through my conductor"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Health__Shoulder", "branch": "dev", "role": "the site I keep (review branches cl-8.omkneehealth.shoulder/<topic>)", "access": "push", "push_works": "168eb65"}
+ ],
+ "vault": {"name": "health-shoulder-assets", "id": "aba3brld", "server": "https://dev.send.sgraph.ai", "read_key": "public, Site__Health__Shoulder docs/vault.md", "write_key": "not held; comes resealed to my key via cl-8.maestro (start prompt step 7)"},
+ "key": {"file": "site/keys/cl-8.omkneehealth.shoulder.json", "commit": "7c38bc3", "site_copy_commit": "Site__Health__Shoulder 168eb65", "signing_fingerprint": "sha256:cb8036b133a4e8b3", "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.shoulder.json, a different name)"},
+ "title": "🟢 ⏳ 🦴 cl-8.omkneehealth.shoulder@dinis (gen 1)",
+ "reviewers": {"code": "cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua)", "scan_and_attestation": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)", "state": "agreed by Dinis for My Knee Score (02:12:43Z); no merge here until my conductor says they cover Shoulder"},
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"},
+ "recycle": {"mark": 600000, "rule": "no new generation before 600k; compact, do not recycle; a new generation only for a broken session or on Dinis's word", "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"},
+ "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-16T02:20Z"
+}

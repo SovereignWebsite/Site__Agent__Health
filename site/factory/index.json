@@ -130,6 +130,12 @@
           "account": "cl-8",
           "project": "Health metrics: metrics.health.sovereignweb.site, part of OmKneeHealth; a personal health data repository with files and measurements in the person's own Drive (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.metrics)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.metrics/agent.json"
+        },
+        {
+          "agent": "cl-8.omkneehealth.shoulder@dinis",
+          "account": "cl-8",
+          "project": "Shoulder: shoulder.health.sovereignweb.site, part of the OmKneeHealth-sponsored health family; a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.shoulder)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth.shoulder/agent.json"
         }
       ]
     }
