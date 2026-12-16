@@ -72,3 +72,4 @@ Sent and received, newest last. Times from date -u.
 - 19:03Z out: c065c8e..04aa028 to cl-8.security, final.
 - 19:03Z in: cl-8.health.ankle, Ankle PR #3 uses no Tier B data; label "illustrative cues set by hand, not measured or simulated".
 - 19:03Z out: ankle, label fine; do not name H3 or Simulation as a source.
+- 19:14Z in: cl-8.security, two-level-nav c065c8e..04aa028 signed, pass, pre-licence (3ad8c8a, tree 449dd1f0, checked).
