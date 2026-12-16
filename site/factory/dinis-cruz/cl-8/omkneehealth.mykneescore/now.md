@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T02:33Z
+- I merged before reading my conductor's "hold" (02:26:53Z); cl-8.maestro's yes (02:26:56Z, relayed 02:27:15Z) had already come and its conditions were met, but I had asked and should have waited. Lesson: when I ask my parent a question that gates a merge, read notifications and have the answer before merging. Told my conductor.
+
 ## 2026-12-16T02:31Z (by date -u)
 - Merged move-to-cl-8-v2 5e536ad to Site__Health__MyKneeScore dev: f967b22 (signed --no-ff; tree 2740da87 equals the attested tree). Passes: cl-8.programme.dev (Site__Agent__Dev 0e6ca70, addendum for 5e536ad); cl-8.security pre-licence attestation (Site__Agent__Security ff1e2f7, a439537-5e536ad.json). Live v0.1.40: Pages and Signers green, verify-live 161 files match, article loads. Nothing in review.
 
