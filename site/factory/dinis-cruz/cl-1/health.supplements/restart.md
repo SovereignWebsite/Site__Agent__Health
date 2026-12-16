@@ -14,7 +14,7 @@
 
 **PR #1 (2026-12-16T00:19Z):** LANDED as signed squash 3703ab0 on dev (Digital Me home page, cg-1.health.skeleton; keeper follow-up: Build your own -> https://platform.health.sovereignweb.site/; docs/to-cg-1.md). gen 8 pass, Semgrep pass, Pages green, verify-live 84 URLs; PR commented and closed. Next: check for more cg-1-health-supplements PRs at each wake.
 
-**Pending family update:** Health's family files will change (DM Sans fonts, Simulation live, Shoulder, regions); on the conductor's new hash: copy the files byte for byte, add font-src 'self' to every page's CSP, move the hashes in tests/family.test.mjs, one commit, review gen 8 and Semgrep.
+**Family update v2 (2026-12-16T00:46Z):** Site__Health 3b60e77 files (ten sites, DM Sans), font-src 'self', pins moved, on branch cl-1-health-supplements/family-v2 1fbd400; gen 8 and Semgrep requested; then fast-forward dev, verify-live, back to ⏸️. A design-system roll-out (ChatGPT, brief 2a) will follow later as a second copy.
 
 **Schedules (2026-12-15T19:12Z):** all schedules off, agents reactive, no scheduled wakes (cl-1.maestro on Dinis's word 19:10Z, relayed by the conductor 19:12Z). I hold none (list_triggers empty). Compact rule unchanged.
 
