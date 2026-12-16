@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T03:07Z
+- Conductor's lesson from Platform: rebase a review branch onto dev with my key before review, or the signer check fails after merge and blocks deploys. Noted in restart.md for review/obs (still held).
+
 ## 2026-12-16T02:48Z
 - Reviewer cover confirmed for every health site. Dinis Cruz, 16 Dec 2026 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". I send each ready branch (range, head) to cl-8.programme.dev and cl-8.security myself; land after both pass; tell the conductor the landed commit. cl-8.security attestations are pre-licence (say so in release notes); one branch at a time.
 - Nothing ready to send: my only branch, review/obs 6ed3c77, is sg-obs and stays held for the tracking decision. Idle.
