@@ -35,9 +35,15 @@
    "opensim-org/opensim-models d9b05d4 (Rajagopal2016.osim)"
   ]
  },
- "state": "Paused for new building; reviewing ChatGPT's PRs as they come. Site__Health__Shoulder dev cb3b094: family bar (3b60e77, DM Sans), CSP, tests, docs/vault.md, viewer v0.1 with arm sliders (ChatGPT PR #1). Nothing in review, no open PRs.",
- "waiting_on": [],
- "updated": "2026-12-16T01:24Z",
+ "state": "Paused for new building; reviewing ChatGPT's PRs as they come. Site__Health__Shoulder dev cb3b094. review/obs 6ed3c77 (visit counting) in review.",
+ "waiting_on": [
+  {
+   "what": "review and attestation of review/obs cb3b094..6ed3c77 (visit counting)",
+   "who": "cl-1.google.dev gen 8 and cl-1.security.semgrep",
+   "since": "2026-12-16T01:40Z"
+  }
+ ],
+ "updated": "2026-12-16T01:40Z",
  "title": "⏸️ 🦾 cl-1.health.shoulder@dinis (gen 1)",
  "vault": {
   "name": "health-shoulder-assets",

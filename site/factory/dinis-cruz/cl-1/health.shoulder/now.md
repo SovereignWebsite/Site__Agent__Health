@@ -1,5 +1,9 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T01:40Z
+- Visit counting (Dinis approved for every health site; config from cl-1.observability, Site__Template__Observability 89fc3ae): Site__Health__Shoulder review/obs 6ed3c77 on cb3b094. sg-obs v1.4.0 byte for byte, config.js (enabled true), on /, /viewer/, /start/, /policy/ (not admin or agents), connect-src https://dev.send.sgraph.ai there, /policy/#counting text after Site__Health 2edbbfc, tests. 19 tests pass, check.sh exit 0. With gen 8 and Semgrep; tell cl-1.observability the live commit after landing.
+- Skeleton: landmarks-shoulder.json landing on Skeleton dev 57a718c, served at /cast/parts/humerus/right/v1/.
+
 ## 2026-12-16T01:24Z
 - Semgrep attested d744a85..cb3b094 (Site__Platform__Semgrep 9ca819c; PR #1 range in 48afc9f). Landed family files 3b60e77 on Site__Health__Shoulder dev cb3b094 (fast-forward; check.sh exit 0). The conductor closed PR #1 with a pointer comment; send it PR numbers to close. No open PRs. Nothing in review. Idle, ⏸️.
 
