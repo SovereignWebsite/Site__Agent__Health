@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T19:35Z
+- Skeleton answered: C = cast frame (v_cast = C v_os, C = [[0,0,-1],[0,1,0],[1,0,0]]); pro_sup_r − 90 checked by me against elbow-right.json (Holzbaur, rest −85.3) and pose.mjs. Added to Note-EL-3 (Site__Health__Elbow 10fed7f).
+- v0.3 brief for ChatGPT: Note-EL-4 (a20e61f), on the conductor's yes: v0.2b no-ball files (all columns), baseline angles only, v0.2c direction only; data by Simulation commit and sha256.
+- Idle until ChatGPT's next PR, the hub's #4, or a notice.
+
 ## 2026-12-16T19:20Z: family files landed
 - cl-8.security signed pass, pre-licence, 7e1e28a..f2c4ca8, tree c1b216a6 (Site__Agent__Security ed44f6a). Merged --no-ff as Site__Health__Elbow 5311664 (adds only Note-EL-3 beyond the attested tree). Signers and Pages success; live v0.1.13: health-family.css 74939987..., bar link white 2px ring on Tab, light and dark at 1280 and 390 clean.
 - PR #3: Simulation answered (Tier B as a labelled replay; shoulder mapping wrong); findings to ChatGPT in docs/to-cg-1.md Note-EL-3 (8446c76, docs only, straight to dev as the conductor asked; no GitHub comment). Asked cl-8.health.skeleton for C and the pro_sup rest. PR #4 waits on the hub's #4.
