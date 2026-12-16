@@ -9,9 +9,9 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - abp-counting LIVE at Site__Health fe7db84 (2026-12-16T18:57Z).
 - sg-obs-141 LIVE at Site__Health fee4ab8 (2026-12-16T19:25Z).
 - two-level-nav LIVE at Site__Health 924e835 (2026-12-16T19:43Z); family.json 85464596b2071920... sent to keepers; PR #4 closed. Was: cl-8.health.site/two-level-nav 2b273e8 (cg-1 PR #4 ported with fixes; family.json 85464596... to keepers after landing; close PR #4 with a pointer).
-- HELD: cl-8.health.site/wellness-cutover-family 96ba7c6 (Wellness menu and both about lines); review now, land only on the conductor's go and Wellness's word, then send Wellness the commit and family.json hash.
+- HELD: cl-8.health.site/wellness-cutover-family 60eaf7b (with 96ba7c6; also the comment fix: family css cacf305f...) (Wellness menu and both about lines); review now, land only on the conductor's go and Wellness's word, then send Wellness the commit and family.json hash.
 - Now: cl-8.health.site/no-tracking-words-2 f7c3929 (rebuild of ac137df on 924e835; never merge the old branch) (HA-R1, HA-R2: no "no tracking" claims on counted pages).
-- Then: cg-1 PR #3 (walking reveal, 2c5d5c1): read-only review, port, both reviewers.
+- PR #3 (walking reveal): ported LOCALLY without videos (walking-reveal 5ba5ee4, d55e037; not pushed: check.sh fails on the missing videos). Waiting on Dinis: videos in git (with hashes and a test) or vault/Skeleton.
 - bar-focus LIVE at Site__Health 7c73a03 (2026-12-16T18:26Z); family hash now 74939987f5257e38... (sent to every keeper).
 - privacy-no-signin LIVE at Site__Health 5985e85 (2026-12-16T17:47Z).
 - cg-1's field-guide-motion-lab moved on to 17a604f (brand.svg, licence file, 10 CSS lines): review separately before taking it.

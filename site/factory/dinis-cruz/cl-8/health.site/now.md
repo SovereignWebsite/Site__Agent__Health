@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:49Z: cut-over branch gains the comment fix (60eaf7b); PR #3 ported locally without videos
+- Conductor (19:45Z, from Ankle): "(ChatGPT)" removed from the credit comments in family/health-family.css and the hub's health-site.css, folded into the held branch: wellness-cutover-family 924e835..60eaf7b. At the cut-over keepers copy family.json c464d249a6f8372d... and health-family.css cacf305f2d064d68.... Wellness checked its lines.
+- PR #3: conductor put the video exception to Dinis; port without videos: LOCAL branch cl-8.health.site/walking-reveal (5ba5ee4 port, d55e037 test); tests 60/60, check.sh fails on the two missing videos by design, so not pushed. If lost, rebuild: apply PR #3's diff from fe7db84 minus template.json and the videos onto dev, append the PR's CSS block after dev's health-site.css, sync, add the film test. To fix with the videos: dark sheet makes the film letterbox light.
+
 ## 2026-12-16T19:46Z: no-tracking-words-2 with cl-8.security; cut-over branch in code review; PR #3 reviewed (one decision asked)
 - programme.dev gen 2: the no-tracking-words pass carries to 924e835..f7c3929 (Site__Agent__Dev e4059ac); sent to cl-8.security, final.
 - wellness-cutover-family 924e835..96ba7c6 sent to programme.dev (held after review until the conductor's go).
