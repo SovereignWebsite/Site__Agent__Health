@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T15:47Z
+- Conductor 15:45Z: cg-1 PR #14 (Skeleton identity) waiting. Ported in part on cl-8.health.skeleton/identity 6c7c16f..54b4370 against Dinis's target design: brand.svg mark and favicon (CC BY 4.0, licence record), guide.css without the family-bar (.health-sites) and For clinics rules, Field notes block. Not taken: bar restyle, pulse.svg, header nav and switcher move, older viewer files; Note-HS-9 in docs/to-cg-1.md. check.sh, tests, local signer check, Chromium light/dark 1360 and 390 clean. Sent to cl-8.programme.dev; security after final.
+- sg-obs a877445: no cl-8.security attestation after 12 hours (Site__Agent__Security 681a8b2), and it waits on Dinis on abp.json. Taking identity in parallel; asked the conductor if it wants strict order.
+
 ## 2026-12-16T03:24Z
 - programme.dev FINAL: sg-obs 6c7c16f..a877445 passes, nothing open (SK-R8 hub wording and query-key test; SK-R9 llms.txt). Sent the same range to cl-8.security as final; head held at a877445. Landing also waits on Dinis's answer on abp.json's never line.
 

@@ -38,7 +38,7 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "sg-obs in review",
+  "state": "identity and sg-obs in review",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
@@ -46,7 +46,7 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "approval in this session to comment on and close Skeleton PRs #13 and #11 (auto mode refused the relayed order)",
+      "what": "approval in this session to comment on and close Skeleton PRs #11, #13 and #14",
       "who": "Dinis",
       "since": "2026-12-16T03:12Z"
     },
@@ -54,9 +54,14 @@
       "what": "cl-8.security attestation of sg-obs 6c7c16f..a877445 (programme.dev passed); Dinis on abp.json never line",
       "who": "cl-8.security, Dinis",
       "since": "2026-12-16T03:21Z"
+    },
+    {
+      "what": "code review of identity 6c7c16f..54b4370 (cg-1 PR #14, in part), then cl-8.security",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-16T15:47Z"
     }
   ],
-  "updated": "2026-12-16T03:24Z",
+  "updated": "2026-12-16T15:47Z",
   "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

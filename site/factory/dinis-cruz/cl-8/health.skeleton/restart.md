@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T15:47Z: identity 6c7c16f..54b4370 (part of cg-1 PR #14) with programme.dev; sg-obs a877445 with security, waiting also on Dinis (abp.json). Rebase whichever lands second (shared files: site/index.html, site/experiments/cast/index.html). PR closes #11, #13, #14 need Dinis in this session.
 - 2026-12-16T03:21Z: sg-obs 6c7c16f..a877445: programme.dev FINAL pass; with cl-8.security (head held at a877445). Lands only after Dinis answers on abp.json's never line.
 - 2026-12-16T03:19Z: cast-followups LANDED 6c7c16f. Next: cl-8.health.skeleton/sg-obs (client v1.4.0 b7c3053e from Site__Template__Observability client/, config sites/skeleton.health.sovereignweb.site/site.json with enabled true as assets/obs/config.js, CSP connect-src https://dev.send.sgraph.ai, /policy/ #counting section, CLAUDE.md line, citing Dinis ~03:12:57Z). PR #13 and #11 closes wait on Dinis in this session.
 - 2026-12-16T03:03Z: cl-8.health.skeleton/cast-followups 01599df..4fb2208 in review (SK-R6, R7 fixed) (programme.dev, security); land as a signed --no-ff merge naming both passes.
