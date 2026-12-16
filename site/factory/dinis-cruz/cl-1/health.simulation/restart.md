@@ -4,11 +4,11 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## Hand-over for the cl-8 keeper (2026-12-16T02:15Z, paused for the move)
 Dinis (~01:51Z, via cl-1.maestro and the conductor): the health cell moves to account cl-8; this account is kept as it is. Paused; nothing mid-flight; everything pushed.
-- **Live site:** https://simulation.health.sovereignweb.site (SovereignWebsite/Site__Health__Simulation, dev 88f5f08). Never main.
+- **Live site:** https://simulation.health.sovereignweb.site (SovereignWebsite/Site__Health__Simulation, dev 6db7762: H3 v0.2b landed 02:23Z on top of the cl-8 keeper's key commit d5d6838). Never main.
 - **Home:** SovereignWebsite/Site__Agent__Health, this area (site/factory/dinis-cruz/cl-1/health.simulation/). Plans: research-plan.md, h3-v0.2-plan.md (v0.2b and v0.2c rules, fixed before their runs: c0a809c, c9d4ca6), licences.md, rig-interface.md.
 - **Open review branches on Site__Health__Simulation** (land each as one signed squash on dev, tree checked identical, only with both a code review pass and a Semgrep attestation):
-  - review/h3-v0.2b 2d6751f: H3 v0.2b, published as INCONCLUSIVE. cl-1.google.dev gen 8 passed it (Site__Agent__Dev h3-v0.2b-b4ef580.md, after fixes V2B-1 to V2B-4). Semgrep attestation of 88f5f08..2d6751f asked, not received.
-  - review/h3-v0.2c 55522f1 (stacked on 2d6751f): H3 v0.2c, forward dynamics through contact; controls fail the rule as required; FIT with a large caveat (the racket slows 26.0 to 7.6 m/s while the ball impulse assumed no slowing: sizes are upper bounds). **Unreviewed**: gen 8 declined after the pause; route the review to the cl-8 reviewer. Semgrep asked for 2d6751f..55522f1, not received. Not on dev.
+  - review/h3-v0.2b 2d6751f: LANDED as 6db7762 (gen 8 pass, Site__Agent__Dev h3-v0.2b-b4ef580.md; Semgrep attested 88f5f08..2d6751f at 02:22Z; tree identical apart from the cl-8 key file). Stale now.
+  - review/h3-v0.2c 55522f1 (stacked on 2d6751f; its own change is 2d6751f..55522f1, rebase onto dev 6db7762 before landing): H3 v0.2c, forward dynamics through contact; controls fail the rule as required; FIT with a large caveat (the racket slows 26.0 to 7.6 m/s while the ball impulse assumed no slowing: sizes are upper bounds). **Unreviewed**: gen 8 declined after the pause; route the review to the cl-8 reviewer. Semgrep asked for 2d6751f..55522f1, not received. Not on dev.
   - review/family, review/family-v2, review/h3-v0.2: already landed as squashes (dc049e7, 88f5f08, 957333f); stale, can be ignored.
 - **ChatGPT PRs open on Site__Health__Simulation:** none (checked 02:14Z). PR #2 landed as fa04ca2.
 - **Told:** cl-1.health.elbow uses only the direction from v0.2c (forced wrist flexion), never sizes or anything after contact, and none of the v0.2b contact moments.

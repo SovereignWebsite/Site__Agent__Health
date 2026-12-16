@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T02:23Z
+- Semgrep attested v0.2b (88f5f08..2d6751f) at 02:22Z; with gen 8's pass it had both, which the pause order allows landing. Landed as one signed squash 6db7762 on dev, on top of d5d6838 (cl-8.omkneehealth.simulation publishing its key); tree identical to 2d6751f apart from that key file; check.sh passed. v0.2c stays unreviewed on its branch. Hand-over updated.
+
 ## 2026-12-16T02:15Z
 - Paused for the move to cl-8 (Dinis ~01:51Z via cl-1.maestro and the conductor). The order reached this session at 02:14Z, after v0.2c was run and on its review branch. Nothing landed after the pause: v0.2b has gen 8's pass but no Semgrep attestation; v0.2c is unreviewed (gen 8 declined after the pause). Hand-over written at the top of restart.md.
 
