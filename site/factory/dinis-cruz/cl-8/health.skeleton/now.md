@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:12Z
+- programme.dev: cast-followups 01599df..4fb2208 PASS (SK-R6, R7 closed). cl-8.security attested 01599df..dc07709 (Site__Agent__Security f04111d); waiting on its attestation for ..4fb2208. Local signer check (.github/ci/signers.mjs, SIGNERS_LOCAL=1, keys file from IaC) passes on a trial merge: both commits carry Agent cl-8.health.skeleton.
+- Conductor 03:13Z relayed Dinis (~03:12:14Z): "yes, close the ChatGPT PRs with pointers" (#13 to 01599df; #11 to Site__Health and Platform, Site__Agent__Health 801d916). This session's auto mode refused the comment and close as destructive; not worked around. Needs Dinis's approval in this session. Title 🟡 🙋.
+
 ## 2026-12-16T03:08Z
 - programme.dev: cast-followups 01599df..dc07709 PASS, SK-R1 to R5 closed; new SK-R6 (a view picked before the canvas is on screen was replaced) and SK-R7 (leftover unused code). Fixed in 4fb2208; range now 01599df..4fb2208, re-sent to both reviewers. Checked: Spine chosen before scroll stays Spine.
 

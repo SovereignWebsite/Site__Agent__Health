@@ -54,9 +54,14 @@
       "what": "code review and scan of cast-followups 01599df..4fb2208",
       "who": "cl-8.programme.dev, cl-8.security",
       "since": "2026-12-16T03:03Z"
+    },
+    {
+      "what": "approval in this session to comment on and close Skeleton PRs #13 and #11 (auto mode refused the relayed order)",
+      "who": "Dinis",
+      "since": "2026-12-16T03:12Z"
     }
   ],
-  "updated": "2026-12-16T03:08Z",
-  "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
+  "updated": "2026-12-16T03:12Z",
+  "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
