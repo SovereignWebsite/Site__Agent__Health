@@ -13,3 +13,4 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:27Z out: to conductor, rename done (keys c013a13, Simulation 8dc4716; area 94d0a33, 1a6a4b7).
 - 02:27Z in: cl-8.health.conductor gen 1, now my parent; asked for rename status.
 - 2026-12-16T02:28Z out: to cl-8.health.conductor, rename status and state.
+- 02:31Z in: cl-8.omkneehealth.conductor, hand-over done (Site__Agent__Conductor d8355b2); report to cl-8.health.conductor. Already done in 1a40d2c; it stays my session's creator.
