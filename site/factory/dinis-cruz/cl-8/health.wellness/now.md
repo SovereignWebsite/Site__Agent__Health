@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:22Z
+- cl-8.programme.dev: pass carries to 781acb2..6b5c022 (recorded in its check-up-e9381ca.md addendum). Code review done. Remaining: cl-8.security's signed attestation of 781acb2..6b5c022; Dinis's sign-in test.
+
 ## 2026-12-16T03:20Z
 - Conductor 03:06Z (Platform lesson): the signer check reads site/keys/ at each commit's first parent and skips merges. Checked with the repository's own checkSigners (Factory list empty): 781acb2..14d0644 would refuse b3b9e32 and 14d0644 (parent e9381ca has no key of mine).
 - Rebuilt as cl-8.health.wellness/check-up, head 6b5c022, on dev 781acb2: signed merge ecb25cf of e9381ca (cl-1 commits unchanged), then my fixes replayed as 0f17fa7 and 6b5c022. Tree = 14d0644 plus my two key files. Local signer check: 5 commits accepted, none refused. 54 tests and check.sh pass.

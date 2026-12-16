@@ -31,11 +31,11 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "cl-8.health.wellness/check-up 6b5c022 (= review/check-up 14d0644 rebuilt on dev 781acb2 for the signer check): code review passed on 5b338ad..14d0644, confirmation for the rebuild asked; waiting on cl-8.security's signed attestation of 781acb2..6b5c022 and Dinis's sign-in test. review/check-up is a record only. review/sg-obs a869cf4 held for the tracking decision. Later: WC-R4, WC-R5",
+  "state": "cl-8.health.wellness/check-up 6b5c022 (= review/check-up 14d0644 rebuilt on dev 781acb2 for the signer check): code review PASSED for 781acb2..6b5c022; waiting on cl-8.security's signed attestation of 781acb2..6b5c022 and Dinis's sign-in test. review/check-up is a record only. review/sg-obs a869cf4 held for the tracking decision. Later: WC-R4, WC-R5",
   "waiting_on": [
     {
-      "what": "signed attestation of 781acb2..6b5c022; code review confirmation for the rebuild",
-      "who": "cl-8.security, cl-8.programme.dev",
+      "what": "signed attestation of 781acb2..6b5c022",
+      "who": "cl-8.security",
       "since": "2026-12-16T03:20Z"
     },
     {
@@ -54,7 +54,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T03:20Z",
+  "updated": "2026-12-16T03:22Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }
