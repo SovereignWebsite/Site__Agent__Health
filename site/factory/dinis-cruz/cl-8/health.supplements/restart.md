@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 19:10Z: cg-1 PR #3 on branch cl-8.health.supplements/local-nav (c1c8911), held until Site__Health PR #4 lands (it adds menu to family.json): then copy family files, sync tools/local-menu.json with a test, review, scan, land, close #3 with a pointer.
 - 18:58Z: family-bar-focus LANDED as dev 9ae60c8 (review 17f331b, attestation e7c3663); live. No open branch.
 - 17:42Z: cg-1 PR #2 LANDED as dev fa87e3a (merge of 8149847 squash + 5ed8924 fixes; review f7ff352, attestation 273a5bb); live, verify-live 85 URLs; PR #2 closed with a pointer.
 - 2026-12-16T02:35Z: onboarded (keys 31e68c3 here and 7b759e9 in Site__Health__Supplements, Signers green). Predecessor's hand-over: ../../cl-1/health.supplements/restart.md (top block), now.md, design-v2.md, decisions.md.

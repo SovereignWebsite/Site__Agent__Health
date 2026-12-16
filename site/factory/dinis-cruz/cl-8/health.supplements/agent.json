@@ -30,8 +30,13 @@
       "SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.health.supplements/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "idle: dev 9ae60c8 live (design 2a and family files 7c73a03); no open branch",
+  "state": "cg-1 PR #3 ported to cl-8.health.supplements/local-nav (c1c8911); held for the hub PR #4",
   "waiting_on": [
+    {
+      "what": "Site__Health PR #4 to land (adds the site menus to family.json); then copy the landed family files and menu into cl-8.health.supplements/local-nav and send it for review",
+      "who": "cl-8.health.site",
+      "since": "2026-12-16T19:10Z"
+    },
     {
       "what": "whether the Supplement Stack demo's product notes may be public",
       "who": "Dinis (decisions first)",
@@ -43,7 +48,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T18:58Z",
+  "updated": "2026-12-16T19:10Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",

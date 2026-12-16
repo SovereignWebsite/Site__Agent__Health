@@ -1,5 +1,11 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T19:10Z: cg-1 PR #3 ported, held for the hub's PR #4
+- Conductor 19:00Z: PR #3 "site logo and local navigation below the Health family bar" (cg-1, 42f4b06, brief 2a F4); land only after Site__Health PR #4, with the landed hub menu.
+- Branch cl-8.health.supplements/local-nav: c1c8911 = PR #3 squashed unchanged on dev 9ae60c8 (no overlap). check.sh 62/62; catalogue.mjs and build_local.py regenerate with no diff; seven pages at 1360 and 390, light and dark: no horizontal scroll, bar teal, header clear of the credit. /start/, /agents/, /admin/ lose their own two-link menu but stay linked from other pages.
+- Hub PR #4 (8b1b769, open) adds `menu` to family.json, so family.json changes: when it lands, copy site/family/ from the landed hub commit, make tools/local-menu.json equal to its supplements menu (test), rebuild headers, then code review and security.
+- Notes for cg-1: /products/ and /ingredients/ index pages carry no aria-current in the local menu.
+
 ## 2026-12-16T18:58Z: family-bar-focus LANDED
 - cl-8.security: signed attestation, pass, pre-licence, fa87e3a..2f4148c, tree 5a474f66 (Site__Agent__Security e7c3663; json sha256 0d7376711641e32c...; checked at source).
 - Signed --no-ff merge 9ae60c8 on Site__Health__Supplements dev (check.sh 62/62; CI Signers and Pages success). verify-live 85 URLs from 52 pages; live health-family.css sha256 74939987... matches.
