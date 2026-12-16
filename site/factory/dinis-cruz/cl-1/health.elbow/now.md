@@ -1,5 +1,10 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-16T00:12Z
+- Shared-humerus tool on dev (367acfd; Semgrep ce6660f). Skeleton serves the humerus at /cast/parts/humerus/right/v1/ (hashes checked, match v1) and lists Elbow in cast.json (draft).
+- ChatGPT PR #1 (cg-1.health.skeleton, "Explore the elbow, wrist and racket stroke"): reviewed against the brief; landed as one squash on review/cg-pr1 09ee16b on top of v0.2, with fixes (kept my newer vault doc and build_shared; "padel overhead" to Simulation's "padel-style"; muscle comparison wording; Simulation's live link; canvas label). Sent to gen 8 and Semgrep. The note to ChatGPT goes in docs/to-cg-1.md with the landing (a PR comment would post as Dinis).
+- Cost so far: about $23.5 at 23:36Z (get_session).
+
 ## 2026-12-15T23:36Z
 - Cell order (Dinis ~23:31Z, via the conductor): ChatGPT builds the health sites end to end; Claude keepers start nothing new. All my work is pushed. gen 8 passed v0.2 to dc40197 (a8db0bd); land shared-humerus and v0.2 on dev when Semgrep attests. v0.3 plan for ChatGPT written in plan.md. No ChatGPT PRs on Site__Health__Elbow yet. Title ⏸️.
 

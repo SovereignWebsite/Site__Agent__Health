@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at f0b406d (live v0.1); review/shared-humerus at 367acfd (gen 8 passed, d0896f2) and review/elbow-v0.2 at dc40197 (gen 8 passed to e858d4a, c44a483; dc40197 its follow-ups), https://elbow.health.sovereignweb.site/viewer/"
+   "SovereignWebsite/Site__Health__Elbow dev at 367acfd (live v0.1 plus the shared-humerus tool); review/elbow-v0.2 at dc40197 (gen 8 passed); review/cg-pr1 at 09ee16b (ChatGPT PR #1 squash, in review), https://elbow.health.sovereignweb.site/"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -36,22 +36,22 @@
  "state": "Paused for new building (cell order, Dinis ~23:31Z: ChatGPT builds, keepers review). v0.1 live; shared-humerus and v0.2 passed by gen 8 (a8db0bd), waiting on Semgrep, then dev. v0.3 plan for ChatGPT in plan.md. Reviewing ChatGPT's Elbow PRs when they come.",
  "waiting_on": [
   {
-   "what": "Attestation of review/shared-humerus f0b406d..367acfd and review/elbow-v0.2 367acfd..dc40197",
+   "what": "Attestation of review/elbow-v0.2 367acfd..dc40197 and review/cg-pr1 dc40197..09ee16b",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-15T23:33Z"
+   "since": "2026-12-16T00:12Z"
   },
   {
-   "what": "H3 v0.2b backhand series with ball contact",
+   "what": "Review of review/cg-pr1 dc40197..09ee16b (ChatGPT PR #1)",
+   "who": "cl-1.google.dev gen 8",
+   "since": "2026-12-16T00:12Z"
+  },
+  {
+   "what": "H3 v0.2b backhand series with ball contact (for v0.3, ChatGPT builds)",
    "who": "cl-1.health.simulation@dinis",
    "since": "2026-12-15T23:10Z"
-  },
-  {
-   "what": "Release of the family light and dark themes",
-   "who": "cl-1.health.conductor@dinis",
-   "since": "2026-12-15T22:31Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-16T00:12Z",
  "title": "⏸️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",
