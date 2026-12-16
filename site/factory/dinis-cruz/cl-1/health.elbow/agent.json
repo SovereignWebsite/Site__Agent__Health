@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Elbow dev at 367acfd (live v0.1 plus the shared-humerus tool); review/elbow-v0.2 at dc40197 (gen 8 passed); review/cg-pr1 at 09ee16b (ChatGPT PR #1 squash, in review), https://elbow.health.sovereignweb.site/"
+   "SovereignWebsite/Site__Health__Elbow dev at 20213d6 (live: v0.2, ChatGPT PR #1 8ab1853, family 3b60e77 with DM Sans 2ea6f3c, notes to ChatGPT), https://elbow.health.sovereignweb.site/"
   ],
   "read": [
    "SovereignWebsite/AgileCell__Service__Health (the cell)",
@@ -33,25 +33,20 @@
    "SovereignWebsite/Site__Health (the family files)"
   ]
  },
- "state": "Paused for new building (cell order, Dinis ~23:31Z: ChatGPT builds, keepers review). v0.1 live; shared-humerus and v0.2 passed by gen 8 (a8db0bd), waiting on Semgrep, then dev. v0.3 plan for ChatGPT in plan.md. Reviewing ChatGPT's Elbow PRs when they come.",
+ "state": "Paused for new building. Everything reviewed is on dev and live. Waiting for ChatGPT's next Elbow PR (v0.3 waits on Simulation's paused H3 v0.2b series).",
  "waiting_on": [
   {
-   "what": "Attestation of review/elbow-v0.2 367acfd..dc40197 and review/cg-pr1 dc40197..09ee16b",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-16T00:12Z"
+   "what": "ChatGPT's next pull request on Site__Health__Elbow",
+   "who": "cg-1.health.skeleton@dinis",
+   "since": "2026-12-16T01:26Z"
   },
   {
-   "what": "Review of review/cg-pr1 dc40197..09ee16b (ChatGPT PR #1)",
-   "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-16T00:12Z"
-  },
-  {
-   "what": "H3 v0.2b backhand series with ball contact (for v0.3, ChatGPT builds)",
+   "what": "H3 v0.2b series with ball contact (paused under the cell order)",
    "who": "cl-1.health.simulation@dinis",
    "since": "2026-12-15T23:10Z"
   }
  ],
- "updated": "2026-12-16T00:12Z",
+ "updated": "2026-12-16T01:26Z",
  "title": "⏸️ 💪 cl-1.health.elbow@dinis (gen 1)",
  "vault": {
   "name": "health-elbow-assets",

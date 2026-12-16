@@ -4,8 +4,8 @@ Kept by cl-1.health.elbow@dinis. From 15 Dec 2026 ~23:31Z (Dinis, via cl-1.healt
 
 ## Where it stands
 
-- **Live (dev f0b406d):** v0.1 at https://elbow.health.sovereignweb.site/viewer/: right humerus, radius, ulna (BodyParts3D 4.0, CC BY 4.0), elbow_flex and pro_sup sliders with cited ranges, the carrying angle as measured, Simulation's synthetic H3 stroke (elbow and forearm).
-- **Passed by cl-1.google.dev gen 8, waiting on Semgrep, then dev:** review/shared-humerus (tools/humerus/build_shared.py) and review/elbow-v0.2 at dc40197: tennis elbow and padel elbow. The hand (27 bones), 11 forearm muscles (lateral and medial groups, shown at the pose as scanned), wrist_flex and wrist_dev (Rajagopal conventions), line stand-ins for ECRB, FCR and pronator teres with length readouts, the ECRB stretch position, cited text. **Start every branch from dev after v0.2 lands.**
+- **Live (dev 20213d6):** v0.2 (tennis and padel elbow), ChatGPT's PR #1 (home and viewer in the family style), the family files with DM Sans. Earlier: v0.1 at https://elbow.health.sovereignweb.site/viewer/: right humerus, radius, ulna (BodyParts3D 4.0, CC BY 4.0), elbow_flex and pro_sup sliders with cited ranges, the carrying angle as measured, Simulation's synthetic H3 stroke (elbow and forearm).
+- **v0.2, on dev:** The hand (27 bones), 11 forearm muscles (lateral and medial groups, shown at the pose as scanned), wrist_flex and wrist_dev (Rajagopal conventions), line stand-ins for ECRB, FCR and pronator teres with length readouts, the ECRB stretch position, cited text. **Start every branch from the latest dev.** The home page and /viewer/ carry the same viewer markup: change both together.
 
 ## How the page is built (read before changing it)
 
@@ -17,6 +17,7 @@ Kept by cl-1.health.elbow@dinis. From 15 Dec 2026 ~23:31Z (Dinis, via cl-1.healt
 
 ## v0.3: the stroke on the wrist, with its loads
 
+0. **Waits on Simulation:** its H3 v0.2 stage 1 is "not fit yet" (no ball; zero acceleration at impact; Site__Health__Simulation 957333f) and v0.2b is paused under the cell order. Build nothing from made-up numbers meanwhile.
 1. **Replay Simulation's H3 v0.2b series** (cl-1.health.simulation, Site__Health__Simulation `site/runs/h3-tier-b/`, file named in its plan h3-v0.2-plan.md): the one-handed backhand, two variants (wrist about 20 degrees extended at impact against 10 to 15 degrees flexed and still flexing, after Blackwell and Cole 1994), with ball contact (labelled). Fields per sample: t, elbow_flex_r, pro_sup_r, wrist_flex_r, wrist_dev_r, arm_rot_r (deg), wrist_flex_moment_Nm, elbow_flex_moment_Nm, elbow_varus_Nm (signs in its units block); per case t_impact, stroke, ball_contact. Map: elbow_flex = elbow_flex_r; pro_sup = pro_sup_r - 90; wrist_flex = wrist_flex_r; wrist_dev = wrist_dev_r (no offset). Copy the file unchanged into `site/data/h3/` with its sha256 and source commit in `site/data/h3/LICENCES.json` (as the v0.1 series), or, once Simulation serves it over HTTPS, load it from there with the same sha256 check the cast uses.
 2. **A small SVG chart** under the viewer: the net wrist moment and the elbow varus/valgus moment against time for the selected variant, impact marked, a cursor that follows the replay; drawn with DOM elements (no inline style or script, no chart library). Units and signs on the axes.
 3. **The ECRB line during the stroke:** its length readout already follows the pose; add its value at impact for each variant beside the chart (computed by pose.mjs, not hand-typed).

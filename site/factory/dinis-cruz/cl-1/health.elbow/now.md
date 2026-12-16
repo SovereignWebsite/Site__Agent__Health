@@ -1,5 +1,11 @@
 # cl-1.health.elbow@dinis: now
 
+## 2026-12-16T01:26Z
+- Landed on Site__Health__Elbow dev, each after gen 8 and Semgrep, by fast-forward, deploy and live checks: v0.2 (dc40197), ChatGPT PR #1 as one squash 8ab1853 (rebuilt from 09ee16b with the same tree to drop a Co-authored-by trailer, per the conductor's cell note), and the family files from Site__Health 3b60e77 with DM Sans and font-src 'self' (2ea6f3c). Then docs/to-cg-1.md Note-EL-1 for ChatGPT (20213d6, docs only).
+- PR #1: my session's auto mode refused the GitHub comment and close (I did not work around it); the conductor closed it with a pointer. Rule from now on: if my mode refuses a PR comment or close, send the conductor the PR number.
+- Simulation's H3 v0.2 stage 1 is live as "not fit yet" (957333f); v0.2b is paused, so v0.3 waits.
+- Title ⏸️ again.
+
 ## 2026-12-16T00:12Z
 - Shared-humerus tool on dev (367acfd; Semgrep ce6660f). Skeleton serves the humerus at /cast/parts/humerus/right/v1/ (hashes checked, match v1) and lists Elbow in cast.json (draft).
 - ChatGPT PR #1 (cg-1.health.skeleton, "Explore the elbow, wrist and racket stroke"): reviewed against the brief; landed as one squash on review/cg-pr1 09ee16b on top of v0.2, with fixes (kept my newer vault doc and build_shared; "padel overhead" to Simulation's "padel-style"; muscle comparison wording; Simulation's live link; canvas label). Sent to gen 8 and Semgrep. The note to ChatGPT goes in docs/to-cg-1.md with the landing (a PR comment would post as Dinis).
