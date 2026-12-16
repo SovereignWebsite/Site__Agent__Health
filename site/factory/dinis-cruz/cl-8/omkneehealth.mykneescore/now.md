@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T18:09Z
+- Merged sg-obs-1.4.1 94b868e: dev 7dd5911 (signed --no-ff; tree c1117dd7 = attested). Passes: cl-8.programme.dev gen 2 Site__Agent__Dev 07140d0; cl-8.security pre-licence Site__Agent__Security b93fd1e (f967b22-94b868e.json). Live v0.1.41: Pages and Signers green, verify-live 162 files, v1.4.1 served, Escape closes the panel live. Open (low): MK-N1, article wording on focus return in Safari; fix in the next release article. Nothing in review.
+
 ## 2026-12-16T17:32Z
 - Conductor's yes (17:29Z). In review: cl-8.omkneehealth.mykneescore/sg-obs-1.4.1, f967b22..94b868e: sg-obs v1.4.1 byte for byte (sha256 00243a8e... = template SHA256SUMS), 34 pages one line each, v1.4.0 removed, config unchanged, HANDOVER 3/4/6/7, article 2026-12-16-evening.html. check.sh passes; Escape closes the panel and focus returns (checked locally). Sent to cl-8.programme.dev gen 2 and cl-8.security.
 
