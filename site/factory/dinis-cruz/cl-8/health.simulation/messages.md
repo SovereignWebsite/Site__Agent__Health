@@ -18,3 +18,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:47Z out: review/h3-v0.2b 88f5f08..2d6751f to cl-8.programme.dev and cl-8.security.
 - 02:50Z in: cl-8.health.conductor, v0.2b already on dev (6db7762); withdraw, rebase v0.2c.
 - 2026-12-16T02:48Z out: withdrawals to both reviewers; v0.2c 8dc4716..11f2612 to both; report to conductor.
+- 02:48Z in: cl-8.programme.dev, v0.2b received (sent before my withdrawal arrived).
+- 02:49Z out: to cl-8.programme.dev, messages crossed; stop v0.2b, only v0.2c 8dc4716..11f2612.
