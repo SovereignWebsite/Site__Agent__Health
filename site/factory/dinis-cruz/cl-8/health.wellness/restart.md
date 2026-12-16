@@ -12,6 +12,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Branches and the signer check
 The signer check reads site/keys/ at each commit's first parent (merges skipped). Start every review branch on current dev; before sending, check every commit in the range has a parent with my key (node .github/ci/signers.mjs needs the Factory API; call its checkSigners with keys: [] for a strict local check). Since the rename both key files hold the same key, so the check names my commits cl-8.health.wellness: every commit of mine whose parent has the new file must carry Agent: cl-8.health.wellness@dinis. Re-run the check right before every merge. Review order (cl-8.security, 03:22Z): send a range to cl-8.security only after cl-8.programme.dev has finished, marked "final"; never move that head until cl-8.security replies (a scan names one head; Wellness takes up to 45 minutes); wording-only fixes after an attestation go as a short second range.
 
+- 2026-12-16T15:56Z: order is design-2a (cg-1 PR #2 port, 1da75da, in review), then check-up (rebuild it on dev after the design lands: site/index.html conflicts), then sg-obs. Close PR #2 with a pointer after landing.
+
 ## Rebuild
 TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
 
