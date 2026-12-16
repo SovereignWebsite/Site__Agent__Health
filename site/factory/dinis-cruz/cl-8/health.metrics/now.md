@@ -9,6 +9,10 @@
 - 15:52Z: cl-8.programme.dev gen 1 FINAL pass of 2ae0f4d..76aebff (Site__Agent__Dev 8932f33, reviews/Site__Health__Metrics/design-2a-76aebff.md), two low follow-ups: MD-R1 guide.css `body:has(.guide-head) :focus-visible` also reaches the family bar and skip link (ring #8c401e on teal, 1.6:1): scope it to header.guide-head and main; MD-R2 tests/guide.test.mjs reads only site/assets/*.css while the commit says "no site stylesheet": widen or narrow. Its note: the privacy page does not say "phase one" (what it says is true). Gen 2 told no review needed. Sent 76aebff to cl-8.security gen 6.
 - Next branch, after field-guide lands: MD-R1 and MD-R2 fixes plus the family files from Site__Health ec035ce.
   MD-R1 pattern from programme.dev gen 2 (Elbow ed787ad): `body:has(.guide-head) :is(header.guide-head,main,.family-credit) :focus-visible`, plus a test; family record Site__Agent__Dev f23671e.
+- 16:14Z (conductor): the hub will change the family files again (white focus ring on the bar links, Site__Health bar-focus 7c1ca90, health-family.css 74939987...). I have not branched the 7317dc5a copy, so I wait for the hub's notice and copy that version: one family-files branch.
+- 16:28Z: told the conductor and programme.dev gen 2 that field-guide is with cl-8.security, so FR-1/MD-R1 (Elbow's ed787ad pattern) and MD-R2 come as a follow-up range after landing.
+- 17:26Z (conductor, Dinis in its session ~17:25Z, verbatim: "use the proposed abp.json wording on every site"): when this site turns visit counting on, the core line becomes "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)" in abp.json, quality.mjs and CLAUDE.md in the same branch. No counting here yet, so nothing to do now.
+- 17:27Z: no Metrics attestation yet in Site__Agent__Security; reminded cl-8.security.
 - Sent to cl-8.programme.dev at ~16:10Z; cl-8.security after its review is final. Then land (signed, fast-forward or --no-ff naming both passes), close #2 with a pointer, notes in docs/to-cg-1.md.
 
 ## 2026-12-16T02:50Z (gen 1): reviewer cover confirmed
