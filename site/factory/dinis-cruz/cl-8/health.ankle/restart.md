@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T18:40Z: dev 004e308. Queue: family-bar-focus d1201f2..c18fd30 (security scanning) -> sg-obs c18fd30..3f537a9 (programme.dev reviewing; security after its final).
 - 2026-12-16T18:08Z: dev 0d045f5. Queue: family-ec035ce 0d045f5..d1201f2 (programme.dev gen 2) -> sg-obs 758dd55 (v1.4.1, Dinis's abp wording) -> later the hub's bar-focus health-family.css as one file.
 - 2026-12-16T17:40Z: dev 6ad6183 (family, AK-5, AK-R1, design-2a landed; PR #2 closed). Queue: design-2a-fixes 6ad6183..92f9653 (programme.dev gen 2 session_015gaHddHUbfHu4KVvq89kfC) -> family-ec035ce (fold in the hub's next health-family.css) -> sg-obs 9c8fe4a (Dinis's abp wording applied; counting unblocked). Never merge cl-8.omkneehealth.ankle/ak5 fcabd9b.
 - 2026-12-16T16:05Z: dev 6e6b0f7. Queue: AK-R1 49896a8 (waits on security) -> design-2a e78eaf8 (PR #2 port; programme.dev reviewing; close #2 with pointer after landing) -> sg-obs 745a0e7 (held for Dinis's abp.json wording). Security gets a range only after programme.dev's final; do not move a head while security scans.
