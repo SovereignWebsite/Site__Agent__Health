@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:05Z
+- Hub CF-1: its cut-over family.json may land only with or just after check-up-2. New order agreed (restart.md): I copy its family.json and health-family.css at 60eaf7b (once attested) into check-up-2, land, tell the hub; it lands at once.
+
 ## 2026-12-16T21:00Z
 - cl-8.programme.dev gen 2: PASS, FINAL for nav-3 9ea1c2f..9ef209c (Site__Agent__Dev 8e904eb), WN-R1 low (credit menu over For clinics at 960 on admin, agents, start) and a UTF-8 note. Not yet with cl-8.security, so folded in: 12a60bf (padding-top 3.5rem below 1100px; encoding='utf-8'); Chromium 5 pages x 6 widths: no overlap after (three before). Sent 9ef209c..12a60bf for a final; then 9ea1c2f..12a60bf to cl-8.security.
 
