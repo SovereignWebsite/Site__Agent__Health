@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T18:29Z
+- programme.dev gen 2: family-7c73a03 3348432..d86d499 PASS, FINAL (Site__Agent__Dev 4756b32). Queued with cl-8.security as final after obs-v141; both heads held.
+
 ## 2026-12-16T18:27Z
 - cl-8.security scanning obs-v141 (head held). Conductor 18:28Z: the hub's bar-focus is live (Site__Health 7c73a03; cl-8.security 6c04a82). Branch cl-8.health.skeleton/family-7c73a03 3348432..d86d499, stacked on obs-v141: health-family.css byte for byte (74939987; Skeleton was on the 3b60e77 copy), pin updated; tests, check.sh, signer check, Chromium light and dark clean (teal bar, white focus ring). Sent to programme.dev gen 2; to security after obs-v141 is attested.
 

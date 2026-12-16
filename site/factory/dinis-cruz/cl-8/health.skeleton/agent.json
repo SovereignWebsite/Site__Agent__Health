@@ -51,12 +51,12 @@
       "since": "2026-12-16T18:15Z"
     },
     {
-      "what": "code review then scan of family-7c73a03 3348432..d86d499 (after obs-v141)",
-      "who": "cl-8.programme.dev, cl-8.security",
+      "what": "cl-8.security attestation of family-7c73a03 3348432..d86d499 (programme.dev final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T18:27Z"
     }
   ],
-  "updated": "2026-12-16T18:27Z",
+  "updated": "2026-12-16T18:29Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
