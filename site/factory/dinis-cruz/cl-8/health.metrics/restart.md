@@ -9,5 +9,6 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - **Live:** https://metrics.health.sovereignweb.site serves Site__Health__Metrics dev (v0.1.21 at 4a29ff1, plus my key commit aac7103).
 - **Workplace:** clone beside the home at /home/user/site__health__metrics; copy the home's git signing config (gpg.format, user.signingkey, commit.gpgsign, gpg.ssh.program).
 - **Open:** (1) Safari sign-in on an iPhone or iPad (/records/?q1=1), waiting on Dinis. (2) Design-system roll-out (brief section 2a), expected from ChatGPT. (3) When Site__Health changes the family files: copy byte for byte, move tests/family.test.mjs's pins. (4) Licence to Operate on cl-8: not started; questions to cl-8.maestro.
-- **No merge to dev** until cl-8.omkneehealth.conductor says cl-8.programme.dev and cl-8.security cover this site.
+- **Conductor:** cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m); report to it with send_message.
+- **No merge to dev** until cl-8.health.conductor says Dinis confirmed that cl-8.programme.dev and cl-8.security cover this site.
 - **Predecessor's records:** site/factory/dinis-cruz/cl-1/health.metrics/ (restart.md hand-over block, now.md, plan.md, design.md, review/).

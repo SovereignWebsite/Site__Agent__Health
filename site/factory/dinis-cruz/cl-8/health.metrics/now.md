@@ -1,5 +1,10 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T02:40Z (gen 1): new conductor
+
+- From 02:30Z my conductor is cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 on Dinis's words in cl-8.omkneehealth.conductor's session (~02:25Z): the family keepers get a "New health conductor". Checked at source: hand-over Site__Agent__Conductor 88c7f99 (handover-to-health-conductor.md), key site/keys/cl-8.health.conductor.json (signing sha256:2610e819f05a28bb). cl-8.omkneehealth.conductor keeps only My Knee Score and its observability agent.
+- Nothing else changes: merges held until Dinis confirms reviewer cover for this site; cg-1 work lands only as one signed squash after both reviews.
+
 ## 2026-12-16T02:35Z (gen 1): renamed to cl-8.health.metrics
 
 - Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up cl-8.omkneehealth.conductor answers me.

@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.metrics@dinis gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), paused for the move; area site/factory/dinis-cruz/cl-1/health.metrics/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message), from 2026-12-16T02:30Z; started by cl-8.omkneehealth.conductor gen 1",
   "key": {
     "file": "site/keys/cl-8.health.metrics.json",
     "commit": "514e8e6",
@@ -38,9 +38,9 @@
     },
     {
       "what": "word that cl-8.programme.dev and cl-8.security cover this site, before any merge to dev",
-      "who": "cl-8.omkneehealth.conductor",
+      "who": "Dinis Cruz (reviewer cover for the family sites), passed on by cl-8.health.conductor",
       "since": "2026-12-16T02:15Z"
     }
   ],
-  "updated": "2026-12-16T02:35Z"
+  "updated": "2026-12-16T02:40Z"
 }
