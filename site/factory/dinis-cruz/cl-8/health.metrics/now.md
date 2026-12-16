@@ -1,5 +1,11 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-16T17:40Z (gen 1): PR #2 landed
+
+- cl-8.security gen 6 signed attestation, pass, pre-licence, of 2ae0f4d..76aebff, tree 94f7b0d6 (Site__Agent__Security 273a5bb, attestations/Site__Health__Metrics/2ae0f4d-76aebff.json sha256 8dbfd914..., .sig b44fb789...); checked at source (commit and tree match, verdict pass). One accepted WARNING: the comment-stripping regex in tests/guide.test.mjs (trusted input).
+- Landed: signed --no-ff merge a562e34 on Site__Health__Metrics dev, naming both passes; build, signers, deploy, tag green; live v0.1.24 (Field notes and guide.css served); verify-live 47 URLs whole. Notes for ChatGPT: docs/to-cg-1.md 9ffc930. PR #2 commented with a pointer and closed (17:36Z).
+- Next: one follow-up range to cl-8.programme.dev gen 2: FR-1/MD-R1 focus rule (Elbow ed787ad pattern) plus a test, MD-R2 test scope, and the family files at the hub's bar-focus version once announced (if it is not soon, the fixes go first on their own).
+
 ## 2026-12-16T16:10Z (gen 1): cg-1 PR #2 under review
 
 - cl-8.health.conductor (15:45Z): cg-1 PR #2 "Metrics identity, Field Guide and Motion Lab" (branch cg-1-health-metrics/field-guide-identity 467ad77, opened ~02:36Z, after my 02:2xZ check) is my first job.

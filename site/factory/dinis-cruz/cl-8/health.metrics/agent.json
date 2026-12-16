@@ -29,12 +29,12 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "field-guide 2ae0f4d..76aebff: code review passed (Site__Agent__Dev 8932f33); with cl-8.security",
+  "state": "PR #2 landed as a562e34 (live v0.1.24); follow-up FR-1/MD-R2 and family files next",
   "waiting_on": [
     {
-      "what": "cl-8.security scan and attestation of field-guide 2ae0f4d..76aebff",
-      "who": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
-      "since": "2026-12-16T15:54Z"
+      "what": "the hub's family files with the bar focus ring (Site__Health bar-focus 7c1ca90, health-family.css 74939987...)",
+      "who": "cl-8.health.site, via cl-8.health.conductor",
+      "since": "2026-12-16T16:14Z"
     },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
@@ -42,5 +42,5 @@
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
     }
   ],
-  "updated": "2026-12-16T15:54Z"
+  "updated": "2026-12-16T17:40Z"
 }
