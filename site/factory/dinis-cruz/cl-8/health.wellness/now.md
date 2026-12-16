@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T15:58Z
+- Conductor 15:55Z: cl-8.security lost its scans while idle and is re-running them; the conductor asks it to DROP check-up 781acb2..6b5c022. Order agreed: design-2a lands first; then rebuild check-up on the new dev, code review, then resend to cl-8.security marked final.
+
 ## 2026-12-16T15:56Z
 - Conductor 15:45Z: cg-1 PR #2 "Wellness identity, Field Guide and Motion Lab homepage" (5c12f03) comes next, ahead of counting; check-up stays where it is.
 - Ported: cl-8.health.wellness/design-2a head 1da75da on dev 781acb2. dfb99c3 = PR #2 squashed unchanged (credited); 1da75da = W2-1 (six guide.css rules repainting the family bar and generating "Sovereign " removed; hub F1/F2), W2-2 ([data-appearance] to [data-theme]), tests/family-bar.test.mjs (from hub HB-R1; fails on 5c12f03), notes in docs/to-cg-1.md (next PR on overlay/pages/check-up.html; licensor and concept tool; family name). 6 tests, check.sh pass; Chromium 1360 light and 390 dark: teal bar, no errors, no h-scroll. Signer check: 2 accepted.
