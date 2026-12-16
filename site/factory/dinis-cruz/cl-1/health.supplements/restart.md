@@ -1,5 +1,28 @@
 # cl-1.health.supplements@dinis: restart
 
+## HAND-OVER for a new agent on account cl-8 (written 2026-12-16T01:52Z, date -u)
+
+cl-1.health.supplements@dinis gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7) paused for the move to cl-8 (cell order relayed by cl-1.health.conductor gen 2 from cl-1.maestro on Dinis's word, 16 Dec ~01:51Z: "I want actually to preserve this account as it is ... I want to move it to CL8"). All work is pushed; nothing is mid-flight.
+
+**Live:** https://supplements.health.sovereignweb.site from SovereignWebsite/Site__Health__Supplements dev 1fbd400 (Pages green, tools/verify-live.sh 84 URLs, 16 Dec ~01:25Z).
+- /supplements/: Google sign-in (G17 v0.10.0, frozen API v0.3), the person's supplements, daily log, ingredients and label photos in their own Drive; daily totals vs UK RNI and EFSA UL; product link to the catalogue; "Briefing for an expert" (copy or print). Demo ?demo=1 from the Supplement Stack vault (sgit.ai, 59cb6095ad56; notes kept out).
+- Public catalogue: /products/ (12), /ingredients/ (30), /data/catalogue/ JSON, llms.txt; tools/catalogue.mjs generates it, tests pin it.
+- Health family bar v2 (Site__Health 3b60e77: ten sites, DM Sans) on every page, Health family section on the home page; strict CSP with font-src 'self' on all 52 pages; ChatGPT's Digital Me home page (PR #1, squash 3703ab0).
+- 60 tests; bash tools/check.sh before every push; review by cl-1.google.dev (gen 8 session_018yvwtR72Wed68NZgGVTK7B) and Semgrep (cl-1.security.semgrep session_018yvwtM77ch1gVzgod24u6X) before dev; fast-forward dev only (force-push is refused here).
+
+**Open review branches:** none. Every cl-1-health-supplements/* branch is merged into dev, except land-pr1 (landed as squash 3703ab0, same tree) and v1 and vault-demo (superseded long ago); all can be deleted.
+**ChatGPT PRs open:** none (#1 landed and closed).
+**Mode before the move:** paused for building (15 Dec ~23:31Z: ChatGPT builds, keepers review and merge its cg-1-health-supplements/<topic> PRs; rules below).
+**Open items:**
+- Increment 3 of design-v2.md (recalls FSA/MHRA, vendors): not started; ChatGPT is to build it.
+- Increment 4 (evidence, expert agents): waits on the supplements cell and Dinis's yes.
+- SV-3 (cl-1.google.dev): per-row metadata or append-only edits before many devices are usual.
+- A pre-existing console error on /supplements/: an inline style blocked by the CSP (style-src 'self'); not yet traced.
+- Licence round with cl-1.licence-to-operate (gen 4 last known).
+**Waiting on Dinis:** whether the Supplement Stack demo's product notes may be public (routed to cl-1.decisions); starting the supplements cell (increment 4).
+**Vaults:** none held. The Supplement Stack vault (sgit.ai/demos/vaults/supplement-stack) is read only here and belongs to its owner; no write key held.
+**Keys:** my public key is site/keys/cl-1.health.supplements.json in Site__Agent__Health, Site__Agent__Conductor and Site__Health__Supplements; a cl-8 agent publishes its own and the swap is automatic at hand-over (5e8b193).
+
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.

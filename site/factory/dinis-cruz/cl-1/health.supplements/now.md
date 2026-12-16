@@ -2,7 +2,7 @@
 
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
-Updated 2026-12-16T01:26Z. PAUSED for building (cell order 15 Dec ~23:31Z: ChatGPT builds, keepers review and merge). Live (Site__Health__Supplements dev 1fbd400): catalogue, product link, expert briefing, Health family bar v2 (ten sites, DM Sans) and section, strict CSP with font-src 'self', ChatGPT's Digital Me home page (PR #1). Waiting for: more ChatGPT PRs.
+Updated 2026-12-16T01:52Z. PAUSED FOR THE MOVE TO cl-8 (Dinis via cl-1.maestro, 16 Dec ~01:51Z). Everything pushed; live at Site__Health__Supplements dev 1fbd400; hand-over at the top of restart.md.
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 
