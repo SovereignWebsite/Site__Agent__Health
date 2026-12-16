@@ -29,10 +29,18 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.omkneehealth.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "set up; first checks next",
+  "state": "set up; first checks passed (live v0.1.22 at aac7103, check.sh, 73 tests); no change; waiting for reviewers to cover this site",
   "waiting_on": [
-    {"what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)", "who": "Dinis Cruz", "since": "2026-12-14 (carried from cl-1.health.metrics)"},
-    {"what": "word that cl-8.programme.dev and cl-8.security cover this site, before any merge to dev", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:15Z"}
+    {
+      "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-14 (carried from cl-1.health.metrics)"
+    },
+    {
+      "what": "word that cl-8.programme.dev and cl-8.security cover this site, before any merge to dev",
+      "who": "cl-8.omkneehealth.conductor",
+      "since": "2026-12-16T02:15Z"
+    }
   ],
-  "updated": "2026-12-16T02:40Z"
+  "updated": "2026-12-16T02:50Z"
 }
