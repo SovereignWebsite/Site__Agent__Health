@@ -13,7 +13,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Vault health-elbow-assets (59m5aufj, dev.send.sgraph.ai): read key public in Site__Health__Elbow docs/vault.md; write key comes resealed to my key via cl-8.maestro (not yet).
 - Predecessor's hand-over: cl-1/health.elbow/restart.md top block.
 
-- obs-v2 e5ba881..c9ce000: code review FINAL (Site__Agent__Dev be38d6d); with cl-8.security since 18:30Z. Low notes for the next branch that touches them: EV-N1 site/assets/obs/config.js line 4 comment says v1.4.0; ED-R3 the focus test would not catch `body a:focus-visible`.
+- Counting live: Site__Health__Elbow 7e1e28a (18:47Z). Family files: family-7c73a03-v2 f2c4ca8, diff check then scan, then land. Low notes for the next branch that touches them: EV-N1 site/assets/obs/config.js line 4 comment says v1.4.0; ED-R3 the focus test would not catch `body a:focus-visible`.
 
 ## After every compaction
 1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD, rebuild status commits on it; never rebase; grep for conflict markers before pushing).

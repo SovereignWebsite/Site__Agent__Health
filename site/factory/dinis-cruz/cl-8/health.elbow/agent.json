@@ -37,17 +37,12 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "obs-v2 with cl-8.security; family files (7c73a03) in code review; then v0.3",
+  "state": "counting live (7e1e28a, v0.1.11); family files replayed (f2c4ca8) for diff check and scan; then v0.3",
   "waiting_on": [
     {
-      "what": "Scan of cl-8.health.elbow/obs-v2 e5ba881..c9ce000 (code review final be38d6d)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T18:30Z"
-    },
-    {
-      "what": "Code review of cl-8.health.elbow/family-7c73a03 e5ba881..509da33",
-      "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T18:45Z"
+      "what": "Diff check of family-7c73a03-v2 7e1e28a..f2c4ca8, then cl-8.security scan marked final",
+      "who": "cl-8.programme.dev gen 2, then cl-8.security",
+      "since": "2026-12-16T18:50Z"
     },
     {
       "what": "Semgrep scan and attestation of cl-8.health.elbow/obs 5f8bbbb..35a3f75",
@@ -61,7 +56,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T18:45Z",
+  "updated": "2026-12-16T18:50Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",

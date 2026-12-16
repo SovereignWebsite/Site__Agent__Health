@@ -1,5 +1,9 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T18:50Z: visit counting landed
+- cl-8.security signed pass, pre-licence, e5ba881..c9ce000, tree 0bad6993 (Site__Agent__Security 99b3ef9). Merged --no-ff as Site__Health__Elbow 7e1e28a; Signers and Pages success; live v0.1.11: sg-obs.js v1.4.1 served, policy summary, abp.json wording; browser on /viewer/: one sealed note POSTed to dev.send.sgraph.ai, visitor code stored, no console errors, Escape returns focus. Counts wait in vault ipg03cri for a cl-8 drain.
+- Family files replayed on 7e1e28a: cl-8.health.elbow/family-7c73a03-v2 f2c4ca8 (diff identical to the passed 509da33), sent for the reviewer's diff check, then cl-8.security.
+
 ## 2026-12-16T18:45Z
 - obs-v2 e5ba881..c9ce000: code review FINAL (be38d6d, EV-N1 low later); queued at cl-8.security.
 - Family files: hub bar-focus live (Site__Health 7c73a03). Branch cl-8.health.elbow/family-7c73a03 509da33 (health-family.css 74939987..., pin updated; white ring on bar links checked). Sent to code review; to be rebuilt on dev after obs-v2 lands, then security.
