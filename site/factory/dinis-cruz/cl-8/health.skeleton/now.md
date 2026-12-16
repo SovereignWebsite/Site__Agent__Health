@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T15:57Z
+- programme.dev gen 2: FR-1 (low; guide.css focus ring on the family bar links). Fixed in 6ca16a6 (scoped selector, tests/guide.test.mjs); identity range now 6c7c16f..6ca16a6, sent to cl-8.security as final (it had just received 54b4370) and to gen 2 to confirm.
+
 ## 2026-12-16T15:52Z
 - cl-8.programme.dev gen 1 FINAL: identity 6c7c16f..54b4370 passes, nothing open (Site__Agent__Dev reviews/Site__Health__Skeleton/design-2a-54b4370.md; trial merge with sg-obs a877445 clean, 48 of 48). Sent to cl-8.security as final; head held. programme.dev is now gen 2 (session_015gaHddHUbfHu4KVvq89kfC) for new ranges; told it to skip my resend.
 

@@ -56,12 +56,12 @@
       "since": "2026-12-16T03:21Z"
     },
     {
-      "what": "cl-8.security attestation of identity 6c7c16f..54b4370 (programme.dev passed)",
+      "what": "cl-8.security attestation of identity 6c7c16f..6ca16a6; programme.dev gen 2 to confirm FR-1",
       "who": "cl-8.security",
       "since": "2026-12-16T15:47Z"
     }
   ],
-  "updated": "2026-12-16T15:52Z",
+  "updated": "2026-12-16T15:57Z",
   "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
