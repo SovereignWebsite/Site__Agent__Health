@@ -1,6 +1,6 @@
 {
  "schema": "agent.setup/1",
- "agent": "cl-8.omkneehealth.platform@dinis",
+ "agent": "cl-8.health.platform@dinis",
  "session": "https://claude.ai/code/session_015gaHdd6hCZGv54g27XyWxG",
  "generation": 1,
  "account": "cl-8",
@@ -24,7 +24,7 @@
  "home_repository": {
   "repo": "SovereignWebsite/Site__Agent__Health",
   "branch": "dev",
-  "area": "site/factory/dinis-cruz/cl-8/omkneehealth.platform/",
+  "area": "site/factory/dinis-cruz/cl-8/health.platform/",
   "access": "push",
   "push_works": "0d68f02"
  },
@@ -36,21 +36,22 @@
   {
    "repo": "SovereignWebsite/Site__Health__Platform",
    "branch": "dev",
-   "role": "the site I keep (review branches cl-8.omkneehealth.platform/<topic>)",
+   "role": "the site I keep (review branches cl-8.health.platform/<topic>)",
    "access": "push",
    "push_needed": true,
    "checked": "3215952"
   }
  ],
  "key": {
-  "file": "site/keys/cl-8.omkneehealth.platform.json",
-  "commit": "0d68f02",
-  "site_copy_commit": "Site__Health__Platform 3215952",
+  "file": "site/keys/cl-8.health.platform.json",
+  "commit": "e747d49",
+  "site_copy_commit": "Site__Health__Platform 2583dbe",
   "signing_fingerprint": "sha256:51e101d855daa848",
-  "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.platform.json, a different name)"
+  "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.platform.json, a different name)",
+  "earlier_name": "site/keys/cl-8.omkneehealth.platform.json (same key; home 0d68f02, Site__Health__Platform 3215952; kept so earlier commits verify)"
  },
  "vaults": "none held",
- "title": "🟢 ▶️ 🏗️ cl-8.omkneehealth.platform@dinis (gen 1)",
+ "title": "🟢 ▶️ 🏗️ cl-8.health.platform@dinis (gen 1)",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
@@ -82,5 +83,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:18Z"
+ "updated_at": "2026-12-16T02:28Z"
 }

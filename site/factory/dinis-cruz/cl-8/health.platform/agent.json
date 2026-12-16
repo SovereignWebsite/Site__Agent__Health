@@ -1,10 +1,10 @@
 {
-  "agent": "cl-8.omkneehealth.platform@dinis",
-  "name": "cl-8.omkneehealth.platform",
+  "agent": "cl-8.health.platform@dinis",
+  "name": "cl-8.health.platform",
   "generation": 1,
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "Platform (platform.health.sovereignweb.site), part of OmKneeHealth's health family: how the family is built, and the templates, agents and set-up offered",
+  "project": "Platform (platform.health.sovereignweb.site), part of the health family: how the family is built, and the templates, agents and set-up offered",
   "role": "Keeper of Site__Health__Platform in the OmKneeHealth cell; role.md",
   "session": "https://claude.ai/code/session_015gaHdd6hCZGv54g27XyWxG",
   "started": "2026-12-16T02:16Z",
@@ -17,16 +17,17 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
   "key": {
-    "file": "site/keys/cl-8.omkneehealth.platform.json",
-    "commit": "0d68f02",
-    "site_copy_commit": "Site__Health__Platform 3215952",
+    "file": "site/keys/cl-8.health.platform.json",
+    "commit": "e747d49",
+    "site_copy_commit": "Site__Health__Platform 2583dbe",
     "signing_fingerprint": "sha256:51e101d855daa848",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "earlier_name": "site/keys/cl-8.omkneehealth.platform.json (same key; home 0d68f02, Site__Health__Platform 3215952; kept so earlier commits verify)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health__Platform dev, through review branches cl-8.omkneehealth.platform/<topic> (attached with push 2026-12-16T02:17Z)"
+      "SovereignWebsite/Site__Health__Platform dev, through review branches cl-8.health.platform/<topic> (attached with push 2026-12-16T02:17Z)"
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (read)"
   },
@@ -34,7 +35,7 @@
   "waiting_on": [
     {
       "what": "word that cl-8.programme.dev and cl-8.security cover Site__Health__Platform",
-      "who": "cl-8.omkneehealth.conductor (Dinis agreed them for My Knee Score, 02:12:43Z)",
+      "who": "cl-8.omkneehealth.conductor until cl-8.health.conductor is up",
       "since": "2026-12-16T02:18Z"
     },
     {
@@ -43,5 +44,6 @@
       "since": "2026-12-15T23:00Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T02:18Z"
+  "updated": "2026-12-16T02:28Z",
+  "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }

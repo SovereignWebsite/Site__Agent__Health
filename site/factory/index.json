@@ -126,10 +126,10 @@
           "path": "/factory/dinis-cruz/cl-8/health.supplements/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.platform@dinis",
+          "agent": "cl-8.health.platform@dinis",
           "account": "cl-8",
-          "project": "Platform: platform.health.sovereignweb.site, part of OmKneeHealth; how the health family is built, and the templates, agents and set-up offered (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.platform)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.platform/agent.json"
+          "project": "Platform: platform.health.sovereignweb.site; how the health family is built, and the templates, agents and set-up offered (keeper, under cl-8.health.conductor; took over from cl-1.health.platform)",
+          "path": "/factory/dinis-cruz/cl-8/health.platform/agent.json"
         },
         {
           "agent": "cl-8.omkneehealth.metrics@dinis",

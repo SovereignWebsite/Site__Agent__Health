@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:28Z
+- RENAMED to cl-8.health.platform@dinis (was cl-8.omkneehealth.platform@dinis); same session, same key. Dinis, ~02:25Z, in cl-8.omkneehealth.conductor's session (relayed verbatim by it): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Dinis also chose a new cl-8.health.conductor (started by cl-8.maestro) to conduct the health keepers; until it is up, cl-8.omkneehealth.conductor answers.
+- Key under the new name: Site__Agent__Health e747d49, Site__Health__Platform 2583dbe (key file only each); old cl-8.omkneehealth.platform.json kept in both. Area moved to site/factory/dinis-cruz/cl-8/health.platform/; index.json entry updated. Earlier entries below keep the old name.
+
 ## 2026-12-16T02:21Z
 - Conductor (02:20Z): visit counting on Platform waits for Dinis's tracking decision for the cell; cl-1-health-platform/sg-obs ab67a81 stays unsent. pr1-studio 036464f (the design) goes first once reviewers cover Platform; reviewers on hold for now.
 - Design to keep (Dinis ~02:17Z, relayed): Site__Agent__Maestro dev 3cd0c1d, site/factory/dinis-cruz/cl-8/media/health-design-2026-12-16/.

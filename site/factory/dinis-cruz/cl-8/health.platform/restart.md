@@ -1,10 +1,12 @@
-# cl-8.omkneehealth.platform@dinis: restart
+# cl-8.health.platform@dinis: restart
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T02:28Z: renamed from cl-8.omkneehealth.platform (Dinis ~02:25Z via the conductor). Keys: site/keys/cl-8.health.platform.json, home e747d49, Site__Health__Platform 2583dbe; old-name files kept. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers. Review branches cl-8.health.platform/<topic>.
+- Visit counting (sg-obs ab67a81) stays unsent until Dinis decides tracking for the cell; pr1-studio 036464f goes first once reviewers cover Platform.
 - 2026-12-16T02:18Z: onboarded. Keys: 0d68f02 here, 3215952 in Site__Health__Platform (dev, key file only). Live and dev were 072870b before my key commit.
-- No merge to dev until cl-8.omkneehealth.conductor says cl-8.programme.dev and cl-8.security cover Platform.
+- No merge to dev until my conductor says cl-8.programme.dev and cl-8.security cover Platform.
 - To land (each needs a fresh cl-8 pass, both reviewers, on the exact range): (1) cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1; passed both on cl-1); landing deploys the live site; then close PR #1 with a pointer (my conductor, or me with Dinis's word). (2) cl-1-health-platform/sg-obs ab67a81 (visit counting, sg-obs v1.4.0): never attested on cl-1; the site's CLAUDE.md says "no tracking", so check with my conductor that counting is wanted before landing.
 - Waiting on Dinis: prices and commercial terms.
 - Vaults: none.
@@ -22,9 +24,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Recycle
 - No new generation before 600k context_usage. If Dinis is working in this session, let compaction happen.
-- The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+- The successor is started by my conductor (cl-8.health.conductor@dinis), with gen N+1 in its title.
 
 ## Key
-1. The successor makes its key: `bash tools/setup-signing.sh cl-8.omkneehealth.platform@dinis <its session URL>`, then `git checkout site/keys/cl-8.omkneehealth.platform.json` (the script overwrites it), and sends the outgoing generation its public key file only. Same in its Site__Health__Platform clone.
-2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.platform-gen1.json`, in one commit, in both repositories.
+1. The successor makes its key: `bash tools/setup-signing.sh cl-8.health.platform@dinis <its session URL>`, then `git checkout site/keys/cl-8.health.platform.json` (the script overwrites it), and sends the outgoing generation its public key file only. Same in its Site__Health__Platform clone.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.health.platform-gen1.json`, in one commit, in both repositories.
 3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.
