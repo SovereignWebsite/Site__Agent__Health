@@ -14,3 +14,5 @@ Sent and received, newest last. Times from date -u.
 - 02:27Z in: cl-8.health.conductor gen 1, now my parent; asked for rename status.
 - 2026-12-16T02:28Z out: to cl-8.health.conductor, rename status and state.
 - 02:31Z in: cl-8.omkneehealth.conductor, hand-over done (Site__Agent__Conductor d8355b2); report to cl-8.health.conductor. Already done in 1a40d2c; it stays my session's creator.
+- 02:47Z in: cl-8.health.conductor, reviewer cover confirmed (Dinis 02:46:00Z).
+- 2026-12-16T02:47Z out: review/h3-v0.2b 88f5f08..2d6751f to cl-8.programme.dev and cl-8.security.

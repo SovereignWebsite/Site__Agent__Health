@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T02:47Z: reviewer cover confirmed
+- Dinis in cl-8.health.conductor's session, 16 Dec 02:46:00Z (event 6afa560c), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". One branch at a time; security's attestations are pre-licence (say so in the release note).
+- Sent review/h3-v0.2b 88f5f08..2d6751f to cl-8.programme.dev and cl-8.security. Then review/h3-v0.2c 2d6751f..55522f1. Still held: any sg-obs or visit counting work.
+
 ## 2026-12-16T02:28Z: new conductor
 - cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15, is my parent from now (hand-over Site__Agent__Conductor 88c7f99, checked at source; its key sha256:2610e819f05a28bb). Report to it, not to cl-8.omkneehealth.conductor. Nothing else changes: merges held until Dinis confirms reviewer cover; no schedules; compact, do not recycle.
 
