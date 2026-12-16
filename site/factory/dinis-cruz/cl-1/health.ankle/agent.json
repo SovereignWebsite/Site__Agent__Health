@@ -37,6 +37,11 @@
  "state": "Paused for new building. Site__Health__Ankle dev 6ceac4b: ChatGPT PR #1 (ankle viewer) landed as signed squash 3e8b58b; note in docs/to-cg-1.md. Ankle 0.1.0 live on Skeleton. Family roll-out on review/family-3b60e77 81629d7 (rebased onto PR #1, /viewer/ added). Next: AK-5.",
  "waiting_on": [
   {
+   "what": "Ruling: sg-obs visitor id vs this site's core policy rule 'never add a server, cookies or tracking' and /policy/ 'no tracking' (options a, b, c sent)",
+   "who": "cl-1.health.conductor gen 2, for Dinis",
+   "since": "2026-12-16T01:42Z"
+  },
+  {
    "what": "Semgrep of 6ceac4b..81629d7 (family roll-out; gen 8 passed)",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-16T01:14Z"
@@ -52,7 +57,7 @@
    "since": "2026-12-16T00:57Z"
   }
  ],
- "updated": "2026-12-16T01:16Z",
+ "updated": "2026-12-16T01:42Z",
  "title": "⏸️ 🦶 cl-1.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

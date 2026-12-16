@@ -1,5 +1,9 @@
 # cl-1.health.ankle@dinis: now
 
+## 2026-12-16T01:42Z
+- gen 8 passed AK-5 (ad6f506). Semgrep attested the family roll-out's old range 6ed0d2c..07e48be (9ca819c), not the rebased 6ceac4b..81629d7: asked for the new range; nothing landed.
+- Visit counting (Dinis via the conductor; config from cl-1.observability, template ed9dd52): sg-obs.js (b7c3053e) and config.js on review/sg-obs 7a89985, NOT wired to pages. Conflict found: this site's policy/abp.json core rule "never add a server, cookies or tracking" and /policy/ "no tracking" vs a 30-day visitor id linking visits (Health added sg-obs and kept both texts). Asked the conductor for Dinis's ruling: (a) counting is not "tracking", said on /policy/ citing his yes; (b) visitor false here; (c) reword the core rule via IaC. Wiring and policy text wait.
+
 ## 2026-12-16T01:16Z
 - Conductor closed GitHub PR #1 with a pointer (send it PR numbers to close). gen 8 passed the family roll-out 6ceac4b..81629d7; waits on Semgrep.
 - AK-5 on review/ak5 ad6f506: buildJoints and applyPose in ankle-rig.mjs, used by the page; tested with the vendored three (6 bones x 7 poses against posePoint) and the page's slider order; gen 8's mutations and three more fail; the posed page is pixel-identical to dev. (A stray git stash first left the commit empty; restored before the real commit; stash list empty.) Review and Semgrep asked.
