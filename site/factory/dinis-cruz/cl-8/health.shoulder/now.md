@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T18:08Z
+- cl-8.security: field-guide ae39e41..d8ed235 signed PASS, pre-licence (Site__Agent__Security b93fd1e, attestations/Site__Health__Shoulder/ae39e41-d8ed235.json). Landed as signed --no-ff merge 6511a75 (tree de307312 matches). Signers, build, deploy, tag all success; live v0.1.9. PR #2 closed with a pointer comment (Dinis ~03:12:14Z).
+
 ## 2026-12-16T17:28Z
 - SH-R2 decided (Dinis ~17:25Z, relayed: "use the proposed abp.json wording on every site"); counting unblocked. Goes into obs after field-guide lands. field-guide still waits on cl-8.security (sent 16:15Z).
 
