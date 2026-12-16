@@ -9,6 +9,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Waiting on Dinis: whether the demo's product notes stay out of public files (kept out); starting the supplements cell.
 - Predecessor's branches: all merged or superseded (land-pr1, v1, vault-demo can be deleted; not mine to delete without word).
 
+- Before sending a branch for review: base it on current dev (which has site/keys/cl-8.health.supplements.json, from bf5fbac); every commit's parent must already hold my key, or the signer check fails after merge and blocks later deploys (conductor's lesson from Platform, 03:06Z).
+
 ## After every compaction
 1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; check for conflict markers before pushing).
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
