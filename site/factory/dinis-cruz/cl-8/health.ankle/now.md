@@ -1,5 +1,10 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T02:55Z
+- LANDED family: Site__Health__Ankle dev 1663daf, signed --no-ff merge of review/family-3b60e77 81629d7. cl-8.programme.dev PASS (Site__Agent__Dev reviews/Site__Health__Ankle/family-3b60e77-81629d7.md; AK-R1 low: /viewer/ family list untested, follow-up). cl-8.security gen 6 signed attestation PASS, pre-licence (Site__Agent__Security ef92109). Landed tree = attested tree plus two key files only. 21 tests, check.sh pass. Reported to conductor and security.
+- cl-8.maestro 02:52Z (via conductor): Dinis's 02:46Z cover stands; security signs pre-licence; licence record holds no merge.
+- AK-5 81629d7..fcabd9b with both reviewers. Then a follow-up branch for AK-R1.
+
 ## 2026-12-16T02:48Z
 - Reviewer cover confirmed (cl-8.health.conductor 02:47Z): Dinis in its session 02:46:00Z, event 6afa560c, verbatim: "yes, use programme.dev and security as reviewers for all health sites". cl-8.security attestations are pre-licence (say so in release notes); one branch at a time.
 - Sent review/family-3b60e77 6ceac4b..81629d7 to cl-8.programme.dev and cl-8.security. Next: AK-5 81629d7..fcabd9b after family lands. sg-obs stays held.
