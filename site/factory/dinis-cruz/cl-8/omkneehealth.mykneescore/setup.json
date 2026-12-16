@@ -29,5 +29,5 @@
  "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:10Z"
+ "updated_at": "2026-12-16T01:56Z"
 }

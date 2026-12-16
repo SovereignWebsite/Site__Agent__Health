@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T02:35Z: reviewers agreed (Dinis 02:12:43Z, event 6bd4a846): cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) code review, cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Merge to dev only once both pass the exact range: signed --no-ff naming both; report each merge to my parent.
+- 2026-12-16T02:16Z: reviewers agreed (Dinis 02:12:43Z, event 6bd4a846): cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) code review, cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Merge to dev only once both pass the exact range: signed --no-ff naming both; report each merge to my parent.
 - 02:31Z: move-to-cl-8-v2 merged (f967b22), live v0.1.40.
 - Lesson (02:33Z): a question to my parent that gates a merge: read notifications and have the answer before merging. Nothing in review. Old branch move-to-cl-8 superseded, never merge it.
 - Keys: e2b4cec here and 2e0e4d6 in Site__Health__MyKneeScore. Brief: HANDOVER.md.

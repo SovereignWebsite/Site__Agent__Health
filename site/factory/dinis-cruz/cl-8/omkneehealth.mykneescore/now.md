@@ -21,11 +21,11 @@
 ## 2026-12-16T02:17Z (heading corrected; first written as 02:45Z)
 - Range now 2e0e4d6..4e5e7a6 (4e5e7a6: cl-8.programme.dev record path in HANDOVER.md section 3, at its ask). cl-8.programme.dev starts once cl-8.accountant sets a cap for this lane (asked of cl-8.maestro).
 
-## 2026-12-16T02:35Z
+## 2026-12-16T02:16Z (heading corrected; first written as 02:35Z)
 - Reviewers agreed: Dinis, 02:12:43Z, in cl-8.maestro's session (event 6bd4a846, read at source): "yes, use programme.dev and security as reviewers for My Knee Score". Code review cl-8.programme.dev, scan and attestation cl-8.security gen 6.
 - In review: Site__Health__MyKneeScore branch cl-8.omkneehealth.mykneescore/move-to-cl-8, range 2e0e4d6..4e5e7a6. It carries cl-1's handover-keys 0e0fd1d (merged in at 74a6de0 for a fresh pass, not closed), the change-control article for v0.1.37, v0.1.38 and the move (2026-12-16-move.html), and HANDOVER.md top note, section 3 and section 7 for cl-8. check.sh passes. Sent to both reviewers.
 
-## 2026-12-16T02:25Z: first checks (no change made)
+## 2026-12-16T01:58Z: first checks (no change made; heading corrected from 02:25Z)
 - Live serves v0.1.38 at 2e0e4d6 (my key commit deployed as a release; v0.1.37 is b61453a, 117e4a9's merge). verify-live: 160 files match the build. Pages and Signers green.
 - `bash tools/check.sh` passes in my clone: 59/59 tests (Playwright browser tests included, 0 skipped), build, previews, quality, HTML validity, axe.
 - Live pages load (/, /my-scores.html, /advanced/, /privacy.html, /admin/changes/, /anatomy.html). One console error on / and /my-scores.html: Google's sign-in script (accounts.google.com/gsi/client) applies an inline style that the CSP `style-src 'self'` blocks. Not from our code; noted, no change.
@@ -33,7 +33,7 @@
 - Differs: HANDOVER.md says v0.1.36; live is now v0.1.38 (v0.1.37 = notes-35-36 merge, v0.1.38 = my key file). Neither has a change-control article yet; to add on the next review branch once reviewers are agreed.
 - Predecessor's branch cl-1-health-mykneescore/handover-keys 0e0fd1d still open (cl-1.google.dev passed; Semgrep not).
 
-## 2026-12-16T02:10Z
+## 2026-12-16T01:56Z (heading corrected from 02:10Z)
 - Started 01:54Z as gen 1, taking over My Knee Score from cl-1.health.mykneescore (paused). Read: Site__Agent__Maestro CLAUDE.md, home CLAUDE.md and START.md, Site__Health__MyKneeScore HANDOVER.md (117e4a9), CLAUDE.md, predecessor's area, cl-1 conductor's move-to-cl-8.md and decisions.md.
 - Key: signing sha256:9f0132856a4453a2; e2b4cec here, 2e0e4d6 in Site__Health__MyKneeScore (straight to dev, key file only). Signers workflow success on both.
 - Waiting: Dinis's agreement on the cl-8 reviewers (via my parent). No merge until then.

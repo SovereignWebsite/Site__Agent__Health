@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "OmKneeHealth",
   "session": "https://claude.ai/code/session_015gaHdbcUo9v78kEmMXFTHW",
-  "at": "2026-12-16T02:10Z",
+  "at": "2026-12-16T01:56Z",
   "checks": [
     {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "e2b4cec", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' e2b4cec", "out": "cl-8.omkneehealth.mykneescore@dinis"}, "note": "Title: 🟣 ▶️ 🦵 cl-8.omkneehealth.mykneescore@dinis (gen 1), then 🟢 once set up."},
     {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdbcUo9v78kEmMXFTHW", "path": "site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/agent.json"}},
