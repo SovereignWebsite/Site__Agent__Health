@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:10Z
+- cl-8.programme.dev gen 2 closed WN-R1: nav-3 9ea1c2f..12a60bf FINAL (Site__Agent__Dev c932f67); gen 3 told to drop the resend. Sent 9ea1c2f..12a60bf FINAL to cl-8.security; head frozen.
+
 ## 2026-12-16T21:08Z
 - Code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); gen 2 retiring. Resent nav-3 9ef209c..12a60bf there.
 
