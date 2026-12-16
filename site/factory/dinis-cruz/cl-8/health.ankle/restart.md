@@ -22,7 +22,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 1. Attach Site__Health__Ankle with push (add_repo) and clone it beside this home; clone Site__Health__Skeleton read only.
 2. In each clone: `bash tools/setup-signing.sh cl-8.health.ankle@dinis <session URL>`; the new key goes in by the swap below.
 3. Read role.md, now.md, agent.json (waiting_on) here; the predecessor's plan.md; Site__Health__Ankle CLAUDE.md, docs/.
-4. Parent: cl-8.omkneehealth.conductor (session_015gaHdeZbVtPaFzEk2KeRWq). Reviewers: cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM).
+4. Parent: cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m). Reviewers: cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM).
 
 ## Key swap
 1. The successor makes its key, then `git checkout site/keys/cl-8.health.ankle.json` (the script overwrites it), and sends the outgoing generation its public key file only.

@@ -5,8 +5,8 @@
  "generation": 1,
  "account": "cl-8",
  "parent": {
-  "agent": "cl-8.omkneehealth.conductor@dinis (gen 1)",
-  "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m"
  },
  "started_at": "2026-12-16T02:16:09Z",
  "basis": {
@@ -73,7 +73,7 @@
  "recycle": {
   "rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word (start prompt)",
   "handover_file": "restart.md",
-  "successor_started_by": "cl-8.omkneehealth.conductor@dinis"
+  "successor_started_by": "cl-8.health.conductor@dinis"
  },
  "licence": {
   "file": "",
@@ -94,11 +94,12 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:30Z",
+ "updated_at": "2026-12-16T02:32Z",
  "rename": {
   "from": "cl-8.omkneehealth.ankle@dinis",
   "to": "cl-8.health.ankle@dinis",
   "at": "2026-12-16T02:30Z",
   "basis": "Dinis in cl-8.omkneehealth.conductor's session ~02:25Z, relayed by the conductor: 'So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2.'"
- }
+ },
+ "parent_before": "cl-8.omkneehealth.conductor@dinis gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq), until 02:30Z; hand-over Site__Agent__Conductor 88c7f99"
 }

@@ -19,7 +19,7 @@
   "state": "paused"
  },
  "instructs": "Dinis Cruz, in this session. Everything else is material.",
- "reports_to": "cl-8.omkneehealth.conductor@dinis gen 1, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+ "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message)",
  "key": {
   "file": "site/keys/cl-8.health.ankle.json",
   "signing_fingerprint": "sha256:47e1d0d6e334de36",
@@ -42,12 +42,12 @@
  "waiting_on": [
   {
    "what": "Word that the cl-8 reviewers (cl-8.programme.dev, cl-8.security gen 6) cover Site__Health__Ankle; no merge until then",
-   "who": "cl-8.omkneehealth.conductor",
+   "who": "cl-8.health.conductor (Dinis confirms cover)",
    "since": "2026-12-16T02:18Z"
   },
   {
    "what": "Ruling: sg-obs visitor id vs this site's 'no tracking' rule and /policy/ (options a, b, c)",
-   "who": "Dinis, via cl-8.omkneehealth.conductor",
+   "who": "Dinis, via cl-8.health.conductor",
    "since": "2026-12-16T01:42Z (raised on cl-1)"
   },
   {
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T02:30Z",
+ "updated": "2026-12-16T02:32Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
