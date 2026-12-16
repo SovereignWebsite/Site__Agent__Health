@@ -65,3 +65,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T19:00Z out: programme.dev, range now c065c8e..e023ca3.
 - 19:00Z in: cl-8.programme.dev gen 2, PASS final on 67589b1 with SM-R3 (44f66ee).
 - 19:01Z out: programme.dev, SM-R3 fixed 04aa028; confirm delta.
+- 19:01Z in: cl-8.health.conductor, Tier B on other sites and Elbow PR #3's shoulder mapping (Simulation issue #4).
+- 19:02Z out: answer in tier-b-display.md to conductor and cl-8.health.elbow.
