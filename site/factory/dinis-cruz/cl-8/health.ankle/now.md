@@ -1,5 +1,10 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T16:05Z
+- Idle 03:25Z to 15:44Z (no messages). AK-R1 6e6b0f7..49896a8: programme.dev PASS 03:17Z; still no cl-8.security attestation; asked again 15:45Z.
+- Conductor 03:20-03:24Z: counting policy text names utm_source (582404c); query-key test after Shoulder's (745a0e7); sg-obs held until Dinis answers on the abp.json core wording.
+- Conductor 15:45Z: PR #2 (cg-1, "Ankle identity, Field Guide and Motion Lab", 7d38d06 on f038d10). Ported as cl-8.health.ankle/design-2a: 681ed90 squash (own diff only), e78eaf8 fixes as the hub's F1/F2 (no .health-sites rules in guide.css, pulse.svg dropped, tests, docs/to-cg-1.md Note-AN-2). 25 tests, check.sh, local signer check; Chromium 1360 light and 390 dark clean. With programme.dev; then security (final); land; close #2 with a pointer (Dinis ~03:12:14Z: "yes, close the ChatGPT PRs with pointers").
+
 ## 2026-12-16T03:35Z
 - LANDED AK-5: Site__Health__Ankle dev 6e6b0f7, signed --no-ff merge of 8823c9e; programme.dev PASS; cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security f2e1c9f); landed tree = attested tree 3bd7896c; CI Signers success. Reported.
 - AK-R1 rebased onto 6e6b0f7: cl-8.health.ankle/family-list-test 49896a8, range 6e6b0f7..49896a8, with both reviewers.

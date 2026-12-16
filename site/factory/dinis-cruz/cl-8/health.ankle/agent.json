@@ -38,16 +38,26 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 6e6b0f7 (family and AK-5 landed). AK-R1 49896a8 in review; sg-obs 9780fd0 built, sent after AK-R1 lands.",
+ "state": "Site__Health__Ankle dev 6e6b0f7. AK-R1 waits on security; design-2a (PR #2) with programme.dev; sg-obs held for Dinis.",
  "waiting_on": [
   {
-   "what": "Review and signed attestation of AK-R1, cl-8.health.ankle/family-list-test 6e6b0f7..49896a8",
-   "who": "cl-8.programme.dev; cl-8.security",
-   "since": "2026-12-16T03:22Z"
+   "what": "Signed attestation of AK-R1, 6e6b0f7..49896a8 (programme.dev passed)",
+   "who": "cl-8.security",
+   "since": "2026-12-16T03:17Z"
   },
   {
-   "what": "Vault health-ankle-assets write key re-sealed to my key",
-   "who": "cl-8.maestro (from the cl-1 holder)",
+   "what": "Review of design-2a (PR #2 port) 6e6b0f7..e78eaf8",
+   "who": "cl-8.programme.dev",
+   "since": "2026-12-16T16:05Z"
+  },
+  {
+   "what": "Dinis's answer on the abp.json core 'never' wording; sg-obs 745a0e7 lands only after",
+   "who": "Dinis, via cl-8.health.conductor",
+   "since": "2026-12-16T03:20Z"
+  },
+  {
+   "what": "Vault health-ankle-assets write key re-sealed to site/keys/cl-8.health.ankle.json",
+   "who": "cl-8.maestro",
    "since": "2026-12-16T02:18Z"
   },
   {
@@ -56,7 +66,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T03:35Z",
+ "updated": "2026-12-16T16:05Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
