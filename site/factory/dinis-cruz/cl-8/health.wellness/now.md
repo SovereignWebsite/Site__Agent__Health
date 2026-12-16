@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:05Z
+- cl-8.programme.dev gen 2: PASS, FINAL for check-up-2 9ea1c2f..b3a5a81 (Site__Agent__Dev 95134e4; rendered JS-off at 4 widths). Notes: masthead brand "Health check" to become Wellness (separate change); the home's family list text for Wellness ("client-side only; no person's data") comes from the hub's family.json, passed to cl-8.health.site.
+- Sent 9ea1c2f..b3a5a81 FINAL to cl-8.security; head frozen. Hub menu change agreed with cl-8.health.site for when check-up lands.
+
 ## 2026-12-16T20:00Z
 - Hub TN-1 (via programme.dev and the conductor): answered cl-8.health.site (session_015gaHdb8BwL5yunyNuBVroz). Now: Wellness's menu in family.json stays as it is ("Check-up" to Health's /check-up/, Start here, Use with your AI). After check-up lands: links Start a check-up /google/, How it works /how-it-works/, Privacy /privacy/, clinic unchanged (as Health's menu and Wellness's check-up masthead). I tell the hub the landed commit when check-up lands.
 
