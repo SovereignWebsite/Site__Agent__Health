@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T03:24Z
+- cl-8.programme.dev on obs ae39e41..77d6728: two fixes needed (Site__Agent__Dev .../programme-dev/reviews/Site__Health__Shoulder/obs-77d6728.md). SH-R1: name utm_source on the policy. SH-R3: the viewer said "No person's data is used or kept". Both fixed in 0221e6f with a test (mutation checked); 21 tests pass, check.sh exit 0, signer check passes. Re-check asked; security now scans to 0221e6f. SH-R2 (abp.json core rule wording) and the upstream panel issue (focus, Escape) went to the conductor for Dinis and the template keeper.
+
 ## 2026-12-16T03:26Z
 - Tracking decided. Dinis Cruz, 16 Dec 2026 ~03:12:57Z, in cl-8.health.conductor's session, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy".
 - Site__Health__Shoulder cl-8.health.shoulder/obs, range ae39e41..77d6728. 4b76020 is 6ed3c77 rebuilt on dev with my trailer, content unchanged. 77d6728 adds a plain summary at /policy/#counting (a random visitor code kept in this browser, used only to count visits, no name, email, answer or rating; the Pause switch). It rewords "no tracking" on /policy/, /start/ and llms.txt, and adds a test. The ABP core rule text (abp.json, quality.mjs, CLAUDE.md) is the owner's and left as it is. 20 tests pass, check.sh exit 0, local signer check passes both commits. Sent to cl-8.programme.dev and cl-8.security.
