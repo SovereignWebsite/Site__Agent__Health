@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.health.ankle@dinis",
+  "account": "cl-8",
+  "cell": "Sovereignty Health",
+  "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
+  "at": "2026-12-16T02:18Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "cedd68d", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' cedd68d", "out": "cl-8.health.ankle@dinis"}, "note": "Title: 🟣 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z", "path": "site/factory/dinis-cruz/cl-8/health.ankle/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.health.ankle.json", "commit": "cedd68d"}, "note": "signing sha256:47e1d0d6e334de36; same key in Site__Health__Ankle 704fe57."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "cedd68d"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Health__Ankle", "commit": "704fe57"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/health.ankle/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

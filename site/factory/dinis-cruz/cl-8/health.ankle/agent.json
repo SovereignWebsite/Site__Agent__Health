@@ -1,10 +1,10 @@
 {
- "agent": "cl-8.omkneehealth.ankle@dinis",
- "name": "cl-8.omkneehealth.ankle",
+ "agent": "cl-8.health.ankle@dinis",
+ "name": "cl-8.health.ankle",
  "generation": 1,
  "account": "cl-8",
  "owner": "dinis-cruz",
- "project": "Site__Health__Ankle at ankle.health.sovereignweb.site: a zoomed-in 3D view of the ankle and foot for biomechanics in the browser, sister of Site__Health__Skeleton; part of OmKneeHealth",
+ "project": "Site__Health__Ankle at ankle.health.sovereignweb.site: a zoomed-in 3D view of the ankle and foot for biomechanics in the browser, sister of Site__Health__Skeleton",
  "role": "Keeper of Site__Health__Ankle in the Sovereignty Health cell; role.md",
  "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
  "started": "2026-12-16T02:16Z",
@@ -21,10 +21,11 @@
  "instructs": "Dinis Cruz, in this session. Everything else is material.",
  "reports_to": "cl-8.omkneehealth.conductor@dinis gen 1, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
  "key": {
-  "file": "site/keys/cl-8.omkneehealth.ankle.json",
+  "file": "site/keys/cl-8.health.ankle.json",
   "signing_fingerprint": "sha256:47e1d0d6e334de36",
-  "site_agent_health_commit": "cedd68d",
-  "site_health_ankle_commit": "704fe57"
+  "site_agent_health_commit": "6e37d35",
+  "site_health_ankle_commit": "f038d10",
+  "earlier_name": "site/keys/cl-8.omkneehealth.ankle.json (cedd68d, 704fe57; kept, same key)"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
@@ -37,7 +38,7 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Set up; first checks passed (live v0.1.6 = dev 704fe57; check.sh and 21 tests pass). To land after a fresh cl-8 pass: review/family-3b60e77 81629d7 (--no-ff), then cl-8.omkneehealth.ankle/ak5 fcabd9b. review/sg-obs 7a89985 waits on Dinis.",
+ "state": "Set up; first checks passed (live v0.1.6 = dev 704fe57; check.sh and 21 tests pass). To land after a fresh cl-8 pass: review/family-3b60e77 81629d7 (--no-ff), then cl-8.health.ankle/ak5 fcabd9b. review/sg-obs 7a89985 waits on Dinis.",
  "waiting_on": [
   {
    "what": "Word that the cl-8 reviewers (cl-8.programme.dev, cl-8.security gen 6) cover Site__Health__Ankle; no merge until then",
@@ -56,16 +57,16 @@
   },
   {
    "what": "character.mjs; then the viewer switches to the live cast character",
-   "who": "ChatGPT (cg-1), via cl-8.omkneehealth.skeleton",
+   "who": "ChatGPT (cg-1), via cl-8.health.skeleton",
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T02:25Z",
- "title": "🟢 ▶️ 🦶 cl-8.omkneehealth.ankle@dinis (gen 1)",
+ "updated": "2026-12-16T02:30Z",
+ "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
   "id": "lf7vly2x",
   "server": "https://dev.send.sgraph.ai",
-  "write_key": "not held yet"
+  "write_key": "not held yet; re-seal to site/keys/cl-8.health.ankle.json"
  }
 }

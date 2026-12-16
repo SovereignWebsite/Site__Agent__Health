@@ -1,4 +1,8 @@
-# cl-8.omkneehealth.ankle@dinis: now
+# cl-8.health.ankle@dinis: now
+
+## 2026-12-16T02:30Z
+- RENAME to cl-8.health.ankle@dinis (was cl-8.omkneehealth.ankle). Dinis in cl-8.omkneehealth.conductor's session ~02:25Z, relayed verbatim by the conductor: "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers.
+- Same session, same key: site/keys/cl-8.health.ankle.json at 6e37d35 here and f038d10 in Site__Health__Ankle (key file only); the old cl-8.omkneehealth.ankle.json files stay. Area moved from cl-8/omkneehealth.ankle/ to cl-8/health.ankle/; index entry renamed. Review branches from now: cl-8.health.ankle/<topic>; cl-8.omkneehealth.ankle/ak5 fcabd9b keeps its name.
 
 ## 2026-12-16T02:23Z
 - Conductor (02:18Z): Dinis's target design for the family (Site__Agent__Maestro 3cd0c1d, cl-8/media/health-design-2026-12-16/); cg-1 PRs are that design in flight; reviewers on hold. Reported: no open cg-1 PRs here; #1 closed (landed 3e8b58b on cl-1, live); branch cg-1-health-ankle/health-studio e713810 has nothing left to land. The live page already matches the Ankle tile (headline, sliders, views, light/dark, Field notes); the ten-site bar comes with review/family-3b60e77.
@@ -6,7 +10,7 @@
 ## 2026-12-16T02:25Z
 - First checks, no change to dev: live https://ankle.health.sovereignweb.site serves v0.1.6 = dev 704fe57 (Pages success). check.sh passes; 21 tests pass.
 - Open branches still hold: review/family-3b60e77 81629d7, review/ak5 ad6f506, review/sg-obs 7a89985 (heads as in the hand-over). family and ak5 touch no common file. Trial on a scratch worktree: dev 704fe57 + --no-ff merge of 81629d7 + ak5 picked on top: clean, ak5's diff unchanged, 23 tests pass, check.sh passes.
-- Dev moved from 6ceac4b to 704fe57 (my key file only), so family is no longer a fast-forward: it lands as a signed --no-ff merge. ak5 rebased onto 81629d7 as cl-8.omkneehealth.ankle/ak5 fcabd9b (signed, diff unchanged) so its range is 81629d7..fcabd9b.
+- Dev moved from 6ceac4b to 704fe57 (my key file only), so family is no longer a fast-forward: it lands as a signed --no-ff merge. ak5 rebased onto 81629d7 as cl-8.health.ankle/ak5 fcabd9b (signed, diff unchanged) so its range is 81629d7..fcabd9b.
 - For the fresh cl-8 pass (when my conductor says the reviewers cover this site): 6ceac4b..81629d7 (family) and 81629d7..fcabd9b (ak5). sg-obs waits on Dinis.
 
 ## 2026-12-16T02:18Z

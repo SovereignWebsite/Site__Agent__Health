@@ -102,10 +102,10 @@
           "path": "/factory/dinis-cruz/cl-8/health.elbow/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.ankle@dinis",
+          "agent": "cl-8.health.ankle@dinis",
           "account": "cl-8",
-          "project": "Ankle: ankle.health.sovereignweb.site, the zoomed-in 3D ankle and foot for biomechanics, sister of Skeleton; part of OmKneeHealth (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.ankle)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.ankle/agent.json"
+          "project": "Ankle: ankle.health.sovereignweb.site, the zoomed-in 3D ankle and foot for biomechanics, sister of Skeleton (keeper, under cl-8.omkneehealth.conductor until cl-8.health.conductor is up; took over from cl-1.health.ankle)",
+          "path": "/factory/dinis-cruz/cl-8/health.ankle/agent.json"
         },
         {
           "agent": "cl-8.health.simulation@dinis",
