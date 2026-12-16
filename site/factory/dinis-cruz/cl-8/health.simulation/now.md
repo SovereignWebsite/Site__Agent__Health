@@ -1,5 +1,8 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T19:44Z: hub #4 landed; menu range in review
+- Site__Health 924e835 landed hub #4 (conductor 19:42Z). site/family/ now identical to the hub's (family.json 85464596...). On two-level-nav: ade59e8 reads this site's menu from family.json, removes tools/local-menu.json, test against family.json; no page changes (the landed menu equals the snapshot). 04aa028..ade59e8 sent to programme.dev gen 2; then security; then land c065c8e..ade59e8 and close PR #5.
+
 ## 2026-12-16T19:00Z: PR #5 port amended; held for the hub's #4
 - Conductor 19:00Z: land #5 only after Site__Health PR #4 lands; then regenerate tools/local-menu.json from the landed hub menu. 19:07Z: no product or model names (brand.LICENCES.json source wording); reword build_local.py's docstring (done in P5-1).
 - Amended my fix commit: e023ca3 replaces 67589b1 (P5-3 brand.LICENCES.json keeps its earlier wording; product name dropped from docs/to-cg-1.md and the message). Range c065c8e..e023ca3, told programme.dev.

@@ -30,12 +30,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (membership through my conductor)"
   },
-  "state": "two-level-nav c065c8e..04aa028 reviewed and attested; held for Site__Health PR #4 (menu source), then a menu regeneration range",
+  "state": "two-level-nav: c065c8e..04aa028 reviewed and attested; menu range 04aa028..ade59e8 with cl-8.programme.dev gen 2, then security, then land",
   "waiting_on": [
     {
-      "what": "Site__Health PR #4 landing (the menu source), told by the conductor",
-      "who": "cl-8.health.site via cl-8.health.conductor",
-      "since": "2026-12-16T19:15Z"
+      "what": "code review then attestation of two-level-nav 04aa028..ade59e8 (family.json from Site__Health 924e835)",
+      "who": "cl-8.programme.dev gen 2, cl-8.security",
+      "since": "2026-12-16T19:44Z"
     },
     {
       "what": "four model licence choices (cl-1 licences.md: Hamner, Raabe-Chaudhari, MoBL-ARMS, the lifting model)",
@@ -48,6 +48,6 @@
       "since": "2026-12-15T20:46Z"
     }
   ],
-  "updated": "2026-12-16T19:15Z",
+  "updated": "2026-12-16T19:44Z",
   "former_name": "cl-8.omkneehealth.simulation@dinis (16 Dec 02:16Z to 02:25Z; key file site/keys/cl-8.omkneehealth.simulation.json kept)"
 }
