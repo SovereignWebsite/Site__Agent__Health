@@ -1,5 +1,11 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T03:08Z
+- cl-8.programme.dev passed AK-5 fcabd9b (reviews/Site__Health__Ankle/ak5-fcabd9b.md). Then the conductor (03:06Z, Platform's lesson): Signers reads site/keys/ at each commit's parent, so a commit signed by a key not yet on dev at its parent fails after merge and blocks deploys. fcabd9b's parent 81629d7 has no cl-8 key: not landed.
+- AK-5 rebased onto dev 1663daf as cl-8.health.ankle/ak5 8823c9e (diff identical; 23 tests, check.sh pass). Range 1663daf..8823c9e sent to both reviewers (programme.dev to re-confirm; security had not scanned yet).
+- AK-R1 follow-up: cl-8.health.ankle/family-list-test 7d757ef (base 1663daf): the family list test runs over every page with a Health family section; dropping a site from /viewer/ now fails. Sent after AK-5 lands.
+- Rule for every branch: base it on a dev that already has site/keys/cl-8.health.ankle.json.
+
 ## 2026-12-16T02:55Z
 - LANDED family: Site__Health__Ankle dev 1663daf, signed --no-ff merge of review/family-3b60e77 81629d7. cl-8.programme.dev PASS (Site__Agent__Dev reviews/Site__Health__Ankle/family-3b60e77-81629d7.md; AK-R1 low: /viewer/ family list untested, follow-up). cl-8.security gen 6 signed attestation PASS, pre-licence (Site__Agent__Security ef92109). Landed tree = attested tree plus two key files only. 21 tests, check.sh pass. Reported to conductor and security.
 - cl-8.maestro 02:52Z (via conductor): Dinis's 02:46Z cover stands; security signs pre-licence; licence record holds no merge.

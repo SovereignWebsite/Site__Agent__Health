@@ -38,12 +38,12 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 1663daf (family landed). AK-5 81629d7..fcabd9b with both reviewers; AK-R1 follow-up next; sg-obs 7a89985 held for Dinis.",
+ "state": "Site__Health__Ankle dev 1663daf (family landed). AK-5 1663daf..8823c9e with both reviewers; AK-R1 7d757ef next; sg-obs 7a89985 held for Dinis.",
  "waiting_on": [
   {
-   "what": "Code review and signed attestation of AK-5, cl-8.omkneehealth.ankle/ak5 81629d7..fcabd9b",
+   "what": "Re-confirm (programme.dev) and signed attestation (security) of AK-5, cl-8.health.ankle/ak5 1663daf..8823c9e",
    "who": "cl-8.programme.dev; cl-8.security",
-   "since": "2026-12-16T02:51Z"
+   "since": "2026-12-16T03:08Z"
   },
   {
    "what": "Ruling: sg-obs visitor id vs this site's 'no tracking' rule and /policy/ (options a, b, c)",
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T02:55Z",
+ "updated": "2026-12-16T03:08Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
