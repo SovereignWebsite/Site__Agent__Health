@@ -1,5 +1,9 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T16:16Z
+- field-guide passed code review: gen 1 passed ae39e41..f3e07e3 with SD-R1 (the bar test did not walk all of site/), fixed f7cf759. Gen 2 (new session) added SD-R2 (rust focus ring on the teal bar links), fixed d8ed235 as Elbow did; whole range final (c912881). Sent ae39e41..d8ed235 to cl-8.security, final.
+- Conductor: copy the family files from Site__Health ec035ce after field-guide lands (separate branch, both reviewers).
+
 ## 2026-12-16T15:59Z
 - Conductor (15:45Z): cg-1 PR #2 "Shoulder identity, Field Guide and Motion Lab" (opened ~02:36Z, 934e1af on ae39e41) waits for me; it goes ahead of obs.
 - Ported as Site__Health__Shoulder cl-8.health.shoulder/field-guide: b6c70c1 squash (tree equals 934e1af), f3e07e3 fixes. The family bar is left to the family file (six .health-sites rules and the "Sovereign " text removed, as the hub's F1 and F2); pulse.svg dropped; tests/design.test.mjs (mutation checked); docs/to-cg-1.md. 19 tests, check.sh exit 0, signer check passes; Chromium 1280 and 390, light and dark: teal bar, no errors. Sent to cl-8.programme.dev.

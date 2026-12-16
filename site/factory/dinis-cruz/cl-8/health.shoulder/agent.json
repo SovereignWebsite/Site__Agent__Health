@@ -44,17 +44,12 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "cg-1 PR #2 ported as cl-8.health.shoulder/field-guide (in code review, ahead of obs); obs passed code review, security silent since 03:27Z, landing held for SH-R2",
+  "state": "field-guide (cg-1 PR #2) passed code review ae39e41..d8ed235, with cl-8.security; then the family files copy from Site__Health ec035ce; obs held for SH-R2 and to be rebased",
   "waiting_on": [
     {
-      "what": "code review of cl-8.health.shoulder/field-guide ae39e41..f3e07e3 (cg-1 PR #2)",
-      "who": "cl-8.programme.dev",
-      "since": "2026-12-16T15:58Z"
-    },
-    {
-      "what": "Semgrep scan and attestation of cl-8.health.shoulder/obs ae39e41..0221e6f",
+      "what": "Semgrep scan and attestation of cl-8.health.shoulder/field-guide ae39e41..d8ed235 (final)",
       "who": "cl-8.security",
-      "since": "2026-12-16T03:25Z"
+      "since": "2026-12-16T16:15Z"
     },
     {
       "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Shoulder (before any merge)",
@@ -73,5 +68,9 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T15:59Z"
+  "updated": "2026-12-16T16:16Z",
+  "reviewers_now": {
+    "code": "cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC",
+    "scan": "cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM"
+  }
 }
