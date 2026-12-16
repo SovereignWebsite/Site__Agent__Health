@@ -8,6 +8,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - 2026-12-16T02:20Z: onboarded (keys 4b9cbbf here and 636c9cf in Site__Template__Health-Check). Brief: Site__Template__Health-Check docs/HANDOVER.md; predecessor's notes docs/keeper/cl-1.health.template/.
 - Template paused and handed to the hub (Site__Health). Do not build here without my conductor's word.
 - Reviewer cover confirmed (Dinis 02:46:00Z 16 Dec, relayed): cl-8.programme.dev code review, cl-8.security scan and attestation (pre-licence). I send each branch to both; land only after both pass, signed squash (cg-1) or signed --no-ff merge naming both; one at a time; tell cl-8.health.conductor the landed commit. But the template is paused: nothing to build without Dinis's word.
+- Before sending a review branch: base it on current dev (which has my key file, 61d1036 in the workplace); the signer check reads site/keys/ as of each commit's parent, so a branch cut before my key fails after merge and blocks later deploys (cl-8.health.conductor, 03:06Z 16 Dec, from Platform).
 - Frozen API versions `site/api/vN` are never edited; a fix is a new frozen version.
 - For Dinis (carried from cl-1): encrypted browser copy (B19); sovereignweb.org ownership.
 
