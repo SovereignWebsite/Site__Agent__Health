@@ -1,5 +1,10 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:45Z: nav-3 (cg-1 PR #3) LANDED
+- cl-8.security: signed PASS, pre-licence, 9ea1c2f..12a60bf, tree 40da9fe3 (Site__Agent__Security 8d87fd2, sha256 b53fe457...; checked at source).
+- Landed: dev 3b7dc22 (signed --no-ff naming both passes). Signers, Pages green; live v0.1.11 · 3b7dc22 (local menu, family.json 85464596...). PR #3 closed with a pointer (issuecomment-7784883304). Reported to the conductor.
+- Next: build check-up-3 on 3b7dc22 (reviewed and waiting; not landed).
+
 ## 2026-12-16T21:22Z
 - Conductor: yes, prepare check-up-3 once nav-3 lands and take it through gen 3 and cl-8.security, reviewed and waiting; do NOT land it (waits on the conductor's go, which waits on Dinis being ready for the test). The hub's two cut-over files stay on my branch only. Waiting for nav-3's attestation.
 
