@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:08Z
+- programme.dev: cast-followups 01599df..dc07709 PASS, SK-R1 to R5 closed; new SK-R6 (a view picked before the canvas is on screen was replaced) and SK-R7 (leftover unused code). Fixed in 4fb2208; range now 01599df..4fb2208, re-sent to both reviewers. Checked: Spine chosen before scroll stays Spine.
+
 ## 2026-12-16T03:03Z
 - Conductor 03:01Z: comments on cg-1 PRs post under Dinis's GitHub account, so no PR comments or closes without his word through the conductor (the #13 comment stays). cast-followups approved as long as the look stays. programme.dev reviewing it.
 
