@@ -34,9 +34,9 @@
   "state": "reviewers covered (02:46Z); pr1-studio in review; no merge until both pass",
   "waiting_on": [
     {
-      "what": "review of pr1-studio 072870b..036464f",
-      "who": "cl-8.programme.dev and cl-8.security",
-      "since": "2026-12-16T02:47Z"
+      "what": "cl-8.security's signed attestation for pr1-studio 072870b..036464f (code review passed 02:50Z); its lane confirmation by cl-8.maestro",
+      "who": "cl-8.security, cl-8.maestro",
+      "since": "2026-12-16T02:51Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -49,6 +49,6 @@
       "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:47Z",
+  "updated": "2026-12-16T02:51Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }

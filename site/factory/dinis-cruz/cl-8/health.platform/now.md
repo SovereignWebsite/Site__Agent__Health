@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T02:51Z
+- cl-8.programme.dev: pr1-studio 072870b..036464f PASS (02:50Z), record Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Platform/pr1-studio-036464f.md; one low follow-up PL-R1 (blank line after the h1 on ten pages); dark-scheme contrast not checked.
+- Conductor (02:51Z): cl-8.security's findings come unsigned until cl-8.maestro confirms its lane; do not land until I hold its signed attestation for the range.
+- PL-R1 fixed on review branch cl-8.health.platform/pl-r1, 036464f..cb4d6b9 (check.sh passes; home page unchanged). Sent to reviewers only after pr1-studio lands (one branch at a time per site).
+
 ## 2026-12-16T02:47Z
 - Reviewer cover confirmed for every health site: Dinis, 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites".
 - Sent for review: Site__Health__Platform cl-1-health-platform/pr1-studio, 072870b..036464f, to cl-8.programme.dev (code review) and cl-8.security (Semgrep and attestation, pre-licence). Land as a signed --no-ff merge naming both passes, then check live and tell my conductor; then PR #1 closes with a pointer.
