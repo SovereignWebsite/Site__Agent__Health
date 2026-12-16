@@ -1,5 +1,9 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T18:45Z
+- obs-v2 e5ba881..c9ce000: code review FINAL (be38d6d, EV-N1 low later); queued at cl-8.security.
+- Family files: hub bar-focus live (Site__Health 7c73a03). Branch cl-8.health.elbow/family-7c73a03 509da33 (health-family.css 74939987..., pin updated; white ring on bar links checked). Sent to code review; to be rebuilt on dev after obs-v2 lands, then security.
+
 ## 2026-12-16T18:25Z: counting rebuilt
 - Site__Health__Elbow cl-8.health.elbow/obs-v2, e5ba881..c9ce000: 9ed05ab and 66a31f7 (the passed 3fcd171, 35a3f75 on new dev; head conflict resolved keeping both), c9ce000 (sg-obs v1.4.1 f393b7a; abp.json and quality.mjs CORE in Dinis's wording; query-key and core-line tests). check.sh, 50/50, signer check pass. Sent to cl-8.programme.dev gen 2.
 
