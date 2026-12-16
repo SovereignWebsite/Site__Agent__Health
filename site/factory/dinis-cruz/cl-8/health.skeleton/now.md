@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:03Z
+- cast-followups 01599df..dc07709 pushed and sent to cl-8.programme.dev and cl-8.security: SK-R1 to SK-R5 (walk.mjs 649 to 447 lines; data-theme; repaint on system theme; neutral error; no self-link), models load only on view and the motion pauses off screen. check.sh, tests 34 of 34, Chromium light and dark clean; home at 390x300 makes no model requests until scrolled.
+
 ## 2026-12-16T03:00Z
 - LANDED: Site__Health__Skeleton dev 01599df, signed squash of cast-walk 4cbf751..fc20534 (port of cg-1 PR #13, walking reveal). programme.dev PASS; cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security fb282ee, tree 064e7ee4; landed tree differs only by my key file). Signers and Pages green; live /experiments/cast/ and / load with no errors. Landing comment on PR #13 (left open; conductor's call). Conductor and security told.
 - Next: branch cl-8.health.skeleton/cast-followups: SK-R1 to SK-R5, lighter home (load on view, pause off-screen), walk.mjs line 28 parse gap and line 262 INFO (security).
