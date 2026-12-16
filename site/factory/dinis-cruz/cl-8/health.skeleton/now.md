@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T02:31Z
+- cl-8.health.conductor: PR #11 does not land in Skeleton (docs/hub-platform/ is hub and Platform material; pointed to cl-8.health.site and cl-8.health.platform). Leave it open, no close, no comment, until Dinis's word. cast-walk fc20534 held until reviewer cover. Stale cg-1 branches stay.
+
 ## 2026-12-16T02:29Z
 - New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15; hand-over Site__Agent__Conductor 88c7f99. Report to it from now.
 - Vault key: cl-8.maestro (02:29Z) does not hold it yet; cl-1 sealed it only to cl-1.maestro; asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json. Read access only until then.
