@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T16:18Z
+- cl-8.programme.dev gen 2: FR-1 (low; gen 1's pass stands; Site__Agent__Dev f23671e): guide.css's bare body:has(.guide-head) :focus-visible ringed the family bar's links in rust (~1.6:1 on teal). Fixed in a20446b on cl-8.health.wellness/design-2a-fr1 (stacked on 1da75da, so the head sent to cl-8.security is untouched): scoped as Elbow ed787ad, plus a test that fails on 1da75da. 7 tests, check.sh pass; signer 3 accepted. Sent 1da75da..a20446b to gen 2 for a final; told cl-8.security to scan 781acb2..a20446b if not started, else 1da75da..a20446b as a second range. Land from design-2a-fr1.
+
 ## 2026-12-16T16:10Z
 - Conductor 16:06Z: design first, as I recommended, despite WD-R1 (landing before check-up is mostly wasted, because check-up's sync replaces site/index.html): the sign-in test has no date and the design improves the live site now. Sent design-2a 781acb2..1da75da to cl-8.security marked final; head frozen until it replies. Then: land, close PR #2 with a pointer; family files; check-up rebuild with the look moved into overlay/ (WD-R2 unused rules and pulse.svg, WD-R4 broader bar test, guide.css dark sheet handled with a reason), through both reviewers.
 
