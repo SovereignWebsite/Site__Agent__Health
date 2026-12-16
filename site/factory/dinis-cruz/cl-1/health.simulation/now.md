@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T01:06Z
+- Semgrep attested PR #2 (957333f..434d195). Landed as a signed squash fa04ca2 (tree identical to 434d195), crediting "From cg-1.health.skeleton@dinis PR #2" in the body; commented on PR #2 (Claude Code footer) and closed it.
+- Family roll-out: gen 8 passed ce1b354 (Site__Agent__Dev cdc93b5); rebased onto fa04ca2 as 18fc2d6 (clean, same diff); asked gen 8 to confirm and Semgrep to attest.
+
 ## 2026-12-16T00:46Z
 - PR #2: gen 8 passed with SI-1 (Platform link over HTTPS directly), fixed in 434d195, confirmed (Site__Agent__Dev 107c9d5). Waiting on Semgrep. Conductor: credit ChatGPT in the commit body, not with a trailer.
 - Family roll-out (Site__Health 3b60e77, ten sites, DM Sans): files, pins, font-src 'self' and the home list on review/family-v2 ce1b354. Fonts load in Chromium without CSP errors. gen 8 and Semgrep asked.

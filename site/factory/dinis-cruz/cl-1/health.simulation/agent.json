@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Simulation dev 957333f; review/pr2 434d195 (gen 8 pass); review/family-v2 ce1b354; https://simulation.health.sovereignweb.site"
+   "SovereignWebsite/Site__Health__Simulation dev fa04ca2 (ChatGPT PR #2 landed); review/family-v2 18fc2d6 (rebased); https://simulation.health.sovereignweb.site"
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
- "state": "Paused for new building. In review: ChatGPT PR #2 (434d195, gen 8 passed; Semgrep pending) and the family roll-out from Site__Health 3b60e77 (ce1b354; gen 8 and Semgrep asked). ChatGPT credit goes in the commit body ('From cg-1.health.skeleton@dinis PR #N'), not a Co-authored-by trailer.",
+ "state": "Paused for new building. ChatGPT PR #2 landed (fa04ca2) and closed with a comment. Family roll-out rebased to 18fc2d6: gen 8 to confirm, Semgrep to attest.",
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -58,11 +58,16 @@
    "since": "2026-12-16T00:46Z"
   },
   {
-   "what": "review of review/family-v2 ce1b354",
+   "what": "confirmation for rebased review/family-v2 18fc2d6",
    "who": "cl-1.google.dev gen 8",
-   "since": "2026-12-16T00:46Z"
+   "since": "2026-12-16T01:06Z"
+  },
+  {
+   "what": "Semgrep attestation of fa04ca2..18fc2d6",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-16T01:06Z"
   }
  ],
- "updated": "2026-12-16T00:46Z",
+ "updated": "2026-12-16T01:06Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
 }
