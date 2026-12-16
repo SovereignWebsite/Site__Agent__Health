@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T18:57Z: abp-counting LIVE (fe7db84); sg-obs-141 in code review
+- cl-8.security gen 6: signed attestation ec035ce..2b7fe24, tree 76402dac (Site__Agent__Security e7c3663; checked at source). Merged Site__Health dev fe7db84 (signed --no-ff of 2b7fe24). check.sh 57/57; Signers and Pages success; live /policy/abp.json has the new core line. verify-live: one transient 503 (site-origin.mjs), whole 30 s later; re-run 138 URLs whole.
+- sg-obs-141 ec035ce..75745ce sent to programme.dev gen 2 (merges cleanly onto fe7db84). Then no-tracking-words. History question for Dinis open.
+
 ## 2026-12-16T18:37Z: History "Google access was cancelled" (Dinis's screenshot, via the conductor): diagnosed from code, question out
 - Message = drive-store.mjs 131 (frozen API v0.9), code sign_in_cancelled = GIS popup_closed or access_denied (store.mjs fromG17). "History could not open just now." = js/visit.mjs 424 (generic failed step). Not an expiry, not a missing Drive tick.
 - On a return visit the hub has identity only; opening History asks Google for the token in a window. Candidates: (A) G17 rejects at once on popup_closed, so a self-closing window that reports popup_closed before the token fails the step though the token arrives (simulated in Node with G17 v0.11.0 and a stand-in GIS: rejected, signed in afterwards); (B) a real refusal (Cancel, or Google refusing the agent account, e.g. Testing-mode test users).
