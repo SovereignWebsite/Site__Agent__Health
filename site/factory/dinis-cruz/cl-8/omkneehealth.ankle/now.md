@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.ankle@dinis: now
 
+## 2026-12-16T02:23Z
+- Conductor (02:18Z): Dinis's target design for the family (Site__Agent__Maestro 3cd0c1d, cl-8/media/health-design-2026-12-16/); cg-1 PRs are that design in flight; reviewers on hold. Reported: no open cg-1 PRs here; #1 closed (landed 3e8b58b on cl-1, live); branch cg-1-health-ankle/health-studio e713810 has nothing left to land. The live page already matches the Ankle tile (headline, sliders, views, light/dark, Field notes); the ten-site bar comes with review/family-3b60e77.
+
 ## 2026-12-16T02:25Z
 - First checks, no change to dev: live https://ankle.health.sovereignweb.site serves v0.1.6 = dev 704fe57 (Pages success). check.sh passes; 21 tests pass.
 - Open branches still hold: review/family-3b60e77 81629d7, review/ak5 ad6f506, review/sg-obs 7a89985 (heads as in the hand-over). family and ak5 touch no common file. Trial on a scratch worktree: dev 704fe57 + --no-ff merge of 81629d7 + ak5 picked on top: clean, ak5's diff unchanged, 23 tests pass, check.sh passes.
