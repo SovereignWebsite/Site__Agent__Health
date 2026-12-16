@@ -5,9 +5,12 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - 2026-12-16T02:30Z: renamed from cl-8.omkneehealth.wellness (Dinis ~02:25Z, relayed). Key sha256:0b0e419b11d9c471 as cl-8.health.wellness: Site__Agent__Health 05c4fc7, Site__Health__Wellness 781acb2 (first as cl-8.omkneehealth.wellness: 2cfc1d5, 0d92147). Parent: cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m) from 02:30Z. review/sg-obs is held for Dinis's tracking decision. Live = dev 5b338ad step 1 (no sign-in, no counting).
 - Open review branches from cl-1 in Site__Health__Wellness: review/check-up e9381ca (on 5b338ad; plan steps 2 and 3; turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md with a fictional account) and review/sg-obs a869cf4 (on review/check-up; visit counting, config Site__Template__Observability df8d134, vault mhtfzv6w held by the observability keeper). Both passed cl-1 reviews except Semgrep on e9381ca..a869cf4; both need a fresh cl-8 pass. Note: dev now has 0d92147 (my key) on top of 5b338ad.
-- Reviewer cover given (Dinis 02:46:00Z, event 6afa560c). review/check-up now 14d0644 (WC-R1, WC-R2 fixed), 5b338ad..14d0644 with both reviewers since 03:10Z; WC-R4, WC-R5 for a later branch; lands after both pass and the sign-in test. sg-obs held for the tracking decision.
+- Reviewer cover given (Dinis 02:46:00Z, event 6afa560c). the branch to land is cl-8.health.wellness/check-up 6b5c022 (review/check-up 14d0644 rebuilt on dev 781acb2 so my commits' parents carry my key; review/check-up is a record, never merge it); 781acb2..6b5c022 with cl-8.security, code review passed (rebuild confirmation asked); WC-R4, WC-R5 for a later branch; lands after both pass and the sign-in test. sg-obs held for the tracking decision.
 - Waiting on Dinis: the sign-in test; OmKneeHealth sponsorship on Wellness (no sponsor line until he says); WL-1 at hub stage B.
 - Predecessor's hand-over: site/factory/dinis-cruz/cl-1/health.wellness/restart.md (top block), plan.md.
+
+## Branches and the signer check
+The signer check reads site/keys/ at each commit's first parent (merges skipped). Start every review branch on current dev; before sending, check every commit in the range has a parent with my key (node .github/ci/signers.mjs needs the Factory API; call its checkSigners with keys: [] for a strict local check).
 
 ## Rebuild
 TEMPLATE_DIR=<clone of Site__Template__Health-Check> bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d; node --test tests/*.test.mjs; bash tools/check.sh. Never edit site/ by hand: overlay/ and tools/sync-template.mjs (overlay/README.md says what differs from Health).
