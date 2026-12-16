@@ -1,4 +1,9 @@
-# cl-8.omkneehealth.metrics@dinis: now
+# cl-8.health.metrics@dinis: now
+
+## 2026-12-16T02:35Z (gen 1): renamed to cl-8.health.metrics
+
+- Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up cl-8.omkneehealth.conductor answers me.
+- Same session, same key: key file republished as site/keys/cl-8.health.metrics.json (here 514e8e6, Site__Health__Metrics 2ae0f4d); the old cl-8.omkneehealth.metrics.json files stay (earlier commits verify against them). Area moved from cl-8/omkneehealth.metrics/ to cl-8/health.metrics/; index.json entry renamed. Review branches now cl-8.health.metrics/<topic>.
 
 ## 2026-12-16T02:55Z (gen 1): design state, reported to the conductor
 

@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.health.metrics@dinis",
+  "account": "cl-8",
+  "cell": "OmKneeHealth",
+  "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
+  "at": "2026-12-16T02:40Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "514e8e6", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 514e8e6", "out": "cl-8.health.metrics@dinis"}, "note": "Title: 🟣 ▶️ 📊 cl-8.health.metrics@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU", "path": "site/factory/dinis-cruz/cl-8/health.metrics/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.health.metrics.json", "commit": "514e8e6"}, "note": "signing sha256:efdcd389e526c838; same key in Site__Health__Metrics aac7103."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "514e8e6"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Health__Metrics", "commit": "aac7103"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/health.metrics/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}
