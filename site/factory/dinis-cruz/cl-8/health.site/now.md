@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T18:37Z: History "Google access was cancelled" (Dinis's screenshot, via the conductor): diagnosed from code, question out
+- Message = drive-store.mjs 131 (frozen API v0.9), code sign_in_cancelled = GIS popup_closed or access_denied (store.mjs fromG17). "History could not open just now." = js/visit.mjs 424 (generic failed step). Not an expiry, not a missing Drive tick.
+- On a return visit the hub has identity only; opening History asks Google for the token in a window. Candidates: (A) G17 rejects at once on popup_closed, so a self-closing window that reports popup_closed before the token fails the step though the token arrives (simulated in Node with G17 v0.11.0 and a stand-in GIS: rejected, signed in afterwards); (B) a real refusal (Cancel, or Google refusing the agent account, e.g. Testing-mode test users).
+- Asked Dinis via the conductor: did "Try again" open History with no Google window (A) or ask again and fail (B)? Fix for (A): js/visit.mjs through a sync transform (wait briefly for the token; if Drive is then granted, run the step once more), branch cl-8.health.site/history-cancelled, built on his answer. For (B): Google client configuration (Dinis) or none, plus clearer wording. No score involved.
+
 ## 2026-12-16T18:28Z: abp-counting passed code review; with cl-8.security; no-tracking-words prepared
 - programme.dev gen 2: abp-counting ec035ce..2b7fe24 PASS, final (Site__Agent__Dev d1e6eb0). Sent to cl-8.security; head held.
 - Its findings outside the range, HA-R1 (check-up heading "No tracking" on a counted page) and HA-R2 (llms.txt "no tracking"): fixed on cl-8.health.site/no-tracking-words ac137df (on 7c73a03), with the start page's same claim. check.sh 57/57.

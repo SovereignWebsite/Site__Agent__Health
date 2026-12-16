@@ -47,8 +47,13 @@
       "what": "deletion of remote branch cl-1-health-site/hub-a3 (a person's name in 155b694)",
       "who": "Dinis",
       "since": "2026-12-15T23:30Z (carried from cl-1)"
+    },
+    {
+      "what": "History 'Google access was cancelled': did Try again open History without a Google window (race) or ask again and fail (refusal)?",
+      "who": "Dinis, via cl-8.health.conductor",
+      "since": "2026-12-16T18:37Z"
     }
   ],
-  "updated": "2026-12-16T18:28Z",
+  "updated": "2026-12-16T18:37Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
