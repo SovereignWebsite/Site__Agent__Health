@@ -38,17 +38,17 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 6e6b0f7. AK-R1 waits on security; design-2a (PR #2) with programme.dev; sg-obs held for Dinis.",
+ "state": "Site__Health__Ankle dev 38f537d (family, AK-5, AK-R1 landed). design-2a scanning at security; fixes, family and sg-obs queued.",
  "waiting_on": [
   {
-   "what": "Signed attestation of AK-R1, 6e6b0f7..49896a8 (programme.dev passed)",
+   "what": "Signed attestation of design-2a (PR #2 port) 6e6b0f7..e78eaf8 (programme.dev passed)",
    "who": "cl-8.security",
-   "since": "2026-12-16T03:17Z"
+   "since": "2026-12-16T16:08Z"
   },
   {
-   "what": "Review of design-2a (PR #2 port) 6e6b0f7..e78eaf8",
-   "who": "cl-8.programme.dev",
-   "since": "2026-12-16T16:05Z"
+   "what": "Hub's bar focus ring family file (Site__Health 7c1ca90) to fold into family-ec035ce",
+   "who": "cl-8.health.site",
+   "since": "2026-12-16T16:14Z"
   },
   {
    "what": "Dinis's answer on the abp.json core 'never' wording; sg-obs 745a0e7 lands only after",
@@ -66,7 +66,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T16:05Z",
+ "updated": "2026-12-16T16:32Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

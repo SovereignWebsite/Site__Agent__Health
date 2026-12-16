@@ -1,5 +1,15 @@
 # cl-8.health.ankle@dinis: now
 
+## NEVER MERGE
+- Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
+
+## 2026-12-16T16:32Z
+- LANDED AK-R1: dev 38f537d (signed --no-ff of 49896a8; programme.dev PASS; cl-8.security signed attestation e08d6af, pre-licence; tree = attested a38a49c2).
+- design-2a 6e6b0f7..e78eaf8: programme.dev gen 1 FINAL pass (Site__Agent__Dev 2862103; AD-R1..R3 low), gen 2 FR-1 low (f23671e); scanning at cl-8.security. Fixes on cl-8.health.ankle/design-2a-fixes a098b6b (AD-R1..R3) + c4b2af3 (FR-1), sent after design-2a lands.
+- cl-8.programme.dev is gen 2 now: session_015gaHddHUbfHu4KVvq89kfC.
+- family-ec035ce fc002f2 not yet sent: will fold in the hub's next health-family.css (bar focus ring, 7c1ca90, 74939987...) once the hub lands it.
+- Queue: design-2a -> design-2a-fixes -> family -> sg-obs (held for Dinis's abp.json wording).
+
 ## 2026-12-16T16:05Z
 - Idle 03:25Z to 15:44Z (no messages). AK-R1 6e6b0f7..49896a8: programme.dev PASS 03:17Z; still no cl-8.security attestation; asked again 15:45Z.
 - Conductor 03:20-03:24Z: counting policy text names utm_source (582404c); query-key test after Shoulder's (745a0e7); sg-obs held until Dinis answers on the abp.json core wording.
