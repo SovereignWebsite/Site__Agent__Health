@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:44Z: cut-over family.json branch prepared and HELD (wellness-cutover-family 96ba7c6)
+- On dev 924e835: Wellness's menu (as its check-up masthead), Wellness's "about" (check-up-2 home's meta description), Health's "about" (hub home's meta description). family.json would be c464d249a6f8372d.... check.sh 59/59. Through both reviewers next; lands only on the conductor's go and Wellness's word, just before check-up-2.
+
 ## 2026-12-16T19:43Z: two-level-nav LIVE (924e835); family.json 85464596 to keepers; PR #4 closed; no-tracking-words rebuilt
 - cl-8.security gen 6: signed attestation fe7db84..2b273e8, tree 4050090e (Site__Agent__Security eb6acbd; family.json named; checked at source). Merged Site__Health dev 924e835. check.sh 59/59; Signers and Pages success; verify-live 138 URLs whole; served family.json 85464596b2071920..., health-family.css 74939987..., health-family.mjs 282ad692... Sent to the conductor for every keeper.
 - PR #4 closed with a pointer to 924e835: https://github.com/SovereignWebsite/Site__Health/pull/4#issuecomment-7783427171
