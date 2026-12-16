@@ -31,12 +31,17 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "design and family files LANDED (dev 9ea1c2f, live v0.1.10). check-up: cl-8.health.wellness/check-up-2 b3a5a81 fully reviewed (code review final; cl-8.security signed 3032863); lands on the conductor's go with Dinis ready to test, after the hub's family.json step. sg-obs (027b609) to rebuild on it with client v1.4.1. PR #3 port after the hub's #4. Later: WC-R4, WC-R5, masthead brand 'Health check' to Wellness",
+  "state": "design and family files LANDED (dev 9ea1c2f, live v0.1.10). check-up: cl-8.health.wellness/check-up-2 b3a5a81 fully reviewed (code review final; cl-8.security signed 3032863); lands on the conductor's go with Dinis ready to test, after the hub's family.json step. sg-obs (027b609) to rebuild on it with client v1.4.1. PR #3 port: cl-8.health.wellness/nav-3 9ef209c in code review. Later: WC-R4, WC-R5, masthead brand 'Health check' to Wellness",
   "waiting_on": [
     {
       "what": "go to land check-up-2 (turns sign-in on), with Dinis ready to run docs/test-signin.md on the live site",
       "who": "Dinis, through cl-8.health.conductor",
       "since": "2026-12-16T20:20Z"
+    },
+    {
+      "what": "code review (final) of nav-3 9ea1c2f..9ef209c (cg-1 PR #3 port), then cl-8.security",
+      "who": "cl-8.programme.dev gen 2",
+      "since": "2026-12-16T20:45Z"
     },
     {
       "what": "signed attestation of 781acb2..6b5c022",
@@ -52,14 +57,9 @@
       "what": "whether OmKneeHealth sponsorship covers Wellness; WL-1 at hub stage B",
       "who": "Dinis",
       "since": "inherited"
-    },
-    {
-      "what": "the hub's PR #4 (menu) landing, before porting cg-1 PR #3",
-      "who": "cl-8.health.site via cl-8.health.conductor",
-      "since": "2026-12-16T19:30Z"
     }
   ],
-  "updated": "2026-12-16T20:20Z",
+  "updated": "2026-12-16T20:45Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

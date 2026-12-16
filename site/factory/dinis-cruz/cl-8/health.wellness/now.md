@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:45Z
+- Conductor: hub #4 landed (Site__Health 924e835, family.json 85464596...); go for PR #3's seed-only port. Built cl-8.health.wellness/nav-3, head 9ef209c on dev 9ea1c2f: b5b85c7 = PR #3 unchanged; 9ef209c = P3-1 licence wording, P3-2 docstring, P3-3 menu from landed family.json + family.json 924e835 pinned + menu test, P3-4 build_local.py on header.top only; docs/to-cg-1.md notes. 8 tests, check.sh pass; Chromium clean; signer 2 accepted. Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after. Check-up-2 held: the conductor has put the sign-in test order to Dinis.
+
 ## 2026-12-16T20:20Z: check-up-2 fully reviewed, NOT landed
 - cl-8.security: signed PASS, pre-licence, 9ea1c2f..b3a5a81, tree c9be3fda (Site__Agent__Security 3032863, 9ea1c2f-b3a5a81.json sha256 ff1976cd...; checked at source). Bounded hand read; not a review of the sign-in flow nor the go-live.
 - docs/test-signin.md runs on the live site after landing, so the order is: Dinis ready and the conductor's go; the hub's family.json change copied into check-up-2 (short range, both reviewers); land (sign-in on at Wellness); Dinis's test; on failure a signed revert to v0.1.10. Sent to the conductor (to put to Dinis) and the hub (trigger corrected). Holding.
