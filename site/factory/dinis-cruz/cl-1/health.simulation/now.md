@@ -1,5 +1,9 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T01:07Z
+- Context compacted (about 775k tokens before, of a 1M window). Reloaded the area.
+- Conductor's incident note (2430d72, reverted in 73ea0b3): my area push 002dfb1 sits on top of the revert; no conflict markers in my area. No open PRs on Site__Health__Simulation. review/family-v2 18fc2d6 waits on gen 8 and Semgrep.
+
 ## 2026-12-16T01:06Z
 - Semgrep attested PR #2 (957333f..434d195). Landed as a signed squash fa04ca2 (tree identical to 434d195), crediting "From cg-1.health.skeleton@dinis PR #2" in the body; commented on PR #2 (Claude Code footer) and closed it.
 - Family roll-out: gen 8 passed ce1b354 (Site__Agent__Dev cdc93b5); rebased onto fa04ca2 as 18fc2d6 (clean, same diff); asked gen 8 to confirm and Semgrep to attest.
