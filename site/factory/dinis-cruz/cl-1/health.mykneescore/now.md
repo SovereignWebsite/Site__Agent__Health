@@ -1,18 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
-<<<<<<< HEAD
-## 2026-12-16T01:10Z
-- Live v0.1.35 (version strip at the bottom of the page) and v0.1.36 (HANDOVER.md, the brief for the next keeper; Dinis plans to move My Knee Score to another account). cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B) and Semgrep passed both.
-- In review: notes-35-36 b61453a (change-control article, visitor-id line corrected, HANDOVER.md refreshed).
-- Waiting on Dinis: which observability hand-over option (a, b or c in HANDOVER.md section 6) and the new keeper's key.
-
 ## 2026-12-15T22:50Z
 - Live v0.1.33: only the family bar stays removed; credits, Sovereign Website menu and admin links back (Dinis ~22:09Z: "The only thing you want to remove from MKS is the top nav bar"). v0.1.32 removed too much; its article carries a correction.
 - Live v0.1.34: sg-obs v1.4.0 with a pseudonymous visitor code (Dinis ~22:08Z: "Add the visitor id to the policy"). Checked live: GB and one vid on every note.
 - Gen 7 and Semgrep passed both. Open with Dinis: the version strip and the contact address (kept for now).
 
-=======
->>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 ## 2026-12-15T21:45Z
 - Live v0.1.32 (Site__Health__MyKneeScore 9a92af2): My Knee Score independent again (Dinis ~21:07Z via the conductor, "make it independent, just like the original"): no health family bar, credits or Sovereign Website menu. Gen 7 and Semgrep passed. Not in the health family list (Dinis, ~21:06Z).
 - Open with Dinis: the version strip and the contact address; the visitor id (PECR).

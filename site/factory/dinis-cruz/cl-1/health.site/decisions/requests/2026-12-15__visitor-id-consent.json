@@ -20,7 +20,6 @@
   "C. Keep counting without the visitor id on Health for now; decide after legal advice."
  ],
  "recommendation": "Hold the visitor id (C) until decided; nothing changes on the live site meanwhile. The rest of the branch is ready.",
-<<<<<<< HEAD
  "blocks": "merging cl-1-health-site/sg-obs-vid to Site__Health dev",
  "status": "decided by Dinis directly",
  "decision": {
@@ -32,7 +31,4 @@
   "recorded_at": "2026-12-15T22:09Z"
  },
  "note_to_cl-1.decisions": "Decided directly by Dinis; no decision needed from cl-1.decisions."
-=======
- "blocks": "merging cl-1-health-site/sg-obs-vid to Site__Health dev"
->>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 }

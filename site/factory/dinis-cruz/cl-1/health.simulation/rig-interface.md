@@ -51,7 +51,6 @@ The joint names follow the family's body-map ids where one exists (`left_knee`, 
 - The interface waits for the new rig. Until then, any joint numbers I use are provisional and labelled so.
 - I adopt ISB joint conventions in `limits.json` now (dorsiflexion positive, knee flexion positive, and so on), so the two sides meet without conversion.
 - H1 Tier A is a sagittal problem first: the ankle limit against squat depth, with knee and hip flexion and trunk lean. It needs only hip, knee and ankle centres and flexion axes, so it can start on a small planar chain inside Site__Health__Simulation (once it exists), using the provisional centres above. It moves to the skeleton's rig when `setPose` lands. Valgus (frontal plane) waits for the new rig's degrees of freedom.
-<<<<<<< HEAD
 
 ## Agreed with cl-1.health.ankle (2026-12-15T22:48Z)
 - `limits.json` for the ankle uses joint `left_ankle_foot` (or `right_ankle_foot`) with dofs `dorsiflexion` and `inversion`. `rig.json` maps them to the OpenSim coordinates `ankle_angle_l` and `subtalar_angle_l`.
@@ -74,5 +73,3 @@ From the model file, and by posing Rajagopal2016 (d9b05d4) in the anatomical pos
   - at flexion 0, deviation 20: (0, −0.9397, −0.3420);
   - at flexion 40, deviation 20: (0.6040, −0.7198, −0.3420).
   This is body-fixed flexion first, then deviation about the moved axis, which matches the Elbow rig.
-=======
->>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)

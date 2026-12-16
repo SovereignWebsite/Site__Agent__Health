@@ -1,6 +1,5 @@
 # cl-1.health.skeleton@dinis: now
 
-<<<<<<< HEAD
 ## 2026-12-15T23:36Z
 - Dinis in this session (~23:25Z): Atlas 01 knee bent the wrong way (fixed, review/knee-flex, with a regression test), the nose cartilage looked wrong (motion atlas hides the floating alar cartilages, review/nose-cartilage), SPL image kept, immutability relaxed. Cast: registry, shared humerus v1 in the vault and served for Shoulder, character.mjs specification for ChatGPT (cast-a, cast-parts, cast-b). Paused on the cell order (~23:35Z); all branches pushed; state in restart.md.
 
@@ -10,8 +9,6 @@
 - cl-1.health.conductor takes ChatGPT's PRs #3 to #8 and closes #1 and #2 (Dinis ~22:24Z, there); Elbow and Ankle get their own keepers (Dinis, there). Next: the rig plan to Dinis.
 - Corrected: my Site__Agent__Health key commit is 3724b2e (bf56cf6 was before a rebase).
 
-=======
->>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 ## 2026-12-15T19:10Z
 - Started (gen 1). Dinis in this session ~19:06Z: "Yes. Go ahead, set up publisher signing key, and can you create the first version so I can see on the website the changes and the skeleton and all the great work that ChatGPT has done."
 - Keys: Site__Health__Skeleton 7771611, Site__Agent__Health bf56cf6 (sha256:757dc4d1f97a4324).
