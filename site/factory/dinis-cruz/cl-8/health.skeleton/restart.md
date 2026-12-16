@@ -3,7 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T18:56Z: dev 47c9e53 is live: walking reveal (01599df, 6c7c16f), identity (2cd2e44), visit counting with Dinis's abp.json wording (d0d2129), sg-obs v1.4.1 (6581564), family files from Site__Health 7c73a03 (47c9e53). No review branch open; no cg-1 PR open.
+- 2026-12-16T18:56Z: dev 47c9e53 is live: walking reveal (01599df, 6c7c16f), identity (2cd2e44), visit counting with Dinis's abp.json wording (d0d2129), sg-obs v1.4.1 (6581564), family files from Site__Health 7c73a03 (47c9e53). Open cg-1 PRs: #15 (summary sent; Dinis's call; leave open), #16 (ported as cl-8.health.skeleton/padel 47c9e53..6d03993, in review), #17 (after Site__Health PR #4 lands). Closing a PR needs Dinis in this session.
 - How to land: branch cl-8.health.skeleton/<topic> from current dev; check.sh, tests, local signer check (SIGNERS_KEYS_FILE=<IaC team/keys.json via gh api> SIGNERS_LOCAL=1 node .github/ci/signers.mjs <base> <head> on a trial merge); cl-8.programme.dev gen 2 until final; then cl-8.security gen 6 marked final; never move a head with security; signed --no-ff merge (tree equals the reviewed tree); live check; tell the conductor.
 - Reviewers: cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). Parent: cl-8.health.conductor (session_015gaHdaLJvJANmZJqrkDf5m).
 - Waiting: the pnukntt7 vault write key (cl-1.maestro, then cl-8.maestro). Open with the conductor: nobody drains the counting vault p5qclnmi.

@@ -1,5 +1,11 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:00Z
+- Conductor 19:00Z: cg-1 PRs #15 (definition of done: summary only, Dinis's call), #16 (padel), #17 (local navigation: only after Site__Health PR #4 lands, using the landed hub menu).
+- #15 summarised to the conductor (read-only, via an in-session sub-agent): a release checklist with a new conductor sign-off gate, Drive and AI-access tests, a For clinics route on every site; several feature claims to check. Not landed, no comment.
+- #16 ported: cl-8.health.skeleton/padel 47c9e53..6d03993 (family parts, counting, named CSP exception media-src blob: for /padel/, titles, home list link; Note-HS-10). check.sh, tests, signer check, Chromium 1360 and 390 clean. With programme.dev gen 2.
+- #17 waits for the hub's #4.
+
 ## 2026-12-16T18:56Z
 - LANDED family-7c73a03: Site__Health__Skeleton dev 47c9e53 (signed --no-ff of 3348432..d86d499; programme.dev gen 2 final, 4756b32; cl-8.security signed pre-licence, e7c3663). Tree equals reviewed; signer check; Signers and Pages green; live health-family.css 74939987, white focus ring on the bar, no errors. No review branch or cg-1 PR open.
 

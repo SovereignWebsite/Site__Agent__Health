@@ -38,15 +38,25 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "live at dev 47c9e53; nothing in review",
+  "state": "padel in review; #17 waits on the hub",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
       "who": "cl-1.maestro, then cl-8.maestro",
       "since": "2026-12-16T02:17Z"
+    },
+    {
+      "what": "code review then scan of padel 47c9e53..6d03993 (cg-1 PR #16)",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-16T19:00Z"
+    },
+    {
+      "what": "Site__Health PR #4 to land before porting cg-1 PR #17",
+      "who": "cl-8.health.site",
+      "since": "2026-12-16T19:00Z"
     }
   ],
-  "updated": "2026-12-16T18:56Z",
-  "title": "🟢 💤 💀 cl-8.health.skeleton@dinis (gen 1)",
+  "updated": "2026-12-16T19:00Z",
+  "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
