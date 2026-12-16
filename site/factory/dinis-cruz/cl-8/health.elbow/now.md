@@ -1,5 +1,8 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T18:25Z: counting rebuilt
+- Site__Health__Elbow cl-8.health.elbow/obs-v2, e5ba881..c9ce000: 9ed05ab and 66a31f7 (the passed 3fcd171, 35a3f75 on new dev; head conflict resolved keeping both), c9ce000 (sg-obs v1.4.1 f393b7a; abp.json and quality.mjs CORE in Dinis's wording; query-key and core-line tests). check.sh, 50/50, signer check pass. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T18:10Z: design-2a landed
 - cl-8.security gen 6: signed PASS, pre-licence, 5f8bbbb..ed787ad, tree 2de9f6a9 (Site__Agent__Security b93fd1e). Merged --no-ff to Site__Health__Elbow dev as e5ba881 (both passes named); Signers and Pages success; live v0.1.10: /, /viewer/, guide.css, brand.svg 200, pulse.svg 404 as intended; light and dark at 1280 and 390, home and viewer, no console errors, no sideways scroll, bar teal.
 - PR #2 commented with a pointer and closed (issuecomment-7780773088).
