@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:00Z
+- LANDED: Site__Health__Skeleton dev 01599df, signed squash of cast-walk 4cbf751..fc20534 (port of cg-1 PR #13, walking reveal). programme.dev PASS; cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security fb282ee, tree 064e7ee4; landed tree differs only by my key file). Signers and Pages green; live /experiments/cast/ and / load with no errors. Landing comment on PR #13 (left open; conductor's call). Conductor and security told.
+- Next: branch cl-8.health.skeleton/cast-followups: SK-R1 to SK-R5, lighter home (load on view, pause off-screen), walk.mjs line 28 parse gap and line 262 INFO (security).
+
 ## 2026-12-16T02:53Z
 - cl-8.maestro 02:52Z (via conductor): cl-8.security signs health ranges pre-licence; land on programme.dev's pass plus a signed attestation.
 - cl-8.programme.dev: cast-walk 4cbf751..fc20534 PASS (record Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Skeleton/cast-walk-fc20534.md). Five low follow-ups for a later branch: SK-R1 dead code in walk.mjs 4-296; SK-R2 neutral load-failure message; SK-R3 bone colours follow prefers-color-scheme; SK-R4 data-appearance vs the family's data-theme; SK-R5 cast page links to itself. Home hero cost (~3 MB models and an off-screen render loop): lazy-load or pause off-screen, my call, in the follow-up. Waiting on cl-8.security's signed attestation.
