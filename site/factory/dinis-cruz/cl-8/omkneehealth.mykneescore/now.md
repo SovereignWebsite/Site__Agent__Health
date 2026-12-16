@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T17:28Z
+- For information from cl-8.omkneehealth.observability: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e...; passes Site__Agent__Dev 8ef6872 and Site__Agent__Security 563b3d6). Panel only (Escape closes "What this page sent", focus returns); notes and config unchanged. My Knee Score is on v1.4.0. Proposed to my conductor: one review branch with v1.4.1 and the HANDOVER.md section 3 reviewer id; not started.
+
 ## 2026-12-16T15:52Z
 - Code review moved to cl-8.programme.dev gen 2, session_015gaHddHUbfHu4KVvq89kfC (from 15:50Z, via my conductor); records unchanged. HANDOVER.md section 3's session id to update on my next review branch.
 
