@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:24Z
+- programme.dev FINAL: sg-obs 6c7c16f..a877445 passes, nothing open (SK-R8 hub wording and query-key test; SK-R9 llms.txt). Sent the same range to cl-8.security as final; head held at a877445. Landing also waits on Dinis's answer on abp.json's never line.
+
 ## 2026-12-16T03:23Z
 - Conductor 03:20Z to 03:24Z: policy names utm_source; no "No person's data is used or kept" on counted pages (none here); Shoulder's query-key test; counting lands only after Dinis answers on abp.json's "never" line; send to cl-8.security only after programme.dev is final, and keep the head still until it replies. Asked security to hold the early sg-obs scan. Added 68858eb; range 6c7c16f..68858eb with programme.dev.
 

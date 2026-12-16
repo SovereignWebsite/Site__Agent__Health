@@ -51,12 +51,12 @@
       "since": "2026-12-16T03:12Z"
     },
     {
-      "what": "code review of sg-obs 6c7c16f..68858eb, then cl-8.security; Dinis on abp.json never line",
-      "who": "cl-8.programme.dev, cl-8.security, Dinis",
+      "what": "cl-8.security attestation of sg-obs 6c7c16f..a877445 (programme.dev passed); Dinis on abp.json never line",
+      "who": "cl-8.security, Dinis",
       "since": "2026-12-16T03:21Z"
     }
   ],
-  "updated": "2026-12-16T03:23Z",
+  "updated": "2026-12-16T03:24Z",
   "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
