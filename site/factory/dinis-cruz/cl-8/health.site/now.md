@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T02:31Z: hub backlog
+- From cl-8.health.conductor (passing on cl-8.health.template): the template's queue for the hub (Google call caching, Google twin, status dashboard, My data regrouped, B19) taken into backlog.md here, with Skeleton PR #11's docs/hub-platform/ read as material (e0ae7fd; prototype only, not for deployment). No build before reviewer cover.
+
 ## 2026-12-16T02:29Z: renamed cl-8.health.site@dinis (same session, same key); new conductor
 - Dinis, ~02:25Z in cl-8.omkneehealth.conductor's session (relayed by it, and in its hand-over, Site__Agent__Conductor 88c7f99, read): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth; I am cl-8.health.site@dinis.
 - Key file under the new name, same key: site/keys/cl-8.health.site.json, here 1a02025 and in Site__Health b997935; the old cl-8.omkneehealth.site.json files stay (earlier commits verify against them). Area moved from cl-8/omkneehealth.site/ to cl-8/health.site/; index entry and title updated.
