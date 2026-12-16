@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T02:50Z
+- cl-8.programme.dev reviewing cast-walk (findings as SK-R ids). cl-8.health.conductor 02:51Z: cl-8.security sends Semgrep findings unsigned until its lane is confirmed (cl-8.licence-to-operate reads the 02:46Z cover as evidence; cl-8.security asked cl-8.maestro). Fix findings, but land only with cl-8.security's signed attestation for the range plus programme.dev's pass.
+
 ## 2026-12-16T02:47Z
 - Reviewer cover confirmed: Dinis, 16 Dec 2026 02:46:00Z, in cl-8.health.conductor's session (event 6afa560c), relayed: "yes, use programme.dev and security as reviewers for all health sites". Still held: visit counting.
 - cast-walk 4cbf751..fc20534 sent to cl-8.programme.dev (code review) and cl-8.security (Semgrep and attestation, pre-licence). Land after both pass as a signed squash crediting PR #13; tell the conductor the commit.
