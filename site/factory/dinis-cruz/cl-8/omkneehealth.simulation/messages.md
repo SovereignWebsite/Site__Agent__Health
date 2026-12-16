@@ -8,3 +8,4 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:18Z in: conductor, the design to keep (Site__Agent__Maestro 3cd0c1d media/health-design-2026-12-16); list cg-1 PRs and branches; reviewers on hold.
 - 2026-12-16T02:19Z in: conductor, rebuild index.json on fresh dev, check JSON and conflict markers before each push.
 - 2026-12-16T02:21Z out: cg-1 on Simulation: no open PRs; only branch health-studio 6dcfa2d = PR #2, landed fa04ca2. New look not on Simulation yet; waiting for a cg-1 PR.
+- 2026-12-16T02:21Z in: conductor, not yet: reviewers agreed for My Knee Score only; keep v0.2b/v0.2c ready; they go first for Simulation once cover is confirmed.
