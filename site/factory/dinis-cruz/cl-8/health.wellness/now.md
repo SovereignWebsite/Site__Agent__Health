@@ -1,5 +1,11 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T19:55Z
+- cl-8.programme.dev gen 2: PASS, FINAL for check-up-2 9ea1c2f..f3a3be2 (Site__Agent__Dev ec50821).
+- Conductor ~19:00Z: do not land a home that loses the designed look; carry it onto the check-up home myself. Done in b3a5a81 on check-up-2: PR #2's hero in overlay/pages/check-up.html (google-login door kept), the sync links guide.css and sets header.mast.guide-head on the home only, guide.css's Motion Lab block in the dark generator's own-block form (the generated sheet had turned it back to light), .cta band excluded from guide.css link/h2 rules (axe contrast). 58 tests, check.sh (axe clean both themes); signer 7 accepted. Sent f3a3be2..b3a5a81 to cl-8.programme.dev; then cl-8.security for 9ea1c2f..b3a5a81.
+- Pre-existing, raised: the check-up masthead brand reads "Health check" (template name) on every page; a separate small change to "Wellness".
+- Conductor: PR #3 plan agreed; waiting for the hub's #4 commit and family.json hash.
+
 ## 2026-12-16T19:30Z
 - cg-1 PR #3 "site logo and local navigation below the Health family bar" (15b4d67 on 58e0b15; brief 2a F4): reviewed read-only. Seed pages, assets/local-nav.css, tools/build_local.py, tools/local-menu.json (snapshot of Site__Health PR #4). No bar rules; tests pass on its tree. To fix on port: P3-1 licence names a product (keep "from a generated visual concept"), P3-2 build_local.py docstring copied from another site, P3-3 regenerate local-menu.json from the hub's landed #4. P3-4: after check-up, the menu belongs in overlay/partials/masthead-nav.html (sync owns those pages; "Check-up" link becomes "/").
 - Plan sent to the conductor: port onto dev (seed pages) once the hub's #4 lands, both reviewers, close #3 with a pointer. Waiting for the hub's #4.
