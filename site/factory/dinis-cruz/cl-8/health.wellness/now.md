@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T17:38Z
+- Conductor 17:37Z: keep the order (design, family files, check-up rebuilt, sg-obs); no seed-page counting port unless Dinis asks. cl-8.security gen 6 is handing over; gen 7 (cl-8.maestro starts it) takes the queue in order; session id to follow. Heads held: design-2a-fr1 a20446b.
+
 ## 2026-12-16T17:35Z
 - Dinis Cruz ~17:25Z, in cl-8.health.conductor's session (relayed, verbatim): "use the proposed abp.json wording on every site". Done in 027b609 on cl-8.health.wellness/sg-obs: abp.json never line and quality.mjs CORE now "add a server or cookies, or tracking beyond the visit counting described at /privacy/#counting (a random visitor code, nothing identifying)"; pipeline refuses a weakened line (checked); 60 tests, check.sh pass; signer 11 accepted.
 - Told the conductor counting still sits on check-up (waits on the sign-in test); offered a seed-page port only on its word. Asked it to check cl-8.security: no attestation for design 781acb2..a20446b since 16:22Z.
