@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T20:10Z
+- cl-8.health.site: family.json's Wellness and Health "about" lines must change no later than check-up lands. Agreed order (restart.md): after Dinis's test, the hub lands one family.json change (menu, Wellness about = home meta description, Health about), then I copy it into check-up-2 (short range, both reviewers), then land. Sent the meta description.
+
 ## 2026-12-16T20:05Z
 - cl-8.programme.dev gen 2: PASS, FINAL for check-up-2 9ea1c2f..b3a5a81 (Site__Agent__Dev 95134e4; rendered JS-off at 4 widths). Notes: masthead brand "Health check" to become Wellness (separate change); the home's family list text for Wellness ("client-side only; no person's data") comes from the hub's family.json, passed to cl-8.health.site.
 - Sent 9ea1c2f..b3a5a81 FINAL to cl-8.security; head frozen. Hub menu change agreed with cl-8.health.site for when check-up lands.
