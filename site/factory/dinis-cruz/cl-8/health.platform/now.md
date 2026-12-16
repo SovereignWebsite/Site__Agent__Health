@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T03:14Z
+- Tracking decided: Dinis, ~03:12:57Z in cl-8.health.conductor's session, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg-obs no longer held.
+- Rebuilt on current dev as review branch cl-8.health.platform/sg-obs, a92544f..8ea386a (from ab67a81, credited): plain summary added to /privacy/; "no tracking" removed from /policy/ and /start/. check.sh passes. To send to both reviewers once the cb4d6b9 override clears and the local signer check passes. Flagged to my conductor: the repository's CLAUDE.md still says "no tracking" (not edited).
+- Open with my conductor: nobody on cl-8 drains the counting vault opsodmk8 yet.
+
 ## 2026-12-16T03:12Z
 - Closed Site__Health__Platform PR #1 (2b2299d) with a pointer to dev 0ddf686, on Dinis's word relayed verbatim by my conductor ("yes, close the ChatGPT PRs with pointers", ~03:12:14Z in its session). Comment: https://github.com/SovereignWebsite/Site__Health__Platform/pull/1#issuecomment-7757832898.
 - Conductor 03:11Z: second signer trap (old and new key files share one key, so a commit must carry the new-name trailer). Both my commits since 0ddf686 carry Agent: cl-8.health.platform@dinis. Local signer check could not reach the Factory keys here; the CI run refused only cb4d6b9. Infra's override a1c0422 waits on Dinis. Still 🔴; no push to Platform dev.
