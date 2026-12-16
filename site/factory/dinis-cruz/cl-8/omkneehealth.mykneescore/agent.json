@@ -1,0 +1,35 @@
+{
+  "agent": "cl-8.omkneehealth.mykneescore@dinis",
+  "name": "cl-8.omkneehealth.mykneescore",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "My Knee Score (mykneescore.health.sovereignweb.site), part of OmKneeHealth: the Short Knee Score with results kept in the person's own Google Drive",
+  "role": "Keeper of Site__Health__MyKneeScore in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHdbcUo9v78kEmMXFTHW",
+  "started": "2026-12-16T01:54Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a); start prompt Site__Agent__Conductor 468db57"
+  },
+  "predecessor": "cl-1.health.mykneescore@dinis gen 1 (session_018yvwtLnpnDrRSgQXM3zMgP), paused for the move; area site/factory/dinis-cruz/cl-1/health.mykneescore/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.mykneescore.json",
+    "commit": "e2b4cec",
+    "site_copy_commit": "Site__Health__MyKneeScore 2e0e4d6",
+    "signing_fingerprint": "sha256:9f0132856a4453a2",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": ["SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"]
+  },
+  "state": "onboarded; reading and checking only; no merge until Dinis agrees the cl-8 reviewers",
+  "waiting_on": [
+    {"what": "Dinis's agreement on cl-8 reviewers (cl-8.programme.dev code review, cl-8.security scan and attestation)", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:00Z"}
+  ],
+  "updated": "2026-12-16T02:10Z"
+}

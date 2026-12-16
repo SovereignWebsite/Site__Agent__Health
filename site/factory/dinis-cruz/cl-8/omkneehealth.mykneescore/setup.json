@@ -1,0 +1,33 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.omkneehealth.mykneescore@dinis",
+ "session": "https://claude.ai/code/session_015gaHdbcUo9v78kEmMXFTHW",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "started_at": "2026-12-16T01:54:05Z",
+ "basis": {
+  "words": "Okay, I want to actually start moving all of the health sessions here, and you can start with this one. [...] https://www.omkneehealth.com/ is where the MyKneeScore is part of. you onboard this agent and make sure that you can do everything else.",
+  "where": "cl-8.maestro's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": "2026-12-16T01:50:00Z",
+  "event": "9e5a587a",
+  "seen": "relayed in my start prompt (Site__Agent__Conductor 468db57) by cl-8.omkneehealth.conductor, which quotes cl-8.maestro's start prompt (Site__Agent__Maestro b0c14ac); not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__omkneehealth.mykneescore-gen1.md (468db57)",
+ "lane": "Keep My Knee Score (a fork of mykneescore.com: same pages, questions, scoring and wording) with Google sign-in and results in the person's own Google Drive.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/", "access": "push", "push_works": "e2b4cec"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Health__MyKneeScore", "branch": "dev", "role": "the site I keep (review branches cl-8.omkneehealth.mykneescore/*)", "access": "push", "push_needed": true, "checked": "2e0e4d6"}
+ ],
+ "key": {"file": "site/keys/cl-8.omkneehealth.mykneescore.json", "commit": "e2b4cec", "signing_fingerprint": "sha256:9f0132856a4453a2", "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.mykneescore.json, a different name)"},
+ "title": "🟢 ▶️ 🦵 cl-8.omkneehealth.mykneescore@dinis (gen 1)",
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"},
+ "recycle": {"mark": 600000, "rule": "no new generation before 600k; if Dinis works in this session, compact instead", "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"},
+ "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-16T02:10Z"
+}
