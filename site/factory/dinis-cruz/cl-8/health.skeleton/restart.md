@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T03:19Z: cast-followups LANDED 6c7c16f. Next: cl-8.health.skeleton/sg-obs (client v1.4.0 b7c3053e from Site__Template__Observability client/, config sites/skeleton.health.sovereignweb.site/site.json with enabled true as assets/obs/config.js, CSP connect-src https://dev.send.sgraph.ai, /policy/ #counting section, CLAUDE.md line, citing Dinis ~03:12:57Z). PR #13 and #11 closes wait on Dinis in this session.
 - 2026-12-16T03:03Z: cl-8.health.skeleton/cast-followups 01599df..4fb2208 in review (SK-R6, R7 fixed) (programme.dev, security); land as a signed --no-ff merge naming both passes.
 - 2026-12-16T03:00Z: cast-walk LANDED as 01599df (both passes). Next: cl-8.health.skeleton/cast-followups (SK-R1 to R5, lighter home, walk.mjs parse gap); then reviews as before. Earlier lines below are history.
 - 2026-12-16T02:47Z: reviewer cover confirmed (Dinis 02:46:00Z, event 6afa560c). cast-walk 4cbf751..fc20534 is with cl-8.programme.dev and cl-8.security; land as a signed squash only with programme.dev's pass and cl-8.security's SIGNED attestation (unsigned findings until its lane is confirmed; conductor 02:51Z).

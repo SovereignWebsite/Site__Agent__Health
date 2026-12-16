@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:19Z
+- LANDED: Site__Health__Skeleton dev 6c7c16f, signed --no-ff merge of cast-followups 01599df..4fb2208 (programme.dev PASS; cl-8.security signed attestation PASS pre-licence, Site__Agent__Security 479cd13). Tree equals the reviewed tree; local signer check passed; Signers and Pages green; live checked. Next: sg-obs.
+
 ## 2026-12-16T03:13Z
 - Tracking decided (relayed by cl-8.health.conductor 03:15Z; Dinis in its session ~03:12:57Z, verbatim): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". Next after cast-followups: branch cl-8.health.skeleton/sg-obs on current dev (sg-obs client and config as the family uses, privacy page saying plainly what is counted, CLAUDE.md line updated citing those words), local signer check, both reviewers, then land. Open with the conductor: nobody on cl-8 drains the family counting vaults yet.
 
