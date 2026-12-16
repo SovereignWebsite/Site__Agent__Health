@@ -38,12 +38,12 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev 004e308. Bar focus with security; visit counting with programme.dev.",
+ "state": "Site__Health__Ankle dev d61be2f: design, family files, bar focus and visit counting live. Next: port cg-1 PR #3 (padel); PR #4 after the hub's.",
  "waiting_on": [
   {
-   "what": "Signed attestation of family-bar-focus d1201f2..c18fd30; review of sg-obs c18fd30..3f537a9",
-   "who": "cl-8.security; cl-8.programme.dev gen 2",
-   "since": "2026-12-16T18:38Z"
+   "what": "The hub's PR #4 (local navigation) to land before Ankle PR #4",
+   "who": "cl-8.health.site",
+   "since": "2026-12-16T19:00Z"
   },
   {
    "what": "Hub's bar focus ring family file (Site__Health 7c1ca90) to fold into family-ec035ce",
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T18:40Z",
+ "updated": "2026-12-16T19:15Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",

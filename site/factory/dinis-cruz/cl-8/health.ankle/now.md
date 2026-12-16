@@ -3,6 +3,10 @@
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
+## 2026-12-16T19:15Z
+- LANDED family-bar-focus 1977e37 (tree = attested c4acd515) and VISIT COUNTING d61be2f (c18fd30..abd2b38, tree = attested bcac8d3a); programme.dev gen 2 FINAL (c273bc4; 3ede17d, 500eb97 with AN-R1 llms.txt); cl-8.security ed44f6a, pre-licence. Live: connect-src adds dev.send.sgraph.ai; a live load posts one note to vault 5hksrlzp (200). Nobody on cl-8 drains that vault yet (conductor's open item).
+- cg-1 PRs: #3 padel (c125f05 on 0d045f5): port next with full site frame, minimal CSP (media-src blob:), label "illustrative cues set by hand, not measured or simulated"; no H3/Simulation link or source (cl-8.health.simulation 19:03Z). #4 local nav (9021e67): wait for the hub's #4; keep "from a generated visual concept" in brand.LICENCES.json (no product names), reword build_local.py docstring, menu from the landed hub.
+
 ## 2026-12-16T18:40Z
 - LANDED family-ec035ce: dev 004e308 (signed --no-ff of d1201f2; programme.dev gen 2 FINAL df9a810; cl-8.security signed 99b3ef9, pre-licence; tree = attested 828b2f11).
 - family-bar-focus d1201f2..c18fd30 (hub 7c73a03 health-family.css 74939987..., white bar focus ring): programme.dev FINAL c273bc4; with cl-8.security now. No rebase needed (d1201f2's tree = dev's).
