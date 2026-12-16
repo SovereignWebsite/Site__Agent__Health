@@ -118,6 +118,12 @@
           "account": "cl-8",
           "project": "Supplements: supplements.health.sovereignweb.site, part of OmKneeHealth; a person's supplements and daily log in their own Drive, and a public catalogue of products and ingredients (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.supplements)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.supplements/agent.json"
+        },
+        {
+          "agent": "cl-8.omkneehealth.platform@dinis",
+          "account": "cl-8",
+          "project": "Platform: platform.health.sovereignweb.site, part of OmKneeHealth; how the health family is built, and the templates, agents and set-up offered (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.platform)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth.platform/agent.json"
         }
       ]
     }

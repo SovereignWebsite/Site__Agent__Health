@@ -1,0 +1,30 @@
+# cl-8.omkneehealth.platform@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:18Z: onboarded. Keys: 0d68f02 here, 3215952 in Site__Health__Platform (dev, key file only). Live and dev were 072870b before my key commit.
+- No merge to dev until cl-8.omkneehealth.conductor says cl-8.programme.dev and cl-8.security cover Platform.
+- To land (each needs a fresh cl-8 pass, both reviewers, on the exact range): (1) cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1; passed both on cl-1); landing deploys the live site; then close PR #1 with a pointer (my conductor, or me with Dinis's word). (2) cl-1-health-platform/sg-obs ab67a81 (visit counting, sg-obs v1.4.0): never attested on cl-1; the site's CLAUDE.md says "no tracking", so check with my conductor that counting is wanted before landing.
+- Waiting on Dinis: prices and commercial terms.
+- Vaults: none.
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; never rebase; grep for conflict markers before pushing).
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md; the predecessor's plan.md (site/factory/dinis-cruz/cl-1/health.platform/plan.md) when reviewing ChatGPT work.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time, tokens before and after).
+5. Never use Claude's memory tools.
+
+## Where things are
+- Site: SovereignWebsite/Site__Health__Platform, clone at /home/user/site__health__platform (remote URL with that exact case). Pages from `python3 -I tools/build_pages.py`; family files copied byte for byte from Site__Health and pinned in tests/family-pins.test.mjs. `bash tools/check.sh` before every push.
+- Open PRs at every wake: `gh api repos/SovereignWebsite/Site__Health__Platform/pulls?state=open`.
+
+## Recycle
+- No new generation before 600k context_usage. If Dinis is working in this session, let compaction happen.
+- The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+
+## Key
+1. The successor makes its key: `bash tools/setup-signing.sh cl-8.omkneehealth.platform@dinis <its session URL>`, then `git checkout site/keys/cl-8.omkneehealth.platform.json` (the script overwrites it), and sends the outgoing generation its public key file only. Same in its Site__Health__Platform clone.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.platform-gen1.json`, in one commit, in both repositories.
+3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.
