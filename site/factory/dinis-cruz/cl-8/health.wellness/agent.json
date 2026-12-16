@@ -31,12 +31,12 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "design LANDED (dev 58e0b15, live v0.1.9). Next: family files (waiting for the hub's bar-focus version), then check-up rebuilt on dev with the look in overlay/ (needs both reviewers and Dinis's sign-in test), then sg-obs (027b609, rebuilt on check-up). Later: WC-R4, WC-R5",
+  "state": "design LANDED (dev 58e0b15, live v0.1.9). Family files: cl-8.health.wellness/family-74939987 b24cde3 in code review. Next, then check-up rebuilt on dev with the look in overlay/ (needs both reviewers and Dinis's sign-in test), then sg-obs (027b609, rebuilt on check-up). Later: WC-R4, WC-R5",
   "waiting_on": [
     {
-      "what": "the hub's notice of the bar-focus family files (health-family.css 74939987...)",
-      "who": "cl-8.health.site via cl-8.health.conductor",
-      "since": "2026-12-16T16:14Z"
+      "what": "code review (final) of family-74939987 58e0b15..b24cde3, then cl-8.security",
+      "who": "cl-8.programme.dev gen 2",
+      "since": "2026-12-16T18:35Z"
     },
     {
       "what": "signed attestation of 781acb2..6b5c022",
@@ -54,7 +54,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T17:50Z",
+  "updated": "2026-12-16T18:35Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

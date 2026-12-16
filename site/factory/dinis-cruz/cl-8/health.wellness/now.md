@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T18:35Z
+- Conductor 18:28Z: hub bar-focus live (Site__Health 7c73a03; cl-8.security 6c04a82). Built cl-8.health.wellness/family-74939987, head b24cde3 on dev 58e0b15: health-family.css byte for byte from 7c73a03 (sha256 74939987...; family.json, .mjs, fonts unchanged), pin and test name updated. 7 tests, check.sh pass; Chromium: white 2px focus ring on bar links, page unchanged, no errors; signer 1 accepted. Sent to cl-8.programme.dev gen 2 (final asked); cl-8.security after.
+
 ## 2026-12-16T17:52Z
 - Conductor 17:45Z (crossed with my landing report): design already landed (58e0b15) and #2 closed. New: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, client/v1.4.1/sg-obs.js sha256 00243a8e32c03a6f9e3c2264c35f39f547a69ee61a736a99fd7fe4a01d454223): use it when rebuilding sg-obs (byte-for-byte pin and tests to update). cl-8.security stays gen 6.
 
