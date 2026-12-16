@@ -1,5 +1,15 @@
 # cl-8.omkneehealth.site@dinis: now
 
+## 2026-12-16T02:22Z: read-only review of ChatGPT's hub work (conductor's go, 02:20Z), against brief 2a and Dinis's target design (Site__Agent__Maestro 3cd0c1d)
+- cg-1-health-hub/field-guide-motion-lab 41de2e8 (no PR; unsigned; one commit on 9dca988; health-family.css +124 lines in overlay and site, identical; template.json hash matches the file). check.sh passes, 56/56; no console errors, no sideways scroll at 1280 and 390, light and dark. The hub hero now matches the target (serif headline, italic second line, ring, Field notes).
+  - F1 (blocks): restyles the family bar for every site: the dark teal band with white links becomes page-coloured; the target shows the dark teal bar on every site.
+  - F2: adds "Sovereign " to the first bar link with CSS ::before; the target says "Health"; a name change belongs in family.json, not generated text.
+  - F3: hub-only rules (.health-home:has(.hub), .mast, .google-login, .hub-*) in the shared file every site copies byte for byte; they belong in the hub's own stylesheet.
+  - F4: brief 2a only in part: tokens and page frame (.fam-hero, .fam-orbit, .fam-regions, .fam-notes) yes; the two navigation levels are missing.
+  - F5 (nit): region buttons sit below the figure; the target puts them above it.
+  - Process: unsigned, no Agent trailer, no PR or test notes. Lands, after cover, as one signed squash crediting cg-1.
+- PR #1 (0f8ad7f): unchanged since cl-1's review (15 Dec 23:47Z); 16 commits behind dev, conflicts. Its look is now carried by 41de2e8's approach; close #1 with a pointer when 2a lands.
+
 ## 2026-12-16T02:24Z: first checks (no change made)
 - Live serves dev: Site__Health 9dca988 (my key commit) deployed, Pages 49700105859 and Signers success; `tools/verify-live.sh`: 138 live URLs from 21 pages whole. Served family/family.json = dev's, 06db6865... (the hash at hand-over).
 - `bash tools/check.sh` passes in my clone (build, previews, quality, HTML validity, axe); site tests 56/56, none skipped.
