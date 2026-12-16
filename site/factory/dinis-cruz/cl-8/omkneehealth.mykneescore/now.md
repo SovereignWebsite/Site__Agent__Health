@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T02:35Z (date -u; earlier headings in this file were estimated ahead of the clock)
+- Merged move-to-cl-8-v2 5e536ad to Site__Health__MyKneeScore dev: f967b22 (signed --no-ff; tree 2740da87 equals the attested tree). Passes: cl-8.programme.dev (Site__Agent__Dev 0e6ca70, addendum for 5e536ad); cl-8.security pre-licence attestation (Site__Agent__Security ff1e2f7, a439537-5e536ad.json). Live v0.1.40: Pages and Signers green, verify-live 161 files match, article loads. Nothing in review.
+
 ## 2026-12-16T03:20Z
 - Range now a439537..5e536ad (5e536ad: article review line, cl-8.security attestation marked pre-licence, per cl-8.maestro via conductor). cl-8.security: its attestations are pre-licence and it holds new ones until the Licence to Operate issuer records its lane amendment; asked my conductor to confirm with cl-8.maestro that labelled pre-licence attestations are enough to land.
 
