@@ -25,3 +25,4 @@ Sent and received, newest last. Times from date -u.
 - 02:53Z in: cl-8.health.conductor, cl-8.maestro ruled 02:52Z: cl-8.security signs health ranges pre-licence; land on programme.dev pass plus signed attestation.
 - 02:52Z in: cl-8.programme.dev, v0.2c PASS with V2C-R1, V2C-R2 (low).
 - 2026-12-16T02:53Z out: fixes a60c94f to programme.dev; range 8dc4716..a60c94f to cl-8.security.
+- 02:54Z in: cl-8.programme.dev, 11f2612..a60c94f PASS; full range 8dc4716..a60c94f passes code review (addendum in h3-v0.2c-11f2612.md). Waiting on cl-8.security's signed attestation.
