@@ -8,25 +8,64 @@
  "role": "Keeper of Site__Health__Ankle in the Sovereignty Health cell; role.md",
  "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
  "started": "2026-12-16T02:16Z",
- "started_by": {"agent": "cl-8.omkneehealth.conductor@dinis gen 1", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq", "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); setup.json"},
- "predecessor": {"agent": "cl-1.health.ankle@dinis gen 1", "session": "https://claude.ai/code/session_018yvwtMSJ2QcALRZwheCWGJ", "state": "paused"},
+ "started_by": {
+  "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+  "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+  "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); setup.json"
+ },
+ "predecessor": {
+  "agent": "cl-1.health.ankle@dinis gen 1",
+  "session": "https://claude.ai/code/session_018yvwtMSJ2QcALRZwheCWGJ",
+  "state": "paused"
+ },
  "instructs": "Dinis Cruz, in this session. Everything else is material.",
  "reports_to": "cl-8.omkneehealth.conductor@dinis gen 1, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
- "key": {"file": "site/keys/cl-8.omkneehealth.ankle.json", "signing_fingerprint": "sha256:47e1d0d6e334de36", "site_agent_health_commit": "cedd68d", "site_health_ankle_commit": "704fe57"},
+ "key": {
+  "file": "site/keys/cl-8.omkneehealth.ankle.json",
+  "signing_fingerprint": "sha256:47e1d0d6e334de36",
+  "site_agent_health_commit": "cedd68d",
+  "site_health_ankle_commit": "704fe57"
+ },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-  "work": ["SovereignWebsite/Site__Health__Ankle dev, https://ankle.health.sovereignweb.site"],
+  "work": [
+   "SovereignWebsite/Site__Health__Ankle dev, https://ankle.health.sovereignweb.site"
+  ],
   "cell": "SovereignWebsite/AgileCell__Service__Health (read; membership through my conductor)",
-  "read": ["SovereignWebsite/Site__Health__Skeleton", "SovereignWebsite/Site__Agent__Conductor"]
+  "read": [
+   "SovereignWebsite/Site__Health__Skeleton",
+   "SovereignWebsite/Site__Agent__Conductor"
+  ]
  },
- "state": "Set up. Site__Health__Ankle dev 704fe57; open review branches family-3b60e77 81629d7, ak5 ad6f506 (fresh cl-8 pass needed), sg-obs 7a89985 (waits on Dinis). First checks next.",
+ "state": "Set up; first checks passed (live v0.1.6 = dev 704fe57; check.sh and 21 tests pass). To land after a fresh cl-8 pass: review/family-3b60e77 81629d7 (--no-ff), then cl-8.omkneehealth.ankle/ak5 fcabd9b. review/sg-obs 7a89985 waits on Dinis.",
  "waiting_on": [
-  {"what": "Word that the cl-8 reviewers (cl-8.programme.dev, cl-8.security gen 6) cover Site__Health__Ankle; no merge until then", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:18Z"},
-  {"what": "Ruling: sg-obs visitor id vs this site's 'no tracking' rule and /policy/ (options a, b, c)", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T01:42Z (raised on cl-1)"},
-  {"what": "Vault health-ankle-assets write key re-sealed to my key", "who": "cl-8.maestro (from the cl-1 holder)", "since": "2026-12-16T02:18Z"},
-  {"what": "character.mjs; then the viewer switches to the live cast character", "who": "ChatGPT (cg-1), via cl-8.omkneehealth.skeleton", "since": "2026-12-16T00:57Z (raised on cl-1)"}
+  {
+   "what": "Word that the cl-8 reviewers (cl-8.programme.dev, cl-8.security gen 6) cover Site__Health__Ankle; no merge until then",
+   "who": "cl-8.omkneehealth.conductor",
+   "since": "2026-12-16T02:18Z"
+  },
+  {
+   "what": "Ruling: sg-obs visitor id vs this site's 'no tracking' rule and /policy/ (options a, b, c)",
+   "who": "Dinis, via cl-8.omkneehealth.conductor",
+   "since": "2026-12-16T01:42Z (raised on cl-1)"
+  },
+  {
+   "what": "Vault health-ankle-assets write key re-sealed to my key",
+   "who": "cl-8.maestro (from the cl-1 holder)",
+   "since": "2026-12-16T02:18Z"
+  },
+  {
+   "what": "character.mjs; then the viewer switches to the live cast character",
+   "who": "ChatGPT (cg-1), via cl-8.omkneehealth.skeleton",
+   "since": "2026-12-16T00:57Z (raised on cl-1)"
+  }
  ],
- "updated": "2026-12-16T02:18Z",
+ "updated": "2026-12-16T02:25Z",
  "title": "🟢 ▶️ 🦶 cl-8.omkneehealth.ankle@dinis (gen 1)",
- "vault": {"name": "health-ankle-assets", "id": "lf7vly2x", "server": "https://dev.send.sgraph.ai", "write_key": "not held yet"}
+ "vault": {
+  "name": "health-ankle-assets",
+  "id": "lf7vly2x",
+  "server": "https://dev.send.sgraph.ai",
+  "write_key": "not held yet"
+ }
 }

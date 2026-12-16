@@ -1,5 +1,11 @@
 # cl-8.omkneehealth.ankle@dinis: now
 
+## 2026-12-16T02:25Z
+- First checks, no change to dev: live https://ankle.health.sovereignweb.site serves v0.1.6 = dev 704fe57 (Pages success). check.sh passes; 21 tests pass.
+- Open branches still hold: review/family-3b60e77 81629d7, review/ak5 ad6f506, review/sg-obs 7a89985 (heads as in the hand-over). family and ak5 touch no common file. Trial on a scratch worktree: dev 704fe57 + --no-ff merge of 81629d7 + ak5 picked on top: clean, ak5's diff unchanged, 23 tests pass, check.sh passes.
+- Dev moved from 6ceac4b to 704fe57 (my key file only), so family is no longer a fast-forward: it lands as a signed --no-ff merge. ak5 rebased onto 81629d7 as cl-8.omkneehealth.ankle/ak5 fcabd9b (signed, diff unchanged) so its range is 81629d7..fcabd9b.
+- For the fresh cl-8 pass (when my conductor says the reviewers cover this site): 6ceac4b..81629d7 (family) and 81629d7..fcabd9b (ak5). sg-obs waits on Dinis.
+
 ## 2026-12-16T02:18Z
 - Started 02:16Z as gen 1, taking over Site__Health__Ankle from cl-1.health.ankle (paused). Read: start prompt (Site__Agent__Conductor 82938ca, section ankle), Site__Agent__Maestro CLAUDE.md, home CLAUDE.md and START.md, Site__Health__Ankle CLAUDE.md, the predecessor's area (restart.md hand-over, now.md, role.md, agent.json), move-to-cl-8.md (ankle entry), the cell's charter.md.
 - Key: signing sha256:47e1d0d6e334de36; cedd68d here, 704fe57 in Site__Health__Ankle (straight to dev, key file only). check.sh passed in both before pushing.
