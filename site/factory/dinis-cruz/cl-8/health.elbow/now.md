@@ -1,5 +1,8 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T20:10Z: PR #4 ported
+- Hub #4 landed (Site__Health 924e835; family.json 85464596...). Site__Health__Elbow cl-8.health.elbow/two-level-nav: 8cff04c PR #4 squashed; 52f21b9 fixes (family.json from 924e835; build_local.py reads the elbow menu from family.json, snapshot removed; local-nav test; licence wording without product names; ED-R3 and EV-N1 closed; Note-EL-5). check.sh, 57/57, signer check pass. Sent to cl-8.programme.dev gen 2.
+
 ## 2026-12-16T19:35Z
 - Skeleton answered: C = cast frame (v_cast = C v_os, C = [[0,0,-1],[0,1,0],[1,0,0]]); pro_sup_r − 90 checked by me against elbow-right.json (Holzbaur, rest −85.3) and pose.mjs. Added to Note-EL-3 (Site__Health__Elbow 10fed7f).
 - v0.3 brief for ChatGPT: Note-EL-4 (a20e61f), on the conductor's yes: v0.2b no-ball files (all columns), baseline angles only, v0.2c direction only; data by Simulation commit and sha256.

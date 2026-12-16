@@ -37,8 +37,13 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "live v0.1.13 (5311664). Briefs to ChatGPT: Note-EL-3 (PR #3 revision, with Skeleton's C, 10fed7f), Note-EL-4 (v0.3, a20e61f). PR #4 after the hub's #4. Idle until a PR or notice.",
+  "state": "PR #4 ported (two-level-nav 52f21b9), in code review; PR #3 and v0.3 wait on ChatGPT",
   "waiting_on": [
+    {
+      "what": "Code review of cl-8.health.elbow/two-level-nav a20e61f..52f21b9 (ChatGPT PR #4 ported); then cl-8.security marked final",
+      "who": "cl-8.programme.dev gen 2, then cl-8.security",
+      "since": "2026-12-16T20:10Z"
+    },
     {
       "what": "Revision of ChatGPT PR #3 per Note-EL-3 (8446c76)",
       "who": "cg-1 (ChatGPT)",
@@ -48,11 +53,6 @@
       "what": "ChatGPT's v0.3 PR per Note-EL-4 (a20e61f)",
       "who": "cg-1 (ChatGPT)",
       "since": "2026-12-16T19:30Z"
-    },
-    {
-      "what": "Hub's PR #4 landing, before porting Elbow PR #4",
-      "who": "cl-8.health.site",
-      "since": "2026-12-16T19:00Z"
     },
     {
       "what": "Vault write key for health-elbow-assets resealed to site/keys/cl-8.health.elbow.json",
@@ -66,7 +66,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T19:35Z",
+  "updated": "2026-12-16T20:10Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",
