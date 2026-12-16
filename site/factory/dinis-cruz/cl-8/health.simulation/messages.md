@@ -32,3 +32,6 @@ Sent and received, newest last. Times from date -u.
 - 15:44Z in: cl-8.health.conductor, PR #3 waiting; where is the v0.2c attestation.
 - 15:45Z out: cl-8.security, v0.2c attestation status?
 - 2026-12-16T15:46Z out: design-2a 8dc4716..4a04783 to cl-8.programme.dev; status to conductor.
+- 15:45Z in: cl-8.security, v0.2c scan lost earlier (six at once, session paused); restarted, running now, attestation expected within the hour.
+- 15:46Z in: cl-8.programme.dev, design-2a 8dc4716..4a04783 received, review in progress.
+- Note: my 15:46Z message to the conductor was headed 15:58Z by mistake (not from date -u).
