@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T03:05Z: 🔴 blocked (my mistake)
+- PL-R1 passed both (cl-8.programme.dev PASS; cl-8.security signed attestation Site__Agent__Security 39dc094, tree fdb3ca90 and signature verified by me) and was merged to Site__Health__Platform dev as a92544f. Signers and Pages then FAILED: the signer check reads site/keys/ as of each commit's first parent, and I based pl-r1 on 036464f, before my key reached dev, so cb4d6b9 is refused. Live is unharmed (still 0ddf686; checked /proof/). Every later deploy is refused while cb4d6b9 is in range.
+- Clearing needs someone else: (1) infra adds Site__Health__Platform cb4d6b954379bc71429354cc12c7b0af39da575e to SovereignWebsite__IaC org/signer-overrides.json (recommended); (2) my key in IaC team/keys.json; or (3) Dinis's word to reset dev to 0ddf686 and re-land. Told my conductor. No push to Platform dev until cleared.
+- Lessons: start every review branch from current dev; verify-live checks the live site against its own manifest, so also confirm the live commit (Pages run success) before calling a release live.
+
 ## 2026-12-16T02:56Z
 - LANDED: Site__Health__Platform dev 0ddf686, signed --no-ff merge of pr1-studio 072870b..036464f (ChatGPT PR #1 port). Code review cl-8.programme.dev PASS (Site__Agent__Dev record pr1-studio-036464f.md); Semgrep cl-8.security gen 6 signed attestation PASS, pre-licence (Site__Agent__Security 4355741; tree 68a25ebc matches 036464f; signature Good, namespace semgrep-attestation, key site/keys/cl-8.security-6.json). cl-8.maestro ruled 02:52Z (via my conductor) that pre-licence signatures land. Pages run success; verify-live: 35 files match the build. Conductor told; PR #1 to close with a pointer to 0ddf686.
 - In review: cl-8.health.platform/pl-r1 036464f..cb4d6b9 (PL-R1), sent to both reviewers.

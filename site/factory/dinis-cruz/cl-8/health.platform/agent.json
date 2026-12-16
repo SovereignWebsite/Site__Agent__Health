@@ -31,12 +31,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (read)"
   },
-  "state": "live at Site__Health__Platform dev 0ddf686; PL-R1 in review",
+  "state": "blocked: dev a92544f not deployable (signer refusal of cb4d6b9); live still 0ddf686",
   "waiting_on": [
     {
-      "what": "review of cl-8.health.platform/pl-r1 036464f..cb4d6b9",
-      "who": "cl-8.programme.dev and cl-8.security",
-      "since": "2026-12-16T02:56Z"
+      "what": "signer refusal of Site__Health__Platform cb4d6b9 (blocks every deploy): infra override in IaC org/signer-overrides.json, or Dinis's word to reset dev",
+      "who": "infra, via cl-8.health.conductor",
+      "since": "2026-12-16T03:05Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -49,6 +49,6 @@
       "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:56Z",
+  "updated": "2026-12-16T03:05Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }
