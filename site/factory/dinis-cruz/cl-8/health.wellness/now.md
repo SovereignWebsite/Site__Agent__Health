@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:00Z
+- cl-8.programme.dev reviewed 5b338ad..e9381ca (Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health__Wellness/check-up-e9381ca.md): sync reproducible byte for byte, CSP and config good; WC-R1 to fix before merge (privacy said nothing is saved without sign-in; the timeline, layout and appearance are kept). Low: WC-R2 README, WC-R4 sync path check, WC-R5 Google CSP on pages without sign-in.
+- Fixed WC-R1 (reviewer's sentence) and WC-R2 in b3b9e32 on review/check-up, site/ rebuilt by the sync at 329ab10; 54 tests and check.sh pass. Sent e9381ca..b3b9e32 to cl-8.programme.dev and 5b338ad..b3b9e32 to cl-8.security. WC-R4 and WC-R5 for a later branch. Told the conductor that Site__Health 4430a7c has the same sentence (for cl-8.health.site).
+
 ## 2026-12-16T02:53Z
 - Conductor: cl-8.maestro ruled 02:52Z that Dinis's 02:46Z cover stands; cl-8.security signs health ranges pre-licence. review/check-up still lands only after both pass AND Dinis has run docs/test-signin.md (the conductor tells me when).
 

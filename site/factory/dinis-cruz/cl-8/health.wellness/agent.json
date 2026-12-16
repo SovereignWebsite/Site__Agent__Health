@@ -31,12 +31,12 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "set up; first checks green. review/check-up e9381ca (5b338ad..e9381ca) sent to cl-8.programme.dev and cl-8.security at 02:48Z; it lands only after both pass and Dinis's sign-in test. review/sg-obs a869cf4 held for the tracking decision",
+  "state": "review/check-up at b3b9e32 (WC-R1, WC-R2 fixed) with cl-8.programme.dev and cl-8.security; lands after both pass and Dinis's sign-in test. review/sg-obs a869cf4 held for the tracking decision. Later: WC-R4, WC-R5",
   "waiting_on": [
     {
-      "what": "code review and scan of review/check-up 5b338ad..e9381ca",
+      "what": "code review of e9381ca..b3b9e32 and signed attestation of 5b338ad..b3b9e32",
       "who": "cl-8.programme.dev, cl-8.security",
-      "since": "2026-12-16T02:48Z"
+      "since": "2026-12-16T03:00Z"
     },
     {
       "what": "the sign-in test (docs/test-signin.md on review/check-up) before review/check-up e9381ca lands",
@@ -54,7 +54,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T02:48Z",
+  "updated": "2026-12-16T03:00Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }
