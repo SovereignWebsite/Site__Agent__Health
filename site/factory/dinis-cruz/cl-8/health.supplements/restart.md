@@ -17,7 +17,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 - Visit counting: not on here. If it is ever turned on, use Dinis's wording (17:25Z via cl-8.health.conductor, "use the proposed abp.json wording on every site") in abp.json, quality.mjs and CLAUDE.md in the same branch: "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)".
 
-- 20:40Z: nav-followup 164d0c5..8605661 (SN-R2, SN-R1) at cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); then cl-8.security; then merge, verify-live, tell the conductor.
+- 20:40Z: nav-followup 164d0c5..8605661 (SN-R2, SN-R1) code review FINAL pass (Site__Agent__Dev 6aa3abb); at cl-8.security; then merge, verify-live, tell the conductor.
+
+- Commit trailers: only `Agent:` and `Claude-Session:`. No Co-Authored-By line naming a model (no model names in pushed files; cl-8.programme.dev gen 3 note, 20:22Z).
 
 ## After every compaction
 1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD and rebuild status commits on it; check for conflict markers before pushing).
