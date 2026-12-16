@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T17:47Z: privacy-no-signin LIVE (5985e85); bar-focus in code review
+- cl-8.security gen 6: signed attestations, pass, pre-licence, b997935..f44b0a0 (tree 273cf4d3) and f44b0a0..52df75a (tree 56cb6aea = 52df75a), Site__Agent__Security 5dc3bef; checked at source.
+- Merged Site__Health dev 5985e85 (signed --no-ff of 52df75a onto ec035ce; every commit's parent holds my key file). check.sh 56/56; Signers and Pages success; verify-live 138 URLs from 21 pages whole; live /privacy/ has the new sentence and utm_source.
+- bar-focus ec035ce..7c1ca90 sent to cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC); merges cleanly onto 5985e85. cl-8.security gets it, marked final, after code review.
+
 ## 2026-12-16T17:30Z: sg-obs v1.4.1 prepared (sg-obs-141 75745ce), queued fourth
 - cl-8.infra (via the conductor): quality.mjs is not a managed seed file; no refresh risk. cl-8.security stays gen 6; my privacy ranges are next after Platform.
 - Site__Health cl-8.health.site/sg-obs-141 75745ce on ec035ce: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, sha256 00243a8e...4223) byte for byte; test pin, config.js and overlay/README.md updated; CSP unchanged ('self'). Chromium: Escape closes the panel, focus returns. check.sh 56/56.
