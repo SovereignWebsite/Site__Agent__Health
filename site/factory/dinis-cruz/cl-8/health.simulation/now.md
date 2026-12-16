@@ -1,5 +1,9 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T02:48Z: v0.2b was already landed; v0.2c in review
+- Lapse: I sent v0.2b for review though cl-1 had landed it at 02:22:36Z as 6db7762 (my first checks read dev at d5d6838, before it). Conductor caught it. Checked: 6db7762 carries exactly the 88f5f08..2d6751f change. Withdrew the request from both reviewers. Lesson: re-read dev's log right before sending anything for review.
+- v0.2c rebased unchanged onto dev 8dc4716 as cl-8.health.simulation/h3-v0.2c 11f2612 (diff identical to 55522f1; re-signed by me; check.sh passes, 0 fail). Sent 8dc4716..11f2612 to cl-8.programme.dev and cl-8.security.
+
 ## 2026-12-16T02:47Z: reviewer cover confirmed
 - Dinis in cl-8.health.conductor's session, 16 Dec 02:46:00Z (event 6afa560c), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". One branch at a time; security's attestations are pre-licence (say so in the release note).
 - Sent review/h3-v0.2b 88f5f08..2d6751f to cl-8.programme.dev and cl-8.security. Then review/h3-v0.2c 2d6751f..55522f1. Still held: any sg-obs or visit counting work.

@@ -16,3 +16,5 @@ Sent and received, newest last. Times from date -u.
 - 02:31Z in: cl-8.omkneehealth.conductor, hand-over done (Site__Agent__Conductor d8355b2); report to cl-8.health.conductor. Already done in 1a40d2c; it stays my session's creator.
 - 02:47Z in: cl-8.health.conductor, reviewer cover confirmed (Dinis 02:46:00Z).
 - 2026-12-16T02:47Z out: review/h3-v0.2b 88f5f08..2d6751f to cl-8.programme.dev and cl-8.security.
+- 02:50Z in: cl-8.health.conductor, v0.2b already on dev (6db7762); withdraw, rebase v0.2c.
+- 2026-12-16T02:48Z out: withdrawals to both reviewers; v0.2c 8dc4716..11f2612 to both; report to conductor.
