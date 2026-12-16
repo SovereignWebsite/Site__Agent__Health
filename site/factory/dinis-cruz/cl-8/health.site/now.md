@@ -1,5 +1,11 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T20:18Z: no-tracking-words-2 LIVE (0d8fee6); cut-over branch attested and held
+- cl-8.security gen 6, Site__Agent__Security f83aef7: 924e835..f7c3929 (tree d3f39423) and 924e835..60eaf7b (tree d2f82ecc; names family.json c464d249... and health-family.css cacf305f...); checked at source.
+- Merged Site__Health dev 0d8fee6 (signed --no-ff of f7c3929). check.sh 59/59; Signers and Pages success; verify-live 138 URLs whole; live check-up heading and llms.txt reworded. HA-R1, HA-R2 closed.
+- Cut-over branch: attested, merges cleanly onto 0d8fee6, HELD; Wellness told it may take the two files from 60eaf7b on the conductor's go.
+- Open: PR #3 videos (Dinis), History question (Dinis), family name (Dinis).
+
 ## 2026-12-16T19:52Z: cut-over branch passed code review with CF-1; order changed
 - programme.dev gen 2: wellness-cutover-family 924e835..60eaf7b PASS, final (Site__Agent__Dev 8e904eb), CF-1: land WITH or JUST AFTER Wellness's check-up-2; keepers must not copy it before. Sent to cl-8.security (final).
 - New order proposed to Wellness and the conductor: Wellness copies family.json and health-family.css from 60eaf7b into check-up-2, lands on the conductor's go, tells me; then I land the hub at once and confirm served hashes; only then do keepers get them.
