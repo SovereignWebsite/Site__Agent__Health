@@ -1,5 +1,11 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T18:13Z
+- cl-8.security attested identity, sg-obs and abp-counting (Site__Agent__Security b93fd1e, pre-licence).
+- LANDED identity: Site__Health__Skeleton dev 2cd2e44 (signed --no-ff of 6c7c16f..6ca16a6; tree equals reviewed). Signers and Pages green.
+- LANDED visit counting: dev d0d2129 (signed --no-ff of abp-counting ac44868, which includes sg-obs 6c7c16f..a877445; merged, not rebased, onto 2cd2e44 without conflicts; tests 50 of 50; local signer check). Pages failed first on the runner's browser install (packages.microsoft.com 403); re-run passed. Live checked: sg-obs.js, config.js, abp.json, guide.css match dev; mark and panel on / and /experiments/cast/; notes go to vault p5qclnmi (intercepted in my check); no errors. Counting is on; nobody on cl-8 drains p5qclnmi yet.
+- Next: follow-up branch with sg-obs v1.4.1 (f393b7a) and the hub's family files when announced.
+
 ## 2026-12-16T17:28Z
 - Conductor 17:45Z: cl-8.security stays gen 6; identity queued after Platform, the hub privacy, Elbow and Shoulder designs. sg-obs client v1.4.1 merged (Site__Template__Observability f393b7a, client/v1.4.1/sg-obs.js sha256 00243a8e...; Escape closes the panel, focus returns): take it as a follow-up after sg-obs and abp-counting land.
 

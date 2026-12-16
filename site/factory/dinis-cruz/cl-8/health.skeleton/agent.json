@@ -38,25 +38,15 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "identity and sg-obs in review",
+  "state": "live at dev d0d2129 (walking reveal, identity, visit counting); next: sg-obs v1.4.1 and family files follow-up",
   "waiting_on": [
     {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
       "who": "cl-1.maestro, then cl-8.maestro",
       "since": "2026-12-16T02:17Z"
-    },
-    {
-      "what": "cl-8.security attestations of sg-obs 6c7c16f..a877445 and abp-counting a877445..ac44868 (both final in code review)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T03:21Z"
-    },
-    {
-      "what": "cl-8.security attestation of identity 6c7c16f..6ca16a6 (programme.dev final)",
-      "who": "cl-8.security",
-      "since": "2026-12-16T15:47Z"
     }
   ],
-  "updated": "2026-12-16T17:27Z",
+  "updated": "2026-12-16T18:13Z",
   "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }
