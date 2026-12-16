@@ -3,6 +3,10 @@
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
+## 2026-12-16T20:22Z
+- LANDED cg-1 PR #4 (local navigation): dev 4ed2882 (signed --no-ff of a02ad3a; programme.dev gen 2 FINAL 2a2b122, 70dc252; cl-8.security signed f83aef7, pre-licence; tree = attested 19669298). Live. PR #4 closed with a pointer comment. No open PRs on Site__Health__Ankle.
+- Queue empty. Waiting only on: the hub's next family-file change (the CSS comment naming a product), the vault write key re-seal, character.mjs (cg-1 via cl-8.health.skeleton).
+
 ## 2026-12-16T20:10Z
 - local-nav: programme.dev gen 2 FINAL af7f2fe..a02ad3a (AK-R2: header padding 3.5rem under 1100px; measured 0px overlap at 1099/960/850/390/320). Sent to cl-8.security.
 - Code review moves to cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr.
