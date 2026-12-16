@@ -33,7 +33,7 @@
   "waiting_on": [
     {
       "what": "code review of field-guide 2ae0f4d..76aebff, then cl-8.security scan and attestation",
-      "who": "cl-8.programme.dev, then cl-8.security",
+      "who": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), then cl-8.security",
       "since": "2026-12-16T16:10Z"
     },
     {
