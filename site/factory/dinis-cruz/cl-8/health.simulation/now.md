@@ -1,5 +1,8 @@
 # cl-8.health.simulation@dinis: now
 
+## 2026-12-16T18:27Z: bar focus follow-up in review
+- Hub bar focus live (Site__Health 7c73a03; cl-8.security 6c04a82). cl-8.health.simulation/family-bar-focus 30b1cf7 on dev c4d7dab: health-family.css 74939987..., SM-N1 (pin comment), SM-N2 (FR-1 test strips :has/:not; four breaks fail). check.sh, signer check, Chromium (white 2px ring on bar links) fine. Sent to cl-8.programme.dev gen 2; security after its final.
+
 ## 2026-12-16T18:06Z: family-ec035ce landed; nothing in review
 - cl-8.security signed attestation, pass, pre-licence, ca58827..4858df4, tree 3413fa90 (Site__Agent__Security b93fd1e). Landed as dev c4d7dab (tree = attested tree). CI all success; live v0.1.19 · c4d7dab; live health-family.css 7317dc5a...; pulse.svg 404.
 - Next: when the hub lands bar focus (health-family.css 74939987...), a one-file follow-up with SM-N1 (pin comment) and SM-N2 (tighten the FR-1 test). Other open items: visit counting (sg-obs, new abp wording then), SIM-7, SIM-8, v0.2c follow-ups, H2 Tier B; Dinis: four licences, Seth model.

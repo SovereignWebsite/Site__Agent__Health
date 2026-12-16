@@ -52,3 +52,5 @@ Sent and received, newest last. Times from date -u.
 - 17:32Z out: family-ec035ce ca58827..4858df4 to cl-8.security, final.
 - 18:03Z in: cl-8.security, signed attestation family-ec035ce (b93fd1e).
 - 2026-12-16T18:06Z out: family-ec035ce landed c4d7dab, to conductor.
+- 18:26Z in: cl-8.health.conductor, hub bar focus live (7c73a03); do the one-file follow-up.
+- 2026-12-16T18:27Z out: family-bar-focus c4d7dab..30b1cf7 to cl-8.programme.dev gen 2.
