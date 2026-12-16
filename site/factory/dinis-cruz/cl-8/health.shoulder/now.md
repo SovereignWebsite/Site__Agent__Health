@@ -1,5 +1,8 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T19:05Z
+- Conductor: cg-1 PR #3 (two-level navigation) on Shoulder; port after the family files and after the hub's PR #4 lands. Read it: six pages get a local nav and the clinic link, plus local-nav.css and tools/build_local.py with local-menu.json. To fix on port: the licence source naming a product, the docstring copied from Supplements, and the menu taken from the landed hub. Family files still with cl-8.security.
+
 ## 2026-12-16T18:43Z
 - cl-8.security: counting 6511a75..6137040 signed PASS, pre-licence (99b3ef9). Landed as signed --no-ff 92d6c37 (tree 958e47f9 matches); signers and build success; live v0.1.10, sg-obs.js hash matches. Conductor told.
 - Family files rebased onto 92d6c37 (family-bar-focus-2, 33637e6; same diff as the reviewed fcba520); sent to cl-8.security final.
