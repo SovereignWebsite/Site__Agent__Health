@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.skeleton@dinis: now
 
+## 2026-12-16T02:23Z
+- Conductor (02:18Z to 02:21Z): the look to keep is Dinis's two images (Site__Agent__Maestro 3cd0c1d, media/health-design-2026-12-16/); reviewers for Skeleton not yet confirmed (asked of Dinis); vault re-seal asked of cl-8.maestro; close #11 only if its content is on dev; port #13 myself.
+- PR #11 not closed: its 21 files under docs/hub-platform/ are not on dev (7774dda is only Note-HS-6). It is a hub and platform prototype (docs, not served); told the conductor.
+- PR #13 ported: review branch cl-8.omkneehealth.skeleton/cast-walk fc20534 on dev 4cbf751 (8 files: /experiments/cast/, home hero, surface.css, mode.mjs, docs/family-review/, Note-HS-8). Dev's cast files kept; font-src 'self' added; header padding fixed (the Sovereign Website menu overlapped "Use with your AI"); Platform link to the live address. check.sh passes, tests 34 of 34, Chromium smoke light and dark with no errors. Not sent for review: waits on reviewer cover.
+
 ## 2026-12-16T02:20Z
 - PR #13 read-only review (3f853d9, base e55d0e9, before the family roll-out): conflicts with dev in docs/cast.md, site/cast/cast.json, humerus v1 LICENCES.json and tests/cast.test.mjs. humerus-right.json and landmarks.json match dev byte for byte; its LICENCES.json drops the landmarks-shoulder.json entry (keep dev's). New /experiments/cast/ page: CSP has no font-src 'self' (brief rule 3; the family bar needs it), and the branch predates the family bar. walk.mjs uses three r180 and same-origin fetch only. Its own tests pass (cast 12, csp 11). Verdict: not landable as is; needs a rebase on dev 4cbf751 with the family bar and font-src, or a keeper port. Not posted on GitHub; to my conductor.
 

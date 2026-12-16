@@ -37,7 +37,7 @@
     "id": "pnukntt7",
     "write_key": "not held yet; comes re-sealed from cl-8.maestro"
   },
-  "state": "set up; first checks passed (live serves dev 4cbf751); waiting on reviewer cover and the vault key",
+  "state": "review branch cast-walk fc20534 (port of PR #13) pushed; waiting on reviewer cover",
   "waiting_on": [
     {
       "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
@@ -55,6 +55,6 @@
       "since": "2026-12-16T02:17Z"
     }
   ],
-  "updated": "2026-12-16T02:19Z",
+  "updated": "2026-12-16T02:23Z",
   "title": "🟢 ▶️ 💀 cl-8.omkneehealth.skeleton@dinis (gen 1)"
 }
