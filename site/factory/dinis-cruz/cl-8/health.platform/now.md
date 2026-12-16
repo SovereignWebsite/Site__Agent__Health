@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T20:18Z
+- LANDED PR #3 port: Site__Health__Platform dev 98762e1 (signed --no-ff of two-level-nav 91f612c..3fe291b; tree identical to the attested 698af3b3). Code review final PASS (8e904eb); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security f83aef7; signature verified). Signers and Pages success; live serves the local menu and family.json 85464596...; verify-live 42 files. PR #3 closed with a pointer. Conductor told.
+- With cl-8.security: pn-r1 3fe291b..a06c623 (code review final, fcfae0c). Code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr) for new ranges.
+
 ## 2026-12-16T19:53Z
 - PR #3 port: cl-8.health.platform/two-level-nav 91f612c..3fe291b (2ff5282 squash, credited; 3fe291b family.json from Site__Health 924e835 (85464596...), menu read from Platform's family.json entry, snapshot removed, licence wording, tests/local-menu.test.mjs, docs/to-cg-1.md). Code review final PASS (Site__Agent__Dev 8e904eb); with cl-8.security, head held.
 - Follow-up cl-8.health.platform/pn-r1 3fe291b..a06c623 (PN-R1 order tested, PN-R2 Home visible on "/", More focus ring): sent to cl-8.programme.dev; to cl-8.security after the main range lands.

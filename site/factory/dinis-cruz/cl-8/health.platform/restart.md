@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T20:18Z: LIVE 98762e1 (PR #3 port; PR #3 closed). With cl-8.security: pn-r1 3fe291b..a06c623; then land. Code review: cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr. The blocks below are older.
 - 2026-12-16T19:53Z: LIVE 91f612c. In review: two-level-nav 91f612c..3fe291b (PR #3 port; code review passed; with security, head held), then pn-r1 3fe291b..a06c623 (follow-ups). Then close PR #3 with a pointer. The blocks below are older.
 - 2026-12-16T19:17Z: LIVE 91f612c (visit counting on, sg-obs v1.4.1, vault opsodmk8). Next: PR #3 port (navigation) on current dev with the landed hub #4 menu; land only after the hub's #4. The blocks below are older.
 - 2026-12-16T18:55Z: LIVE 9f7d7fd (family files 7c73a03). In review: sg-obs-2 82ad681..656a973 (counting): programme.dev, then security on the same head; then land, report. The blocks below are older.
