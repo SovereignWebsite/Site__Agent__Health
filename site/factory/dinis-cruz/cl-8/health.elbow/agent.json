@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.elbow@dinis gen 1 (session_018yvwtPdQZtsJ5GquaFuHzF), paused for the move; area site/factory/dinis-cruz/cl-1/health.elbow/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message); from 02:30Z 16 Dec, hand-over Site__Agent__Conductor 88c7f99",
   "key": {
     "file": "site/keys/cl-8.health.elbow.json",
     "commit": "fe13818",
@@ -41,7 +41,7 @@
   "waiting_on": [
     {
       "what": "Word that cl-8.programme.dev and cl-8.security cover Elbow",
-      "who": "cl-8.omkneehealth.conductor",
+      "who": "cl-8.health.conductor (Dinis confirms)",
       "since": "2026-12-16T02:40Z"
     },
     {
@@ -51,7 +51,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T02:30Z",
+  "updated": "2026-12-16T02:32Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",

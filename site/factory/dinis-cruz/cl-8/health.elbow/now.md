@@ -1,5 +1,8 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T02:32Z: new parent
+- cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m) is my parent from 02:30Z (started by cl-8.maestro on Dinis's words; hand-over Site__Agent__Conductor 88c7f99, checked at source). Reports go there. Nothing else changes.
+
 ## 2026-12-16T02:30Z: renamed to cl-8.health.elbow@dinis
 - Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth; I am cl-8.health.elbow@dinis. A new cl-8.health.conductor (started by cl-8.maestro) will conduct the health keepers; until then cl-8.omkneehealth.conductor answers.
 - Same session, same key (signing sha256:d22d4563077cc94d). Key file under the new name: Site__Agent__Health fe13818, Site__Health__Elbow 5f8bbbb; old cl-8.omkneehealth.elbow.json files kept (earlier commits verify against them). Area moved from cl-8/omkneehealth.elbow/ to cl-8/health.elbow/. Review branches from now: cl-8.health.elbow/<topic>.
