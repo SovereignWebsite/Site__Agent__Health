@@ -35,13 +35,8 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Paused (2026-12-16T00:46Z) for new building; I review and merge ChatGPT PRs. Live: Site__Health dev 4430a7c (hub A1 to A3: hub first screen, site-wide Light/Dark, ten-site family). In flight: platform-links 5c5c395 (gen 8 pass, Semgrep pending). Next: PR #1's look into overlay/family/ (brief 2a), crediting cg-1.health.skeleton in the message body.",
+ "state": "Paused (2026-12-16T01:15Z) for new building; I review and merge ChatGPT PRs. Live: Site__Health dev 8a1ef2e (hub A1 to A3, ten-site family, footer platform links). Next: PR #1's look into overlay/family/ (brief 2a), crediting cg-1.health.skeleton in the message body.",
  "waiting_on": [
-  {
-   "what": "Semgrep on platform-links 3b60e77..5c5c395 (footer links to the platform); then merge on dev, verify-live",
-   "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
-   "since": "2026-12-16T00:46Z"
-  },
   {
    "what": "Dinis: delete the old remote branch cl-1-health-site/hub-a3 (superseded by hub-a3b; carries a person's name in 155b694); force-push was refused by my permission mode",
    "who": "Dinis Cruz",
@@ -60,5 +55,5 @@
  ],
  "updated": "2026-12-15T23:07Z",
  "title": "⏸️ 🩺 cl-1.health.site@dinis (gen 1)",
- "updated_at": "2026-12-16T00:46Z"
+ "updated_at": "2026-12-16T01:15Z"
 }

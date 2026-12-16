@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-16T01:15Z
+- Footer platform links LIVE: Site__Health dev 8a1ef2e (signed merge of 5c5c395; gen 8 pass; Semgrep Site__Platform__Semgrep 48afc9f, tree 9ab23b98 matches; Pages 49690702852; verify-live 138 URLs whole). Next: PR #1's look into overlay/family/ (brief 2a).
 ## 2026-12-16T00:46Z
 - Hub A3 LIVE: Site__Health dev 4430a7c (signed merge of 3b60e77; gen 8 c44a483, 94709c6; Semgrep case-studies/health-cell/Site__Health-hub-a3b-range-c8f11ac-3b60e77.json, tree 4aab9b30 matches; Pages 49686257788; verify-live 138 URLs whole; served family.json 06db6865...). Family hashes sent to the conductor for every keeper; Wellness given 4430a7c as its cut-over commit. Next: platform-links 5c5c395 (gen 8 pass) waits for Semgrep; then PR #1's look into the family files.
 ## 2026-12-15T23:59Z
