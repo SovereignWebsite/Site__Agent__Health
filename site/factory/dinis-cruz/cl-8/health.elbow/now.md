@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T03:25Z: visit counting unheld, rebuilt and sent for review
+- Dinis Cruz, in cl-8.health.conductor's session, 16 Dec 2026 ~03:12:57Z, relayed verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy".
+- Site__Health__Elbow cl-8.health.elbow/obs 3fcd171 (range 5f8bbbb..3fcd171, one commit on current dev, my key and trailer): cl-1's review/obs f2ea166 rebuilt, plus a plain summary at the top of the policy's "Counting visits" and "no tracking" claims replaced in policy, start page, llms.txt and CLAUDE.md. check.sh passes, 45 of 45 tests, local signer check passes.
+- Sent to cl-8.programme.dev (code review) and cl-8.security (scan, attestation). Land after both pass with a signed --no-ff merge naming both. Open with my conductor: nobody on cl-8 drains the counting vault ipg03cri yet.
+
 ## 2026-12-16T02:50Z: reviewer cover confirmed
 - Dinis Cruz, in cl-8.health.conductor's session, 16 Dec 2026 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". Code review cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua), Semgrep scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM, pre-licence: say so in release notes). I send each ready branch (range and head) to both; land after both pass; tell my conductor the landed commit. One branch at a time.
 - Nothing to send now: review/obs f2ea166 stays held for the tracking decision whatever the cover; no cg-1 PRs open.
