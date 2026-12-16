@@ -1,5 +1,10 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T00:47Z
+- Conductor 00:44Z: family roll-out, Semgrep attested at Site__Health 3b60e77; this is my step 1. Hub A3 has landed on Site__Health dev (4430a7c; A1 and A2 in df872ef); the cut-over commit still comes from cl-1.health.site.
+- Step 1 built: Site__Health__Wellness review/family d75b618. Six family files byte for byte, hashes checked against the conductor's list. The seed pages' inline styles moved to CSS files, taken from Shoulder's review/family-csp (passed by gen 8): the seed pages match Shoulder's apart from the name. Family CSP on every page (font-src 'self', connect-src adds dev.send.sgraph.ai). Home page: the family list, plus a line pointing to the hub's live /check-up/. tests/family.test.mjs: 4 pass; a changed CSP or family.json makes them fail. check.sh passes, accessibility included; the built pages have no inline code. Review asked of gen 8 (including whether to drop dev.send.sgraph.ai until sg-obs arrives); Semgrep asked for 5207172..d75b618.
+- Cost: context about 220k tokens; session about $5.70; no paid runs.
+
 ## 2026-12-16T00:20Z
 - Conductor 00:19Z: credit ChatGPT in the commit body ("From cg-1.health.skeleton@dinis PR #N"), no Co-authored-by trailer. Already my format (f36341d).
 - Site__Health__Wellness PR #1 (cg-1.health.skeleton, "Stage the Wellness look", aae3f85): overlay/files/assets/wellness.css and docs/proposals/wellness-style.md, unwired. Reviewed: CSS only, no URLs, text contrast 6.8:1 or more both themes, check.sh passes. Landed as signed squash 4fbd2d5; notes back in docs/to-cg-1.md 5207172 (headings Georgia and system-ui vs the family's DM Sans, to settle when wiring; decorative borders under 3:1). PR closed (no comment).
