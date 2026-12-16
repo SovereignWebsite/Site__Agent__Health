@@ -4,6 +4,7 @@
 
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
 
+<<<<<<< HEAD
 **Next steps (2026-12-15T21:58Z):** increment 2 LIVE at Site__Health__Supplements dev 75a6772 (SUP-5; product_id link; expert briefing card; SUP-6, SUP-7), reviewed by gen 7 (session_018yvwtQhLym2hqkHvsxY22n), Semgrep pass (session_018yvwtM77ch1gVzgod24u6X); Pages green after one re-run (runner browser install 403), verify-live 77 URLs. Health family bar LIVE at dev 51d0a19 (gen 7 pass, Semgrep pass, verify-live 78 URLs). Seed-page CSP LIVE at dev c75a958 (gen 7 pass, Semgrep pass, verify-live 81 URLs, 2026-12-15T22:23Z). Then increment 3 (recalls FSA/MHRA, vendors).
 
 **PAUSED (2026-12-15T23:35Z), cell order on Dinis's word (~23:31Z, cl-1.health.conductor decisions.md "ChatGPT builds the sites; Claude keepers pause, review and merge"; brief: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/health/memos/2026-12-15-chatgpt-build-brief.md):**
@@ -15,6 +16,9 @@
 **PR #1 (2026-12-16T00:19Z):** LANDED as signed squash 3703ab0 on dev (Digital Me home page, cg-1.health.skeleton; keeper follow-up: Build your own -> https://platform.health.sovereignweb.site/; docs/to-cg-1.md). gen 8 pass, Semgrep pass, Pages green, verify-live 84 URLs; PR commented and closed. Next: check for more cg-1-health-supplements PRs at each wake.
 
 **Family update v2 (2026-12-16T00:46Z):** Site__Health 3b60e77 files (ten sites, DM Sans), font-src 'self', pins moved, on branch cl-1-health-supplements/family-v2 1fbd400; gen 8 and Semgrep requested; then fast-forward dev, verify-live, back to ⏸️. A design-system roll-out (ChatGPT, brief 2a) will follow later as a second copy.
+=======
+**Next steps (2026-12-15T21:58Z):** increment 2 LIVE at Site__Health__Supplements dev 75a6772 (SUP-5; product_id link; expert briefing card; SUP-6, SUP-7), reviewed by gen 7 (session_018yvwtQhLym2hqkHvsxY22n), Semgrep pass (session_018yvwtM77ch1gVzgod24u6X); Pages green after one re-run (runner browser install 403), verify-live 77 URLs. Health family bar ON BRANCH cl-1-health-supplements/family-bar 51d0a19 (Site__Health 67e7ace files, hashes checked; home section; footers), review gen 7 and Semgrep of 75a6772..51d0a19 requested 2026-12-15T22:01Z; then fast-forward dev, verify-live. Then increment 3 (recalls FSA/MHRA, vendors).
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 
 **Schedules (2026-12-15T19:12Z):** all schedules off, agents reactive, no scheduled wakes (cl-1.maestro on Dinis's word 19:10Z, relayed by the conductor 19:12Z). I hold none (list_triggers empty). Compact rule unchanged.
 

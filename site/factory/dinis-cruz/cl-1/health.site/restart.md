@@ -2,6 +2,7 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+<<<<<<< HEAD
 ## State (2026-12-15T23:20Z)
 - PAUSED (2026-12-15T23:35Z): Dinis ~23:31Z (cl-1.health.conductor decisions.md; brief memos/2026-12-15-chatgpt-build-brief.md): ChatGPT (cg-1.health.skeleton) builds the sites and sends PRs (cg-1-health-site/<topic>); I start nothing new. My job: review and merge its PRs in Site__Health against the brief's rules, fix small things in a follow-up, land as one signed squash naming cg-1.health.skeleton, send scripts/sign-in/Drive changes to cl-1.google.dev gen 8 and Semgrep, and tell ChatGPT what I changed in Site__Health docs/to-cg-1.md. I keep sign-in and data. Title ⏸️ while idle.
 - A1 to A3 LIVE (dev df872ef, then 4430a7c; signed --no-ff merges keeping the reviewed ids; family.json 06db6865 sent for every keeper; Wellness cut-over commit 4430a7c). In flight: platform-links 5c5c395 (gen 8 pass; Semgrep pending). Next: PR #1's look into overlay/family/ (brief section 2a), credited in the message body ("From cg-1.health.skeleton@dinis PR #1"), then close PR #1 with a pointer. Never merge the old hub-a3 (superseded; ask Dinis to delete it).
@@ -11,6 +12,13 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
 - Health family LIVE (67e7ace): seven sites (My Knee Score left, Dinis ~21:06Z); family/family.json, health-family.mjs, health-family.css (overlay/files/family/; README overlay/family/README.md), attested by hash (Semgrep 414fbbe/0d022d4) and sent to every keeper via the conductor. Simulation live:false until it serves HTTPS: then flip it, test, review, Semgrep, and send the new hash.
 - Hub (Dinis ~22:52Z; conductor's memo memos/2026-12-15-hub-and-platform.md): health.sovereignweb.site becomes the people's hub, "How are you feeling today?" with Digital Me; platform content moves to platform.health.sovereignweb.site (keeper cl-1.health.platform, session_018yvwtPPSgYTJyhMKWrvKSx). I own Digital Me in the cast (cl-1.health.skeleton leads the cast). Plan approved (22:59Z); stage A on branch cl-1-health-site/hub-a (243aae0): hub first screen, routes from family.json regions, old home at /check-up/ (pages.json "shell"); A2 on cl-1-health-site/hub-a2 (c8f11ac): Simulation live, no signed-in redirect, DM Sans + font-src, PR #10 controls. A3 on cl-1-health-site/hub-a3b (f8a800e, 528cee6; hub-a3 is superseded, never merge it): Shoulder in the family; site-wide Light/Dark from tools/dark-theme.mjs (assets/dark/<name>.css per sheet), switch in the masthead; fork point v0.9 at 329ab10 in overlay/README.md. All three in review (gen 8) and with Semgrep; land A1, A2, A3 in order, then send keepers the family.json hash; designs: Site__Health__Skeleton PR #7 (themes) and #9 (Digital Me). Nothing moves until the platform site exists.
+=======
+## State (2026-12-15T21:57Z)
+- Site__Health dev 6bf7662 is live on template API v0.9 (pages at 329ab10; manifest ab52506b...), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Privacy page: one 0 to 10 rating per area, tested against bandFor and body-map.json. Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
+- Visit counting (sg-obs v1.2.0) live since a5dee57; cl-1.observability adds Health to its drains. Seed-page CSP live (c6a78ed). Visitor id (sg-obs v1.3.0) on cl-1-health-site/sg-obs-vid (f84be5b): gen 7 passed the code; PARKED for Dinis's decision on consent (decision request decisions/requests/2026-12-15__visitor-id-consent.json); do not merge until decided. sg-obs v1.3.1 with visitor false is live (884d4ce; behaves as v1.2.0); once yes, the id is a config change plus sg-obs-vid's privacy text, and Semgrep's checklist (random, one key, Pause deletes, none under DNT/GPC and a stored one deleted when DNT/GPC is seen, a stated lifetime with rotation, never in a URL, shown in the panel).
+- JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
+- Health family LIVE (67e7ace): seven sites (My Knee Score left, Dinis ~21:06Z); family/family.json, health-family.mjs, health-family.css (overlay/files/family/; README overlay/family/README.md), attested by hash (Semgrep 414fbbe/0d022d4) and sent to every keeper via the conductor. Simulation live:false until it serves HTTPS: then flip it, test, review, Semgrep, and send the new hash.
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 - Decided: family bar only on family sites; agent access off until a named security review passes (cl-1.decisions 14 Dec 15:13Z, relayed). Timeline recorder stays on (conductor 14 Dec 15:05Z).
 - Times: run date -u right before writing any time.
 
@@ -25,7 +33,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The deploy itself now checks the live site and deploys once more if a file is short (pages.yml, IaC seed e45458a); a failed run means it was still short. `bash tools/verify-live.sh` in Site__Health is the local check: it checks every live page and every stylesheet and script at its exact ?v= URL. GitHub Pages has served 0-byte files after a successful deploy; if it fails, re-run the Pages job (gh api -X POST repos/SovereignWebsite/Site__Health/actions/runs/<id>/rerun) and check again.
 
 ## Reviews
+<<<<<<< HEAD
 Code review: cl-1.google.dev (gen 8, session_018yvwtR72Wed68NZgGVTK7B; gen 7 is archived). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
+=======
+Code review: cl-1.google.dev (gen 7, session_018yvwtQhLym2hqkHvsxY22n; gen 6 is archived). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 
 ## Template API v0.7 and later (done on a9a5f82)
 - Skip v0.6 (902f427): take the next frozen version whose family-profile.test.mjs passes 5 of 5 (conductor gen 2, 13:51Z).

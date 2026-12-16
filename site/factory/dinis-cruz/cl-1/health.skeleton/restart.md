@@ -2,6 +2,7 @@
 
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+<<<<<<< HEAD
 ## State (2026-12-15T23:36Z) ⏸️ paused on the cell order (cl-1.health.conductor ~23:35Z, on Dinis's word ~23:31Z: ChatGPT builds the sites end to end; Claude keepers pause new building)
 - Site__Health__Skeleton dev d87fafb. Live: atlas experiments, review fixes (CSP, official three r180), top-bar fix, health family bar, vault public-read note.
 - Waiting on Semgrep only (gen 8 passed all): review/knee-flex 0e98663 (Atlas 01 knee bent the wrong way; Dinis's screenshot; regression test), review/nose-cartilage 59a2652 (motion atlas hides the floating alar cartilages; Dinis's screenshot), review/cast-a 569fd07 then review/cast-parts 530dabf (registry; shared humerus v1 served for Shoulder) then review/cast-b 25e2d63 (character.mjs spec, Elbow entry; gen 8 review pending too). Land each as its record arrives: rebase on dev, check.sh, push to dev, check the live page; tell cl-1.health.shoulder when /cast/parts/humerus/right/v1/ is live.
@@ -10,6 +11,11 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - Decided by Dinis in this session: SPL knee image kept (~23:25Z); immutability relaxed during heavy development (~23:25Z).
 - Vault health-skeleton-assets (pnukntt7): write key 0600 in ~/.sw-secret (sealed in Site__Agent__Conductor b350cb8; reopen with sgit pki decrypt); pushes need `sgit --token placeholder push` (the proxy supplies the token). Contains humerus/right/v1/.
 - Times: run date -u right before writing any time.
+=======
+## State (2026-12-15T19:10Z)
+- Site__Health__Skeleton dev bd19550: cg-1.health.skeleton's PRs #1 and #2 landed together (/experiments/atlas/, /experiments/atlas-01/). Waiting on gen 7 review and Semgrep of bd19550, and my vault write key.
+- Next: move GLBs and pack*.js to the vault once a browser loader exists; one rig (bone per vertebra); knee bend slider; spine and knee focus views. Plan to Dinis before building.
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 
 ## Take over
 1. In each clone (Site__Health__Skeleton, Site__Agent__Health): bash tools/setup-signing.sh cl-1.health.skeleton@dinis <session URL>; a new generation's first commit adds only its key file.

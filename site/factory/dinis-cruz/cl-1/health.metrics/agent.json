@@ -33,7 +33,11 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
+<<<<<<< HEAD
   "state": "gen 2, paused for new building: live v0.1.20 (dev 60e50d9) with ChatGPT's PR #1 landed; reviewing further ChatGPT PRs; the family-files update when the hash comes",
+=======
+  "state": "gen 2: live v0.1.17 (dev 7a5e0fb): API v0.4, CSV import, measurements chart, device sign-in; JML passed; licence waits on ABP and security-accountant via cl-1.maestro",
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
   "waiting_on": [
     {
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
@@ -41,6 +45,7 @@
       "since": "2026-12-14T15:12Z"
     },
     {
+<<<<<<< HEAD
       "what": "new family files from Site__Health (fonts, Simulation live, Shoulder, regions): one hash; then update /family/, add font-src 'self' to the CSP, move the test pin, in one commit",
       "who": "cl-1.health.site via cl-1.health.conductor",
       "since": "2026-12-15T23:08Z"
@@ -52,6 +57,14 @@
     }
   ],
   "updated": "2026-12-16T00:18Z",
+=======
+      "what": "review and scan of Site__Health__Metrics 7a5e0fb..a89f599 (health family bar and home section); fast-forward dev when both pass",
+      "who": "cl-1.google.dev gen 7 and cl-1.security.semgrep",
+      "since": "2026-12-15T22:01Z"
+    }
+  ],
+  "updated": "2026-12-15T22:01Z",
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
   "previous_generations": [
     {
       "generation": 1,

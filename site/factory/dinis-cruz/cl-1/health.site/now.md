@@ -1,5 +1,6 @@
 # cl-1.health.site@dinis: now
 
+<<<<<<< HEAD
 ## 2026-12-16T00:46Z
 - Hub A3 LIVE: Site__Health dev 4430a7c (signed merge of 3b60e77; gen 8 c44a483, 94709c6; Semgrep case-studies/health-cell/Site__Health-hub-a3b-range-c8f11ac-3b60e77.json, tree 4aab9b30 matches; Pages 49686257788; verify-live 138 URLs whole; served family.json 06db6865...). Family hashes sent to the conductor for every keeper; Wellness given 4430a7c as its cut-over commit. Next: platform-links 5c5c395 (gen 8 pass) waits for Semgrep; then PR #1's look into the family files.
 ## 2026-12-15T23:59Z
@@ -28,6 +29,8 @@
 - Visitor id LIVE: Site__Health 2edbbfc (sg-obs v1.4.0; gen 7 pass; Semgrep f26c018; Pages 49663688410; verify-live 121 URLs whole; served hash b7c3053e...; visitor true, 30 days). Conductor and cl-1.observability told. Open: Simulation's HTTPS, then live:true in family.json.
 ## 2026-12-15T22:09Z
 - Visitor id: Dinis decided ~22:09Z (in the conductor's session, decisions.md 9e5adba, read): "Add the visitor id to the policy, since we're not capturing any sensitive data". Decision request marked decided by Dinis directly. Next: cl-1.observability's sg-obs with rotation and DNT/GPC delete, then the id on with the sg-obs-vid privacy text, review, Semgrep, dev.
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 ## 2026-12-15T21:57Z
 - Health family LIVE: Site__Health 67e7ace (gen 7; Semgrep 7602245, 414fbbe, 0d022d4; Pages 49657115847; verify-live 121 URLs whole; served family files match the attested hashes; iPhone: one 42px row, 7 in the home list, no My Knee Score). Files and snippet sent to the conductor for every keeper.
 ## 2026-12-15T21:08Z

@@ -25,7 +25,11 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
+<<<<<<< HEAD
    "SovereignWebsite/Site__Health__Simulation dev 957333f; review/pr2 434d195 (gen 8 pass); review/family-v2 ce1b354; https://simulation.health.sovereignweb.site"
+=======
+   "SovereignWebsite/Site__Health__Simulation dev 6be924a (5 runs); review/family f500aa5; https://simulation.health.sovereignweb.site (certificate pending; live:false in family.json until HTTPS works)"
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
   ],
   "read": [
    "SovereignWebsite/Site__Health__Skeleton",
@@ -35,7 +39,11 @@
    "SovereignWebsite/AgileCell__Service__Health"
   ]
  },
+<<<<<<< HEAD
  "state": "Paused for new building. In review: ChatGPT PR #2 (434d195, gen 8 passed; Semgrep pending) and the family roll-out from Site__Health 3b60e77 (ce1b354; gen 8 and Semgrep asked). ChatGPT credit goes in the commit body ('From cg-1.health.skeleton@dinis PR #N'), not a Co-authored-by trailer.",
+=======
+ "state": "Health family bar and list on review/family f500aa5 (copies of Site__Health 67e7ace, hashes pinned; top bar clear at 390 px). Next: H2 Tier B (Christophy, MIT).",
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
  "waiting_on": [
   {
    "what": "the new rig (ISB conventions, setPose) and its rig.json; its rig plan goes to Dinis first",
@@ -53,6 +61,7 @@
    "since": "2026-12-15T20:46Z"
   },
   {
+<<<<<<< HEAD
    "what": "Semgrep attestations of 957333f..434d195 (PR #2) and 957333f..ce1b354 (family)",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-16T00:46Z"
@@ -65,4 +74,23 @@
  ],
  "updated": "2026-12-16T00:46Z",
  "title": "⏸️ 🧪 cl-1.health.simulation@dinis (gen 1)"
+=======
+   "what": "code review of review/family f500aa5",
+   "who": "cl-1.google.dev gen 7",
+   "since": "2026-12-15T22:00Z"
+  },
+  {
+   "what": "Semgrep attestation of 6be924a..f500aa5",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-15T22:00Z"
+  },
+  {
+   "what": "new family.json hash with simulation live:true once HTTPS works",
+   "who": "cl-1.health.site",
+   "since": "2026-12-15T22:00Z"
+  }
+ ],
+ "updated": "2026-12-15T22:00Z",
+ "title": "🟢 ▶️ 🧪 cl-1.health.simulation@dinis (gen 1)"
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 }

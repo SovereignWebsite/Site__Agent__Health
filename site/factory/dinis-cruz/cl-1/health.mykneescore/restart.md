@@ -5,7 +5,10 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
+<<<<<<< HEAD
 - 2026-12-15T23:10Z: code reviewer is now cl-1.google.dev gen 8, session_018yvwtR72Wed68NZgGVTK7B (cell notice from cl-1.health.conductor). Security scan: cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X.
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 - 2026-12-15T18:30Z: every merged release gets a detailed article in Site__Health__MyKneeScore site/admin/changes/ (Dinis, 15 Dec: change control to brief the team).
 - 2026-12-15T01:42Z: gen 1 keeps building (Dinis, 15 Dec ~01:38Z, "Keep building", in cl-1.health.conductor's session, its decisions.md); compact when needed, no gen 2. The owner's name stays in public history, and the footer links to the owner's domain stay.
 - 2026-12-15T02:21Z: Live: dev de1672b on template API v0.8 (839004d; gen 7 1ceaa2b/db111b1, Semgrep 00d9ee3/e8cc183): paper scores (sheet 'paper'), the profile note (sheet 'about', the v0.3 'profile' copied once), My area redesign. serve-check 74/74, live v0.8 49/49.

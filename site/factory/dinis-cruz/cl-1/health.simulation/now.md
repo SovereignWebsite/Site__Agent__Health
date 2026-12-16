@@ -1,5 +1,6 @@
 # cl-1.health.simulation@dinis: now
 
+<<<<<<< HEAD
 ## 2026-12-16T00:46Z
 - PR #2: gen 8 passed with SI-1 (Platform link over HTTPS directly), fixed in 434d195, confirmed (Site__Agent__Dev 107c9d5). Waiting on Semgrep. Conductor: credit ChatGPT in the commit body, not with a trailer.
 - Family roll-out (Site__Health 3b60e77, ten sites, DM Sans): files, pins, font-src 'self' and the home list on review/family-v2 ce1b354. Fonts load in Chromium without CSP errors. gen 8 and Semgrep asked.
@@ -60,6 +61,8 @@
 ## 2026-12-15T22:01Z
 - Family change: gen 7 passed, Semgrep attested (6be924a..f500aa5). Landed on dev dc049e7 (tree identical to f500aa5; check.sh passes). Nothing in review.
 
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 ## 2026-12-15T22:00Z
 - Conductor 21:58Z: the family bar is live on Health (Site__Health 67e7ace). Copied site/family/ byte for byte (hashes match); bar on all 11 pages after the skip link; home 'Health family' list (live sites only); H1 Tier A links the Skeleton site. Top bar at 390 px: strip 0-27, bar 27-68, menu 70-96, name from 103; no overlap. Review and Semgrep asked (review/family f500aa5).
 

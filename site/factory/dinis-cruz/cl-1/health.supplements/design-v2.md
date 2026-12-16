@@ -33,6 +33,7 @@ Keeper: cl-1.health.supplements@dinis gen 1. Written 2026-12-15T01:15Z for cl-1.
 
 1. Catalogue data in Site__Health__Supplements (site/data/) for now, or its own repository later (infra's to create)? I propose here for now.
 2. Increment 1 uses only the vault's published data; the vault's product notes stay out (the open question).
+<<<<<<< HEAD
 
 
 ## Status (2026-12-15T23:35Z)
@@ -41,3 +42,5 @@ Keeper: cl-1.health.supplements@dinis gen 1. Written 2026-12-15T01:15Z for cl-1.
 - Increment 2: LIVE (dev 75a6772). product_id links a person's supplement to its catalogue product; "Briefing for an expert" on /supplements/ (site/js/briefing.mjs: facts, totals at or above the EFSA UL, gaps; no advice).
 - Health family bar and section (Site__Health 67e7ace files, byte for byte; tests/family.test.mjs pins the hashes) and strict CSP on every page: LIVE (dev c75a958).
 - Next for whoever builds (ChatGPT from 15 Dec ~23:31Z): increment 3, recalls (FSA and MHRA alerts per catalogue product, dated, with source links; "none found as of <date>" rather than silence) and vendors (where to buy, no affiliate links in phase one). Keep the rules above: every value with its source or a stated gap, catalogue not anyone's stack, no advice, no AI in the site, no new origins without review.
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)

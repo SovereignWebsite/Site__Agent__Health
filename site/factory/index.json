@@ -30,12 +30,15 @@
           "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
         },
         {
+<<<<<<< HEAD
           "agent": "cl-1.health.wellness@dinis",
           "account": "cl-1",
           "project": "Wellness: wellness.health.sovereignweb.site, 'How are you feeling today?', the check-up questions and history, answers in the person's own Drive (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.wellness/agent.json"
         },
         {
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
           "agent": "cl-1.health.skeleton@dinis",
           "account": "cl-1",
           "project": "Skeleton: skeleton.health.sovereignweb.site, a 3D animated human skeleton for biomechanics, the back first (keeper, under cl-1.health.conductor)",
@@ -46,6 +49,7 @@
           "account": "cl-1",
           "project": "Simulation: the health cell's 'what if' lab, hypotheses run on a reference digital body (limitation in, stress out) (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.simulation/agent.json"
+<<<<<<< HEAD
         },
         {
           "agent": "cl-1.health.ankle@dinis",
@@ -70,6 +74,8 @@
           "account": "cl-1",
           "project": "Shoulder: shoulder.health.sovereignweb.site, a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-1.health.conductor)",
           "path": "/factory/dinis-cruz/cl-1/health.shoulder/agent.json"
+=======
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
         }
       ]
     }

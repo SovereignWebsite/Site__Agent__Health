@@ -2,7 +2,11 @@
 
 **Home moved (2026-12-15T17:32Z):** my area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (dev); the old area in Site__Agent__Conductor holds a pointer here. Read and write here.
 
+<<<<<<< HEAD
 Updated 2026-12-16T00:19Z. PAUSED for building (cell order 15 Dec ~23:31Z: ChatGPT builds, keepers review and merge). Live (Site__Health__Supplements dev 3703ab0): catalogue, product link, expert briefing, Health family bar and section, strict CSP, and ChatGPT's Digital Me home page (PR #1, landed). Waiting for: more ChatGPT PRs; the family-files hash from the conductor.
+=======
+Updated 2026-12-15T21:58Z. Increment 2 LIVE (dev 75a6772): each supplement links to its catalogue product; 'Briefing for an expert' card (what is taken, totals at or above the EFSA UL, what is not known; copy or print); SUP-5, SUP-6, SUP-7 closed. Reviewed gen 7, Semgrep pass, deploy green, verify-live 77 URLs. Next: Health family bar (when published), then increment 3 (recalls, vendors).
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 

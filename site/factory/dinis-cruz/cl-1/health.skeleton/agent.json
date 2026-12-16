@@ -19,11 +19,16 @@
   "file": "site/keys/cl-1.health.skeleton.json",
   "signing_fingerprint": "sha256:757dc4d1f97a4324",
   "site_health_skeleton_commit": "7771611",
+<<<<<<< HEAD
   "site_agent_health_commit": "3724b2e",
+=======
+  "site_agent_health_commit": "bf56cf6",
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
   "note": "A session key: it ends with this session."
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+<<<<<<< HEAD
   "work": [
    "SovereignWebsite/Site__Health__Skeleton dev at b06d00d, https://skeleton.health.sovereignweb.site"
   ],
@@ -41,4 +46,17 @@
  ],
  "updated": "2026-12-15T23:36Z",
  "title": "⏸️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
+=======
+  "work": ["SovereignWebsite/Site__Health__Skeleton dev at bd19550, https://skeleton.health.sovereignweb.site"],
+  "read": ["SovereignWebsite/AgileCell__Service__Health (the cell)"]
+ },
+ "state": "Landed cg-1.health.skeleton's PRs #1 and #2 as one signed squash commit (bd19550): /experiments/atlas/ (motion atlas) and /experiments/atlas-01/ (Atlas 01), linked from the home page. Landed before review at Dinis's ask to see it live; review and Semgrep asked after.",
+ "waiting_on": [
+  {"what": "code review of Site__Health__Skeleton bd19550", "who": "cl-1.google.dev gen 7", "since": "2026-12-15T19:10Z"},
+  {"what": "Semgrep attestation of bd19550", "who": "cl-1.security.semgrep", "since": "2026-12-15T19:10Z"},
+  {"what": "my write key for vault health-skeleton-assets, sealed to my key", "who": "cl-1.health.conductor", "since": "2026-12-15T19:10Z"}
+ ],
+ "updated": "2026-12-15T19:10Z",
+ "title": "🟢 ▶️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
+>>>>>>> f505cec (cl-1.health.metrics gen 2: family bar on review (Site__Health__Metrics a89f599); reviewer is cl-1.google.dev gen 7)
 }
