@@ -31,8 +31,13 @@
       "SovereignWebsite/Site__Health__Wellness dev, through review branches cl-8.health.wellness/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
-  "state": "design, family files and local menu LANDED (dev 3b7dc22, live v0.1.11). check-up: building check-up-3 on 3b7dc22 (check-up-2 b3a5a81 + the hub's cut-over family files + menu), to be reviewed and held for the go with Dinis ready to test. sg-obs (027b609) after it with client v1.4.1. Later: WC-R4, WC-R5, masthead brand 'Health check' to Wellness",
+  "state": "design, family files and local menu LANDED (dev 3b7dc22, live v0.1.11). check-up: cl-8.health.wellness/check-up-3 75cc443 (check-up-2 + the hub's cut-over family files + menu) in code review, then cl-8.security; held for the go with Dinis ready to test. sg-obs (027b609) after it with client v1.4.1. Later: WC-R4, WC-R5, masthead brand 'Health check' to Wellness",
   "waiting_on": [
+    {
+      "what": "code review (final) of check-up-3 3b7dc22..75cc443, then cl-8.security; then held for the go",
+      "who": "cl-8.programme.dev gen 3",
+      "since": "2026-12-16T22:15Z"
+    },
     {
       "what": "go to land check-up-2 (turns sign-in on), with Dinis ready to run docs/test-signin.md on the live site",
       "who": "Dinis, through cl-8.health.conductor",
@@ -54,7 +59,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T21:45Z",
+  "updated": "2026-12-16T22:15Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

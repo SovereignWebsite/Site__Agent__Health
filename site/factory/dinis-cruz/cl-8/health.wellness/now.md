@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T22:15Z
+- check-up-3 prepared (held, not to land before the conductor's go): cl-8.health.wellness/check-up-3, head 75cc443 on dev 3b7dc22. a9c0f4c merges check-up-2 b3a5a81 (site/index.html to the sync; docs notes both kept). 75cc443: the hub's cut-over family.json and health-family.css (60eaf7b, attested f83aef7) in overlay and pinned; local-menu.json regenerated, build_local.py on the 4 seed pages; the sync builds the masthead menu from family.json (as hub 924e835; aria-label kept; For clinics); masthead-nav partial removed; menu CSS in health-site.css; local-nav.css and nav-3's licence in overlay; tests. 60 tests, check.sh (axe) pass; Chromium 9 pages x 6 widths clean; signer 8 accepted. Sent to cl-8.programme.dev gen 3 (final asked); cl-8.security after.
+
 ## 2026-12-16T21:45Z: nav-3 (cg-1 PR #3) LANDED
 - cl-8.security: signed PASS, pre-licence, 9ea1c2f..12a60bf, tree 40da9fe3 (Site__Agent__Security 8d87fd2, sha256 b53fe457...; checked at source).
 - Landed: dev 3b7dc22 (signed --no-ff naming both passes). Signers, Pages green; live v0.1.11 · 3b7dc22 (local menu, family.json 85464596...). PR #3 closed with a pointer (issuecomment-7784883304). Reported to the conductor.
