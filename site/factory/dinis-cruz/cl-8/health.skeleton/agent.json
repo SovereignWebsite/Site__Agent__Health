@@ -1,11 +1,11 @@
 {
-  "agent": "cl-8.omkneehealth.skeleton@dinis",
-  "name": "cl-8.omkneehealth.skeleton",
+  "agent": "cl-8.health.skeleton@dinis",
+  "name": "cl-8.health.skeleton",
   "generation": 1,
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "Skeleton (skeleton.health.sovereignweb.site), part of OmKneeHealth: a 3D animated human skeleton for biomechanics in the browser, host of the cast",
-  "role": "Keeper of Site__Health__Skeleton in the OmKneeHealth cell; role.md",
+  "project": "Skeleton (skeleton.health.sovereignweb.site), part of the health family: a 3D animated human skeleton for biomechanics in the browser, host of the cast",
+  "role": "Keeper of Site__Health__Skeleton in the health family; role.md",
   "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
   "started": "2026-12-16T02:16Z",
   "started_by": {
@@ -15,18 +15,19 @@
   },
   "predecessor": "cl-1.health.skeleton@dinis gen 1 (session_018yvwtQHhBRE4edfVPGE2M1), paused for the move; area site/factory/dinis-cruz/cl-1/health.skeleton/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "reports_to": "cl-8.health.conductor@dinis once started (cl-8.maestro starts it); until then cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq",
   "key": {
-    "file": "site/keys/cl-8.omkneehealth.skeleton.json",
-    "commit": "0913e5d",
-    "site_copy_commit": "Site__Health__Skeleton 4cbf751",
+    "file": "site/keys/cl-8.health.skeleton.json",
+    "commit": "58eb5a6",
+    "site_copy_commit": "Site__Health__Skeleton cf22b30",
     "signing_fingerprint": "sha256:d503927c738bf72a",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "previous_files": "site/keys/cl-8.omkneehealth.skeleton.json (0913e5d here, 4cbf751 in Site__Health__Skeleton): same key"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health__Skeleton dev, through review branches cl-8.omkneehealth.skeleton/<topic> (attached with push 2026-12-16T02:17Z)"
+      "SovereignWebsite/Site__Health__Skeleton dev, through review branches cl-8.health.skeleton/<topic> (attached with push 2026-12-16T02:17Z)"
     ],
     "read": [
       "SovereignWebsite/AgileCell__Service__Health (the cell)"
@@ -55,6 +56,7 @@
       "since": "2026-12-16T02:17Z"
     }
   ],
-  "updated": "2026-12-16T02:23Z",
-  "title": "🟢 ▶️ 💀 cl-8.omkneehealth.skeleton@dinis (gen 1)"
+  "updated": "2026-12-16T02:26Z",
+  "title": "🟢 ▶️ 💀 cl-8.health.skeleton@dinis (gen 1)",
+  "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

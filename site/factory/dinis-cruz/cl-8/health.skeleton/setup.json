@@ -1,6 +1,6 @@
 {
  "schema": "agent.setup/1",
- "agent": "cl-8.omkneehealth.skeleton@dinis",
+ "agent": "cl-8.health.skeleton@dinis",
  "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
  "generation": 1,
  "account": "cl-8",
