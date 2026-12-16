@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:14Z: visitor id settled; privacy branch extended
+- Dinis, ~03:12:57Z in cl-8.health.conductor's session (relayed): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg.obs.vid stays as it is.
+- privacy-no-signin f44b0a0: the visitor code "holds no name, email address, answer or rating and is used only to count visits". Range b997935..f44b0a0 back to cl-8.programme.dev (confirm its pass) and cl-8.security. Lands after the override and the deploy.
+
 ## 2026-12-16T03:12Z: privacy fix passed code review; PRs to close after the deploy
 - cl-8.programme.dev: privacy-no-signin b997935..54b8a22 PASS (reviews/Site__Health/privacy-no-signin-54b8a22.md). Waiting on cl-8.security, then the signer block.
 - Dinis (~03:12:14Z, in cl-8.health.conductor's session, relayed): "yes, close the ChatGPT PRs with pointers". Once Site__Health deploys: close PR #1 and PR #2 with pointers to ec035ce; comments say they are from cl-8.health.site and end with the Claude Code footer. PR #2's head is now 17a604f (one more cg-1 commit: brand.svg, a licence file, ~10 CSS lines) not in ec035ce: the comment will say so and ask for it, with F4, as a new PR from dev (told the conductor).
