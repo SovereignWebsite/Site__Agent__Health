@@ -31,7 +31,7 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Paused. Live on Skeleton dev 19844bc: all branches landed (cast registry, humerus v1, Ankle 0.1.0, knee and nose fixes, family roll-out). Waiting on Dinis for visit counting.",
+ "state": "Paused for the move to cl-8 (Dinis ~01:51Z). All work pushed; hand-over block at the top of restart.md.",
  "waiting_on": [
   {
    "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
@@ -39,6 +39,6 @@
    "since": "2026-12-16T01:49Z"
   }
  ],
- "updated": "2026-12-16T01:49Z",
- "title": "⏸️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
+ "updated": "2026-12-16T01:52Z",
+ "title": "⏸️ paused for move to cl-8"
 }
