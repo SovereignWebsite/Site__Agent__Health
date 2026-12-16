@@ -29,12 +29,12 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "in review: cl-8.health.metrics/field-guide 2ae0f4d..76aebff (cg-1 PR #2 plus fixes) with cl-8.programme.dev; cl-8.security next",
+  "state": "field-guide 2ae0f4d..76aebff: code review passed (Site__Agent__Dev 8932f33); with cl-8.security",
   "waiting_on": [
     {
-      "what": "code review of field-guide 2ae0f4d..76aebff, then cl-8.security scan and attestation",
-      "who": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC), then cl-8.security",
-      "since": "2026-12-16T16:10Z"
+      "what": "cl-8.security scan and attestation of field-guide 2ae0f4d..76aebff",
+      "who": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
+      "since": "2026-12-16T15:54Z"
     },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
@@ -42,5 +42,5 @@
       "since": "2026-12-14 (carried from cl-1.health.metrics)"
     }
   ],
-  "updated": "2026-12-16T16:10Z"
+  "updated": "2026-12-16T15:54Z"
 }
