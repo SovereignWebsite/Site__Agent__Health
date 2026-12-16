@@ -44,8 +44,13 @@
     "write_key": "not held; to come resealed to my key via cl-8.maestro",
     "head": "6b3d88deb47d (as the predecessor left it)"
   },
-  "state": "cl-8.health.shoulder/obs ae39e41..0221e6f: code review PASS (cl-8.programme.dev, 03:19Z); waiting on cl-8.security and on Dinis for SH-R2 (counting branches land only after his answer)",
+  "state": "cg-1 PR #2 ported as cl-8.health.shoulder/field-guide (in code review, ahead of obs); obs passed code review, security silent since 03:27Z, landing held for SH-R2",
   "waiting_on": [
+    {
+      "what": "code review of cl-8.health.shoulder/field-guide ae39e41..f3e07e3 (cg-1 PR #2)",
+      "who": "cl-8.programme.dev",
+      "since": "2026-12-16T15:58Z"
+    },
     {
       "what": "Semgrep scan and attestation of cl-8.health.shoulder/obs ae39e41..0221e6f",
       "who": "cl-8.security",
@@ -68,5 +73,5 @@
     }
   ],
   "title": "🟢 💤 🦴 cl-8.health.shoulder@dinis (gen 1)",
-  "updated": "2026-12-16T03:25Z"
+  "updated": "2026-12-16T15:59Z"
 }
