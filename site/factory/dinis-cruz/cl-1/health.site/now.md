@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-16T01:52Z
+- Paused for the move to cl-8 (cell order from cl-1.maestro on Dinis's word ~01:51Z, relayed by the conductor). Everything pushed; nothing mid-flight; hand-over block in restart.md.
 ## 2026-12-16T01:15Z
 - Footer platform links LIVE: Site__Health dev 8a1ef2e (signed merge of 5c5c395; gen 8 pass; Semgrep Site__Platform__Semgrep 48afc9f, tree 9ab23b98 matches; Pages 49690702852; verify-live 138 URLs whole). Next: PR #1's look into overlay/family/ (brief 2a).
 ## 2026-12-16T00:46Z

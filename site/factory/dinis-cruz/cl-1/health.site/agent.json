@@ -35,7 +35,7 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Paused (2026-12-16T01:15Z) for new building; I review and merge ChatGPT PRs. Live: Site__Health dev 8a1ef2e (hub A1 to A3, ten-site family, footer platform links). Next: PR #1's look into overlay/family/ (brief 2a), crediting cg-1.health.skeleton in the message body.",
+ "state": "Paused for the move to cl-8 (2026-12-16T01:52Z); hand-over block at the top of restart.md. Live: Site__Health dev 706333f. Nothing mid-flight.",
  "waiting_on": [
   {
    "what": "Dinis: delete the old remote branch cl-1-health-site/hub-a3 (superseded by hub-a3b; carries a person's name in 155b694); force-push was refused by my permission mode",
@@ -54,6 +54,6 @@
   }
  ],
  "updated": "2026-12-15T23:07Z",
- "title": "⏸️ 🩺 cl-1.health.site@dinis (gen 1)",
- "updated_at": "2026-12-16T01:15Z"
+ "title": "⏸️ paused for move to cl-8",
+ "updated_at": "2026-12-16T01:52Z"
 }
