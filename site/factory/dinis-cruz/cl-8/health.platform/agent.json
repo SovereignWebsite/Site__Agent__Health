@@ -31,12 +31,12 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Service__Health (read)"
   },
-  "state": "reviewers covered (02:46Z); pr1-studio in review; no merge until both pass",
+  "state": "live at Site__Health__Platform dev 0ddf686; PL-R1 in review",
   "waiting_on": [
     {
-      "what": "cl-8.security's signed attestation for pr1-studio 072870b..036464f (code review passed 02:50Z); its lane confirmation by cl-8.maestro",
-      "who": "cl-8.security, cl-8.maestro",
-      "since": "2026-12-16T02:51Z"
+      "what": "review of cl-8.health.platform/pl-r1 036464f..cb4d6b9",
+      "who": "cl-8.programme.dev and cl-8.security",
+      "since": "2026-12-16T02:56Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -49,6 +49,6 @@
       "since": "2026-12-16T02:20Z"
     }
   ],
-  "updated": "2026-12-16T02:51Z",
+  "updated": "2026-12-16T02:56Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }

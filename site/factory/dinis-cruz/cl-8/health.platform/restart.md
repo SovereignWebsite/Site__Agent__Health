@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T02:56Z: LIVE Site__Health__Platform dev 0ddf686 (pr1-studio landed; both cl-8 passes). In review: cl-8.health.platform/pl-r1 036464f..cb4d6b9. PR #1 to close with a pointer (conductor, or me with Dinis's word). sg-obs ab67a81 held for the tracking decision.
 - 2026-12-16T02:28Z: renamed from cl-8.omkneehealth.platform (Dinis ~02:25Z via the conductor). Keys: site/keys/cl-8.health.platform.json, home e747d49, Site__Health__Platform 2583dbe; old-name files kept. My conductor: cl-8.health.conductor gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), from 02:30Z; report to it, not to cl-8.omkneehealth.conductor. Review branches cl-8.health.platform/<topic>.
 - Visit counting (sg-obs ab67a81) stays unsent until Dinis decides tracking for the cell; pr1-studio 036464f goes first once reviewers cover Platform.
 - 2026-12-16T02:18Z: onboarded. Keys: 0d68f02 here, 3215952 in Site__Health__Platform (dev, key file only). Live and dev were 072870b before my key commit.
