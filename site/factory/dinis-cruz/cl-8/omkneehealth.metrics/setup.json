@@ -1,0 +1,36 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.omkneehealth.metrics@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "started_at": "2026-12-16T02:15:47Z",
+ "basis": {
+  "words": "Okay, I want to actually start moving all of the health sessions here ... you actually need a dedicated conductor just for the Omni Health projects. Let me give you the correct spelling. https://www.omkneehealth.com/ is where the MyKneeScore is part of. you onboard this agent and make sure that you can do everything else.",
+  "where": "cl-8.maestro's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": "2026-12-16T01:50:00Z",
+  "event": "9e5a587a",
+  "also": "02:13:17Z, event 22f9b1b1-3539-43fa-98bb-e76acd15e903: \"And you're going to start them all, right? Where you start first the conductor, and then the conductor starts all the sub-agents, correct? This is focused on the health. And you should have access to all the repos, if I'm not mistaken.\"",
+  "seen": "relayed in my start prompt (Site__Agent__Conductor 82938ca) by cl-8.omkneehealth.conductor; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca), section metrics",
+ "lane": "Keep Health metrics: Google sign-in, files and measurements in the person's own Drive (a Health metrics folder and details sheet), list, timeline, chart and CSV import.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Health", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/omkneehealth.metrics/", "access": "push", "push_works": "13c2334"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Health__Metrics", "branch": "dev", "role": "the site I keep (review branches cl-8.omkneehealth.metrics/*)", "access": "push", "push_needed": true, "checked": "aac7103"}
+ ],
+ "cell": "SovereignWebsite/AgileCell__Service__Health (member only through my conductor)",
+ "key": {"file": "site/keys/cl-8.omkneehealth.metrics.json", "commit": "13c2334", "signing_fingerprint": "sha256:efdcd389e526c838", "previous_generations": "none on cl-8 (cl-1 predecessor: site/keys/cl-1.health.metrics.json, a different name)"},
+ "vaults": "none held",
+ "title": "🟢 ▶️ 📊 cl-8.omkneehealth.metrics@dinis (gen 1)",
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"},
+ "recycle": {"mark": 600000, "rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word", "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"},
+ "credentials_used": {"used": ["GitHub through the session's git and gh"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-16T02:40Z"
+}

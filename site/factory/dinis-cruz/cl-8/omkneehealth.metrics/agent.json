@@ -1,0 +1,38 @@
+{
+  "agent": "cl-8.omkneehealth.metrics@dinis",
+  "name": "cl-8.omkneehealth.metrics",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Health metrics (metrics.health.sovereignweb.site), part of OmKneeHealth: a personal health data repository with files and measurements kept in the person's own Google Drive",
+  "role": "Keeper of Site__Health__Metrics in the OmKneeHealth cell; role.md",
+  "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
+  "started": "2026-12-16T02:15Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca, section metrics"
+  },
+  "predecessor": "cl-1.health.metrics@dinis gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), paused for the move; area site/factory/dinis-cruz/cl-1/health.metrics/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.metrics.json",
+    "commit": "13c2334",
+    "site_copy_commit": "Site__Health__Metrics aac7103",
+    "signing_fingerprint": "sha256:efdcd389e526c838",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.omkneehealth.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
+    ]
+  },
+  "state": "set up; first checks next",
+  "waiting_on": [
+    {"what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)", "who": "Dinis Cruz", "since": "2026-12-14 (carried from cl-1.health.metrics)"},
+    {"what": "word that cl-8.programme.dev and cl-8.security cover this site, before any merge to dev", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:15Z"}
+  ],
+  "updated": "2026-12-16T02:40Z"
+}
