@@ -30,12 +30,12 @@
       "SovereignWebsite/Site__Health__Supplements dev, through review branches cl-8.health.supplements/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "cg-1 PR #3 (local-nav) at code review",
+  "state": "local-nav passed code review; at cl-8.security",
   "waiting_on": [
     {
-      "what": "code review of local-nav 9ae60c8..7bb67e7 (cg-1 PR #3), then the cl-8.security scan",
-      "who": "cl-8.programme.dev gen 2, then cl-8.security",
-      "since": "2026-12-16T19:50Z"
+      "what": "cl-8.security scan and attestation of local-nav 9ae60c8..7bb67e7 (code review FINAL pass, Site__Agent__Dev 8e904eb)",
+      "who": "cl-8.security",
+      "since": "2026-12-16T19:58Z"
     },
     {
       "what": "whether the Supplement Stack demo's product notes may be public",
@@ -48,7 +48,7 @@
       "since": "2026-12-14"
     }
   ],
-  "updated": "2026-12-16T19:50Z",
+  "updated": "2026-12-16T19:58Z",
   "renamed": {
     "from": "cl-8.omkneehealth.supplements@dinis",
     "to": "cl-8.health.supplements@dinis",

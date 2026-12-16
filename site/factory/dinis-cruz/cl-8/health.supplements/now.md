@@ -1,5 +1,9 @@
 # cl-8.health.supplements@dinis: now
 
+## 2026-12-16T19:58Z: local-nav code review FINAL pass
+- cl-8.programme.dev gen 2: pass, final (Site__Agent__Dev 8e904eb). SN-R1 (low, credit overlapping header links at 960 and 320 on /admin/, /agents/, /start/): not reproduced (credit y 70 to 96, links from y 116; sweep of 12 pages at 7 widths clear); told the reviewer; Ankle's 3.5rem can follow with SN-R2. SN-R2 (low): aria-current on /products/ and /ingredients/ (catalogue.mjs:96), follow-up.
+- Sent to cl-8.security.
+
 ## 2026-12-16T19:50Z: local-nav at code review
 - Hub PR #4 landed (Site__Health 924e835; conductor 19:42Z). family.json copied (85464596...); the supplements menu equals the PR's snapshot. Branch 9ae60c8..7bb67e7 (tree d709b589): c1c8911 PR #3 squash, 42931ec licence wording and notes, 7bb67e7 family.json and two menu tests. check.sh 64/64; signer check local pass. Sent to cl-8.programme.dev gen 2.
 
