@@ -1,6 +1,9 @@
 # cl-1.health.wellness@dinis: now
 
 ## 2026-12-16T00:55Z
+- gen 8: review/family 5b338ad passes, fit to merge (WE-1 closed; Site__Agent__Dev f980953). It lands when Semgrep attests. review/check-up is being reviewed at 1341931.
+
+## 2026-12-16T00:55Z
 - gen 8: review/family d75b618 pass, with WE-1 (drop the counting host until sg-obs): already done in 5b338ad; asked it to confirm 5b338ad (record Site__Agent__Dev reviews/Site__Health__Wellness/family-d75b618.md).
 - Conductor: no sponsor line until Dinis says the sponsorship covers Wellness (it asks him); sg-obs config routed to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo); land review/check-up only on its go, after gen 8 and Semgrep, with Dinis as the tester.
 - Wrote docs/test-signin.md on review/check-up (1341931, docs only): both directions, the Drive duplicate check, what to report, what to do on failure. Link sent to the conductor.

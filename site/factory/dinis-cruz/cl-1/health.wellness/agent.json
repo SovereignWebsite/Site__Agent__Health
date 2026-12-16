@@ -37,9 +37,9 @@
  "state": "Check-up move: step 1 on review/family 5b338ad, steps 2 and 3 on review/check-up 1341931 (e2a9c63 plus docs/test-signin.md), both in review. Landing e2a9c63 turns sign-in on: only on the conductor's go with a fictional tester ready.",
  "waiting_on": [
   {
-   "what": "Confirm 5b338ad (WE-1 done) for review/family; review of review/check-up e2a9c63 (head 1341931)",
+   "what": "Review of review/check-up at 1341931 (review/family 5b338ad passed, f980953)",
    "who": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B)",
-   "since": "2026-12-16T00:53Z"
+   "since": "2026-12-16T00:55Z"
   },
   {
    "what": "Semgrep of 5207172..5b338ad and 5b338ad..e2a9c63",
