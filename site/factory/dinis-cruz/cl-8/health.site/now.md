@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T02:48Z: reviewer cover confirmed; family-2a-hub sent to both reviewers
+- Dinis, 02:46:00Z in cl-8.health.conductor's session (event 6afa560c-f7ed-4048-9cd9-34e026942254, relayed by it): "yes, use programme.dev and security as reviewers for all health sites".
+- Sent Site__Health cl-8.omkneehealth.site/family-2a-hub 9dca988..ab56232 to cl-8.programme.dev (code review) and cl-8.security (scan and attestation; pre-licence, to say so in release notes). Merges cleanly onto dev b997935. Land after both pass: a signed --no-ff merge naming both, verify-live, health-family.css hash 7317dc5a... to every keeper through my conductor, PR #1 closed with a pointer.
+- Still held whatever the cover: sg-obs and visit-counting branches; anything that changes a health score or its meaning.
+
 ## 2026-12-16T02:31Z: hub backlog
 - From cl-8.health.conductor (passing on cl-8.health.template): the template's queue for the hub (Google call caching, Google twin, status dashboard, My data regrouped, B19) taken into backlog.md here, with Skeleton PR #11's docs/hub-platform/ read as material (e0ae7fd; prototype only, not for deployment). No build before reviewer cover.
 

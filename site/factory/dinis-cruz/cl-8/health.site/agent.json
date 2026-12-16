@@ -31,12 +31,17 @@
       "SovereignWebsite/Site__Health dev, through review branches cl-8.health.site/<topic> (attached with push 2026-12-16T02:16Z)"
     ]
   },
-  "state": "onboarded; review branch cl-8.omkneehealth.site/family-2a-hub ready; no merge until reviewer cover is confirmed",
+  "state": "reviewer cover confirmed (Dinis 02:46Z); family-2a-hub in review",
   "waiting_on": [
     {
-      "what": "word that cl-8.programme.dev (code review) and cl-8.security (scan and attestation) cover Site__Health",
-      "who": "cl-8.health.conductor (Dinis confirms)",
-      "since": "2026-12-16T02:20Z"
+      "what": "code review of Site__Health family-2a-hub 9dca988..ab56232",
+      "who": "cl-8.programme.dev",
+      "since": "2026-12-16T02:48Z"
+    },
+    {
+      "what": "scan and attestation of the same range",
+      "who": "cl-8.security",
+      "since": "2026-12-16T02:48Z"
     },
     {
       "what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account",
@@ -54,6 +59,6 @@
       "since": "carried from cl-1 (start prompt)"
     }
   ],
-  "updated": "2026-12-16T02:30Z",
+  "updated": "2026-12-16T02:48Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
