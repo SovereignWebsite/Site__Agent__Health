@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:13Z
+- Tracking decided (relayed by cl-8.health.conductor 03:15Z; Dinis in its session ~03:12:57Z, verbatim): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". Next after cast-followups: branch cl-8.health.skeleton/sg-obs on current dev (sg-obs client and config as the family uses, privacy page saying plainly what is counted, CLAUDE.md line updated citing those words), local signer check, both reviewers, then land. Open with the conductor: nobody on cl-8 drains the family counting vaults yet.
+
 ## 2026-12-16T03:12Z
 - programme.dev: cast-followups 01599df..4fb2208 PASS (SK-R6, R7 closed). cl-8.security attested 01599df..dc07709 (Site__Agent__Security f04111d); waiting on its attestation for ..4fb2208. Local signer check (.github/ci/signers.mjs, SIGNERS_LOCAL=1, keys file from IaC) passes on a trial merge: both commits carry Agent cl-8.health.skeleton.
 - Conductor 03:13Z relayed Dinis (~03:12:14Z): "yes, close the ChatGPT PRs with pointers" (#13 to 01599df; #11 to Site__Health and Platform, Site__Agent__Health 801d916). This session's auto mode refused the comment and close as destructive; not worked around. Needs Dinis's approval in this session. Title 🟡 🙋.

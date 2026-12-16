@@ -41,11 +41,6 @@
   "state": "cast-followups in review",
   "waiting_on": [
     {
-      "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
-      "who": "Dinis",
-      "since": "2026-12-16T01:49Z (carried from cl-1)"
-    },
-    {
       "what": "vault write key for health-skeleton-assets: cl-1 sealed it only to cl-1.maestro; cl-8.maestro asked cl-1.maestro to seal it to cl-8.maestro or straight to site/keys/cl-8.health.skeleton.json",
       "who": "cl-1.maestro, then cl-8.maestro",
       "since": "2026-12-16T02:17Z"
@@ -61,7 +56,7 @@
       "since": "2026-12-16T03:12Z"
     }
   ],
-  "updated": "2026-12-16T03:12Z",
+  "updated": "2026-12-16T03:13Z",
   "title": "🟡 🙋 💀 cl-8.health.skeleton@dinis (gen 1)",
   "previous_name": "cl-8.omkneehealth.skeleton@dinis (to 2026-12-16T02:25Z)"
 }

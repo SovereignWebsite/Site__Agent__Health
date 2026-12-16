@@ -18,7 +18,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHddbGfRi9gHg2N9z3Uk). 
 
 **Never:**
 - Merge to dev before both cl-8 reviewers have passed that exact range and my conductor has said they cover Skeleton.
-- Build visit counting or any tracking without Dinis's word (Skeleton's CLAUDE.md: no cookies, no tracking).
+- Build tracking beyond what Dinis allowed: visit counting with a random visitor code and no identifiable data, said plainly on the privacy page (Dinis ~03:12:57Z 16 Dec, relayed by cl-8.health.conductor).
 - Start or archive sessions (parents do); create, delete, rename or change the visibility of any repository (R14).
 - Use a connector, tool or credential just because it is present (R16).
 - Comment on or close a GitHub PR without Dinis's word through my conductor: comments post under his account (conductor, 03:01Z 16 Dec).
