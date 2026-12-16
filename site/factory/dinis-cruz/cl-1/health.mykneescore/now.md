@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-16T01:15Z
+- Live v0.1.35 (version strip at the bottom of the page) and v0.1.36 (HANDOVER.md, the brief for the next keeper; Dinis plans to move My Knee Score to another account). cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B) and Semgrep passed both.
+- In review: notes-35-36 b61453a (change-control article, visitor-id line corrected, HANDOVER.md refreshed).
+- Waiting on Dinis: which observability hand-over option (a, b or c in HANDOVER.md section 6) and the new keeper's key.
+- 01:05Z: my status push 2430d72 here carried conflict markers into other agents' areas after a bad rebase on a shallow clone; reverted in 73ea0b3 at 01:08Z. From now on: rebuild the commit on a fresh FETCH_HEAD, never rebase.
+
 ## 2026-12-15T22:50Z
 - Live v0.1.33: only the family bar stays removed; credits, Sovereign Website menu and admin links back (Dinis ~22:09Z: "The only thing you want to remove from MKS is the top nav bar"). v0.1.32 removed too much; its article carries a correction.
 - Live v0.1.34: sg-obs v1.4.0 with a pseudonymous visitor code (Dinis ~22:08Z: "Add the visitor id to the policy"). Checked live: GB and one vid on every note.
