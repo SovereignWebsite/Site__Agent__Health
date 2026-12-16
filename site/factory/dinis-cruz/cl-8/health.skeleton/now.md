@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T17:28Z
+- Conductor 17:45Z: cl-8.security stays gen 6; identity queued after Platform, the hub privacy, Elbow and Shoulder designs. sg-obs client v1.4.1 merged (Site__Template__Observability f393b7a, client/v1.4.1/sg-obs.js sha256 00243a8e...; Escape closes the panel, focus returns): take it as a follow-up after sg-obs and abp-counting land.
+
 ## 2026-12-16T17:27Z
 - programme.dev gen 2: abp-counting a877445..ac44868 PASS, FINAL (Site__Agent__Dev f4f5202; AC-N1 note only: the never-line is a summary, wording is Dinis's). Sent to cl-8.security as final, flagged as a CI ABP floor edit on the owner's words. Security queue: identity, sg-obs, abp-counting.
 
