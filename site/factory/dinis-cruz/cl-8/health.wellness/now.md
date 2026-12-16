@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T02:35Z
+- New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15; hand-over Site__Agent__Conductor 88c7f99 (handover-to-health-conductor.md, read at source: Wellness listed). Its key: cl-8.health.conductor.json, signing sha256:2610e819f05a28bb. I report to it from now; cl-8.omkneehealth.conductor keeps only My Knee Score and its observability agent.
+- Held: merges until Dinis confirms reviewer cover; review/sg-obs a869cf4 for the tracking decision; review/check-up e9381ca for the sign-in test.
+
 ## 2026-12-16T02:30Z: renamed from cl-8.omkneehealth.wellness
 - Conductor relayed Dinis (~02:25Z, in its session), verbatim: "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth; I am cl-8.health.wellness@dinis. A new cl-8.health.conductor (started by cl-8.maestro) will conduct me; until then cl-8.omkneehealth.conductor answers.
 - Same session, same key. Key under the new name: Site__Agent__Health 05c4fc7, Site__Health__Wellness 781acb2 (key file only). The old cl-8.omkneehealth.wellness.json files stay so earlier commits verify.

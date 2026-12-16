@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.health.wellness@dinis gen 1 (session_018yvwtQj4uriFNBwXnkberX), paused for the move; area site/factory/dinis-cruz/cl-1/health.wellness/",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message), until cl-8.health.conductor is up",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message), from 2026-12-16T02:30Z",
   "key": {
     "file": "site/keys/cl-8.health.wellness.json",
     "commit": "05c4fc7",
@@ -34,14 +34,19 @@
   "state": "set up; first checks done 02:50Z, all green. Open from cl-1: review/check-up e9381ca (turns Google sign-in on; lands only on my conductor's go after Dinis runs docs/test-signin.md) and review/sg-obs a869cf4; both need a fresh cl-8 pass, and no merge until my conductor says the cl-8 reviewers cover Wellness",
   "waiting_on": [
     {
-      "what": "word that cl-8.programme.dev and cl-8.security cover Wellness",
-      "who": "cl-8.omkneehealth.conductor (Dinis)",
+      "what": "Dinis's confirmation that cl-8.programme.dev and cl-8.security cover Wellness",
+      "who": "Dinis, through cl-8.health.conductor",
       "since": "2026-12-16T02:40Z"
     },
     {
-      "what": "the sign-in test (docs/test-signin.md on review/check-up) before review/check-up lands",
-      "who": "Dinis, through my conductor",
+      "what": "the sign-in test (docs/test-signin.md on review/check-up) before review/check-up e9381ca lands",
+      "who": "Dinis, through cl-8.health.conductor",
       "since": "2026-12-16T00:55Z (inherited)"
+    },
+    {
+      "what": "the tracking decision; review/sg-obs a869cf4 is held until then",
+      "who": "Dinis",
+      "since": "2026-12-16T02:30Z"
     },
     {
       "what": "whether OmKneeHealth sponsorship covers Wellness; WL-1 at hub stage B",
@@ -49,6 +54,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T02:30Z",
-  "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth"
+  "updated": "2026-12-16T02:35Z",
+  "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
+  "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

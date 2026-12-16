@@ -5,9 +5,10 @@
  "generation": 1,
  "account": "cl-8",
  "parent": {
-  "agent": "cl-8.omkneehealth.conductor@dinis (gen 1)",
-  "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
-  "note": "until cl-8.health.conductor (started by cl-8.maestro) is up"
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "since": "2026-12-16T02:30Z",
+  "started_by": "cl-8.omkneehealth.conductor@dinis (gen 1), session_015gaHdeZbVtPaFzEk2KeRWq"
  },
  "started_at": "2026-12-16T02:16:29Z",
  "basis": {
@@ -61,7 +62,7 @@
   "rule": "no new generation before 600k; compact otherwise; a new generation only for a broken session or on Dinis's word",
   "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)",
   "handover_file": "restart.md",
-  "successor_started_by": "cl-8.omkneehealth.conductor@dinis"
+  "successor_started_by": "cl-8.health.conductor@dinis"
  },
  "licence": {
   "file": "",
@@ -82,5 +83,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-16T02:30Z"
+ "updated_at": "2026-12-16T02:35Z"
 }
