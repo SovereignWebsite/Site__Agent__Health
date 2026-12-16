@@ -16,3 +16,6 @@ Two-level navigation (F4): assets/local-nav.css, the guide header rebuilt by too
 - P4-1 (order): its menu is a snapshot of Site__Health PR #4; lands only after the hub's #4 lands, rebuilt from the landed hub menu (conductor, 19:00Z).
 - P4-2: local-nav.css `a:focus-visible { outline:3px solid currentColor }` is scoped to the site header, so the family bar keeps its own white ring: good; tests/guide.test.mjs (no site CSS names .health-sites; no bare body :focus-visible) still holds. Check the switcher and the Field notes header from design-2a still render.
 - P4-3: tools/build_local.py writes HTML: read it before running; the built pages, not the tool, are what ships.
+- P4-4 (conductor 19:07Z, from Shoulder's read): keep brand.LICENCES.json's earlier "source" wording ("from a generated visual concept"); the PR's version names a product, and no product or model names go in pushed files.
+- P4-5: reword tools/build_local.py's docstring if it was copied from another site.
+- P4-6: regenerate tools/local-menu.json from the landed hub menu (the conductor says when the hub's #4 lands), not the PR's snapshot.
