@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.site@dinis: now
 
+## 2026-12-16T02:27Z: review branch cl-8.omkneehealth.site/family-2a-hub prepared (conductor's go, 02:23Z); not sent for review
+- Site__Health ef636f0 (cg-1 41de2e8 squashed unchanged, credited) and ab56232 (fixes F1 teal bar, F2 no ::before, F3 hub-only rules to overlay/files/assets/health-site.css, F5 regions above the figure; test on every .health-sites rule, failing on 41de2e8 and passing here; sync at 329ab10 regenerated site copies, dark sheet and template.json; F1 to F5 for ChatGPT in docs/to-cg-1.md, F4 left for its next PR).
+- check.sh passes, 56/56; screenshots light and dark at 1280 and 390 in review/family-2a-hub/ (no console errors, no sideways scroll). health-family.css becomes 7317dc5a...; family.json and health-family.mjs unchanged.
+- Waiting: the conductor's word on reviewer cover before asking cl-8.programme.dev and cl-8.security.
+
 ## 2026-12-16T02:22Z: read-only review of ChatGPT's hub work (conductor's go, 02:20Z), against brief 2a and Dinis's target design (Site__Agent__Maestro 3cd0c1d)
 - cg-1-health-hub/field-guide-motion-lab 41de2e8 (no PR; unsigned; one commit on 9dca988; health-family.css +124 lines in overlay and site, identical; template.json hash matches the file). check.sh passes, 56/56; no console errors, no sideways scroll at 1280 and 390, light and dark. The hub hero now matches the target (serif headline, italic second line, ring, Field notes).
   - F1 (blocks): restyles the family bar for every site: the dark teal band with white links becomes page-coloured; the target shows the dark teal bar on every site.
