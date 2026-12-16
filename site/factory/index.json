@@ -76,6 +76,12 @@
           "account": "cl-8",
           "project": "My Knee Score: mykneescore.health.sovereignweb.site, part of OmKneeHealth; the Short Knee Score with results kept in the person's own Drive (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.mykneescore)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/agent.json"
+        },
+        {
+          "agent": "cl-8.omkneehealth.template@dinis",
+          "account": "cl-8",
+          "project": "The health check template: health-check.template.sovereignweb.site and its frozen API releases, part of OmKneeHealth; paused and handed to the hub (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.template)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth.template/agent.json"
         }
       ]
     }
