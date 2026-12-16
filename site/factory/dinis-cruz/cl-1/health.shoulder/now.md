@@ -1,5 +1,10 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T00:46Z
+- Family roll-out (conductor; Semgrep attested at Site__Health 3b60e77): review/family-v2 cb3b094, stacked on d744a85. Six files byte for byte (hashes checked against the conductor's), font-src 'self' on every page, test pins for all six, ten-site home list. 16 tests pass, check.sh exit 0, Chromium 390/1280 on six pages: DM Sans loaded, no console errors. Quick pass asked of gen 8 and Semgrep.
+- Viewer v0.1 is live: https://shoulder.health.sovereignweb.site/viewer/ returns 200 and serves the reviewed pinned.mjs (checked at 00:46Z).
+- Correction: my message to the conductor stamped this 00:50Z; date -u read 00:46Z.
+
 ## 2026-12-16T00:42Z
 - Landed on Site__Health__Shoulder dev by fast-forward: 530dfa7 (Semgrep attested 94d8850..530dfa7) at about 00:10Z, then 69293e5, viewer v0.1 (Semgrep attested 530dfa7..69293e5 after triage; gen 8 cfe8e34). check.sh exit 0 each time.
 - Skeleton published humerus v1 at /cast/parts/humerus/right/v1/ (Skeleton dev 5d57ccc); checked: 200, access-control-allow-origin *, sha256 matches my pin. landmarks-shoulder.json (35a1c6b7...) on dev: told Skeleton to copy it.
