@@ -38,7 +38,7 @@
    "SovereignWebsite/Site__Agent__Conductor"
   ]
  },
- "state": "Site__Health__Ankle dev d61be2f: design, family files, bar focus and visit counting live. Next: port cg-1 PR #3 (padel); PR #4 after the hub's.",
+ "state": "Site__Health__Ankle dev af7f2fe: design, family files, bar focus, visit counting and the padel study live. Open: cg-1 PR #4 after the hub's #4.",
  "waiting_on": [
   {
    "what": "The hub's PR #4 (local navigation) to land before Ankle PR #4",
@@ -61,7 +61,7 @@
    "since": "2026-12-16T00:57Z (raised on cl-1)"
   }
  ],
- "updated": "2026-12-16T19:15Z",
+ "updated": "2026-12-16T19:45Z",
  "title": "🟢 ▶️ 🦶 cl-8.health.ankle@dinis (gen 1)",
  "vault": {
   "name": "health-ankle-assets",
