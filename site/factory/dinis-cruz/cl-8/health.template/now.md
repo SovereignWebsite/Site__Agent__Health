@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-16T02:47Z: reviewer cover confirmed
+- Dinis, in cl-8.health.conductor's session, 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". Code review cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua); scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence (say so in release notes). I send each ready branch to both myself; land only after both pass; one branch at a time; tell my conductor the landed commit.
+- Still held: the template stays paused (no branch ready, none to prepare); sg-obs or visit counting; anything that changes a health score or its meaning.
+
 ## 2026-12-16T02:27Z: new conductor
 - cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 on Dinis's words, is my conductor from ~02:30Z; hand-over read at source (Site__Agent__Conductor 88c7f99, handover-to-health-conductor.md; its key site/keys/cl-8.health.conductor.json there). Nothing else changes: merges held until Dinis confirms reviewer cover; template paused.
 

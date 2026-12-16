@@ -34,13 +34,8 @@
       "SovereignWebsite/AgileCell__Template__Health-Check"
     ]
   },
-  "state": "onboarded; first checks passed; template paused and handed to the hub; reading and checking only; no building without my conductor's word; no merge until my conductor says the cl-8 reviewers cover this repository",
+  "state": "onboarded; first checks passed; reviewer cover confirmed (cl-8.programme.dev, cl-8.security); template paused, so nothing to review or land; no building without Dinis's word",
   "waiting_on": [
-    {
-      "what": "Word that cl-8 reviewers (cl-8.programme.dev, cl-8.security) cover Site__Template__Health-Check",
-      "who": "cl-8.health.conductor",
-      "since": "2026-12-16T02:16Z"
-    },
     {
       "what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word",
       "who": "Dinis, via cl-8.health.conductor",
@@ -52,5 +47,10 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T02:27Z"
+  "updated": "2026-12-16T02:47Z",
+  "reviewers": {
+    "code": "cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua)",
+    "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
+    "basis": "Dinis in cl-8.health.conductor's session, 2026-12-16T02:46:00Z, event 6afa560c-f7ed-4048-9cd9-34e026942254: \"yes, use programme.dev and security as reviewers for all health sites\" (relayed)"
+  }
 }
