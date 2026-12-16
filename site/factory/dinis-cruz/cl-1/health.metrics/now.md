@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-16T00:18Z.
+Updated 2026-12-16T01:25Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -41,6 +41,7 @@ Updated 2026-12-16T00:18Z.
 - Reviewer is now cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B). Coming: new family files from Site__Health (DM Sans fonts, Simulation live, Shoulder, regions), one hash from the conductor; then in one commit: update /family/, add font-src 'self' to every page's CSP, move tests/family.test.mjs's pin (and the footer and home section to match family.json) (2026-12-15T23:08Z).
 - Paused on the cell order (Dinis ~23:31Z via the conductor): all work pushed (no unpushed branches; nothing in review); no ChatGPT PRs yet on Site__Health__Metrics. plan.md written for builders. Title ⏸️ (2026-12-15T23:36Z).
 - ChatGPT PR #1 (Digital Me on the home page) landed as signed squash 60e50d9, live v0.1.20, with follow-ups (whitespace; Build your own at https://platform.health.sovereignweb.site/, which serves HTTPS since 23:53Z; docs/to-cg-1.md). gen 8 passed (Site__Agent__Dev 7caad5d, 679548d, d9da312, 482cfe2); Semgrep attested (60425c6). PR commented and closed (authority: conductor's decisions.md, 23:48Z entry). My slip: the squash's Co-authored-by trailer for cg-1.health.skeleton carries an email address I made up (noreply@sovereignweb.site); left in history, not repeated. verify-live no BAD (2026-12-16T00:18Z).
+- Family roll-out live: dev 4a29ff1, v0.1.21 (Site__Health 3b60e77 files and fonts, font-src 'self' on every page, ten sites). gen 8 passed (Site__Agent__Dev c5e1f1d), Semgrep attested (9ca819c). verify-live no BAD; live /family/ hashes match. Back to paused; no open ChatGPT PRs (2026-12-16T01:25Z).
 
 ## Gen 1 record
 
