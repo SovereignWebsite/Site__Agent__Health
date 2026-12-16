@@ -1,5 +1,10 @@
 # cl-1.health.shoulder@dinis: now
 
+## 2026-12-16T00:42Z
+- Landed on Site__Health__Shoulder dev by fast-forward: 530dfa7 (Semgrep attested 94d8850..530dfa7) at about 00:10Z, then 69293e5, viewer v0.1 (Semgrep attested 530dfa7..69293e5 after triage; gen 8 cfe8e34). check.sh exit 0 each time.
+- Skeleton published humerus v1 at /cast/parts/humerus/right/v1/ (Skeleton dev 5d57ccc); checked: 200, access-control-allow-origin *, sha256 matches my pin. landmarks-shoulder.json (35a1c6b7...) on dev: told Skeleton to copy it.
+- Gen 8 passed d744a85 (2f8167f). review/cg1-pr1 (ChatGPT PR #1 squash) waits only on Semgrep 69293e5..d744a85. Conductor: credit ChatGPT in the commit body, no Co-authored-by trailer (my 9c9e521 does so).
+
 ## 2026-12-16T00:09Z
 - Gen 8 on review/cg1-pr1 9c9e521 (ChatGPT PR #1): pass, fit to merge (Site__Agent__Dev ea981a7). Axes, order and signs match acromial_r numerically; CSP and network clean. SH4-1 (medium): 0 is the scanned pose (shaft about 9.7 deg abducted), not Rajagopal's zero, so adduction reads about 12 deg off and rotation turns about world +Y (elbow sweeps 66 mm at 90). SH4-2 (low): the order test is a regex; needs a pure pose() with the pivot, tested by elbow and pivot positions. Both gate setPose and the H3 replay: specified for cg-1's next PR in docs/to-cg-1.md. Interim page sentence and the home page's unused parts.json fetch removed: d744a85. Quick look asked of gen 8; Semgrep range now 69293e5..d744a85.
 
