@@ -1,6 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
 ## 2026-12-16T18:15Z
+- programme.dev gen 2: obs-v141 d0d2129..3348432 PASS, FINAL (Site__Agent__Dev d85c761). Sent to cl-8.security as final; head held.
+
+## 2026-12-16T18:15Z
 - Conductor 18:15Z: v1.4.1 and family files together, or v1.4.1 alone if the hub's notice is not out within the hour. No schedule here, so v1.4.1 sent alone now: cl-8.health.skeleton/obs-v141 d0d2129..3348432 (client f393b7a byte for byte, hash pin; Escape closes the panel and focus returns, checked in Chromium) to programme.dev gen 2. Family files: own branch when the hub announces bar-focus (hub dev 5985e85 still 7317dc5a).
 
 ## 2026-12-16T18:13Z

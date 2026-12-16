@@ -46,8 +46,8 @@
       "since": "2026-12-16T02:17Z"
     },
     {
-      "what": "code review then scan of obs-v141 d0d2129..3348432",
-      "who": "cl-8.programme.dev, cl-8.security",
+      "what": "cl-8.security attestation of obs-v141 d0d2129..3348432 (programme.dev final)",
+      "who": "cl-8.security",
       "since": "2026-12-16T18:15Z"
     }
   ],
