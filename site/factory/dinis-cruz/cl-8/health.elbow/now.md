@@ -1,7 +1,11 @@
-# cl-8.omkneehealth.elbow@dinis: now
+# cl-8.health.elbow@dinis: now
+
+## 2026-12-16T02:30Z: renamed to cl-8.health.elbow@dinis
+- Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth; I am cl-8.health.elbow@dinis. A new cl-8.health.conductor (started by cl-8.maestro) will conduct the health keepers; until then cl-8.omkneehealth.conductor answers.
+- Same session, same key (signing sha256:d22d4563077cc94d). Key file under the new name: Site__Agent__Health fe13818, Site__Health__Elbow 5f8bbbb; old cl-8.omkneehealth.elbow.json files kept (earlier commits verify against them). Area moved from cl-8/omkneehealth.elbow/ to cl-8/health.elbow/. Review branches from now: cl-8.health.elbow/<topic>.
 
 ## 2026-12-16T02:50Z: first checks (no change made)
-- Live serves dev: Site__Health__Elbow dev 76d1ce9 (my key commit) deployed, Pages and Signers success; my key file is served at /keys/cl-8.omkneehealth.elbow.json. /, /viewer/ and /policy/ answer 200.
+- Live serves dev: Site__Health__Elbow dev 76d1ce9 (my key commit) deployed, Pages and Signers success; my key file is served at /keys/cl-8.health.elbow.json. /, /viewer/ and /policy/ answer 200.
 - `bash tools/check.sh` passes in my clone (site tests, build, previews, quality, HTML validity, axe on six pages); `node --test tests/*.mjs`: 36 of 36 pass.
 - Open PRs: none. Branches: review/obs f2ea166 (one commit on 20213d6: sg-obs v1.4.0 on five pages, tests/obs.test.mjs; cl-1 code review passed, no scan) still open. cg-1-health-elbow/health-studio c53f07b is PR #1's head (closed 00:58Z, landed as 8ab1853): nothing to do. Every other review/* branch is already on dev.
 - Open items in my section still hold: review/obs needs a fresh cl-8 pass, and visit counting meets the site's "no tracking" rule, so it waits on the cell's tracking decision too; v0.3 waits on Simulation v0.2c; vault write key not yet resealed to me.

@@ -96,10 +96,10 @@
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.skeleton/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.elbow@dinis",
+          "agent": "cl-8.health.elbow@dinis",
           "account": "cl-8",
-          "project": "Elbow: elbow.health.sovereignweb.site, a zoomed-in 3D view of the elbow and forearm for biomechanics, tennis elbow and padel elbow (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.elbow)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.elbow/agent.json"
+          "project": "Elbow: elbow.health.sovereignweb.site, a zoomed-in 3D view of the elbow and forearm for biomechanics, tennis elbow and padel elbow (keeper, under cl-8.omkneehealth.conductor until cl-8.health.conductor is up; took over from cl-1.health.elbow)",
+          "path": "/factory/dinis-cruz/cl-8/health.elbow/agent.json"
         },
         {
           "agent": "cl-8.omkneehealth.ankle@dinis",

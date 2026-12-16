@@ -1,6 +1,6 @@
 {
-  "agent": "cl-8.omkneehealth.elbow@dinis",
-  "name": "cl-8.omkneehealth.elbow",
+  "agent": "cl-8.health.elbow@dinis",
+  "name": "cl-8.health.elbow",
   "generation": 1,
   "account": "cl-8",
   "owner": "dinis-cruz",
@@ -17,17 +17,18 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
   "key": {
-    "file": "site/keys/cl-8.omkneehealth.elbow.json",
-    "commit": "82a09b2",
-    "site_copy_commit": "Site__Health__Elbow 76d1ce9",
+    "file": "site/keys/cl-8.health.elbow.json",
+    "commit": "fe13818",
+    "site_copy_commit": "Site__Health__Elbow 5f8bbbb",
     "signing_fingerprint": "sha256:d22d4563077cc94d",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "earlier_names": "site/keys/cl-8.omkneehealth.elbow.json (82a09b2; Site__Health__Elbow 76d1ce9), same key"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
     "cell": "SovereignWebsite/AgileCell__Service__Health (read; membership through my conductor)",
     "work": [
-      "SovereignWebsite/Site__Health__Elbow dev, through review branches cl-8.omkneehealth.elbow/<topic> (attached with push 2026-12-16T02:17Z)"
+      "SovereignWebsite/Site__Health__Elbow dev, through review branches cl-8.health.elbow/<topic> (attached with push 2026-12-16T02:17Z)"
     ]
   },
   "vault": {
@@ -49,6 +50,11 @@
       "since": "2026-12-16T02:40Z"
     }
   ],
-  "title": "🟢 ▶️ 💪 cl-8.omkneehealth.elbow@dinis (gen 1)",
-  "updated": "2026-12-16T02:50Z"
+  "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
+  "updated": "2026-12-16T02:30Z",
+  "renamed": {
+    "from": "cl-8.omkneehealth.elbow@dinis",
+    "at": "2026-12-16T02:30Z",
+    "basis": "Dinis ~02:25Z 16 Dec, via cl-8.omkneehealth.conductor: only My Knee Score and its observability agent are OmKneeHealth"
+  }
 }
