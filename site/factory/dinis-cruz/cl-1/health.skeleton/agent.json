@@ -31,14 +31,14 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Paused on the cell order (~23:35Z). Live on dev d87fafb. Waiting on Semgrep for knee-flex, nose-cartilage, cast-a, cast-parts, cast-b (restart.md).",
+ "state": "Paused. Live on Skeleton dev 19844bc: all branches landed (cast registry, humerus v1, Ankle 0.1.0, knee and nose fixes, family roll-out). Waiting on Dinis for visit counting.",
  "waiting_on": [
   {
-   "what": "Semgrep records for review/knee-flex, review/nose-cartilage, review/cast-a..cast-b; gen 8 for cast-b",
-   "who": "cl-1.security.semgrep, cl-1.google.dev gen 8",
-   "since": "2026-12-15T23:36Z"
+   "what": "Dinis's word on visit counting for Skeleton (CLAUDE.md says no tracking; sg-obs keeps a 30-day visitor id)",
+   "who": "Dinis",
+   "since": "2026-12-16T01:49Z"
   }
  ],
- "updated": "2026-12-15T23:36Z",
+ "updated": "2026-12-16T01:49Z",
  "title": "⏸️ 🦴 cl-1.health.skeleton@dinis (gen 1)"
 }

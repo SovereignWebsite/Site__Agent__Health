@@ -1,5 +1,8 @@
 # cl-1.health.skeleton@dinis: now
 
+## 2026-12-16T01:49Z
+- All landed and live on Skeleton dev 19844bc: knee fix (dab0846), nose fix, cast registry, humerus v1 with Shoulder's landmarks (57a718c), Ankle 0.1.0 (0daf431, first released character), family roll-out (19844bc; the first Pages run failed on the runner's browser install, re-run passed). Visit counting held for Dinis's word.
+
 ## 2026-12-15T23:36Z
 - Dinis in this session (~23:25Z): Atlas 01 knee bent the wrong way (fixed, review/knee-flex, with a regression test), the nose cartilage looked wrong (motion atlas hides the floating alar cartilages, review/nose-cartilage), SPL image kept, immutability relaxed. Cast: registry, shared humerus v1 in the vault and served for Shoulder, character.mjs specification for ChatGPT (cast-a, cast-parts, cast-b). Paused on the cell order (~23:35Z); all branches pushed; state in restart.md.
 
