@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T17:52Z
+- Conductor 17:45Z (crossed with my landing report): design already landed (58e0b15) and #2 closed. New: sg-obs client v1.4.1 (Site__Template__Observability f393b7a, client/v1.4.1/sg-obs.js sha256 00243a8e32c03a6f9e3c2264c35f39f547a69ee61a736a99fd7fe4a01d454223): use it when rebuilding sg-obs (byte-for-byte pin and tests to update). cl-8.security stays gen 6.
+
 ## 2026-12-16T17:50Z: design LANDED
 - cl-8.security gen 6: signed attestation PASS, pre-licence, 781acb2..a20446b, tree a25d7918 (Site__Agent__Security 563b3d6, attestations/Site__Health__Wellness/781acb2-a20446b.json sha256 c62203c6..., .sig bd5b665d...; checked at source; one accepted WARNING in the test's own regex).
 - Landed: Site__Health__Wellness dev 58e0b15, signed --no-ff merge of cl-8.health.wellness/design-2a-fr1 naming both passes. Signers and Pages green; live v0.1.9 · 58e0b15; live Chromium 1360 light and 390 dark clean (teal bar, white links, no generated text, no errors).
