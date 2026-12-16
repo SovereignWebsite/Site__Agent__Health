@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T18:35Z
+- Family files: branch cl-8.health.platform/family-7c73a03, 039cb0e..82ad681 (site/family/ byte for byte from Site__Health 7c73a03; health-family.css 74939987...). Code review final PASS (cl-8.programme.dev gen 2, Site__Agent__Dev e87dae1); with cl-8.security (queued). Head held.
+- Counting rebuilt as one commit on the family head: cl-8.health.platform/sg-obs-2, 82ad681..656a973 (sg-obs v1.4.1, privacy summary and keys, "no tracking" removed, abp.json and quality.mjs core line per Dinis ~17:25Z, tests). check.sh passes; 11/11 site tests; signer check offline passes. Sent for review only after the family branch lands. The old branch cl-8.health.platform/sg-obs is superseded.
+
 ## 2026-12-16T18:05Z
 - LANDED pl-r2: Site__Health__Platform dev 039cb0e (signed --no-ff of 819843d..6337ae3; tree identical to the attested 748e4de3). Code review final PASS (c912881); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security b93fd1e; signature verified). Signers and Pages success; live serves the scoped focus ring (verify-live 39 files). Conductor told.
 - Next: family files from Site__Health 7c1ca90 once the hub's notice comes; then counting (rebuild cl-8.health.platform/sg-obs on dev).

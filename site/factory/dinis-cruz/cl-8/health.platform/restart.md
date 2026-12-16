@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-16T18:35Z: LIVE 039cb0e. Queue: family-7c73a03 039cb0e..82ad681 (code review passed; with cl-8.security; head held) -> sg-obs-2 82ad681..656a973 (counting, ready; send to programme.dev after the family branch lands, then security). The blocks below are older.
 - 2026-12-16T18:05Z: LIVE 039cb0e (PR #2 port and PL-R2/R3). Queue: family files from Site__Health 7c1ca90 (wait for the notice) -> sg-obs rebuilt on dev (has abp.json wording and v1.4.1). The blocks below are older.
 - 2026-12-16T17:32Z: LIVE d2b76e0 (PR #2 port, closed). Queue: pl-r2 819843d..6337ae3 (code review passed; with cl-8.security) -> family files from Site__Health 7c1ca90 (wait for the notice) -> sg-obs rebuilt on dev (has abp.json wording and v1.4.1). The blocks below are older.
 - 2026-12-16T15:49Z: LIVE a92544f (override in IaC 5e36473). In review: cl-8.health.platform/field-guide a92544f..819843d (PR #2 port), programme.dev first, then security on the same head; then land, close #2. Next: rebuild sg-obs on the new dev; it also waits on Dinis for abp.json's "tracking" line. Signer check offline: SIGNERS_LOCAL=1 SIGNERS_KEYS_FILE=<IaC>/team/keys.json SIGNERS_OVERRIDES_FILE=<IaC>/org/signer-overrides.json node .github/ci/signers.mjs <base> HEAD.

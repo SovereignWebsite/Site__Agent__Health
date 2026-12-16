@@ -34,9 +34,9 @@
   "state": "live at Site__Health__Platform dev 039cb0e; waiting for the hub family-files notice",
   "waiting_on": [
     {
-      "what": "the hub's notice of family files at Site__Health 7c1ca90",
-      "who": "cl-8.health.site via cl-8.health.conductor",
-      "since": "2026-12-16T17:32Z"
+      "what": "cl-8.security attestation of cl-8.health.platform/family-7c73a03 039cb0e..82ad681",
+      "who": "cl-8.security",
+      "since": "2026-12-16T18:35Z"
     },
     {
       "what": "prices and commercial terms (the site says 'contact us' until then)",
@@ -44,6 +44,6 @@
       "since": "2026-12-15T23:00Z (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T18:05Z",
+  "updated": "2026-12-16T18:35Z",
   "also_known_as": "cl-8.omkneehealth.platform@dinis (until 2026-12-16T02:28Z; renamed on Dinis's word, relayed by the conductor)"
 }
