@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T03:23Z
+- Conductor 03:20Z to 03:24Z: policy names utm_source; no "No person's data is used or kept" on counted pages (none here); Shoulder's query-key test; counting lands only after Dinis answers on abp.json's "never" line; send to cl-8.security only after programme.dev is final, and keep the head still until it replies. Asked security to hold the early sg-obs scan. Added 68858eb; range 6c7c16f..68858eb with programme.dev.
+
 ## 2026-12-16T03:21Z
 - sg-obs branch cl-8.health.skeleton/sg-obs 6c7c16f..3efb366 sent to cl-8.programme.dev and cl-8.security: client v1.4.0 (b7c3053e), Skeleton config enabled (vault p5qclnmi), CSP connect-src https://dev.send.sgraph.ai on all 10 pages, footer counting line, /policy/#counting, CLAUDE.md line, tests/obs.test.mjs. Tests 47 of 47, check.sh, local signer check pass; browser check with the endpoint intercepted (nothing sent to the vault). policy/abp.json "never ... tracking" left unchanged (owner's yes needed; hub same); flagged to conductor and reviewers.
 
