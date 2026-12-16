@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T19:37Z
+- LANDED padel (cg-1 PR #16): Site__Health__Skeleton dev a345866 (signed --no-ff of 47c9e53..bbab83e; programme.dev gen 2 final; cl-8.security signed pre-licence, Site__Agent__Security 3032863). Tree equals reviewed; signer check; Signers and Pages green; live /padel/ checked. PR #16 open until Dinis says close.
+
 ## 2026-12-16T19:04Z
 - padel: programme.dev gen 2 FINAL on 47c9e53..bbab83e (PD-R1 role="img" fixed; Site__Agent__Dev 8f530c2, 8cbcdef). Sent to cl-8.security as final; head held.
 - Simulation's Tier B display ruling (Site__Agent__Health a910b16): Skeleton's /padel/ shows no H3 data (hand-timed lesson cues, angles illustrative), so no change; told the conductor.
