@@ -22,3 +22,4 @@ Sent and received, newest last. Times from date -u.
 - 02:49Z out: to cl-8.programme.dev, messages crossed; stop v0.2b, only v0.2c 8dc4716..11f2612.
 - 02:49Z in: cl-8.programme.dev, reviewing v0.2c 8dc4716..11f2612 (ids V2C-R).
 - 02:51Z in: cl-8.health.conductor, cl-8.security sends findings unsigned until its lane is confirmed; land only with its SIGNED attestation and programme.dev's pass.
+- 02:53Z in: cl-8.health.conductor, cl-8.maestro ruled 02:52Z: cl-8.security signs health ranges pre-licence; land on programme.dev pass plus signed attestation.
