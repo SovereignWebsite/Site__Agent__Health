@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T02:56Z: privacy sentence fixed on a branch, queued behind family-2a-hub
+- From cl-8.health.conductor (cl-8.programme.dev's WC-R1 in Wellness's review): the hub's /privacy/ said "nothing is saved anywhere" without sign-in; untrue. Checked in Chromium on a fresh profile: health.timeline.v1, and live sg.obs.vid; only if changed: sovereign-health.appearance, health.layout.v1, sg.obs.off.
+- Site__Health cl-8.health.site/privacy-no-signin 54b8a22 (on dev b997935): no answers or ratings saved, reload clears them; those entries named; none holds an answer or a rating. check.sh 56/56. Goes to both reviewers after family-2a-hub lands.
+
 ## 2026-12-16T02:53Z: code review passed; HB-R1 fixed; waiting on cl-8.security
 - cl-8.programme.dev: family-2a-hub 9dca988..ab56232 PASS with HB-R1 (low): the bar test covered less than docs/to-cg-1.md claimed. Record: Site__Agent__Dev site/factory/dinis-cruz/cl-8/programme-dev/reviews/Site__Health/family-2a-hub-ab56232.md.
 - Fixed in efef8e4 (test and docs only; health-family.css unchanged, 7317dc5a...): comments stripped, lists split, any non-.health-sites prefix, ::before/::after, wrap, background or background-color, non-white links, and any bar rule under site/assets/ fail; 41de2e8's file and six hand-made breaks each fail with their own message. 56/56. Sent to programme.dev to confirm HB-R1 closed, and to cl-8.security with the range now 9dca988..efef8e4.
