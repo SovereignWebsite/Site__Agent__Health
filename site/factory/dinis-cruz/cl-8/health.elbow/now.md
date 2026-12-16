@@ -1,5 +1,10 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-16T18:10Z: design-2a landed
+- cl-8.security gen 6: signed PASS, pre-licence, 5f8bbbb..ed787ad, tree 2de9f6a9 (Site__Agent__Security b93fd1e). Merged --no-ff to Site__Health__Elbow dev as e5ba881 (both passes named); Signers and Pages success; live v0.1.10: /, /viewer/, guide.css, brand.svg 200, pulse.svg 404 as intended; light and dark at 1280 and 390, home and viewer, no console errors, no sideways scroll, bar teal.
+- PR #2 commented with a pointer and closed (issuecomment-7780773088).
+- Next: obs rebuilt on e5ba881 (abp.json and quality.mjs CORE wording, query-key test, sg-obs v1.4.1); then family files on the hub's notice; then v0.3.
+
 ## 2026-12-16T17:30Z
 - design-2a: code review FINAL 5f8bbbb..ed787ad (gen 1 2a56618 with ED-R1, ED-R2 low, fixed in ed787ad; gen 2 re-check f4522c4; ED-R3 note: the focus test would not catch `body a:focus-visible`, later). Sent to cl-8.security 15:56Z (final); no reply yet.
 - abp.json: Dinis Cruz, in cl-8.health.conductor's session, ~17:25Z, relayed verbatim: "use the proposed abp.json wording on every site". After design-2a lands: rebuild obs on dev, replace the core line in site/policy/abp.json and .github/ci/quality.mjs CORE with "add a server or cookies, or tracking beyond the visit counting described at /policy/#counting (a random visitor code, nothing identifying)", add the query-key test, both reviewers, land.
