@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T18:26Z: bar-focus LIVE (7c73a03); new family hash to keepers; abp-counting in code review
+- cl-8.programme.dev gen 2: bar-focus PASS, final (Site__Agent__Dev 0bfbefe). cl-8.security gen 6: signed attestation ec035ce..7c1ca90, tree df2e306b (Site__Agent__Security 6c04a82; checked at source).
+- Merged Site__Health dev 7c73a03 (signed --no-ff of 7c1ca90). check.sh 57/57; Signers and Pages success; verify-live 138 URLs whole; served health-family.css 74939987f5257e38b41e9545583fa2ba53df7ce7ca0682db7cf6fbea22ba29c6. Sent to the conductor for every keeper (supersedes 7317dc5a).
+- abp-counting ec035ce..2b7fe24 sent to programme.dev gen 2 (merges cleanly onto 7c73a03). Then sg-obs-141.
+
 ## 2026-12-16T17:47Z: privacy-no-signin LIVE (5985e85); bar-focus in code review
 - cl-8.security gen 6: signed attestations, pass, pre-licence, b997935..f44b0a0 (tree 273cf4d3) and f44b0a0..52df75a (tree 56cb6aea = 52df75a), Site__Agent__Security 5dc3bef; checked at source.
 - Merged Site__Health dev 5985e85 (signed --no-ff of 52df75a onto ec035ce; every commit's parent holds my key file). check.sh 56/56; Signers and Pages success; verify-live 138 URLs from 21 pages whole; live /privacy/ has the new sentence and utm_source.
