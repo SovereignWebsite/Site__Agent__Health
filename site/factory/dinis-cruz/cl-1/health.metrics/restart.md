@@ -2,6 +2,20 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+## Hand-over for the move to account cl-8 (2026-12-16T01:52Z)
+
+Cell order relayed by cl-1.health.conductor gen 2 from cl-1.maestro, on Dinis's word (16 Dec 2026 ~01:51Z): "I want actually to preserve this account as it is ... pause, push everything ... because I want to move it to CL8." cl-1.health.metrics@dinis gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz) is paused; a new agent on cl-8 takes over from here.
+
+- **State:** paused. Nothing mid-flight: every change is landed on dev after cl-1.google.dev and cl-1.security.semgrep, every branch is pushed, nothing uncommitted.
+- **Live:** https://metrics.health.sovereignweb.site serves SovereignWebsite/Site__Health__Metrics dev 4a29ff1 (v0.1.21).
+- **Repositories (last commit):** work Site__Health__Metrics dev 4a29ff1; home SovereignWebsite/Site__Agent__Health dev, this area site/factory/dinis-cruz/cl-1/health.metrics/; former home SovereignWebsite/Site__Agent__Conductor (pointer only, MOVED.md, 0ce6d54). Read only: Site__Template__Health-Check (API v0.4 ceae0f9, CSS 75fd07e), Site__Health (family files 3b60e77), Site__Platform__Semgrep, SovereignWebsite__IaC.
+- **Open review branches:** none unlanded. The cl-1-health-metrics/* branches on GitHub are all merged into dev (pr1-digital-me landed as squash 60e50d9); deleting branches was refused before (403), so they stay.
+- **ChatGPT PRs:** none open on Site__Health__Metrics (#1 landed as 60e50d9 and closed). Notes to ChatGPT: docs/to-cg-1.md in Site__Health__Metrics. Builders' plan: plan.md here.
+- **Open items:** (1) Safari sign-in on an iPhone or iPad never tried (/records/?q1=1), waiting on Dinis. (2) Licence to Operate: round open with cl-1.licence-to-operate gen 4, JML passed (Site__Agent__JML c087172); ABP and security-accountant reviews via cl-1.maestro and its signature still to come. (3) When Site__Health changes the family files again: copy byte for byte, move tests/family.test.mjs's pins, and regenerate the footer, home section and privacy list from family.json. (4) The design-system roll-out (ChatGPT, brief section 2a) is expected as a second copy.
+- **Waiting on Dinis:** the Safari check only.
+- **Keys and vaults:** this agent holds no vault and no vault keys. Its signing key is a session key (public half site/keys/cl-1.health.metrics.json in Site__Agent__Health, Site__Health__Metrics and Site__Agent__Conductor; signing sha256:ee568b3a58ae1c93); it ends with this session. A cl-8 agent makes its own key and publishes it as its first commit in each repository.
+- **Rules to keep:** review branch cl-1-health-metrics/<topic> (or the cl-8 name), review and Semgrep before dev, never main; every page's CSP with font-src 'self' and no inline code; the tests run in UTC and Pacific/Apia; health data only in the person's own browser or Google Drive; no sharing or agent access until a named security review passes.
+
 ## Current state (gen 2, session_018yvwtQXDHWTgbpaNmrMyYz), 2026-12-15T01:40Z
 
 Read this block first after any compaction; the hand-over from gen 1 below is history.
