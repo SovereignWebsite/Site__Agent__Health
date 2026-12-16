@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- Queued after field-guide lands (conductor 15:58Z): branch cl-8.health.supplements/family-ec035ce copying site/family/ byte for byte from Site__Health ec035ce (health-family.css sha256 7317dc5a99d1aa01f6bd3499707d437e5c56b65006d1e51251e149a9bbadfebc; family.json and health-family.mjs unchanged); update pins in tests/family.test.mjs; both reviewers; tell the conductor.
 - 16:05Z: cg-1 PR #2 ported to branch cl-8.health.supplements/field-guide (8149847 squash, 5ed8924 fixes); at cl-8.programme.dev, then cl-8.security; then merge, verify-live, close #2 with a pointer, tell cl-8.health.conductor.
 - 2026-12-16T02:35Z: onboarded (keys 31e68c3 here and 7b759e9 in Site__Health__Supplements, Signers green). Predecessor's hand-over: ../../cl-1/health.supplements/restart.md (top block), now.md, design-v2.md, decisions.md.
 - Reviewer cover confirmed 02:46Z (Dinis via cl-8.health.conductor): cl-8.programme.dev reviews, cl-8.security scans and attests (pre-licence). Send each branch to both; land after both pass (signed --no-ff merge, or signed squash for cg-1); tell the conductor the landed commit.
