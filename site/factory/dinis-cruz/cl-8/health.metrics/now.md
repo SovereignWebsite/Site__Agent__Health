@@ -2,6 +2,8 @@
 
 ## 2026-12-16T19:55Z (gen 1): PR #3 ported, in code review
 
+- cl-8.programme.dev gen 2: PASS, FINAL of 76a9e72..e32c02c (Site__Agent__Dev 2a2b122). MN-R1 low: on admin, agents and start the credit menu's box overlaps header items by a few px at 960 and 320 px (glyphs do not touch); more padding-top below 1100px clears it: follow-up range. Note: the licence says "Sovereignty Health" (family-name question with the conductor). Sent to cl-8.security gen 6.
+
 - Conductor 19:42Z: hub #4 landed, Site__Health 924e835 (family.json sha256 85464596...; health-family.css and .mjs unchanged).
 - Review branch cl-8.health.metrics/two-level-nav, 76a9e72..e32c02c: 48dcc9a PR #3 squashed unchanged (credited); e32c02c family.json from 924e835 (pin moved), build_local.py reads the menu from family.json (tools/local-menu.json removed), N1 licence wording, N2 docstring, N4 one mark (inline bar chart on every page, sea green; brand.svg favicon only; told the conductor I keep the bar chart, as in the target), tests/local-nav.test.mjs. npm test 81/81, check.sh passed, signer check passes both commits. Sent to cl-8.programme.dev gen 2.
 
