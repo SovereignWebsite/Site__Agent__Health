@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T03:19Z: privacy branch: utm_source named (52df75a)
+- programme.dev confirmed its pass covers b997935..f44b0a0.
+- From programme.dev's review of the counting branches (via my conductor): the policy named only ?via= and utm_campaign; sg-obs.js line 39 also reads utm_source. Fixed in 52df75a. "No person's data is used or kept..." is on no hub page. abp.json's "never" line is Dinis's; untouched.
+- Range now b997935..52df75a, back to both reviewers. PR #2's closing wording agreed with the conductor.
+
 ## 2026-12-16T03:14Z: visitor id settled; privacy branch extended
 - Dinis, ~03:12:57Z in cl-8.health.conductor's session (relayed): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg.obs.vid stays as it is.
 - privacy-no-signin f44b0a0: the visitor code "holds no name, email address, answer or rating and is used only to count visits". Range b997935..f44b0a0 back to cl-8.programme.dev (confirm its pass) and cl-8.security. Lands after the override and the deploy.
