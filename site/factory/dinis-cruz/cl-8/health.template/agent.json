@@ -49,7 +49,7 @@
   ],
   "updated": "2026-12-16T02:47Z",
   "reviewers": {
-    "code": "cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC; gen 1 session_015gaHddYgPjLynyU1ku7kua handed over, 16 Dec)",
+    "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
     "basis": "Dinis in cl-8.health.conductor's session, 2026-12-16T02:46:00Z, event 6afa560c-f7ed-4048-9cd9-34e026942254: \"yes, use programme.dev and security as reviewers for all health sites\" (relayed)"
   }
