@@ -1,5 +1,9 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T15:48Z
+- Conductor 15:52Z: parallel is fine (identity first through code review; land whichever has both passes first, rebase the other; signer check before each merge). cl-8.security re-running lost scans; sg-obs queued in its lane 1.
+- Conductor 15:58Z: new family files at Site__Health ec035ce (health-family.css sha256 7317dc5a...; family.json 06db6865 and health-family.mjs 282ad692 unchanged; attested Site__Agent__Security f04111d). After identity lands: branch cl-8.health.skeleton/family-ec035ce copying site/family/ byte for byte, update hash pins and tests, both reviewers.
+
 ## 2026-12-16T15:47Z
 - Conductor 15:45Z: cg-1 PR #14 (Skeleton identity) waiting. Ported in part on cl-8.health.skeleton/identity 6c7c16f..54b4370 against Dinis's target design: brand.svg mark and favicon (CC BY 4.0, licence record), guide.css without the family-bar (.health-sites) and For clinics rules, Field notes block. Not taken: bar restyle, pulse.svg, header nav and switcher move, older viewer files; Note-HS-9 in docs/to-cg-1.md. check.sh, tests, local signer check, Chromium light/dark 1360 and 390 clean. Sent to cl-8.programme.dev; security after final.
 - sg-obs a877445: no cl-8.security attestation after 12 hours (Site__Agent__Security 681a8b2), and it waits on Dinis on abp.json. Taking identity in parallel; asked the conductor if it wants strict order.
