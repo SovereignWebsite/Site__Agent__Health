@@ -17,7 +17,7 @@ cl-1.health.ankle@dinis gen 1. Since Dinis's word of ~23:31Z (Site__Agent__Condu
 
 **Rules (the brief's section 2, and):** information, not medical advice; one adult reference anatomy (BodyParts3D CC BY 4.0 credit on every page that shows it); no person's data; no inline script or style; three.js only from assets/vendor/three/0.180.0/ (copy Skeleton's official r180 files and their LICENCES.json); check.sh passes; test at 390 px and 1280 px, light and dark, reduced motion. Say plainly that BodyParts3D 4.0 offers only its reduced obj_99 meshes.
 
-**Known issue:** in 0.1.0 two nodes share the name calcn_l/FMA45098 (the two left sesamoids, FJ3266 and FJ3270, one FMA id); select bones by `extras.fj`. `character.mjs` (Skeleton docs/cast.md) is built by ChatGPT; the viewer switches to it when it exists.
+**Known issue:** in 0.1.0 two nodes share the name calcn_l/FMA45098 (the two left sesamoids, FJ3266 and FJ3270, one FMA id); select bones by `extras.fj`. From 0.2.0 every node is named `<body>/<FJ>` (cast convention agreed with cl-1.health.skeleton, 16 Dec 00:18Z: FJ ids are unique per mesh in BP3D 4.0, FMA ids can repeat), with fma, fj and name in each node's extras. `character.mjs` (Skeleton docs/cast.md) is built by ChatGPT; the viewer switches to it when it exists.
 
 **Open, not for the builder:** ISB agreement of the axes (Wu et al. 2002 not read); how the rest pose relates to clinical neutral (not measured); mtp_angle_l and the midfoot.
 
