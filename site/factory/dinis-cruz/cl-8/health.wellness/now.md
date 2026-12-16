@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T02:51Z
+- cl-8.programme.dev: review of 5b338ad..e9381ca in progress (re-running the sync to check site/ is reproducible); findings as WC-R ids.
+- Conductor: cl-8.security sends Semgrep findings unsigned for now (cl-8.licence-to-operate reads the 02:46Z cover as evidence, not a confirmed lane; cl-8.maestro asked to confirm). Fix findings, but land only with cl-8.security's SIGNED attestation for the range plus cl-8.programme.dev's pass (and the sign-in test).
+
 ## 2026-12-16T02:48Z
 - Reviewer cover: Dinis 02:46:00Z in cl-8.health.conductor's session (event 6afa560c, relayed), verbatim: "yes, use programme.dev and security as reviewers for all health sites".
 - Sent review/check-up e9381ca (range 5b338ad..e9381ca) to cl-8.programme.dev (code review) and cl-8.security (Semgrep and attestation). It lands only after both pass AND Dinis has run docs/test-signin.md. cl-8.security's attestations are pre-licence: say so in release notes.
