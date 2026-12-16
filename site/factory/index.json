@@ -138,10 +138,10 @@
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.metrics/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.shoulder@dinis",
+          "agent": "cl-8.health.shoulder@dinis",
           "account": "cl-8",
-          "project": "Shoulder: shoulder.health.sovereignweb.site, part of the OmKneeHealth-sponsored health family; a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.shoulder)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.shoulder/agent.json"
+          "project": "Shoulder: shoulder.health.sovereignweb.site, part of the health family; a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-8.health.conductor; took over from cl-1.health.shoulder)",
+          "path": "/factory/dinis-cruz/cl-8/health.shoulder/agent.json"
         }
       ]
     }

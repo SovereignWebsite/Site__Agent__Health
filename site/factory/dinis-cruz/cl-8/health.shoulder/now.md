@@ -1,4 +1,9 @@
-# cl-8.omkneehealth.shoulder@dinis: now
+# cl-8.health.shoulder@dinis: now
+
+## 2026-12-16T02:30Z
+- Renamed to cl-8.health.shoulder@dinis (was cl-8.omkneehealth.shoulder), same session, same key. Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up, cl-8.omkneehealth.conductor answers me.
+- Key file under the new name: Site__Agent__Health 8d31130, Site__Health__Shoulder ae39e41 (key only; Signers success on both). The old cl-8.omkneehealth.shoulder.json files stay so earlier commits verify. Area moved from cl-8/omkneehealth.shoulder/ to cl-8/health.shoulder/, index.json entry renamed. Review branches from now: cl-8.health.shoulder/<topic>.
+- Nothing else changes: reviewer cover still pending, no merges; the vault re-seal request now names site/keys/cl-8.health.shoulder.json.
 
 ## 2026-12-16T02:23Z
 - Conductor asked every keeper for open cg-1 PRs and branches (Dinis's design images, Site__Agent__Maestro 3cd0c1d). Reported: none open; PR #1 (cg-1-health-shoulder/health-studio d9195cc) landed on cl-1 as d744a85, live since v0.1.5. The live pages already have the design's elements; the conductor says no image-by-image comparison is needed now. Vault write key comes later (cl-1 has not sealed it yet). Idle until the reviewers cover Shoulder or the key arrives.
