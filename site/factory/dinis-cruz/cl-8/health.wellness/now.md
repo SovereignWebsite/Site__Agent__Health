@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:33Z
+- Conductor 03:19Z: yes, change Wellness CLAUDE.md. Done on cl-8.health.wellness/sg-obs a3674c2: keeps "no cookies"; "no tracking" becomes visits counted with a random visitor code holding no identifiable data, stated on /privacy/, citing Dinis 03:12:57Z. Local signer check 781acb2..a3674c2: 8 accepted. Range to send after check-up attests: 6b5c022..a3674c2.
+
 ## 2026-12-16T03:30Z
 - Tracking decision, Dinis Cruz ~03:12:57Z in cl-8.health.conductor's session (relayed, verbatim): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". sg-obs no longer held; lands after check-up.
 - Built cl-8.health.wellness/sg-obs, head d15f1fd, on cl-8.health.wellness/check-up 6b5c022: d8d448a = a869cf4 replayed (author credited; differs only by the WC-R1/WC-R2 text and the regenerated template.json); d15f1fd = the visitor code in the without-sign-in sentence, and "no tracking" claims removed from the home card, policy/ and start/. 58 tests, check.sh pass; local signer check 781acb2..d15f1fd: 7 accepted.
