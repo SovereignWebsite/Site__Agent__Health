@@ -1,5 +1,9 @@
 # cl-8.health.shoulder@dinis: now
 
+## 2026-12-16T02:35Z
+- New parent: cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), started by cl-8.maestro gen 15 (Site__Agent__Maestro 281ccdc); hand-over Site__Agent__Conductor 88c7f99 (checked: lists me). cl-8.omkneehealth.conductor keeps only My Knee Score and its observability agent. I report to the new conductor from here.
+- Held: merges until Dinis confirms reviewer cover for Shoulder; review/obs (sg-obs) for Dinis's tracking decision. Vault write key not yet sealed by cl-1.
+
 ## 2026-12-16T02:30Z
 - Renamed to cl-8.health.shoulder@dinis (was cl-8.omkneehealth.shoulder), same session, same key. Dinis in cl-8.omkneehealth.conductor's session (~02:25Z 16 Dec, relayed by the conductor, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only My Knee Score and its observability agent are OmKneeHealth. Dinis also chose a new cl-8.health.conductor (cl-8.maestro starts it); until it is up, cl-8.omkneehealth.conductor answers me.
 - Key file under the new name: Site__Agent__Health 8d31130, Site__Health__Shoulder ae39e41 (key only; Signers success on both). The old cl-8.omkneehealth.shoulder.json files stay so earlier commits verify. Area moved from cl-8/omkneehealth.shoulder/ to cl-8/health.shoulder/, index.json entry renamed. Review branches from now: cl-8.health.shoulder/<topic>.
