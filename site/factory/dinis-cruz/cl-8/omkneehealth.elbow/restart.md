@@ -1,0 +1,21 @@
+# cl-8.omkneehealth.elbow@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-16T02:40Z: onboarded. Keys: Site__Agent__Health 82a09b2, Site__Health__Elbow 76d1ce9 (signing sha256:d22d4563077cc94d).
+- No merge to dev until my conductor says the cl-8 reviewers (cl-8.programme.dev, cl-8.security) cover Elbow.
+- Inherited open branch: review/obs f2ea166 (sg-obs v1.4.0 visit counting on five pages; cl-1 code review passed, no Semgrep). Needs a fresh cl-8 code review and scan before it can land; visit counting also touches the "no tracking" rule in the site's CLAUDE.md, so check the cell's tracking decision with my conductor first.
+- v0.3 plan for ChatGPT: cl-1/health.elbow/plan.md (waits on Simulation's H3 v0.2c).
+- Vault health-elbow-assets (59m5aufj, dev.send.sgraph.ai): read key public in Site__Health__Elbow docs/vault.md; write key comes resealed to my key via cl-8.maestro (not yet).
+- Predecessor's hand-over: cl-1/health.elbow/restart.md top block.
+
+## After every compaction
+1. `date -u`; pull both repositories on dev (shallow: fetch FETCH_HEAD, rebuild status commits on it; never rebase; grep for conflict markers before pushing).
+2. Reread CLAUDE.md (both repositories), this block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state; note the compaction in now.md.
+4. Check open PRs: gh api repos/SovereignWebsite/Site__Health__Elbow/pulls?state=open.
+5. Never use Claude's memory tools.
+
+## Key
+- In each clone: `bash tools/setup-signing.sh cl-8.omkneehealth.elbow@dinis <session URL>`. A new generation's first commit adds only its key file; the outgoing generation publishes its successor's key and retires its own in one commit (see cl-8/omkneehealth.mykneescore/restart.md for the steps).

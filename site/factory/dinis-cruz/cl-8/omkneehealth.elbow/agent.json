@@ -1,0 +1,39 @@
+{
+  "agent": "cl-8.omkneehealth.elbow@dinis",
+  "name": "cl-8.omkneehealth.elbow",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Elbow (elbow.health.sovereignweb.site): a zoomed-in 3D view of the elbow and forearm for biomechanics, focused on tennis elbow and padel elbow; Sovereignty Health cell, sponsor OmKneeHealth",
+  "role": "Keeper of Site__Health__Elbow; role.md",
+  "session": "https://claude.ai/code/session_015gaHdbJjSeUHXJAbJKf5Z4",
+  "started": "2026-12-16T02:16Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.maestro gen 15's session, 16 Dec 2026 01:50:00Z (event 9e5a587a) and 02:13:17Z (event 22f9b1b1); start prompt Site__Agent__Conductor 82938ca, section elbow"
+  },
+  "predecessor": "cl-1.health.elbow@dinis gen 1 (session_018yvwtPdQZtsJ5GquaFuHzF), paused for the move; area site/factory/dinis-cruz/cl-1/health.elbow/",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.elbow.json",
+    "commit": "82a09b2",
+    "site_copy_commit": "Site__Health__Elbow 76d1ce9",
+    "signing_fingerprint": "sha256:d22d4563077cc94d",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Service__Health (read; membership through my conductor)",
+    "work": ["SovereignWebsite/Site__Health__Elbow dev, through review branches cl-8.omkneehealth.elbow/<topic> (attached with push 2026-12-16T02:17Z)"]
+  },
+  "vault": {"name": "health-elbow-assets", "id": "59m5aufj", "read_key": "public, Site__Health__Elbow docs/vault.md", "write_key": "not held; comes resealed to my key via cl-8.maestro"},
+  "state": "onboarded; reading and checking only; no merge until my conductor says the cl-8 reviewers cover Elbow",
+  "waiting_on": [
+    {"what": "Word that cl-8.programme.dev and cl-8.security cover Elbow", "who": "cl-8.omkneehealth.conductor", "since": "2026-12-16T02:40Z"},
+    {"what": "Vault write key for health-elbow-assets resealed to my key", "who": "cl-8.maestro (from cl-1 holders)", "since": "2026-12-16T02:40Z"}
+  ],
+  "title": "🟢 ▶️ 💪 cl-8.omkneehealth.elbow@dinis (gen 1)",
+  "updated": "2026-12-16T02:40Z"
+}
