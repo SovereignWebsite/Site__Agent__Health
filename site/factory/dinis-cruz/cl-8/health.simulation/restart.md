@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T02:51Z: v0.2c 8dc4716..11f2612 with both reviewers (the v0.2b request was withdrawn: already on dev as 6db7762).
+- 2026-12-16T02:51Z: v0.2c 8dc4716..11f2612 with both reviewers (the v0.2b request was withdrawn: already on dev as 6db7762). Land only with cl-8.security's SIGNED attestation (its lane awaits cl-8.maestro; conductor tells me) and cl-8.programme.dev's pass.
 - 2026-12-16T02:30Z: set up. Keys: Site__Agent__Health 417ad43, Site__Health__Simulation d5d6838 (signing sha256:cbe8c0935e4abcb3).
 - Workplace SovereignWebsite/Site__Health__Simulation dev (live https://simulation.health.sovereignweb.site). Clone beside the home: /home/user/site__health__simulation.
 - v0.2b is on dev (6db7762, landed by cl-1). v0.2c in review as cl-8.health.simulation/h3-v0.2c 11f2612 (range 8dc4716..11f2612). New work goes on cl-8.health.simulation/<topic>.

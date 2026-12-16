@@ -20,3 +20,5 @@ Sent and received, newest last. Times from date -u.
 - 2026-12-16T02:48Z out: withdrawals to both reviewers; v0.2c 8dc4716..11f2612 to both; report to conductor.
 - 02:48Z in: cl-8.programme.dev, v0.2b received (sent before my withdrawal arrived).
 - 02:49Z out: to cl-8.programme.dev, messages crossed; stop v0.2b, only v0.2c 8dc4716..11f2612.
+- 02:49Z in: cl-8.programme.dev, reviewing v0.2c 8dc4716..11f2612 (ids V2C-R).
+- 02:51Z in: cl-8.health.conductor, cl-8.security sends findings unsigned until its lane is confirmed; land only with its SIGNED attestation and programme.dev's pass.
