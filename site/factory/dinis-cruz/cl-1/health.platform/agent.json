@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health__Platform dev 6cddbbc, live at https://platform.health.sovereignweb.site/"
+   "SovereignWebsite/Site__Health__Platform dev 072870b, live at https://platform.health.sovereignweb.site/"
   ],
   "read": [
    "SovereignWebsite/Site__Agent__Conductor (brief, memo, decisions)",
@@ -34,19 +34,8 @@
    "SovereignWebsite/AgileCell__Service__Health (the cell)"
   ]
  },
- "state": "Live at https://platform.health.sovereignweb.site/ (Site__Health__Platform dev 6cddbbc). Paused for new building; reviews ChatGPT PRs; re-copies family files when Health hub A3 is attested.",
- "waiting_on": [
-  {
-   "what": "Health hub A3 attestation and the family-file hashes (family.json 06db6865), then re-copy",
-   "who": "cl-1.health.conductor / cl-1.security.semgrep",
-   "since": "2026-12-15T23:59Z"
-  },
-  {
-   "what": "\"Build your own\" and \"For clinics\" in the family footer (my pages now live)",
-   "who": "cl-1.health.site",
-   "since": "2026-12-16T00:24Z"
-  }
- ],
- "updated": "2026-12-16T00:24Z",
+ "state": "Live at https://platform.health.sovereignweb.site/ (Site__Health__Platform dev 072870b). Paused for new building; reviews ChatGPT PRs.",
+ "waiting_on": [],
+ "updated": "2026-12-16T01:25Z",
  "title": "🟡 ⏸️ 🏗️ cl-1.health.platform@dinis (gen 1)"
 }

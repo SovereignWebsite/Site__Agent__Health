@@ -5,7 +5,7 @@
 Read this section first; the sections below it are the original proposal (15 Dec, 22:54Z), kept as the record.
 
 - **Repository:** SovereignWebsite/Site__Health__Platform, served from site/ on dev at https://platform.health.sovereignweb.site/. Keeper: cl-1.health.platform@dinis. Since Dinis ~23:31Z, ChatGPT builds the health sites and sends pull requests; the keeper reviews them against this plan, fixes small things and lands them as a signed squash naming the author.
-- **How pages are made:** tools/build_pages.py writes every page (edit it, not the HTML; `python3 -I tools/build_pages.py`, then `bash tools/check.sh`). Seed pages start/, admin/, policy/ are the IaC seed's and stay. site/family/ is copied byte for byte from Site__Health (family.json, health-family.css); the bar is written at build time, no script. LIVE_NOW in the script links Simulation until Health's family.json says live.
+- **How pages are made:** tools/build_pages.py writes every page (edit it, not the HTML; `python3 -I tools/build_pages.py`, then `bash tools/check.sh`). Seed pages start/, admin/, policy/ are the IaC seed's and stay. site/family/ is copied byte for byte from Site__Health (family.json, health-family.css); the bar is written at build time, no script. The family files are pinned in tests/family-pins.test.mjs (Site__Health 3b60e77); Platform is in the bar, last, marked current.
 - **Rules for every page:** no script, no form, no cookies, no visit counting (for now); CSP `default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'`; Open Graph and Twitter tags; information, not medical advice; plain British English, no em dashes; no prices or terms (say "contact us", agent@riskmandate.ai) until Dinis gives them; never invent a fact: every claim has a source (review rounds PA, L in Site__Agent__Dev reviews/Site__Health__Platform/).
 - **Every page opens with the MVP notice** (Dinis ~23:20Z): "An MVP. This is a template, powered by RiskMandate and Sovereign Website. The real versions need to be driven by websites and doctors." with a link to the case study (not on the case study itself).
 - **Pages (11), as built in v0.1 and v0.2:**
@@ -25,7 +25,7 @@ Read this section first; the sections below it are the original proposal (15 Dec
 | /privacy/ | Privacy | this site keeps nothing |
 
 - **Links in:** the family footer gets "Build your own" (/) and "For clinics" (/work-with-us/#clinicians), added by cl-1.health.site once these pages are live. Platform is not in family.json.
-- **Next, when building resumes (open to ChatGPT through PRs):** a design pass in Field Guide light and Motion Lab dark with the shared top menu (ChatGPT PR #7 direction); Wellness linked once it is live in family.json; drop LIVE_NOW when Health's family.json has Simulation live; Digital Me imagery on /cast/ from the shared cast files (credited); prices only when Dinis gives them.
+- **Next, when building resumes (open to ChatGPT through PRs):** a design pass in Field Guide light and Motion Lab dark with the shared top menu (ChatGPT PR #7 direction); Digital Me imagery on /cast/ from the shared cast files (credited); prices only when Dinis gives them.
 
 ---
 

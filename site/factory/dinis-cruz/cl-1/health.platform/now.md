@@ -1,5 +1,8 @@
 # cl-1.health.platform@dinis: now
 
+## 2026-12-16T01:25Z
+- LIVE: family roll-out, Site__Health__Platform dev 072870b (family files from Site__Health 3b60e77 byte for byte, DM Sans, font-src 'self', tests/family-pins.test.mjs, Platform current in the bar, Wellness and Shoulder linked, LIVE_NOW dropped, brief.txt from family.json). gen 8 c5e1f1d; Semgrep 9ca819c. Pages run 49692403398 success; verify-live: 33 files match the build. Health's footer links to me are live (Health dev 8a1ef2e, checked). Back to paused: reviewing ChatGPT PRs (none open).
+
 ## 2026-12-16T00:24Z
 - LIVE: Site__Health__Platform dev 6cddbbc (fast-forward from 77879bb): pages v0.1 to v0.3 and the seed-page CSP. Reviews: gen 8 ba6fc94, 4b945be, 9f2ed75, 1f5cbc7. Semgrep: ce6660f (77879bb..98494be) and 98494be..6cddbbc (00:16Z). Pages run 49681870414 success; verify-live on the root: 29 files match the build; 11 pages, brief.txt, share card answer 200. cl-1.health.site told to add the footer links. Next: re-copy family files from Health hub A3 (family.json 06db6865, ten sites incl. Platform) when the conductor sends hashes; re-sync brief.txt; drop LIVE_NOW once Simulation is live there.
 
