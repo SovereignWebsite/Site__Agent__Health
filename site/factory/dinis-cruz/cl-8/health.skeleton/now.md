@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-16T15:52Z
+- cl-8.programme.dev gen 1 FINAL: identity 6c7c16f..54b4370 passes, nothing open (Site__Agent__Dev reviews/Site__Health__Skeleton/design-2a-54b4370.md; trial merge with sg-obs a877445 clean, 48 of 48). Sent to cl-8.security as final; head held. programme.dev is now gen 2 (session_015gaHddHUbfHu4KVvq89kfC) for new ranges; told it to skip my resend.
+
 ## 2026-12-16T15:48Z
 - Conductor 15:52Z: parallel is fine (identity first through code review; land whichever has both passes first, rebase the other; signer check before each merge). cl-8.security re-running lost scans; sg-obs queued in its lane 1.
 - Conductor 15:58Z: new family files at Site__Health ec035ce (health-family.css sha256 7317dc5a...; family.json 06db6865 and health-family.mjs 282ad692 unchanged; attested Site__Agent__Security f04111d). After identity lands: branch cl-8.health.skeleton/family-ec035ce copying site/family/ byte for byte, update hash pins and tests, both reviewers.
