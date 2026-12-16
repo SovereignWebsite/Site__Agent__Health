@@ -1,5 +1,9 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-16T03:16Z
+- programme.dev re-confirmed AK-5 1663daf..8823c9e (PASS). Signer trap 2 (conductor 03:11Z: old-name trailer on a commit whose parent has both key files is refused): 8823c9e already has Agent: cl-8.health.ankle@dinis; local .github/ci/signers.mjs on dev + 8823c9e (keys from an IaC clone, SIGNERS_KEYS_FILE) accepts it. AK-5 waits on cl-8.security only.
+- TRACKING DECIDED. Dinis in cl-8.health.conductor's session ~03:12:57Z, verbatim (relayed): "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy". So review/sg-obs 7a89985 is unheld: after AK-5 and AK-R1, rebuild on dev with my trailer, wire it, make /policy/ say what is counted (a random visitor code kept in this browser, only to count visits, no name, email, answer or rating; how to pause it if offered) and remove "no tracking" claims this makes untrue; signer check locally; both reviews; land. Counting vaults: nobody on cl-8 drains them yet (conductor's open item).
+
 ## 2026-12-16T03:08Z
 - cl-8.programme.dev passed AK-5 fcabd9b (reviews/Site__Health__Ankle/ak5-fcabd9b.md). Then the conductor (03:06Z, Platform's lesson): Signers reads site/keys/ at each commit's parent, so a commit signed by a key not yet on dev at its parent fails after merge and blocks deploys. fcabd9b's parent 81629d7 has no cl-8 key: not landed.
 - AK-5 rebased onto dev 1663daf as cl-8.health.ankle/ak5 8823c9e (diff identical; 23 tests, check.sh pass). Range 1663daf..8823c9e sent to both reviewers (programme.dev to re-confirm; security had not scanned yet).
