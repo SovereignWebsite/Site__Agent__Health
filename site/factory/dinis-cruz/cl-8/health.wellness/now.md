@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T03:14Z
+- cl-8.programme.dev: PASS for b3b9e32..14d0644; the full branch 5b338ad..14d0644 passes code review (it confirmed the new sentence against the code). Remaining before landing: cl-8.security's signed attestation of 5b338ad..14d0644; Dinis's sign-in test.
+
 ## 2026-12-16T03:12Z
 - cl-8.programme.dev: PASS for 5b338ad..b3b9e32 (addendum in check-up-e9381ca.md). Sent before 14d0644, so b3b9e32..14d0644 still needs its pass. Still to come: cl-8.security's signed attestation of 5b338ad..14d0644; Dinis's sign-in test.
 
