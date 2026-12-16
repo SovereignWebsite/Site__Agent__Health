@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T03:20Z
+- Range now a439537..5e536ad (5e536ad: article review line, cl-8.security attestation marked pre-licence, per cl-8.maestro via conductor). cl-8.security: its attestations are pre-licence and it holds new ones until the Licence to Operate issuer records its lane amendment; asked my conductor to confirm with cl-8.maestro that labelled pre-licence attestations are enough to land.
+
 ## 2026-12-16T03:10Z
 - MKN-R1 to R3 fixed; move-to-cl-8-v2 pushed, range a439537..93e1714, sent to both reviewers. R3: cl-8.omkneehealth.observability holds the keeper keys and drain since 02:10Z (QR copy; Site__Agent__Observability d5ac03f). a439537 contents reported to my parent. Fresh branch, not a rebase; old move-to-cl-8 superseded.
 

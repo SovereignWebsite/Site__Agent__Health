@@ -29,10 +29,10 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "in review: move-to-cl-8-v2 (a439537..93e1714)",
+  "state": "in review: move-to-cl-8-v2 (a439537..5e536ad)",
   "waiting_on": [
     {
-      "what": "code review and scan of move-to-cl-8-v2 a439537..93e1714",
+      "what": "code review and scan of move-to-cl-8-v2 a439537..5e536ad",
       "who": "cl-8.programme.dev, cl-8.security",
       "since": "2026-12-16T03:10Z"
     }
