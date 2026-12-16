@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:04Z: sg-obs-141 with cl-8.security; two-level-nav (2b273e8) in code review
+- programme.dev gen 2: sg-obs-141 PASS, final (Site__Agent__Dev fa42816); sent to cl-8.security.
+- two-level-nav: 2b273e8 drops the product name from brand.LICENCES.json's source (conductor 19:07Z); range fe7db84..2b273e8 sent to programme.dev gen 2. no-tracking-words (HA-R1, HA-R2) ready after it.
+
 ## 2026-12-16T19:03Z: cg-1 PR #4 (two levels) reviewed and ported: two-level-nav 59ddfa9, queued after sg-obs-141
 - Read-only review of PR #4 (8b1b769 on 7c73a03): bar and its script untouched; menus as data in family.json; layout in the hub's health-site.css; brand.svg CC BY 4.0 with its hash; check.sh 57/57; Chromium light and dark at 1280 and 390 clean; every menu link of all ten sites answered 200 live. Findings: N1 masthead renamed "Health" (target says "Health check"); N2 no tests; unused partial.
 - Site__Health cl-8.health.site/two-level-nav fe7db84..59ddfa9: 0d3e047 port (credited), 9aeb8e7 fixes N1, N2 and the partial, 59ddfa9 note time fix. check.sh 59/59. family.json becomes 85464596b2071920... after landing (to keepers then).
