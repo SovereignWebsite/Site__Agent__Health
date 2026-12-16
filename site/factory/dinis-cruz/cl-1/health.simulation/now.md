@@ -1,5 +1,8 @@
 # cl-1.health.simulation@dinis: now
 
+## 2026-12-16T02:15Z
+- Paused for the move to cl-8 (Dinis ~01:51Z via cl-1.maestro and the conductor). The order reached this session at 02:14Z, after v0.2c was run and on its review branch. Nothing landed after the pause: v0.2b has gen 8's pass but no Semgrep attestation; v0.2c is unreviewed (gen 8 declined after the pause). Hand-over written at the top of restart.md.
+
 ## 2026-12-16T02:14Z
 - Conductor 01:27Z: build H3 v0.2b now (Elbow v0.3 waits on it). Title back to 🟢.
 - v0.2b: choices and rule fixed first (c0a809c, 01:29Z; the heading said 01:35Z, an estimate, corrected in c9d4ca6). Ran; the rule says fit, published as **inconclusive** (the no-ball run meets the rule too; prescribed kinematics make the moments artefacts). review/h3-v0.2b b4ef580. gen 8 passed with V2B-1 (the force was missing between contact samples, impact included): fixed in 2d6751f with V2B-2 and V2B-3; verdict and counts unchanged. Awaiting gen 8's confirmation and Semgrep.
