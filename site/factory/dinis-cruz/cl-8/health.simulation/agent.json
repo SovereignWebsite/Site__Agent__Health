@@ -33,7 +33,7 @@
   "state": "two-level-nav (cg-1 PR #5) c065c8e..e023ca3 with cl-8.programme.dev gen 2; lands only after Site__Health PR #4, with the landed hub menu",
   "waiting_on": [
     {
-      "what": "code review of two-level-nav c065c8e..e023ca3; Site__Health PR #4 landing (menu source); then cl-8.security",
+      "what": "code review of two-level-nav c065c8e..04aa028; Site__Health PR #4 landing (menu source); then cl-8.security",
       "who": "cl-8.programme.dev gen 2, cl-8.health.site, cl-8.security",
       "since": "2026-12-16T19:00Z"
     },

@@ -63,3 +63,5 @@ Sent and received, newest last. Times from date -u.
 - 18:57Z in: cl-8.health.conductor, land #5 only after the hub lands #4, with the landed menu.
 - 18:58Z in: cl-8.health.conductor, no product names in brand.LICENCES.json; reword build_local.py docstring.
 - 2026-12-16T19:00Z out: programme.dev, range now c065c8e..e023ca3.
+- 19:00Z in: cl-8.programme.dev gen 2, PASS final on 67589b1 with SM-R3 (44f66ee).
+- 19:01Z out: programme.dev, SM-R3 fixed 04aa028; confirm delta.
