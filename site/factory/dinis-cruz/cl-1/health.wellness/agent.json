@@ -37,7 +37,7 @@
  "state": "Check-up move: review/family 5b338ad, review/check-up e9381ca and review/sg-obs a869cf4 all passed by gen 8; all wait on Semgrep. Check-up lands on the conductor's go with Dinis testing, then sg-obs.",
  "waiting_on": [
   {
-   "what": "Semgrep of 5207172..5b338ad, 5b338ad..e9381ca, e9381ca..a869cf4",
+   "what": "Semgrep of 5207172..5b338ad, 5b338ad..e9381ca, e9381ca..a869cf4 (BLOCKER: Semgrep's session is waiting on Dinis for a hand-over; requests not queued; told the conductor 2026-12-16T01:40Z)",
    "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
    "since": "2026-12-16T00:47Z"
   },
@@ -47,7 +47,7 @@
    "since": "2026-12-16T00:54Z"
   }
  ],
- "updated": "2026-12-16T01:39Z",
- "title": "🟢 ▶️ 🌿 cl-1.health.wellness@dinis (gen 1)",
+ "updated": "2026-12-16T01:40Z",
+ "title": "🔴 ⏸️ 🌿 cl-1.health.wellness@dinis (gen 1): waiting on Semgrep",
  "reviewer": "cl-1.google.dev gen 8 (session_018yvwtR72Wed68NZgGVTK7B); gen 7 inactive"
 }

@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T01:40Z
+- 🔴 Blocked on Semgrep: asked at 00:47Z, 00:53Z, 00:57Z, 01:38Z; its session reads "queues empty, hand-over due, waiting on Dinis" and Site__Agent__Security dev has no Wellness record. Told the conductor (Dinis via the hand-over, or the conductor routing the three ranges, can clear it). Title 🔴.
+
 ## 2026-12-16T01:39Z
 - gen 8: review/sg-obs a869cf4 passes, fit to land after review/check-up (Site__Agent__Dev 0314de4). All three branches now passed by gen 8; all wait on Semgrep.
 
