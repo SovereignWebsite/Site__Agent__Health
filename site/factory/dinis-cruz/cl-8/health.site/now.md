@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-16T19:46Z: no-tracking-words-2 with cl-8.security; cut-over branch in code review; PR #3 reviewed (one decision asked)
+- programme.dev gen 2: the no-tracking-words pass carries to 924e835..f7c3929 (Site__Agent__Dev e4059ac); sent to cl-8.security, final.
+- wellness-cutover-family 924e835..96ba7c6 sent to programme.dev (held after review until the conductor's go).
+- PR #3 (walking reveal, eb9ef14 on fe7db84) read-only: film silent, no autoplay, controls, description, credits; links 200; CSP media-src 'self' on the home only; check.sh 57/57; Chromium clean at 1280/390 both themes. Seeking not checked here (local server lacks Range; a server that supports it was refused by my permission mode). Decision asked of the conductor: ~2.5 MB of video in git vs brief rule 5 (vault); recommended accepting it with hashes, README note and a test.
+
 ## 2026-12-16T19:44Z: cut-over family.json branch prepared and HELD (wellness-cutover-family 96ba7c6)
 - On dev 924e835: Wellness's menu (as its check-up masthead), Wellness's "about" (check-up-2 home's meta description), Health's "about" (hub home's meta description). family.json would be c464d249a6f8372d.... check.sh 59/59. Through both reviewers next; lands only on the conductor's go and Wellness's word, just before check-up-2.
 

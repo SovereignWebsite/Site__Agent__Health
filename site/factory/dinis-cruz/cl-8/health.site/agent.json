@@ -34,9 +34,19 @@
   "state": "live at Site__Health 924e835; no-tracking-words-2 to confirm; cut-over family.json to prepare; PR #3 next",
   "waiting_on": [
     {
-      "what": "confirmation that the no-tracking-words pass carries to 924e835..f7c3929 (rebuild)",
+      "what": "signed attestation of Site__Health no-tracking-words-2 924e835..f7c3929",
+      "who": "cl-8.security",
+      "since": "2026-12-16T19:46Z"
+    },
+    {
+      "what": "code review of Site__Health wellness-cutover-family 924e835..96ba7c6 (held after review)",
       "who": "cl-8.programme.dev gen 2",
-      "since": "2026-12-16T19:43Z"
+      "since": "2026-12-16T19:46Z"
+    },
+    {
+      "what": "PR #3: video in git (~2.5 MB) vs brief rule 5 (vault)",
+      "who": "cl-8.health.conductor or Dinis",
+      "since": "2026-12-16T19:46Z"
     },
     {
       "what": "Wellness cut-over: the Wellness origin on the Google OAuth client and a sign-in test with a fictional account",
@@ -59,6 +69,6 @@
       "since": "2026-12-16T19:07Z"
     }
   ],
-  "updated": "2026-12-16T19:43Z",
+  "updated": "2026-12-16T19:46Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }
