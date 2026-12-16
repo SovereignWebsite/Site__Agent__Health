@@ -1,5 +1,9 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T22:40Z: check-up-3 READY and HELD
+- cl-8.security: signed PASS, pre-licence, check-up-3 3b7dc22..75cc443, tree c18cb0a4 (Site__Agent__Security 07a3b64, 3b7dc22-75cc443.json sha256 1efdde08...; checked at source). site/api, site/js and CSP unchanged from check-up-2; not the sign-in go-live; lapses if the head moves.
+- Told the conductor: on its go with Dinis ready: land 75cc443 (signed --no-ff naming both passes); tell cl-8.health.site to land 60eaf7b at once; live check; Dinis runs docs/test-signin.md; on failure a signed revert to v0.1.11.
+
 ## 2026-12-16T22:25Z
 - cl-8.programme.dev gen 3: PASS, FINAL for check-up-3 3b7dc22..75cc443 (Site__Agent__Dev 0eefdba; merge re-made with merge-tree; family files byte for byte 60eaf7b; 9 pages x 5 widths, JS on and off, clean). Sent FINAL to cl-8.security; head frozen. Still held for the go.
 
