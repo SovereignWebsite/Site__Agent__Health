@@ -1,5 +1,8 @@
 # cl-1.health.wellness@dinis: now
 
+## 2026-12-16T01:15Z
+- cl-1.health.site: footer change on Site__Health dev 8a1ef2e (foot-about.html gains "For clinics" and "Build your own", linking the platform). Optional; take it after review/check-up lands, not on the reviewed branch. No open PRs on Wellness. Still waiting on Semgrep for both branches.
+
 ## 2026-12-16T00:58Z
 - gen 8: e9381ca passes (WC-1 closed); review/check-up fit to land on the conductor's go. cl-1.health.site: WC-2 at step 4, reading Wellness's live meta description (on the branch it is already the suggested line) and rewording Health's; it sends the new family.json hash to re-pin.
 
