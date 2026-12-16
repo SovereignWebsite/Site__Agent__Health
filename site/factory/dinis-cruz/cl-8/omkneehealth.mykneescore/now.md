@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-16T02:35Z
+- Reviewers agreed: Dinis, 02:12:43Z, in cl-8.maestro's session (event 6bd4a846, read at source): "yes, use programme.dev and security as reviewers for My Knee Score". Code review cl-8.programme.dev, scan and attestation cl-8.security gen 6.
+- In review: Site__Health__MyKneeScore branch cl-8.omkneehealth.mykneescore/move-to-cl-8, range 2e0e4d6..cb91d49. It carries cl-1's handover-keys 0e0fd1d (merged in at 74a6de0 for a fresh pass, not closed), the change-control article for v0.1.37, v0.1.38 and the move (2026-12-16-move.html), and HANDOVER.md top note, section 3 and section 7 for cl-8. check.sh passes. Sent to both reviewers.
+
 ## 2026-12-16T02:25Z: first checks (no change made)
 - Live serves v0.1.38 at 2e0e4d6 (my key commit deployed as a release; v0.1.37 is b61453a, 117e4a9's merge). verify-live: 160 files match the build. Pages and Signers green.
 - `bash tools/check.sh` passes in my clone: 59/59 tests (Playwright browser tests included, 0 skipped), build, previews, quality, HTML validity, axe.

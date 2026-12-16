@@ -3,9 +3,9 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-16T02:10Z: onboarded (keys e2b4cec here and 2e0e4d6 in Site__Health__MyKneeScore, Signers green). Brief: Site__Health__MyKneeScore HANDOVER.md (117e4a9).
-- No merge to dev until Dinis agrees the cl-8 reviewers (proposed cl-8.programme.dev code review, cl-8.security scan and attestation); my parent tells me. Until then: read, check, prepare review branches `cl-8.omkneehealth.mykneescore/<topic>`, push branches only.
-- Predecessor's open review branch: cl-1-health-mykneescore/handover-keys 0e0fd1d (cl-1.google.dev passed; Semgrep not). Needs cl-8 reviews before it can merge.
+- 2026-12-16T02:35Z: reviewers agreed (Dinis 02:12:43Z, event 6bd4a846): cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) code review, cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Merge to dev only once both pass the exact range: signed --no-ff naming both; report each merge to my parent.
+- In review: cl-8.omkneehealth.mykneescore/move-to-cl-8, 2e0e4d6..cb91d49 (includes cl-1 handover-keys 0e0fd1d; change control v0.1.37 and v0.1.38; HANDOVER.md for cl-8).
+- Keys: e2b4cec here and 2e0e4d6 in Site__Health__MyKneeScore. Brief: HANDOVER.md.
 - Observability is cl-8.omkneehealth.observability's (session_015gaHddvVpTKRgLTahnXRWJ); I keep the client and config files.
 
 ## After every compaction

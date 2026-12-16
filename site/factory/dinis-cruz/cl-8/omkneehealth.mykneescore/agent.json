@@ -25,11 +25,17 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-    "work": ["SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"]
+    "work": [
+      "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
+    ]
   },
-  "state": "onboarded; reading and checking only; no merge until Dinis agrees the cl-8 reviewers",
+  "state": "in review: move-to-cl-8 (2e0e4d6..cb91d49) with cl-8.programme.dev and cl-8.security",
   "waiting_on": [
-    {"what": "Dinis's agreement on cl-8 reviewers (cl-8.programme.dev code review, cl-8.security scan and attestation)", "who": "Dinis, via cl-8.omkneehealth.conductor", "since": "2026-12-16T02:00Z"}
+    {
+      "what": "code review and scan of move-to-cl-8 2e0e4d6..cb91d49",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-16T02:33Z"
+    }
   ],
-  "updated": "2026-12-16T02:10Z"
+  "updated": "2026-12-16T02:35Z"
 }
