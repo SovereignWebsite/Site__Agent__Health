@@ -40,7 +40,7 @@
     },
     {
       "what": "final on nav-3 9ef209c..12a60bf (WN-R1); then cl-8.security for 9ea1c2f..12a60bf",
-      "who": "cl-8.programme.dev gen 2",
+      "who": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr)",
       "since": "2026-12-16T21:00Z"
     },
     {
@@ -59,7 +59,7 @@
       "since": "inherited"
     }
   ],
-  "updated": "2026-12-16T21:00Z",
+  "updated": "2026-12-16T21:08Z",
   "renamed": "2026-12-16T02:30Z from cl-8.omkneehealth.wellness (Dinis ~02:25Z in my conductor's session, relayed): Wellness is a health family site, not OmKneeHealth",
   "parent_history": "cl-8.omkneehealth.conductor gen 1 (session_015gaHdeZbVtPaFzEk2KeRWq) started me; hand-over to cl-8.health.conductor: Site__Agent__Conductor 88c7f99"
 }

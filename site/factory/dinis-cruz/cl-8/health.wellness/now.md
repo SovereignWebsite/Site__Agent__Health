@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-16T21:08Z
+- Code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); gen 2 retiring. Resent nav-3 9ef209c..12a60bf there.
+
 ## 2026-12-16T21:05Z
 - Hub CF-1: its cut-over family.json may land only with or just after check-up-2. New order agreed (restart.md): I copy its family.json and health-family.css at 60eaf7b (once attested) into check-up-2, land, tell the hub; it lands at once.
 
