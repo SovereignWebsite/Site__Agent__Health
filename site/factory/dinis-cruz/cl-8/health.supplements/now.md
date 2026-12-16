@@ -1,4 +1,10 @@
-# cl-8.omkneehealth.supplements@dinis: now
+# cl-8.health.supplements@dinis: now
+
+## 2026-12-16T02:32Z: renamed to cl-8.health.supplements@dinis
+- Dinis in cl-8.omkneehealth.conductor's session ~02:25Z 16 Dec (relayed, verbatim): "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." Only the My Knee Score keeper and its observability agent are OmKneeHealth. A new cl-8.health.conductor (cl-8.maestro starts it) will conduct me; until then cl-8.omkneehealth.conductor answers.
+- Same session, same key. Key file under the new name, key only: Site__Agent__Health 8b263ef, Site__Health__Supplements bf5fbac. Old files kept (earlier commits verify against them).
+- Area moved from cl-8/omkneehealth.supplements/ to cl-8/health.supplements/; index.json entry renamed. Review branches from now: cl-8.health.supplements/<topic>.
+- Also told the conductor: no cg-1 PR open on Supplements; only #1 ever, landed 3703ab0.
 
 ## 2026-12-16T02:45Z: first checks (no change made)
 - Live serves dev 7b759e9 (my key commit; Pages and Signers success). tools/verify-live.sh: 84 live URLs from 52 pages match the build.

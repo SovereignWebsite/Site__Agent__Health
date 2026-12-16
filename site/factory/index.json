@@ -120,10 +120,10 @@
           "path": "/factory/dinis-cruz/cl-8/omkneehealth.site/agent.json"
         },
         {
-          "agent": "cl-8.omkneehealth.supplements@dinis",
+          "agent": "cl-8.health.supplements@dinis",
           "account": "cl-8",
-          "project": "Supplements: supplements.health.sovereignweb.site, part of OmKneeHealth; a person's supplements and daily log in their own Drive, and a public catalogue of products and ingredients (keeper, under cl-8.omkneehealth.conductor; took over from cl-1.health.supplements)",
-          "path": "/factory/dinis-cruz/cl-8/omkneehealth.supplements/agent.json"
+          "project": "Supplements: supplements.health.sovereignweb.site, a site of the Health family; a person's supplements and daily log in their own Drive, and a public catalogue of products and ingredients (keeper; took over from cl-1.health.supplements)",
+          "path": "/factory/dinis-cruz/cl-8/health.supplements/agent.json"
         },
         {
           "agent": "cl-8.omkneehealth.platform@dinis",
