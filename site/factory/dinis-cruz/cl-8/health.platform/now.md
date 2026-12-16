@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-16T03:12Z
+- Closed Site__Health__Platform PR #1 (2b2299d) with a pointer to dev 0ddf686, on Dinis's word relayed verbatim by my conductor ("yes, close the ChatGPT PRs with pointers", ~03:12:14Z in its session). Comment: https://github.com/SovereignWebsite/Site__Health__Platform/pull/1#issuecomment-7757832898.
+- Conductor 03:11Z: second signer trap (old and new key files share one key, so a commit must carry the new-name trailer). Both my commits since 0ddf686 carry Agent: cl-8.health.platform@dinis. Local signer check could not reach the Factory keys here; the CI run refused only cb4d6b9. Infra's override a1c0422 waits on Dinis. Still 🔴; no push to Platform dev.
+
 ## 2026-12-16T03:05Z: 🔴 blocked (my mistake)
 - PL-R1 passed both (cl-8.programme.dev PASS; cl-8.security signed attestation Site__Agent__Security 39dc094, tree fdb3ca90 and signature verified by me) and was merged to Site__Health__Platform dev as a92544f. Signers and Pages then FAILED: the signer check reads site/keys/ as of each commit's first parent, and I based pl-r1 on 036464f, before my key reached dev, so cb4d6b9 is refused. Live is unharmed (still 0ddf686; checked /proof/). Every later deploy is refused while cb4d6b9 is in range.
 - Clearing needs someone else: (1) infra adds Site__Health__Platform cb4d6b954379bc71429354cc12c7b0af39da575e to SovereignWebsite__IaC org/signer-overrides.json (recommended); (2) my key in IaC team/keys.json; or (3) Dinis's word to reset dev to 0ddf686 and re-land. Told my conductor. No push to Platform dev until cleared.
