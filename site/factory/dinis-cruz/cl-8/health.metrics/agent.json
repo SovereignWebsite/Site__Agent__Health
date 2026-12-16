@@ -29,13 +29,8 @@
       "SovereignWebsite/Site__Health__Metrics dev, through review branches cl-8.health.metrics/<topic> (attached with push 2026-12-16T02:20Z)"
     ]
   },
-  "state": "live v0.1.27 at 01efdd1 (cg-1 PR #2 and #3 landed with fixes; family files 924e835); nothing in review",
+  "state": "live v0.1.27 at 01efdd1; nothing in review; MN-R1 closed as a note",
   "waiting_on": [
-    {
-      "what": "how MN-R1 (credit box overlap) was measured; not reproduced here",
-      "who": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr)",
-      "since": "2026-12-16T20:20Z"
-    },
     {
       "what": "Safari sign-in check on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis Cruz",
@@ -47,5 +42,5 @@
       "since": "2026-12-16T17:40Z"
     }
   ],
-  "updated": "2026-12-16T20:20Z"
+  "updated": "2026-12-16T20:32Z"
 }

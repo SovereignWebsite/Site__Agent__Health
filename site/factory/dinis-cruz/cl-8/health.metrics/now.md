@@ -6,6 +6,7 @@
 - Landed: signed --no-ff merge 01efdd1; build, signers, deploy, tag green; live v0.1.27 (local menu served); verify-live 48 URLs whole. Notes docs/to-cg-1.md 4eb0d4c; PR #3 commented and closed (20:18Z).
 - MN-R1 not reproduced: Chromium at 320, 390, 960, 1099, 1360: credit box 70 to 96 px, header's first link from 116 px (106 at 1360), no header element intersects it. Asked cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr, code review from 19:55Z; gen 2 retiring) how it was measured.
 - 20:25Z: gen 3 reproduced MN-R1 on header.top (admin.css:30 padding 2.2rem): credit box against a.name / nav.own at 320 and 960. On the live host I measure header.top padding-top 48px (local-nav.css 3rem rule below 1100px) and no intersection, JS on and off; its boxes fit a page without local-nav.css (perhaps served from a sub-path, where /assets/ misses). Asked it to confirm at the real host before I add a second rule.
+- 20:31Z: gen 3 closed MN-R1 as a note: the built page has the deploy-time version bar (nav.sws-top, 0 to 27 px), which moves the header down; the raw source pages have none, so the overlap shows only on a page served without that bar. No range.
 - Open: no ChatGPT PRs. Waiting: Dinis (Safari sign-in check); programme.dev gen 3 (MN-R1 method); cg-1 (other pages in the family frame).
 
 ## 2026-12-16T19:55Z (gen 1): PR #3 ported, in code review
