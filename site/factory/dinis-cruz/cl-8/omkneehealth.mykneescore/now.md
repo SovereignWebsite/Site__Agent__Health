@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T17:44Z
+- Merged and live: v0.1.42 request-visibility (3536f5c; programme.dev Site__Agent__Dev 5e3c23d, security bcb9a48) and v0.1.43 save-waits (9a9bead; Site__Agent__Dev edf1816, security 4fee249). Trees equal attested; verify-live 166 and 167 files. Branch B range now 1c4ec60..df6ac31 (MK-R1 fix: stylesheet beside the module). Noted MK-R3 (new Save shows the page's item, not save()'s tidy form; same score).
+
 ## 2026-12-17T17:33Z
 - Branch B steps-and-profile-check 1c4ec60..1677d64 (v0.1.44, stacked on save-waits): repeat markers, admin colours by kind, the v0.3 profile sheet not opened when a profile exists (9 calls fewer per load for those), clearProfile empties legacy first. 69 tests. Sent to both reviewers. Three branches in review; merge in order: request-visibility, save-waits, steps-and-profile-check.
 
