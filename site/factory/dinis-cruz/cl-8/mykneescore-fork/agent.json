@@ -28,13 +28,13 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "live (fork dev 3482509): fork bar and What differs (code 7b10b73, security 93b6a7b). FB-R1 wording rides with the next range.",
+  "state": "branch menu-checkin a8f0788 in review: check-in page (F3, F4, F5), shorter menu (F7), fork tests; live 3482509",
   "waiting_on": [
     {
-      "what": "Answers on F5 band label and scope, F6 personas, F7 menu items",
-      "who": "Dinis Cruz",
-      "since": "2026-12-17T17:39Z"
+      "what": "Reviews of 3482509..a8f0788",
+      "who": "cl-8.programme.dev, cl-8.security",
+      "since": "2026-12-17T17:53Z"
     }
   ],
-  "updated": "2026-12-17T17:39Z"
+  "updated": "2026-12-17T17:53Z"
 }

@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T17:53Z
+- Dinis answered: menu drop Paediatrics, Female Knee Score, Advanced scores; personas within one Google account; scale bands discomfort/stiffness/pain; both knees. Built check-in page, menu_hide, fork/run.sh + fork/tests; branch menu-checkin a8f0788 sent to both reviewers. Next: personas (F6).
 ## 2026-12-17T17:39Z
 - fork-bar passed both (7b10b73, 93b6a7b), merged 3482509, live. FB-R1 (wording on What differs) with the next range. Worker restarted mid-question; asking Dinis again.
 ## 2026-12-17T17:27Z
