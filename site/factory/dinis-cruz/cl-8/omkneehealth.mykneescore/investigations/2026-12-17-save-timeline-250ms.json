@@ -1,0 +1,1111 @@
+{
+ "LAT": 250,
+ "calls": [
+  {
+   "id": 1,
+   "start": 124,
+   "end": 375,
+   "label": "GET openidconnect/v1/userinfo",
+   "status": 200
+  },
+  {
+   "id": 2,
+   "start": 380,
+   "end": 631,
+   "label": "GET www/oauth2/v3/userinfo",
+   "status": 200
+  },
+  {
+   "id": 3,
+   "start": 637,
+   "end": 888,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 4,
+   "start": 894,
+   "end": 1144,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 5,
+   "start": 1149,
+   "end": 1400,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 6,
+   "start": 1406,
+   "end": 1656,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 7,
+   "start": 1661,
+   "end": 1911,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 8,
+   "start": 1915,
+   "end": 2165,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 9,
+   "start": 2171,
+   "end": 2422,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 10,
+   "start": 2426,
+   "end": 2676,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 11,
+   "start": 2681,
+   "end": 2932,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 12,
+   "start": 2937,
+   "end": 3188,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 13,
+   "start": 3192,
+   "end": 3442,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 14,
+   "start": 3448,
+   "end": 3699,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 15,
+   "start": 3703,
+   "end": 3954,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 16,
+   "start": 3959,
+   "end": 4209,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 17,
+   "start": 4220,
+   "end": 4470,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 18,
+   "start": 4482,
+   "end": 4732,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 19,
+   "start": 4737,
+   "end": 4987,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 20,
+   "start": 4992,
+   "end": 5242,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 21,
+   "start": 5247,
+   "end": 5498,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 22,
+   "start": 5505,
+   "end": 5756,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 23,
+   "start": 5760,
+   "end": 6010,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 24,
+   "start": 6014,
+   "end": 6264,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 25,
+   "start": 6268,
+   "end": 6518,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore.sheet.paper.json' an",
+   "status": 200
+  },
+  {
+   "id": 26,
+   "start": 6528,
+   "end": 6779,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 27,
+   "start": 6783,
+   "end": 7034,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 28,
+   "start": 7038,
+   "end": 7289,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 29,
+   "start": 7293,
+   "end": 7543,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 30,
+   "start": 7547,
+   "end": 7798,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 31,
+   "start": 7802,
+   "end": 8053,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 32,
+   "start": 8057,
+   "end": 8307,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 33,
+   "start": 8312,
+   "end": 8562,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 34,
+   "start": 8568,
+   "end": 8819,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore.sheet.about.json' an",
+   "status": 200
+  },
+  {
+   "id": 35,
+   "start": 8825,
+   "end": 9077,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 36,
+   "start": 9084,
+   "end": 9334,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 37,
+   "start": 9345,
+   "end": 9596,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 38,
+   "start": 9600,
+   "end": 9850,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 39,
+   "start": 9854,
+   "end": 10105,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 40,
+   "start": 10109,
+   "end": 10360,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 41,
+   "start": 10364,
+   "end": 10614,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 42,
+   "start": 10620,
+   "end": 10870,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 43,
+   "start": 10877,
+   "end": 11128,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore.sheet.profile.json' ",
+   "status": 200
+  },
+  {
+   "id": 44,
+   "start": 24982,
+   "end": 25233,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 45,
+   "start": 25237,
+   "end": 25487,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 46,
+   "start": 25492,
+   "end": 25743,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 47,
+   "start": 25747,
+   "end": 25998,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 48,
+   "start": 26003,
+   "end": 26254,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 49,
+   "start": 26258,
+   "end": 26508,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 50,
+   "start": 26512,
+   "end": 26763,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 51,
+   "start": 26768,
+   "end": 27018,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 52,
+   "start": 27023,
+   "end": 27273,
+   "label": "GET sheets/v4/spreadsheets/…/values/data!1:1",
+   "status": 200
+  },
+  {
+   "id": 53,
+   "start": 27278,
+   "end": 27528,
+   "label": "POST sheets/v4/spreadsheets/…/values/data!A1:append",
+   "status": 200
+  },
+  {
+   "id": 54,
+   "start": 27532,
+   "end": 27783,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 55,
+   "start": 27787,
+   "end": 28038,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 56,
+   "start": 28042,
+   "end": 28292,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 57,
+   "start": 28296,
+   "end": 28547,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 58,
+   "start": 28551,
+   "end": 28802,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 59,
+   "start": 28806,
+   "end": 29057,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 60,
+   "start": 29062,
+   "end": 29313,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 61,
+   "start": 29317,
+   "end": 29567,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 62,
+   "start": 29571,
+   "end": 29821,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 63,
+   "start": 29826,
+   "end": 30076,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 64,
+   "start": 30081,
+   "end": 30332,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 65,
+   "start": 30337,
+   "end": 30587,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-pains-config.json' a",
+   "status": 200
+  },
+  {
+   "id": 66,
+   "start": 30594,
+   "end": 30845,
+   "label": "GET sheets/v4/spreadsheets/…",
+   "status": 200
+  },
+  {
+   "id": 67,
+   "start": 30849,
+   "end": 31099,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 68,
+   "start": 31104,
+   "end": 31356,
+   "label": "POST sheets/v4/spreadsheets/…:batchUpdate",
+   "status": 200
+  },
+  {
+   "id": 69,
+   "start": 31362,
+   "end": 31613,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 70,
+   "start": 31618,
+   "end": 31869,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 71,
+   "start": 31874,
+   "end": 32124,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 72,
+   "start": 32128,
+   "end": 32378,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 73,
+   "start": 32383,
+   "end": 32634,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 74,
+   "start": 32639,
+   "end": 32890,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 75,
+   "start": 32894,
+   "end": 33145,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 76,
+   "start": 33150,
+   "end": 33401,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 77,
+   "start": 33405,
+   "end": 33656,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 78,
+   "start": 33663,
+   "end": 33914,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 79,
+   "start": 33920,
+   "end": 34170,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 80,
+   "start": 34176,
+   "end": 34427,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 81,
+   "start": 34433,
+   "end": 34684,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 82,
+   "start": 34690,
+   "end": 34940,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 83,
+   "start": 34948,
+   "end": 35199,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 84,
+   "start": 35204,
+   "end": 35455,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 85,
+   "start": 35460,
+   "end": 35711,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 86,
+   "start": 35717,
+   "end": 35968,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 87,
+   "start": 35974,
+   "end": 36225,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 88,
+   "start": 36235,
+   "end": 36486,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 89,
+   "start": 36492,
+   "end": 36742,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 90,
+   "start": 36748,
+   "end": 36998,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 91,
+   "start": 37003,
+   "end": 37254,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 92,
+   "start": 37260,
+   "end": 37511,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 93,
+   "start": 37515,
+   "end": 37766,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 94,
+   "start": 37772,
+   "end": 38023,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore.sheet.paper.json' an",
+   "status": 200
+  }
+ ],
+ "ui": [
+  {
+   "t": 116,
+   "s": "Step 1 of 3: Signing you in... | true | false |  | "
+  },
+  {
+   "t": 662,
+   "s": "Step 2 of 3: Opening your spreadsheet in Google Drive... | true | false |  | "
+  },
+  {
+   "t": 2217,
+   "s": "Step 3 of 3: Unlocking your results... | true | false |  | "
+  },
+  {
+   "t": 4230,
+   "s": "Step 3 of 3: Unlocking your results... | false | true |  | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 4388,
+   "s": "RESULTS SHOWN"
+  },
+  {
+   "t": 4431,
+   "s": "Step 3 of 3: Unlocking your results... | false | true |  | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 4438,
+   "s": "report open"
+  },
+  {
+   "t": 4473,
+   "s": "edit opened"
+  },
+  {
+   "t": 4482,
+   "s": "Step 3 of 3: Unlocking your results... | false | true |  | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 4518,
+   "s": "SAVE CLICKED"
+  },
+  {
+   "t": 4529,
+   "s": "Step 3 of 3: Unlocking your results... | false | true |  | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 4580,
+   "s": "Step 3 of 3: Unlocking your results... | false | true | Still working on the last request. Wait a moment. | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 4956,
+   "s": "after save: Still working on the last request. Wait a moment."
+  },
+  {
+   "t": 4956,
+   "s": "google calls finished so far: 18"
+  },
+  {
+   "t": 4980,
+   "s": "Step 3 of 3: Unlocking your results... | false | true | Still working on the last request. Wait a moment. | Loading your scores typed in from paper..."
+  },
+  {
+   "t": 6535,
+   "s": "Step 3 of 3: Unlocking your results... | false | true | Still working on the last request. Wait a moment. | "
+  },
+  {
+   "t": 24956,
+   "s": "SAVE AGAIN"
+  },
+  {
+   "t": 25002,
+   "s": "Step 3 of 3: Unlocking your results... | false | true | Saving to your Google Drive... | "
+  },
+  {
+   "t": 38043,
+   "s": "dialog closed after second save; calls for save: 51 in 13087 ms"
+  }
+ ],
+ "steps": [
+  "Waiting for Google's window",
+  "Opening your spreadsheet in Google Drive",
+  "Unlocking your results",
+  "shown",
+  "Signing you in",
+  "Signing you in",
+  "Opening your spreadsheet in Google Drive",
+  "Unlocking your results",
+  "shown"
+ ],
+ "saveCalls": [
+  {
+   "id": 44,
+   "start": 24982,
+   "end": 25233,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 45,
+   "start": 25237,
+   "end": 25487,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 46,
+   "start": 25492,
+   "end": 25743,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 47,
+   "start": 25747,
+   "end": 25998,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 48,
+   "start": 26003,
+   "end": 26254,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 49,
+   "start": 26258,
+   "end": 26508,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 50,
+   "start": 26512,
+   "end": 26763,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 51,
+   "start": 26768,
+   "end": 27018,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 52,
+   "start": 27023,
+   "end": 27273,
+   "label": "GET sheets/v4/spreadsheets/…/values/data!1:1",
+   "status": 200
+  },
+  {
+   "id": 53,
+   "start": 27278,
+   "end": 27528,
+   "label": "POST sheets/v4/spreadsheets/…/values/data!A1:append",
+   "status": 200
+  },
+  {
+   "id": 54,
+   "start": 27532,
+   "end": 27783,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 55,
+   "start": 27787,
+   "end": 28038,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 56,
+   "start": 28042,
+   "end": 28292,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 57,
+   "start": 28296,
+   "end": 28547,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 58,
+   "start": 28551,
+   "end": 28802,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 59,
+   "start": 28806,
+   "end": 29057,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 60,
+   "start": 29062,
+   "end": 29313,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 61,
+   "start": 29317,
+   "end": 29567,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 62,
+   "start": 29571,
+   "end": 29821,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 63,
+   "start": 29826,
+   "end": 30076,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 64,
+   "start": 30081,
+   "end": 30332,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 65,
+   "start": 30337,
+   "end": 30587,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-pains-config.json' a",
+   "status": 200
+  },
+  {
+   "id": 66,
+   "start": 30594,
+   "end": 30845,
+   "label": "GET sheets/v4/spreadsheets/…",
+   "status": 200
+  },
+  {
+   "id": 67,
+   "start": 30849,
+   "end": 31099,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 68,
+   "start": 31104,
+   "end": 31356,
+   "label": "POST sheets/v4/spreadsheets/…:batchUpdate",
+   "status": 200
+  },
+  {
+   "id": 69,
+   "start": 31362,
+   "end": 31613,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 70,
+   "start": 31618,
+   "end": 31869,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 71,
+   "start": 31874,
+   "end": 32124,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 72,
+   "start": 32128,
+   "end": 32378,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 73,
+   "start": 32383,
+   "end": 32634,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 74,
+   "start": 32639,
+   "end": 32890,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 75,
+   "start": 32894,
+   "end": 33145,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 76,
+   "start": 33150,
+   "end": 33401,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 77,
+   "start": 33405,
+   "end": 33656,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 78,
+   "start": 33663,
+   "end": 33914,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 79,
+   "start": 33920,
+   "end": 34170,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 80,
+   "start": 34176,
+   "end": 34427,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 81,
+   "start": 34433,
+   "end": 34684,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 82,
+   "start": 34690,
+   "end": 34940,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 83,
+   "start": 34948,
+   "end": 35199,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 84,
+   "start": 35204,
+   "end": 35455,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 85,
+   "start": 35460,
+   "end": 35711,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 86,
+   "start": 35717,
+   "end": 35968,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 87,
+   "start": 35974,
+   "end": 36225,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 88,
+   "start": 36235,
+   "end": 36486,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-data-key.json' and t",
+   "status": 200
+  },
+  {
+   "id": 89,
+   "start": 36492,
+   "end": 36742,
+   "label": "GET www/drive/v3/files/file-3 alt=media",
+   "status": 200
+  },
+  {
+   "id": 90,
+   "start": 36748,
+   "end": 36998,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-key.json' and trashe",
+   "status": 200
+  },
+  {
+   "id": 91,
+   "start": 37003,
+   "end": 37254,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore-config.json' and tra",
+   "status": 200
+  },
+  {
+   "id": 92,
+   "start": 37260,
+   "end": 37511,
+   "label": "GET www/drive/v3/files/file-2 alt=media",
+   "status": 200
+  },
+  {
+   "id": 93,
+   "start": 37515,
+   "end": 37766,
+   "label": "GET sheets/v4/spreadsheets/…/values/data",
+   "status": 200
+  },
+  {
+   "id": 94,
+   "start": 37772,
+   "end": 38023,
+   "label": "GET www/drive/v3/files q=name = 'mykneescore.sheet.paper.json' an",
+   "status": 200
+  }
+ ]
+}

@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T16:49Z
+- Dinis via my conductor: "looks stuck" and "can't have the data being reloaded every time". Findings: D1 site defect, busy message never clears; D2 one Save is 51 calls (re-reads everything); D3 template, no request time limit. Cache options (a) tab, (b) encrypted browser copy, (c) template open-once. Report investigations/2026-12-17-stuck-and-cache.md. Recommend site fixes 1 to 3 now, (c) asked of the template, (b) only on Dinis's yes. Building the visibility branch (Dinis ~16:45Z, via conductor).
+
 ## 2026-12-17T16:46Z
 - Investigated Dinis's "Still working on the last request" picture (via my conductor, ~16:35Z): reproduced with the real API v0.8 and the Google stand-in. Report: investigations/2026-12-17-save-busy.md (43 calls in a row on a My area load; Save refused for ~27 calls while the paper, about-you and earlier-profile sheets load; 8 proposals, 5 site, 3 template). Sent to my conductor; nothing built until Dinis's yes.
 
