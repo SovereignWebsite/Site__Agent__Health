@@ -29,7 +29,18 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "live v0.1.41 (dev 7dd5911); nothing in review",
-  "waiting_on": [],
-  "updated": "2026-12-16T18:09Z"
+  "state": "live v0.1.41; in review request-visibility (7dd5911..b39c23f)",
+  "waiting_on": [
+    {
+      "what": "code review and scan of request-visibility 7dd5911..b39c23f",
+      "who": "cl-8.programme.dev gen 3, cl-8.security",
+      "since": "2026-12-17T17:13Z"
+    },
+    {
+      "what": "Dinis's choice on the stuck-busy fixes and the cache option",
+      "who": "Dinis, via cl-8.omkneehealth.conductor",
+      "since": "2026-12-17T17:13Z"
+    }
+  ],
+  "updated": "2026-12-17T17:13Z"
 }
