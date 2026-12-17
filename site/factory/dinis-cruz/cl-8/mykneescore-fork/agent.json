@@ -1,0 +1,40 @@
+{
+  "agent": "cl-8.mykneescore-fork@dinis",
+  "name": "cl-8.mykneescore-fork",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Dinis's personal fork of My Knee Score (upstream SovereignWebsite/Site__Health__MyKneeScore), as in his article https://newsroom.sgit.ai/articles/fork-my-knee-score.html",
+  "role": "Keeper of the personal fork: its own identity, and keeping it current with upstream one release at a time; role.md",
+  "session": "https://claude.ai/code/session_015gaHddaubLDd1vDyWB6d96",
+  "started": "2026-12-17T13:54Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "start prompt Site__Agent__Maestro cf9c340"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.maestro@dinis, session_015gaHdbQM2tYFmsFhLeHuJA (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.mykneescore-fork.json",
+    "commit": "05cd8c9",
+    "signing_fingerprint": "sha256:a42812b9963860e5",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "upstream": "SovereignWebsite/Site__Health__MyKneeScore dev (read by clone, 7dd5911)",
+    "work": [
+      "Dinis's fork in his personal GitHub account: not made yet; attach with push only once he says so in this session"
+    ]
+  },
+  "state": "fork instructions given to Dinis in this session; waiting for him to fork",
+  "waiting_on": [
+    {
+      "what": "Dinis forks Site__Health__MyKneeScore into his personal account, installs the Claude GitHub app on it, and says to attach it",
+      "who": "Dinis Cruz",
+      "since": "2026-12-17T14:10Z"
+    }
+  ],
+  "updated": "2026-12-17T14:10Z"
+}

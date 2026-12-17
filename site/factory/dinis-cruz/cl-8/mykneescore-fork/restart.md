@@ -1,0 +1,12 @@
+# cl-8.mykneescore-fork@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session.
+
+## Open now (keep this block current)
+- 2026-12-17T14:10Z: fork instructions given (fork-instructions.md). Waiting on Dinis: fork into his personal account, Actions on, Pages source GitHub Actions, address, Claude app on the fork, then "attach the fork". Google client and visit counting decisions can follow.
+- Upstream read at 7dd5911 (v0.1.41).
+
+## After every compaction
+1. `date -u`; pull this repository on dev (and the fork once attached).
+2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md, fork-instructions.md.
+3. Re-run `bash tools/setup-signing.sh cl-8.mykneescore-fork@dinis https://claude.ai/code/session_015gaHddaubLDd1vDyWB6d96` if git signing is not set (a new session makes a new key: publish it first).

@@ -1,0 +1,91 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.mykneescore-fork@dinis",
+ "session": "https://claude.ai/code/session_015gaHddaubLDd1vDyWB6d96",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {
+  "agent": "cl-8.maestro@dinis (gen 15)",
+  "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
+ },
+ "started_at": "2026-12-17T13:54:05Z",
+ "basis": {
+  "words": "next can you (since you are agent@diniscruz.ai) manage my personal fork of https://newsroom.sgit.ai/articles/fork-my-knee-score.html can you start the agent, and them give me the instructions on what repos to fork (in that session)",
+  "where": "cl-8.maestro's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": "2026-12-17 ~13:58Z",
+  "seen": "relayed in my start prompt (Site__Agent__Maestro cf9c340); not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev site/factory/dinis-cruz/cl-8/starts/2026-12-17__mykneescore-fork-gen1.md (cf9c340)",
+ "lane": "Keep Dinis's personal fork of My Knee Score: its own origin, OAuth client, notices of change and FORK.md; keep it current with upstream, one upstream release at a time (the open source tax).",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Health",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/mykneescore-fork/",
+  "access": "push",
+  "push_works": "05cd8c9"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+   "branch": "dev",
+   "role": "upstream, read only",
+   "access": "read (public clone)",
+   "checked": "7dd5911"
+  },
+  {
+   "repo": "Dinis's fork (personal account, name to be confirmed)",
+   "branch": "dev",
+   "role": "the fork I keep",
+   "access": "push, once Dinis says so",
+   "push_needed": true,
+   "checked": ""
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-8.mykneescore-fork.json",
+  "commit": "05cd8c9",
+  "signing_fingerprint": "sha256:a42812b9963860e5",
+  "note": "A session key: it ends with this session.",
+  "previous_generations": "none"
+ },
+ "title": "🟣 ▶️ 🦵 cl-8.mykneescore-fork@dinis (gen 1)",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"
+ },
+ "recycle": {
+  "mark": 600000,
+  "rule": "no new generation before 600k; if Dinis works in this session, let compaction happen",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-8.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet; issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU); questions to cl-8.maestro"
+ },
+ "reviewers": {
+  "code": "cl-8.programme.dev",
+  "semgrep": "cl-8.security",
+  "note": "as for the upstream"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "media and voice connectors",
+   "Cloudflare connector"
+  ],
+  "rule": "by name only; any use needs Dinis's yes in this session (R16)"
+ },
+ "personal_data": "Never in Git or any file I write: results stay in his browser and his own Google Drive. I change code and content only.",
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-17T14:10Z"
+}

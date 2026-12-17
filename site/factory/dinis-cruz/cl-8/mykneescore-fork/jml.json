@@ -1,0 +1,71 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.mykneescore-fork@dinis",
+  "account": "cl-8",
+  "cell": "OmKneeHealth (personal fork)",
+  "session": "https://claude.ai/code/session_015gaHddaubLDd1vDyWB6d96",
+  "at": "2026-12-17T14:10Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "05cd8c9"
+      },
+      "note": "Title: 🟣 ▶️ 🦵 cl-8.mykneescore-fork@dinis (gen 1)"
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/keys/cl-8.mykneescore-fork.json",
+        "commit": "05cd8c9"
+      },
+      "note": "signing sha256:a42812b9963860e5"
+    },
+    {
+      "group": "repositories",
+      "id": "home",
+      "label": "Home attached and pushing",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "repo": "SovereignWebsite/Site__Agent__Health",
+        "commit": "05cd8c9"
+      }
+    },
+    {
+      "group": "repositories",
+      "id": "workplace",
+      "label": "Workplace (Dinis's fork) attached with push",
+      "status": "open",
+      "proof": "public",
+      "note": "waits on Dinis forking and saying so in this session"
+    },
+    {
+      "group": "area",
+      "id": "area",
+      "label": "Area written and listed in index.json",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/mykneescore-fork/"
+      }
+    },
+    {
+      "group": "rules",
+      "id": "memory",
+      "label": "No use of Claude's memory",
+      "status": "done",
+      "proof": "self",
+      "note": "role.md Never list."
+    }
+  ]
+}
