@@ -1,5 +1,9 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:19Z
+- Merged to the fork's dev (e31d199) on Dinis's word "Merge and deploy now"; Actions are on. Signers refused 9ae5527 and 379ea36: my fork clone copied my key but not gpg.ssh.program=ssh-keygen, so the container's signer signed them. Re-signed copies (d0ee433 key, f53633f identity, 59066a7 merge; trees identical, all verify against my key) are ready; the force push to replace dev waits on Dinis's approval.
+- Lesson: when wiring a second clone, copy gpg.ssh.program too (or run tools/setup-signing.sh there), and verify-commit against my key before the first push.
+- Observability: cl-8.omkneehealth.observability added the fork host to Site__Template__Observability 98bbfaa on Dinis's word in its session.
 ## 2026-12-17T16:11Z
 - Dinis set Pages source to GitHub Actions; keeps the repository name (other forks will live in diniscruz-agent), so the fork is served at https://diniscruz-agent.github.io/Site__Health__MyKneeScore/. Dinis: the aim is to find the best way to make such forks easy to use and maintain; and keep the same observability ("I will want to see my logs also on the main stats").
 - Design: fork = upstream + identity files (fork.json, CNAME host/path, config.js, sg-obs-config.js); fork-address.mjs rewrites upstream's absolute address in the built site only, so pages stay byte for byte upstream's. Base-path fixes in 2 modules, quality.mjs, axe.mjs and ui-drive test (upstreamable). FORK.md lists every changed file.
