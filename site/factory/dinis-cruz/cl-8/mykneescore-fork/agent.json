@@ -31,15 +31,10 @@
   "state": "live v0.1.1 (fork dev de4ecdd); fully reviewed: code (Site__Agent__Dev 18e6ef2, 4468cfa), security (Site__Agent__Security af4ddee, 45d7731)",
   "waiting_on": [
     {
-      "what": "FK-R3: keep or remove the sponsor line on the fork",
-      "who": "Dinis Cruz",
-      "since": "2026-12-17T16:31Z"
-    },
-    {
       "what": "Google OAuth Web client for https://diniscruz-agent.github.io (client id)",
       "who": "Dinis Cruz",
       "since": "2026-12-17T16:31Z"
     }
   ],
-  "updated": "2026-12-17T16:37Z"
+  "updated": "2026-12-17T16:39Z"
 }

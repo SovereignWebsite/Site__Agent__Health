@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:39Z
+- FK-R3 closed: Dinis, in this session: "Keep the sponsor line". Open: Google client id (Dinis); next upstream release (v0.1.42).
 ## 2026-12-17T16:37Z
 - cl-8.security PASS on 59066a7..de4ecdd (Site__Agent__Security 45d7731). The fork's whole range 7dd5911..de4ecdd is now reviewed by both. Open: FK-R3 and the Google client id (Dinis); next upstream release.
 ## 2026-12-17T16:32Z
