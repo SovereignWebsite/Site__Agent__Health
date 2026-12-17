@@ -28,13 +28,23 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "live v0.1.1; branch cl-8.mykneescore-fork/google-signin b6aae9b in review (sign-in via upstream client, fork/ and site/fork/ layout, import/export proposal page)",
+  "state": "live (fork dev c82f1e0): Google sign-in via upstream client, fork/ and site/fork/ layout, proposal page live; code review passed (Site__Agent__Dev d4ec2ba)",
   "waiting_on": [
     {
-      "what": "Reviews of de4ecdd..b6aae9b",
-      "who": "cl-8.programme.dev gen 3, cl-8.security gen 6",
-      "since": "2026-12-17T16:46Z"
+      "what": "FK-R5: the origin https://diniscruz-agent.github.io lets every Pages site of that account use the client; same review standard for the account, or a custom domain later",
+      "who": "Dinis Cruz",
+      "since": "2026-12-17T16:50Z"
+    },
+    {
+      "what": "Semgrep of de4ecdd..b6aae9b",
+      "who": "cl-8.security gen 6",
+      "since": "2026-12-17T16:50Z"
+    },
+    {
+      "what": "Record the added origin in Site__Agent__GCP clients.json",
+      "who": "cl-8.maestro (routing)",
+      "since": "2026-12-17T16:50Z"
     }
   ],
-  "updated": "2026-12-17T16:46Z"
+  "updated": "2026-12-17T16:50Z"
 }

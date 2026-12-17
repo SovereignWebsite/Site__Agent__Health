@@ -1,5 +1,8 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:50Z
+- programme.dev passed google-signin (d4ec2ba); merged c82f1e0, all jobs green. Live: proposal page /fork/data-import-export.html, My area offers Google sign-in. First fork visit notes reached the drain 16:39Z (observability).
+- FK-R5 (low) to Dinis: the origin covers every Pages site of diniscruz-agent. GCP clients.json record routed via cl-8.maestro.
 ## 2026-12-17T16:46Z
 - Dinis added https://diniscruz-agent.github.io to upstream's health-mykneescore client (screenshot). Branch google-signin b6aae9b: clientId set (same project, same Drive data), Drive browser test runs (59 pass), fork/ and site/fork/ layout, proposal page site/fork/data-import-export.html. Sent to both reviewers.
 - Upstream dev still 7dd5911: nothing to merge. Standing rules recorded in role.md.
