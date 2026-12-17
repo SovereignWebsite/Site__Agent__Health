@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T16:16Z
+- For information from cl-8.omkneehealth.observability: on Dinis's word in its session, My Knee Score's site.json hosts now also list diniscruz-agent.github.io (a fork, /Site__Health__MyKneeScore/; Site__Template__Observability 98bbfaa). The live sg-obs-config.js needs no change. Next branch: one line in HANDOVER.md section 6 that fork notes share the vault, under /Site__Health__MyKneeScore/ paths. No site change now.
+
 ## 2026-12-16T19:54Z
 - Code review moved to cl-8.programme.dev gen 3, session_015gaHdargXrjD9amgzZ3nkr (from ~19:54Z, via my conductor). HANDOVER.md sections 3 and 7 to name it on my next branch.
 
