@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T17:13Z
+- In review: Site__Health__MyKneeScore cl-8.omkneehealth.mykneescore/request-visibility, 7dd5911..b39c23f (v0.1.42): the running request named under each status line, the step's requests listed in debug mode, plain-words steps (mks-steps.mjs) in the debug panel and /admin/requests.html, privacy line, 3 browser tests + steps unit tests, HANDOVER 3-7, article with MK-N1 correction. site/api untouched. check.sh 64 pass. Sent to cl-8.programme.dev gen 3 and cl-8.security.
+
 ## 2026-12-17T16:49Z
 - Dinis via my conductor: "looks stuck" and "can't have the data being reloaded every time". Findings: D1 site defect, busy message never clears; D2 one Save is 51 calls (re-reads everything); D3 template, no request time limit. Cache options (a) tab, (b) encrypted browser copy, (c) template open-once. Report investigations/2026-12-17-stuck-and-cache.md. Recommend site fixes 1 to 3 now, (c) asked of the template, (b) only on Dinis's yes. Building the visibility branch (Dinis ~16:45Z, via conductor).
 
