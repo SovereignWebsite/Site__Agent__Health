@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:32Z
+- cl-8.security: PASS, pre-licence, 7dd5911..59066a7 (Site__Agent__Security af4ddee), no new findings. Answered its 3 points (key self-published, not in Factory list; counting note live; privacy links rewritten at build, live shows the fork's). Sent 59066a7..de4ecdd for Semgrep.
 ## 2026-12-17T16:31Z
 - programme.dev passed privacy-notes (4468cfa); merged, fork dev de4ecdd, all jobs green, live privacy page shows the fork wording. Note left: the meta description still says saved results live in Drive (true when saving is on; not changed).
 ## 2026-12-17T16:28Z

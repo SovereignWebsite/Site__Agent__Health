@@ -41,10 +41,10 @@
       "since": "2026-12-17T16:31Z"
     },
     {
-      "what": "Semgrep and attestation of 7dd5911..de4ecdd",
+      "what": "Semgrep of 59066a7..de4ecdd (7dd5911..59066a7 passed: Site__Agent__Security af4ddee)",
       "who": "cl-8.security gen 6",
-      "since": "2026-12-17T16:31Z"
+      "since": "2026-12-17T16:32Z"
     }
   ],
-  "updated": "2026-12-17T16:31Z"
+  "updated": "2026-12-17T16:32Z"
 }
