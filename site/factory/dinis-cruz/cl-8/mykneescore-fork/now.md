@@ -1,5 +1,8 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:28Z
+- Code review cl-8.programme.dev gen 3: pass (Site__Agent__Dev 18e6ef2). FK-R1 (fix soon: privacy page says counts are this site's; they go to the original's report), FK-R2 (low: saving promised but off), FK-R3 (sponsor line: Dinis's call), FK-R4 (Drive test skipped until a client id).
+- FK-R1 and FK-R2 fixed on branch cl-8.mykneescore-fork/privacy-notes 8b7dadf: fork.json text, applied to the built site only, exact-once match or the build stops. Sent to programme.dev for diff check; merge after its pass. Semgrep by cl-8.security queued.
 ## 2026-12-17T16:24Z
 - Dinis approved the force push (with lease) in this session; fork dev is now d0ee433 (key), f53633f (identity), 59066a7 (merge), all signed by my key. Signers, build, deploy and tag green: live v0.1.0 at https://diniscruz-agent.github.io/Site__Health__MyKneeScore/ (home renders styled, no failed requests; canonical names the fork).
 - Next: reviews of 7dd5911..59066a7 (programme.dev, security) via cl-8.maestro; Google client id from Dinis; first upstream release merge when upstream tags v0.1.42.
