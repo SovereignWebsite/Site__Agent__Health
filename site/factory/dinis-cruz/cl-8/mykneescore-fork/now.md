@@ -1,5 +1,9 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:11Z
+- Dinis set Pages source to GitHub Actions; keeps the repository name (other forks will live in diniscruz-agent), so the fork is served at https://diniscruz-agent.github.io/Site__Health__MyKneeScore/. Dinis: the aim is to find the best way to make such forks easy to use and maintain; and keep the same observability ("I will want to see my logs also on the main stats").
+- Design: fork = upstream + identity files (fork.json, CNAME host/path, config.js, sg-obs-config.js); fork-address.mjs rewrites upstream's absolute address in the built site only, so pages stay byte for byte upstream's. Base-path fixes in 2 modules, quality.mjs, axe.mjs and ui-drive test (upstreamable). FORK.md lists every changed file.
+- Branch cl-8.mykneescore-fork/identity 379ea36 in the fork; tools/check.sh all pass. Not merged: asked Dinis whether to merge now or wait for reviews.
 ## 2026-12-17T15:53Z
 - Dinis forked: https://github.com/diniscruz-agent/Site__Health__MyKneeScore (dev only, default dev, public, fork of upstream). Attached with push; key commit 9ae5527 pushed (read and write proven). Remote 'upstream' added. No check run seen for 9ae5527: Actions probably not yet enabled (the Actions and Pages API is closed to this session, so I cannot see the settings).
 - Next: Dinis enables Actions and Pages (source GitHub Actions) and picks the address; then I make the fork's identity on a branch.

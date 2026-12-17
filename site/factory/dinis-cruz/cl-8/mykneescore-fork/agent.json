@@ -28,13 +28,18 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "fork attached, read and write proven (9ae5527 pushed); no CI run seen yet (Actions probably not enabled on the fork)",
+  "state": "Pages source set to GitHub Actions by Dinis; identity branch cl-8.mykneescore-fork/identity 379ea36 pushed in the fork (all checks pass); not merged to dev yet",
   "waiting_on": [
     {
-      "what": "Dinis: enable Actions and set Pages source to GitHub Actions on the fork; choose the fork's address; later the Google OAuth client id and the visit counting decision",
+      "what": "Dinis: merge the identity branch now (review after) or wait for cl-8.programme.dev and cl-8.security; confirm Actions are enabled on the fork",
       "who": "Dinis Cruz",
-      "since": "2026-12-17T15:53Z"
+      "since": "2026-12-17T16:11Z"
+    },
+    {
+      "what": "Google OAuth Web client for https://diniscruz-agent.github.io (client id)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-17T16:11Z"
     }
   ],
-  "updated": "2026-12-17T15:53Z"
+  "updated": "2026-12-17T16:11Z"
 }
