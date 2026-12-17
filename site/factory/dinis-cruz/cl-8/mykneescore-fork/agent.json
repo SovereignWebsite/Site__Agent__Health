@@ -28,13 +28,7 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "live (fork dev c82f1e0), fully reviewed through b6aae9b: code d4ec2ba, security ff44301",
-  "waiting_on": [
-    {
-      "what": "Review of fk-r5 4072155 (FORK.md only)",
-      "who": "cl-8.programme.dev, cl-8.security",
-      "since": "2026-12-17T16:52Z"
-    }
-  ],
-  "updated": "2026-12-17T16:52Z"
+  "state": "live (fork dev cd51b3e); every fork finding closed (FK-R1 to FK-R5); all live code reviewed by both. Upstream dev still 7dd5911. Open with Dinis: import/export export options and scope (proposal page).",
+  "waiting_on": [],
+  "updated": "2026-12-17T16:54Z"
 }

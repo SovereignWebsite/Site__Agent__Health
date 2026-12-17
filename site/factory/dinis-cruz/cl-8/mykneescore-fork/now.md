@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:54Z
+- fk-r5 passed (Site__Agent__Dev ae1f155) and merged (cd51b3e). All fork findings closed. Nothing in review. Next: watch upstream dev and merge each move.
 ## 2026-12-17T16:52Z
 - cl-8.security PASS de4ecdd..b6aae9b (Site__Agent__Security ff44301). Everything live is reviewed by both. fk-r5 (docs) with both reviewers.
 ## 2026-12-17T16:51Z
