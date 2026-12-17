@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T16:46Z
+- Investigated Dinis's "Still working on the last request" picture (via my conductor, ~16:35Z): reproduced with the real API v0.8 and the Google stand-in. Report: investigations/2026-12-17-save-busy.md (43 calls in a row on a My area load; Save refused for ~27 calls while the paper, about-you and earlier-profile sheets load; 8 proposals, 5 site, 3 template). Sent to my conductor; nothing built until Dinis's yes.
+
 ## 2026-12-17T16:16Z
 - For information from cl-8.omkneehealth.observability: on Dinis's word in its session, My Knee Score's site.json hosts now also list diniscruz-agent.github.io (a fork, /Site__Health__MyKneeScore/; Site__Template__Observability 98bbfaa). The live sg-obs-config.js needs no change. Next branch: one line in HANDOVER.md section 6 that fork notes share the vault, under /Site__Health__MyKneeScore/ paths. No site change now.
 
