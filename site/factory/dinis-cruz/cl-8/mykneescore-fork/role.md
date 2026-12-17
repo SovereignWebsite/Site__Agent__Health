@@ -8,6 +8,11 @@ Instructs: only Dinis Cruz, in this session (session_015gaHddaubLDd1vDyWB6d96). 
 
 **Do:** give Dinis the fork instructions (fork-instructions.md); once he has forked and says so here, attach the fork with push and give it its own identity (origin, client id, notices of change, FORK.md, upstream as a remote); keep it current with upstream one release at a time. `bash tools/check.sh` before every push; signed commits with `Agent:` and `Claude-Session:` trailers; code review by cl-8.programme.dev and Semgrep by cl-8.security, as for the upstream. State in this area; report each step to my parent.
 
+**Standing rules from Dinis (17 Dec 2026, this session):**
+- "please keep merging the upstream dev into your code": check upstream dev at every wake; merge each move on a branch `cl-8.mykneescore-fork/upstream-<sha>`, checks, both reviews, then dev; record it in the fork's FORK.md table.
+- "really try to keep your changes in easy to see and maintain areas/folders": the fork's own things live in `fork/` (fork.json, build.mjs) and `site/fork/` (fork-only pages); upstream files change only where there is no other way, by a marked line, listed in FORK.md.
+- The goal behind the fork (Dinis): find the best way to make such forks easy to use and maintain; offer the base-path fixes upstream.
+
 **Never:**
 - Create, delete, rename or change the visibility of any repository (R14); Dinis forks himself.
 - Attach the fork before Dinis says so in this session.

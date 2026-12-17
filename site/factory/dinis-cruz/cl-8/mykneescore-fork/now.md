@@ -1,5 +1,8 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:46Z
+- Dinis added https://diniscruz-agent.github.io to upstream's health-mykneescore client (screenshot). Branch google-signin b6aae9b: clientId set (same project, same Drive data), Drive browser test runs (59 pass), fork/ and site/fork/ layout, proposal page site/fork/data-import-export.html. Sent to both reviewers.
+- Upstream dev still 7dd5911: nothing to merge. Standing rules recorded in role.md.
 ## 2026-12-17T16:39Z
 - FK-R3 closed: Dinis, in this session: "Keep the sponsor line". Open: Google client id (Dinis); next upstream release (v0.1.42).
 ## 2026-12-17T16:37Z

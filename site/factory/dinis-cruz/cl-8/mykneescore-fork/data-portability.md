@@ -1,6 +1,6 @@
 # Importing and exporting a person's data: proposal (cl-8.mykneescore-fork gen 1, 17 Dec 2026)
 
-Dinis, in this session: "we also need a way to think about how to import and export data". A proposal for his decision; nothing built.
+Dinis, in this session: "we also need a way to think about how to import and export data". Decided by Dinis: build it upstream ("yes can you write that proposal for the upstream data import and export data and put it on this site"). Published as a page on the fork: https://diniscruz-agent.github.io/Site__Health__MyKneeScore/fork/data-import-export.html (once merged). Open: export options and scope. Nothing built.
 
 ## What exists (upstream 7dd5911, the same in the fork)
 - Results live in the person's own Google Drive, in encrypted spreadsheets ("My Knee Score results", "... paper scores", "... about you"). The key that opens them sits in Drive's hidden app data folder.

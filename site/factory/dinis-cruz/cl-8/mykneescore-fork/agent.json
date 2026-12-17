@@ -28,13 +28,13 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "live v0.1.1 (fork dev de4ecdd); fully reviewed: code (Site__Agent__Dev 18e6ef2, 4468cfa), security (Site__Agent__Security af4ddee, 45d7731)",
+  "state": "live v0.1.1; branch cl-8.mykneescore-fork/google-signin b6aae9b in review (sign-in via upstream client, fork/ and site/fork/ layout, import/export proposal page)",
   "waiting_on": [
     {
-      "what": "Google OAuth Web client for https://diniscruz-agent.github.io (client id)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-17T16:31Z"
+      "what": "Reviews of de4ecdd..b6aae9b",
+      "who": "cl-8.programme.dev gen 3, cl-8.security gen 6",
+      "since": "2026-12-17T16:46Z"
     }
   ],
-  "updated": "2026-12-17T16:39Z"
+  "updated": "2026-12-17T16:46Z"
 }
