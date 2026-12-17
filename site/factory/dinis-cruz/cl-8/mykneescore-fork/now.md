@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T17:59Z
+- Dinis: customisations 100% reversible with the toggle. Built the Customisations switch (toggle.js, fork-hide/fork-only), test on the built site; branch toggle 5168894 stacked on menu-checkin, both sent to reviewers. Rule in role.md and FORK.md.
 ## 2026-12-17T17:53Z
 - Dinis answered: menu drop Paediatrics, Female Knee Score, Advanced scores; personas within one Google account; scale bands discomfort/stiffness/pain; both knees. Built check-in page, menu_hide, fork/run.sh + fork/tests; branch menu-checkin a8f0788 sent to both reviewers. Next: personas (F6).
 ## 2026-12-17T17:39Z

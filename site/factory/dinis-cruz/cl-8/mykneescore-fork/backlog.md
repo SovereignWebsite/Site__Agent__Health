@@ -12,3 +12,5 @@ All fork-only: built in site/fork/ (pages) and fork/ (build), upstream pages unt
 | F6 | personas: "test multiple users" | next: within one Google account (Dinis), own spreadsheets per persona |
 | F7 | "remove from the top navigation the stuff that's not relevant to me" | built a8f0788: Female Knee Score, Paediatrics, Advanced scores left out (fork.json menu_hide) |
 | F8 | "all those sort of debug modes on here" | partly: Debug link in the bar; more once he says which |
+
+Rule (Dinis, 17 Dec 2026): "the customisations need to be 100% reversible with that toggle": built as the Customisations switch, branch toggle 5168894 (in review).
