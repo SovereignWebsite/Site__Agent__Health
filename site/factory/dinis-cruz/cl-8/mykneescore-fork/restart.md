@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session.
 
 ## Open now (keep this block current)
+- 2026-12-17T15:53Z: fork attached with push: diniscruz-agent/Site__Health__MyKneeScore (clone /home/user/site__health__mykneescore, remotes origin and upstream). Key commit 9ae5527 there. Waiting on Dinis: Actions on, Pages source GitHub Actions, address; then the identity branch.
 - 2026-12-17T14:10Z: fork instructions given (fork-instructions.md). Waiting on Dinis: fork into his personal account, Actions on, Pages source GitHub Actions, address, Claude app on the fork, then "attach the fork". Google client and visit counting decisions can follow.
 - Upstream read at 7dd5911 (v0.1.41).
 

@@ -35,12 +35,12 @@
    "checked": "7dd5911"
   },
   {
-   "repo": "Dinis's fork (personal account, name to be confirmed)",
+   "repo": "diniscruz-agent/Site__Health__MyKneeScore",
    "branch": "dev",
-   "role": "the fork I keep",
-   "access": "push, once Dinis says so",
+   "role": "the fork I keep (upstream as git remote 'upstream')",
+   "access": "push",
    "push_needed": true,
-   "checked": ""
+   "checked": "9ae5527"
   }
  ],
  "key": {
@@ -87,5 +87,5 @@
  "personal_data": "Never in Git or any file I write: results stay in his browser and his own Google Drive. I change code and content only.",
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-17T14:10Z"
+ "updated_at": "2026-12-17T15:53Z"
 }

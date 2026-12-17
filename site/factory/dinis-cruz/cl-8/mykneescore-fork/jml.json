@@ -45,9 +45,13 @@
       "group": "repositories",
       "id": "workplace",
       "label": "Workplace (Dinis's fork) attached with push",
-      "status": "open",
+      "status": "done",
       "proof": "public",
-      "note": "waits on Dinis forking and saying so in this session"
+      "note": "attached with push at Dinis's word in this session",
+      "evidence": {
+        "repo": "diniscruz-agent/Site__Health__MyKneeScore",
+        "commit": "9ae5527"
+      }
     },
     {
       "group": "area",
