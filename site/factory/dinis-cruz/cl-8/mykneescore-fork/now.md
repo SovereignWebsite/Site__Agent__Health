@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T17:39Z
+- fork-bar passed both (7b10b73, 93b6a7b), merged 3482509, live. FB-R1 (wording on What differs) with the next range. Worker restarted mid-question; asking Dinis again.
 ## 2026-12-17T17:27Z
 - Dinis gave a list of personal changes (backlog.md F1 to F8). F1+F2 built (fork bar, What differs), branch fork-bar 5b1fa16, sent to both reviewers. Asked Dinis: menu items, personas meaning, scale label.
 ## 2026-12-17T16:56Z
