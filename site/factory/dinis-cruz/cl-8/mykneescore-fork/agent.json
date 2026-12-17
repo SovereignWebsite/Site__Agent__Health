@@ -28,18 +28,18 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "merged to the fork's dev on Dinis's word (\"Merge and deploy now\"), e31d199; deploy refused by the signer check: the fork clone lacked gpg.ssh.program=ssh-keygen, so 9ae5527, 379ea36 and e31d199 were signed by the container's signer, not my key. Re-signed copies d0ee433, f53633f, 59066a7 (same trees) ready locally; replacing dev needs a force push (with lease), which waits on Dinis's approval",
+  "state": "live: https://diniscruz-agent.github.io/Site__Health__MyKneeScore/ v0.1.0 (fork dev 59066a7; signers, build, deploy, tag all green). Reviews of d0ee433..59066a7 by cl-8.programme.dev and cl-8.security to follow (merged first on Dinis's word)",
   "waiting_on": [
     {
-      "what": "Dinis: approve the force push (with lease) of the fork's dev and identity branch to the re-signed commits, so the deploy can pass the signer check",
-      "who": "Dinis Cruz",
-      "since": "2026-12-17T16:19Z"
+      "what": "Reviews of the fork range 7dd5911..59066a7: cl-8.programme.dev (code), cl-8.security (Semgrep); routing asked of cl-8.maestro",
+      "who": "cl-8.maestro",
+      "since": "2026-12-17T16:24Z"
     },
     {
       "what": "Google OAuth Web client for https://diniscruz-agent.github.io (client id)",
       "who": "Dinis Cruz",
-      "since": "2026-12-17T16:19Z"
+      "since": "2026-12-17T16:24Z"
     }
   ],
-  "updated": "2026-12-17T16:19Z"
+  "updated": "2026-12-17T16:24Z"
 }

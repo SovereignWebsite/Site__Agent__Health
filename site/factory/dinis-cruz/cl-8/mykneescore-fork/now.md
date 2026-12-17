@@ -1,5 +1,8 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:24Z
+- Dinis approved the force push (with lease) in this session; fork dev is now d0ee433 (key), f53633f (identity), 59066a7 (merge), all signed by my key. Signers, build, deploy and tag green: live v0.1.0 at https://diniscruz-agent.github.io/Site__Health__MyKneeScore/ (home renders styled, no failed requests; canonical names the fork).
+- Next: reviews of 7dd5911..59066a7 (programme.dev, security) via cl-8.maestro; Google client id from Dinis; first upstream release merge when upstream tags v0.1.42.
 ## 2026-12-17T16:19Z
 - Merged to the fork's dev (e31d199) on Dinis's word "Merge and deploy now"; Actions are on. Signers refused 9ae5527 and 379ea36: my fork clone copied my key but not gpg.ssh.program=ssh-keygen, so the container's signer signed them. Re-signed copies (d0ee433 key, f53633f identity, 59066a7 merge; trees identical, all verify against my key) are ready; the force push to replace dev waits on Dinis's approval.
 - Lesson: when wiring a second clone, copy gpg.ssh.program too (or run tools/setup-signing.sh there), and verify-commit against my key before the first push.
