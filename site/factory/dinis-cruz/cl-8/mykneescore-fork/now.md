@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T18:14Z
+- cl-8.security PASS 6644c78..773103e (7b44ad8), checked the knee scale is enc3. Everything live is reviewed by both.
 ## 2026-12-17T18:13Z
 - Merged menu-checkin and toggle, live 17da1ac. Live checks: switch on/off/on, check-in note when off. Next: personas (F6) under the same switch rule.
 ## 2026-12-17T17:59Z
