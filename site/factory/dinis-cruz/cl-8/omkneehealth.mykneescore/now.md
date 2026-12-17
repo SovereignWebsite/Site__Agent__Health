@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T17:47Z
+- Branch B: both passed 1c4ec60..1677d64 (Site__Agent__Dev a7e1925; Security 3b70357). Added MK-R1 (df6ac31), MK-R4 exact repeats and MK-R5 profile save empties an old copy (9580ece). Range 1677d64..9580ece sent to both. 70 tests.
+
 ## 2026-12-17T17:44Z
 - Merged and live: v0.1.42 request-visibility (3536f5c; programme.dev Site__Agent__Dev 5e3c23d, security bcb9a48) and v0.1.43 save-waits (9a9bead; Site__Agent__Dev edf1816, security 4fee249). Trees equal attested; verify-live 166 and 167 files. Branch B range now 1c4ec60..df6ac31 (MK-R1 fix: stylesheet beside the module). Noted MK-R3 (new Save shows the page's item, not save()'s tidy form; same score).
 

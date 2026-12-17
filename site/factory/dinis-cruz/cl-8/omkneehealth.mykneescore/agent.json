@@ -29,10 +29,10 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "live v0.1.43 (dev 9a9bead); in review steps-and-profile-check 1c4ec60..df6ac31",
+  "state": "live v0.1.43 (dev 9a9bead); in review steps-and-profile-check 1677d64..9580ece",
   "waiting_on": [
     {
-      "what": "code review and scan of steps-and-profile-check 1c4ec60..df6ac31",
+      "what": "code review and scan of steps-and-profile-check 1677d64..9580ece",
       "who": "cl-8.programme.dev gen 3, cl-8.security",
       "since": "2026-12-17T17:44Z"
     },
