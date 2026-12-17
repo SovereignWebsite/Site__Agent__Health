@@ -11,6 +11,7 @@ Instructs: only Dinis Cruz, in this session (session_015gaHddaubLDd1vDyWB6d96). 
 **Standing rules from Dinis (17 Dec 2026, this session):**
 - "please keep merging the upstream dev into your code": check upstream dev at every wake; merge each move on a branch `cl-8.mykneescore-fork/upstream-<sha>`, checks, both reviews, then dev; record it in the fork's FORK.md table.
 - "really try to keep your changes in easy to see and maintain areas/folders": the fork's own things live in `fork/` (fork.json, build.mjs) and `site/fork/` (fork-only pages); upstream files change only where there is no other way, by a marked line, listed in FORK.md.
+- FK-R5 (Dinis, 17 Dec 2026: "Keep github.io address"): the client's origin https://diniscruz-agent.github.io covers every Pages site of the diniscruz-agent account, so every Pages repository there is held to this fork's standard: signed commits, tools/check.sh, code review and Semgrep before dev. Say so before any new fork is added to that account.
 - The goal behind the fork (Dinis): find the best way to make such forks easy to use and maintain; offer the base-path fixes upstream.
 
 **Never:**

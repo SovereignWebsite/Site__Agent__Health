@@ -31,20 +31,10 @@
   "state": "live (fork dev c82f1e0): Google sign-in via upstream client, fork/ and site/fork/ layout, proposal page live; code review passed (Site__Agent__Dev d4ec2ba)",
   "waiting_on": [
     {
-      "what": "FK-R5: the origin https://diniscruz-agent.github.io lets every Pages site of that account use the client; same review standard for the account, or a custom domain later",
-      "who": "Dinis Cruz",
-      "since": "2026-12-17T16:50Z"
-    },
-    {
       "what": "Semgrep of de4ecdd..b6aae9b",
       "who": "cl-8.security gen 6",
       "since": "2026-12-17T16:50Z"
-    },
-    {
-      "what": "Record the added origin in Site__Agent__GCP clients.json",
-      "who": "cl-8.maestro (routing)",
-      "since": "2026-12-17T16:50Z"
     }
   ],
-  "updated": "2026-12-17T16:50Z"
+  "updated": "2026-12-17T16:51Z"
 }

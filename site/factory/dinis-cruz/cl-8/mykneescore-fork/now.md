@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:51Z
+- FK-R5 closed: Dinis "Keep github.io address"; the account's Pages sites keep this fork's review standard (role.md). Origin record routed by cl-8.maestro to b.maestro (Site__Agent__Maestro 65ab674).
 ## 2026-12-17T16:50Z
 - programme.dev passed google-signin (d4ec2ba); merged c82f1e0, all jobs green. Live: proposal page /fork/data-import-export.html, My area offers Google sign-in. First fork visit notes reached the drain 16:39Z (observability).
 - FK-R5 (low) to Dinis: the origin covers every Pages site of diniscruz-agent. GCP clients.json record routed via cl-8.maestro.
