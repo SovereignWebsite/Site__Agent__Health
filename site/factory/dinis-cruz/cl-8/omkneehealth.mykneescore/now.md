@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T18:00Z
+- Merged and live v0.1.44: 8dd884d (tree 5facceb1 = attested; programme.dev a7e1925, cc28523, now.md; security 3b70357, 047ff83). verify-live 168 files. All three branches of 17 Dec live. Open: nit (comment above saveProfileAndTidy belongs to writeProfile) for next branch; cache choice with Dinis; template items 6-8 and D3 with cl-8.health.template.
+
 ## 2026-12-17T17:47Z
 - Branch B: both passed 1c4ec60..1677d64 (Site__Agent__Dev a7e1925; Security 3b70357). Added MK-R1 (df6ac31), MK-R4 exact repeats and MK-R5 profile save empties an old copy (9580ece). Range 1677d64..9580ece sent to both. 70 tests.
 
