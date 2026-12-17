@@ -28,13 +28,18 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "in review: menu-checkin a8f0788 and toggle 5168894 (stacked); live 3482509",
+  "state": "live (fork dev 17da1ac): check-in, knee scale, shorter menu, customisations switch; code review final, security through 6644c78",
   "waiting_on": [
     {
-      "what": "Reviews of 3482509..a8f0788 and a8f0788..5168894",
-      "who": "cl-8.programme.dev, cl-8.security",
-      "since": "2026-12-17T17:59Z"
+      "what": "Semgrep of 6644c78..773103e (one privacy sentence)",
+      "who": "cl-8.security",
+      "since": "2026-12-17T18:13Z"
+    },
+    {
+      "what": "Dinis's first real check-in (not yet tried against his Google account)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-17T18:13Z"
     }
   ],
-  "updated": "2026-12-17T17:59Z"
+  "updated": "2026-12-17T18:13Z"
 }
