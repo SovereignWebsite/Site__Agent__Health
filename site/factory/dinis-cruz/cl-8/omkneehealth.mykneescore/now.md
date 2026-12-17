@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T17:33Z
+- Branch B steps-and-profile-check 1c4ec60..1677d64 (v0.1.44, stacked on save-waits): repeat markers, admin colours by kind, the v0.3 profile sheet not opened when a profile exists (9 calls fewer per load for those), clearProfile empties legacy first. 69 tests. Sent to both reviewers. Three branches in review; merge in order: request-visibility, save-waits, steps-and-profile-check.
+
 ## 2026-12-17T17:24Z
 - Screenshots pushed (investigations/screenshots-2026-12-17, 073d6e9). Branch A2 save-waits b39c23f..1c4ec60 (v0.1.43, stacked on request-visibility): Save, Delete and profile wait for the background reads, retry busy 10 s; D1 message clears on change; D2 no re-read after save or delete (stand-in: edited Save 51 to 34 calls, 13.1 s to 8.8 s). 67 tests pass. Sent to both reviewers. Next: branch B (debug-panel step dividers and repeat markers, waterfall colours; stop the v0.3 profile check).
 
