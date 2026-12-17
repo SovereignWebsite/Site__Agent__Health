@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-17T17:24Z
+- Screenshots pushed (investigations/screenshots-2026-12-17, 073d6e9). Branch A2 save-waits b39c23f..1c4ec60 (v0.1.43, stacked on request-visibility): Save, Delete and profile wait for the background reads, retry busy 10 s; D1 message clears on change; D2 no re-read after save or delete (stand-in: edited Save 51 to 34 calls, 13.1 s to 8.8 s). 67 tests pass. Sent to both reviewers. Next: branch B (debug-panel step dividers and repeat markers, waterfall colours; stop the v0.3 profile check).
+
 ## 2026-12-17T17:13Z
 - In review: Site__Health__MyKneeScore cl-8.omkneehealth.mykneescore/request-visibility, 7dd5911..b39c23f (v0.1.42): the running request named under each status line, the step's requests listed in debug mode, plain-words steps (mks-steps.mjs) in the debug panel and /admin/requests.html, privacy line, 3 browser tests + steps unit tests, HANDOVER 3-7, article with MK-N1 correction. site/api untouched. check.sh 64 pass. Sent to cl-8.programme.dev gen 3 and cl-8.security.
 

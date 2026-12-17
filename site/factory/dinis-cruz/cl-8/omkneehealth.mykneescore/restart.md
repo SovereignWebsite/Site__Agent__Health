@@ -8,6 +8,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Lesson (02:33Z): a question to my parent that gates a merge: read notifications and have the answer before merging. Old branch move-to-cl-8 superseded, never merge it.
 - 2026-12-16T18:09Z: sg-obs-1.4.1 merged (7dd5911), live v0.1.41.
 - 2026-12-17T17:13Z: in review request-visibility 7dd5911..b39c23f (v0.1.42) with cl-8.programme.dev gen 3 and cl-8.security; it carries HANDOVER 3, 6, 7 updates and the MK-N1 correction. Proposed next, waiting on Dinis: D1 (clear busy message, Save waits), D2 (no full re-read after Save), skip earlier-profile check, cache option (b) or (c) (investigations/2026-12-17-stuck-and-cache.md).
+- 2026-12-17T17:24Z: also in review save-waits b39c23f..1c4ec60 (v0.1.43; D1, D2, Save-waits), stacked: merge request-visibility first. Then branch B (items 4 and 5).
 - Keys: e2b4cec here and 2e0e4d6 in Site__Health__MyKneeScore. Brief: HANDOVER.md.
 - Observability is cl-8.omkneehealth.observability's (session_015gaHddvVpTKRgLTahnXRWJ); I keep the client and config files.
 
