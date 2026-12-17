@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T17:27Z
+- Dinis gave a list of personal changes (backlog.md F1 to F8). F1+F2 built (fork bar, What differs), branch fork-bar 5b1fa16, sent to both reviewers. Asked Dinis: menu items, personas meaning, scale label.
 ## 2026-12-17T16:56Z
 - cl-8.security PASS fk-r5 c82f1e0..4072155 (Site__Agent__Security be07191). Fork dev cd51b3e fully reviewed by both.
 ## 2026-12-17T16:54Z
