@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-17T16:31Z
+- programme.dev passed privacy-notes (4468cfa); merged, fork dev de4ecdd, all jobs green, live privacy page shows the fork wording. Note left: the meta description still says saved results live in Drive (true when saving is on; not changed).
 ## 2026-12-17T16:28Z
 - Code review cl-8.programme.dev gen 3: pass (Site__Agent__Dev 18e6ef2). FK-R1 (fix soon: privacy page says counts are this site's; they go to the original's report), FK-R2 (low: saving promised but off), FK-R3 (sponsor line: Dinis's call), FK-R4 (Drive test skipped until a client id).
 - FK-R1 and FK-R2 fixed on branch cl-8.mykneescore-fork/privacy-notes 8b7dadf: fork.json text, applied to the built site only, exact-once match or the build stops. Sent to programme.dev for diff check; merge after its pass. Semgrep by cl-8.security queued.

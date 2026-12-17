@@ -28,18 +28,23 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "live: https://diniscruz-agent.github.io/Site__Health__MyKneeScore/ v0.1.0 (fork dev 59066a7; signers, build, deploy, tag all green). Reviews of d0ee433..59066a7 by cl-8.programme.dev and cl-8.security to follow (merged first on Dinis's word)",
+  "state": "live v0.1.1 (fork dev de4ecdd): FK-R1/FK-R2 privacy wording merged after programme.dev pass (Site__Agent__Dev 4468cfa); Semgrep by cl-8.security queued",
   "waiting_on": [
     {
-      "what": "Reviews of the fork range 7dd5911..59066a7: cl-8.programme.dev (code), cl-8.security (Semgrep); routing asked of cl-8.maestro",
-      "who": "cl-8.maestro",
-      "since": "2026-12-17T16:24Z"
+      "what": "FK-R3: keep or remove the sponsor line on the fork",
+      "who": "Dinis Cruz",
+      "since": "2026-12-17T16:31Z"
     },
     {
       "what": "Google OAuth Web client for https://diniscruz-agent.github.io (client id)",
       "who": "Dinis Cruz",
-      "since": "2026-12-17T16:24Z"
+      "since": "2026-12-17T16:31Z"
+    },
+    {
+      "what": "Semgrep and attestation of 7dd5911..de4ecdd",
+      "who": "cl-8.security gen 6",
+      "since": "2026-12-17T16:31Z"
     }
   ],
-  "updated": "2026-12-17T16:24Z"
+  "updated": "2026-12-17T16:31Z"
 }
