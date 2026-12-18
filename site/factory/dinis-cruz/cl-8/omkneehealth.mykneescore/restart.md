@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-18T17:08Z: live v0.1.47 (dev ad7f4f0), guide at /how-to-use.html. Nothing in review. Next: triage SY-1 (gsi style vs CSP), SY-2 (Drive step shows QUESTION 1 OF 10), SY-3 (home last saved score stale after save; stand-in only).
 - 2026-12-18T16:47Z: v0.1.47 in review (user-guide b32800a..3e4ddce + guide-links 3e4ddce..e67646e). Merge synthetic's first, then mine, one push. Then SY-1, SY-2, SY-3.
 - 2026-12-18T16:43Z: live v0.1.46 (dev b32800a). Nothing in review. Next: synthetic's guide branch, then triage SY-1 (gsi style vs CSP, console only) and SY-2 (Drive step shows QUESTION 1 OF 10).
 - 2026-12-18T16:30Z: in review for v0.1.46: synthetic/key 8dd884d..4eb2ff2 and profile-comment 2e1d402..1612fda, sent to both reviewers. Merge both (key branch first), one push. The guide comes next as its own release.
