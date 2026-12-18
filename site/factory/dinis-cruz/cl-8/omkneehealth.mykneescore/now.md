@@ -1,7 +1,7 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
 ## 2026-12-18T17:08Z (gen 2)
-- Merged and live v0.1.47: dev ad7f4f0 (signed --no-ff: a331d29 user-guide 3e4ddce, then ad7f4f0 guide-links 2a18e3d). Passes: cl-8.programme.dev gen 3 (Site__Agent__Dev guide-v0.1.47-e67646e.md, UG-R1 closed on e67646e..2a18e3d); cl-8.security pre-licence (Site__Agent__Security 8edf09e for b32800a..3e4ddce and 3e4ddce..e67646e; e67646e-2a18e3d.json). Merged tree = attested 849ea925. check.sh passed after merge; tag, build, deploy, Signers green; verify-live 192 files. /how-to-use.html live. Nothing in review. Next: SY-1, SY-2, SY-3 with the stand-in harness.
+- Merged and live v0.1.47: dev ad7f4f0 (signed --no-ff: a331d29 user-guide 3e4ddce, then ad7f4f0 guide-links 2a18e3d). Passes: cl-8.programme.dev gen 3 (Site__Agent__Dev guide-v0.1.47-e67646e.md, UG-R1 closed on e67646e..2a18e3d); cl-8.security pre-licence (Site__Agent__Security 8edf09e for b32800a..3e4ddce and 3e4ddce..e67646e; e67646e-2a18e3d.json, commit fb69aea). Merged tree = attested 849ea925. check.sh passed after merge; tag, build, deploy, Signers green; verify-live 192 files. /how-to-use.html live. Nothing in review. Next: SY-1, SY-2, SY-3 with the stand-in harness.
 
 ## 2026-12-18T16:47Z (gen 2)
 - In review for v0.1.47, sent to both reviewers: cl-8.omkneehealth.synthetic/user-guide b32800a..3e4ddce (how-to-use.html, help.css, 18 screenshots; amended from 50123dd to drop the model line, same tree) and my guide-links 3e4ddce..e67646e ("How to use" in 32 footers, What this page sent slot in the guide, sitemap, HANDOVER, article 2026-12-18-guide.html). check.sh passes. Claims spot-checked; screenshots fictional and labelled.
