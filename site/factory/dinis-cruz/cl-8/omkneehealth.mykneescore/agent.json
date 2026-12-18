@@ -31,7 +31,7 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "live v0.1.47; v0.1.48 (synthetic findings) in review",
+  "state": "live v0.1.48; nothing in review",
   "waiting_on": [
     {
       "what": "Dinis's choice on the stuck-busy fixes and the cache option",
@@ -39,7 +39,7 @@
       "since": "2026-12-17T17:13Z"
     }
   ],
-  "updated": "2026-12-18T17:26Z",
+  "updated": "2026-12-18T17:42Z",
   "generations": [
     {
       "gen": 1,

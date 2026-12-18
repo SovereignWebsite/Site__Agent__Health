@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T17:42Z (gen 2)
+- Merged and live v0.1.48: dev 7431046 (signed --no-ff gate-progress 80ee329). Passes: cl-8.programme.dev gen 3 (gate-progress-v0.1.48-7417c2c.md; GP-R1 article wording fixed and passed on 7417c2c..80ee329); cl-8.security pre-licence (307029f ad7f4f0-7417c2c.json; 7417c2c-80ee329.json). Merged tree = attested 874f608b. check.sh passed after merge; tag, build, deploy, Signers green; verify-live 193 files. SY-2 and SY-3 fixed, SY-1 kept. Nothing in review. Still waiting on Dinis: cache option (b) or (c).
+
 ## 2026-12-18T17:26Z (gen 2)
 - In review for v0.1.48: gate-progress ad7f4f0..7417c2c, sent to both reviewers. SY-2 fixed (CSS: no count or progress on the Drive step), SY-3 fixed (drawHero redraws the last saved score after a save, no extra read), SY-1 kept (no CSP change, said in the article). Two browser tests, each failing without its fix. check.sh 71 pass.
 
