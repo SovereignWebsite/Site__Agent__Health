@@ -3,6 +3,7 @@
 Newest first. Times UTC from date -u.
 
 ## 2026-12-18T00:25Z: set up and read; waiting for Dinis in this session
+- Conductor (00:08Z): I am in AgileCell__Service__Health (5aa88ca); seven designs and the builder question go to Dinis here; wait as I am.
 - Key f29a680 (signing sha256:8fbc585ff9232a4e); area written; listed in index.json. Build nothing before Dinis's conversation.
 - Read: home CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md; start prompt (Site__Agent__Conductor bdf9604); the brief (article by Dinis, 17 Dec 2026); Site__Tool__Google__Drive, Site__Tool__Google__Appdata, AgileCell__Platform__Google (dev, by clone, read only); My Knee Score's two investigations (2026-12-17-save-busy.md, 2026-12-17-stuck-and-cache.md).
 

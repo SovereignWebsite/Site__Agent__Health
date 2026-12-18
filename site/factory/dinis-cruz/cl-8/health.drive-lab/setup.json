@@ -28,7 +28,7 @@
   "access": "push",
   "push_works": "f29a680"
  },
- "cell": "SovereignWebsite/AgileCell__Service__Health (my conductor adds me)",
+ "cell": "SovereignWebsite/AgileCell__Service__Health (added by my conductor, 5aa88ca)",
  "workplace": "to be agreed with Dinis: a test-harness page in Site__Template__Health-Check, or a repository cl-8.infra makes (R14)",
  "read_only": [
   "SovereignWebsite/Site__Tool__Google__Drive",
