@@ -105,9 +105,14 @@
         {
           "id": "key",
           "label": "New key published in place, gen 1's retired",
-          "status": "pending",
+          "status": "done",
           "proof": "public",
-          "note": "signing sha256:74b2d431b4130aff, sent to gen 1 for the swap in both repositories"
+          "note": "signing sha256:74b2d431b4130aff, sent to gen 1 for the swap in both repositories",
+          "evidence": {
+            "commit": "8c48c12",
+            "site_copy_commit": "2e1d402",
+            "signers": "success on d89716c"
+          }
         },
         {
           "id": "workplace",

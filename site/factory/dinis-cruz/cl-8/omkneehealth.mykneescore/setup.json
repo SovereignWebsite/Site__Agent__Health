@@ -40,7 +40,7 @@
  "key": {
   "file": "site/keys/cl-8.omkneehealth.mykneescore.json",
   "signing_fingerprint": "sha256:74b2d431b4130aff",
-  "commit": "pending (gen 1 publishes in place)",
+  "commit": "8c48c12 here, 2e1d402 in Site__Health__MyKneeScore (by gen 1); signers green on d89716c",
   "previous_generations": "gen 1 sha256:9f0132856a4453a2, retired to site/keys/retired/cl-8.omkneehealth.mykneescore-gen1.json"
  },
  "title": "🟢 ▶️ 🦵 cl-8.omkneehealth.mykneescore@dinis (gen 2)",
@@ -75,7 +75,7 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-18T16:40Z",
+ "updated_at": "2026-12-18T16:50Z",
  "previous_generations": [
   {
    "gen": 1,

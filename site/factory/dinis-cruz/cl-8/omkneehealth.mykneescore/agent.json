@@ -20,8 +20,8 @@
     "file": "site/keys/cl-8.omkneehealth.mykneescore.json",
     "signing_fingerprint": "sha256:74b2d431b4130aff",
     "fingerprint": "sha256:f6108360bec69856",
-    "commit": "published in place by gen 1 (pending)",
-    "site_copy_commit": "pending",
+    "commit": "8c48c12 (published in place by gen 1)",
+    "site_copy_commit": "Site__Health__MyKneeScore 2e1d402",
     "retired": "gen 1 sha256:9f0132856a4453a2 at site/keys/retired/cl-8.omkneehealth.mykneescore-gen1.json",
     "note": "A session key: it ends with this session."
   },
@@ -31,7 +31,7 @@
       "SovereignWebsite/Site__Health__MyKneeScore dev, through review branches cl-8.omkneehealth.mykneescore/<topic> (attached with push 2026-12-16T01:55Z)"
     ]
   },
-  "state": "gen 2 onboarding; live v0.1.44; next: profile.mjs comment nit and HANDOVER gen 2 on branch profile-comment, to ship with cl-8.omkneehealth.synthetic's guide",
+  "state": "gen 2 running; live v0.1.44; branch profile-comment ready to send, to ship with cl-8.omkneehealth.synthetic's guide",
   "waiting_on": [
     {
       "what": "Dinis's choice on the stuck-busy fixes and the cache option",
@@ -39,7 +39,7 @@
       "since": "2026-12-17T17:13Z"
     }
   ],
-  "updated": "2026-12-18T16:40Z",
+  "updated": "2026-12-18T16:50Z",
   "generations": [
     {
       "gen": 1,
