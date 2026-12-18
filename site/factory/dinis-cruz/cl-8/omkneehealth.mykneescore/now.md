@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T16:34Z (gen 2)
+- Code review PASS on both v0.1.46 ranges (cl-8.programme.dev gen 3, Site__Agent__Dev reviews/Site__Health__MyKneeScore/keys-v0.1.46-1612fda.md); confirm Signers green after merge (the article claims it). Told synthetic: no model name in commit messages. Waiting on cl-8.security.
+- Synthetic findings on v0.1.45 (Site__Agent__Synthetic-Users bc495e7, runs/2026-12-18/report.md), to triage: SY-1 low, Google's gsi/client adds a style element the CSP style-src 'self' blocks (console only, nothing broke); SY-2 cosmetic, the Drive step before the questions already shows "QUESTION 1 OF 10" and the first progress segment filled. Its guide comes on cl-8.omkneehealth.synthetic/user-guide.
+
 ## 2026-12-18T16:30Z (gen 2)
 - Live is v0.1.45 (gen 1's key swap 2e1d402; tags and live strip agree). In review, to merge together as v0.1.46: cl-8.omkneehealth.synthetic/key 8dd884d..4eb2ff2 (its key only; checked, verifies) and profile-comment 2e1d402..1612fda (nit, HANDOVER gen 2, article 2026-12-18-keys.html). check.sh passes. Sent to cl-8.programme.dev gen 3 and cl-8.security. Gen 1 archived (conductor).
 
