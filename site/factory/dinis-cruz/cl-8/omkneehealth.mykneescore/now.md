@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T17:50Z (gen 2)
+- Synthetic reran on live v0.1.48 (17:42Z, all journeys pass, SY-2 and SY-3 confirmed; Site__Agent__Synthetic-Users 779d215). In review for v0.1.49, sent to both reviewers: synthetic/guide-refresh 7431046..e805d0e (two guide PNGs, viewed: fictional, banner) and my guide-refresh-note e805d0e..0f27c20 (v0.1.49 section in the findings article). Merge synthetic's first, then mine, one push. Context 294k (autocompact 367k, hook reloads).
+
 ## 2026-12-18T17:42Z (gen 2)
 - Merged and live v0.1.48: dev 7431046 (signed --no-ff gate-progress 80ee329). Passes: cl-8.programme.dev gen 3 (gate-progress-v0.1.48-7417c2c.md; GP-R1 article wording fixed and passed on 7417c2c..80ee329); cl-8.security pre-licence (307029f ad7f4f0-7417c2c.json; 7417c2c-80ee329.json). Merged tree = attested 874f608b. check.sh passed after merge; tag, build, deploy, Signers green; verify-live 193 files. SY-2 and SY-3 fixed, SY-1 kept. Nothing in review. Still waiting on Dinis: cache option (b) or (c).
 
