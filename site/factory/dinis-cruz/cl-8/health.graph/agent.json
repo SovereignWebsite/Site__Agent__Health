@@ -25,7 +25,7 @@
     "work": [],
     "workplace": "to be agreed with Dinis (a vault, and a repository cl-8.infra makes if needed); until then only this area"
   },
-  "cell": "SovereignWebsite/AgileCell__Service__Health (my conductor adds me)",
+  "cell": "SovereignWebsite/AgileCell__Service__Health (member, added by my conductor at 26f50e7)",
   "state": "Phase 0 debrief pushed (debrief.md); waiting for Dinis's word before any build",
   "waiting_on": [
     {
