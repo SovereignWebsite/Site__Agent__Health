@@ -148,6 +148,12 @@
           "account": "cl-8",
           "project": "Shoulder: shoulder.health.sovereignweb.site, part of the health family; a zoomed-in 3D view of the shoulder (glenohumeral joint, scapula and clavicle) for biomechanics (keeper, under cl-8.health.conductor; took over from cl-1.health.shoulder)",
           "path": "/factory/dinis-cruz/cl-8/health.shoulder/agent.json"
+        },
+        {
+          "agent": "cl-8.health.drive-lab@dinis",
+          "account": "cl-8",
+          "project": "Drive lab: storage speed experiments on Google Drive for the health family (six designs, browser test harness, synthetic data only; under cl-8.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-8/health.drive-lab/agent.json"
         }
       ]
     }

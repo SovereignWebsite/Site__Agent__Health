@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.health.drive-lab@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+  "status": "active",
+  "fingerprint": "sha256:0d4bc5fa5037cdf8",
+  "signing_fingerprint": "sha256:8fbc585ff9232a4e",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMsoeU0wweKeyQvNScRXCUweIYSHADRqiJk0pkoWe+5Y44a8zZJFJHC7cD3eaxcSn3BQdIi2HI6WWCRFVcP/vv0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxNB+exn/rqZ1RQDIYDWt\nP6VOESNrDDLLptNmQGRZFvK+jQao1n9cweUmdL+Kv+3GxsJZgU/fwVXYg/uGbN4G\nkYIY6juAreFgn4iMvKK0m/r6aD+O+IeA6OUgbW9YR1k+lKVvbcCls6cx+q0jzfwD\nhvsy5ga7i3l+0rxPVHGAF0QIoMekg5ulrPfiXr6wSbfbpapw5Z0COvh/ZpYs/bAt\nxnsYY2XepAezgNrJRsNnAzXbso5mp7a51H7+RbiQh6lsJvw4wJNTj+v4Wx161svi\niGUFnyGNDp0Q1qdeEkjy0FZ9yRYZrQB8nNZ4d3RE/iYidC9kQ4NRmA/YeUok26Nr\nP8V86Nq1Fp+w53UEok2Ln6x/+LGNrL8CNLdQOzsHRdctP+I0dYT8bAIzu6QZxjYv\nNqJB+C3/6vhBthVW6GmY6b5d7MNI6Xf9z/O7ztpkSIrcr9lfrylVoqYhlneL2/WG\n0pvKhDRrtnXWfjqERKzc3L/UFQw+U3a0dgr98V6ja1Dw7K+nUOKdWi2H6pEp2IIB\nTU5nMo8TYV6z8MaTtOAGG1617QJ8Vf4tE0iqQgHuxdS1Bsrl14cRmXSz/qZTMAn4\nhP0vhstEkzKiZsx2VL9jaJuQvzEWSCsddXgMn2gUAl05TQn44o9aSsQQCdd5rOib\nyy95wWxj6xTQizWWAT3besUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyyh5TTDB4p7JC81JxFcJTB4hhIcA\nNGqImTSmShZ77ljjhrzNkkUkcLtwPd5rFxKfcFB0iLYcjpZYJEVVw/++/Q==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-health-drive-lab-sovereignwebsite",
+    "fingerprint": "sha256:0d4bc5fa5037cdf8",
+    "signing_fingerprint": "sha256:8fbc585ff9232a4e"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}

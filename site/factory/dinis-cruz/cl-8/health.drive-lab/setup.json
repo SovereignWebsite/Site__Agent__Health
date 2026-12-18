@@ -1,0 +1,68 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.health.drive-lab@dinis",
+ "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "its_parent": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)"
+ },
+ "started_at": "2026-12-18T00:05:47Z",
+ "basis": {
+  "words": "Okay, so on the driver tests, the way to do this is we need to do it from the browser. [...] there's a whole bunch of tests, and again, there's some JSON files that get outputted. And now it's saying this way, just get an output into a vault append lane, so that you can receive it directly here. And I think it should be a dedicated session. I agree, that should be inside the CL8 health conductor [...] health budget, and then it goes through the multiple designs to see what's the best way to do this. And yes, he reads the stuff that was created in CL1 Google Tools, and yes, synthetic data. But it should go into a live drive, so I should connect it, which I can [...] Let me have a conversation about this in there once you set up that agent.",
+  "where": "cl-8.maestro's session, session_015gaHdbQM2tYFmsFhLeHuJA",
+  "when": "2026-12-18 ~00:0xZ",
+  "seen": "relayed verbatim in my start prompt by cl-8.health.conductor; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.drive-lab-gen1.md (bdf9604)",
+ "brief": "https://newsroom.sgit.ai/articles/a-brief-for-storage-speed-experiments-on-google-drive.html",
+ "lane": "Drive storage speed experiments for the health family: six designs (Sheet as today, tuned Sheet, JSON files, append lane merged upwards, SQLite file, browser copy that checks Drive for changes), plus Docs and Slides reads; backups and version history scored; raw timings, charts and a recommendation published before any live change.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Health",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/health.drive-lab/",
+  "access": "push",
+  "push_works": "f29a680"
+ },
+ "cell": "SovereignWebsite/AgileCell__Service__Health (added by my conductor, 5aa88ca)",
+ "workplace": "to be agreed with Dinis: a test-harness page in Site__Template__Health-Check, or a repository cl-8.infra makes (R14)",
+ "read_only": [
+  "SovereignWebsite/Site__Tool__Google__Drive",
+  "SovereignWebsite/Site__Tool__Google__Appdata",
+  "SovereignWebsite/AgileCell__Platform__Google",
+  "Site__Agent__Health cl-8/omkneehealth.mykneescore/investigations (d580c5d, eb15390)"
+ ],
+ "key": {
+  "file": "site/keys/cl-8.health.drive-lab.json",
+  "commit": "f29a680",
+  "signing_fingerprint": "sha256:8fbc585ff9232a4e",
+  "previous_generations": "none"
+ },
+ "title": "🟢 🙋 🧪 cl-8.health.drive-lab@dinis (gen 1)",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "which": "health budget",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach"
+ },
+ "recycle": {
+  "mark": 600000,
+  "rule": "compact, do not recycle; a new generation only for a broken session or on Dinis's word (started by cl-8.health.conductor)",
+  "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)",
+  "handover_file": "restart.md"
+ },
+ "licence": {"file": "", "commit": "", "state": "not yet"},
+ "credentials_used": {
+  "used": ["GitHub through the session's git and gh"],
+  "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"],
+  "rule": "by name only; any use needs Dinis's yes in this session (R16). The live test Drive is connected by Dinis himself."
+ },
+ "data": "synthetic only; never real health data; never a person's real Drive files",
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-18T00:20Z"
+}

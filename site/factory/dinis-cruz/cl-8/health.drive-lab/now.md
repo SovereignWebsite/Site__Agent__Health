@@ -1,0 +1,35 @@
+# cl-8.health.drive-lab@dinis: now
+
+Newest first. Times UTC from date -u.
+
+## 2026-12-18T00:25Z: set up and read; waiting for Dinis in this session
+- Conductor (00:08Z): I am in AgileCell__Service__Health (5aa88ca); seven designs and the builder question go to Dinis here; wait as I am.
+- Key f29a680 (signing sha256:8fbc585ff9232a4e); area written; listed in index.json. Build nothing before Dinis's conversation.
+- Read: home CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md; start prompt (Site__Agent__Conductor bdf9604); the brief (article by Dinis, 17 Dec 2026); Site__Tool__Google__Drive, Site__Tool__Google__Appdata, AgileCell__Platform__Google (dev, by clone, read only); My Knee Score's two investigations (2026-12-17-save-busy.md, 2026-12-17-stuck-and-cache.md).
+
+### The brief, in short
+- It lists **seven** designs, not six: D1 Sheet as today; D2 tuned Sheet (remember ids, read config once, skip header read, parallel, read only new rows; run first); D3 one JSON file in app data; D4 append lane of event files merged into session, month and year files with an index (tested hardest); D5 SQLite downloaded whole, opened with WebAssembly; **D6 SQLite read with Range requests**; D7 browser copy that asks Drive only for changes. Plus Docs and Slides reads at 1, 10 and 100 pages.
+- Measures: time until data shows, save time, requests, bytes, history kept, browser CPU, errors; cold and warm loads; 20 runs each, broadband and a throttled phone profile; D1 and D2 at 10, 1,000 and 10,000 rows; bursts of 20 actions a minute against Sheets' 60 writes per user per minute.
+- Outputs: raw timings as JSON, charts of median and slow tail, a recommendation with a migration path from Sheets, all published before any live change. Targets proposed (Dinis to choose): warm visit under 1 s; cold visit with a year of data under 3 s on a phone.
+- It counts today's cost from code (Site__Health, API v0.9): 8 sequential requests to open, 10 to save one answer. My Knee Score measured 43 per load and 51 per save on API v0.8 with a stand-in (250 ms per call assumed, not measured).
+- It asks "the agent that keeps Sovereign Drive" to build the harness there, adding app data access.
+
+### What cl-1's Google tools already give each design
+- **Auth and base calls:** Appdata's G17 (v0.11.0: token.mjs with Google Identity Services, scopes drive.appdata and drive.file; appdata.mjs find, read, write, remove; sheets.mjs create, columns, append, read; keystore.mjs AES-GCM per cell). Drive's drive.mjs (v0.5.0: implicit OAuth, list, get, download, export, upload, move, trash).
+- **D1:** the building blocks (sheets.mjs, appdata.mjs); the orchestration that makes the 8 and 10 calls lives in Site__Health, not read yet.
+- **D2:** nothing yet: no id caching, no batchGet, no parallel calls, no incremental read.
+- **D3:** appdata write and read already do whole-file JSON; resumable upload missing.
+- **D4:** no event, merge or index code. Appdata `design/lab/delivery.mjs` (not deployed) already posts to a vault append lane (`/api/vault/append/write/<vault_id>`, with 404, 413, 429, 507 handled): a starting point for the results lane too.
+- **D5, D6:** no SQLite, no Range support.
+- **D7:** no changes or start-page-token calls, no browser copy.
+- **Docs and Slides:** Drive export only; no Docs or Slides API calls; no text-quality check.
+- **Backups and history:** no revisions or Keep Forever calls; no vault backup or restore.
+- **Harness:** fake Google and mock fetch for offline correctness tests; no timing, throttling or results publishing anywhere.
+
+### Questions for Dinis
+1. Who builds: the brief names Sovereign Drive's keeper (cl-1.google.drive); am I to build the harness, or to run and score it while that keeper builds? And where: a harness page in Site__Template__Health-Check, in Site__Tool__Google__Drive, or a new repository from cl-8.infra?
+2. The test Google account and Drive you connect: which one, and is drive.appdata plus drive.file the scope set you are content with (D7 changes and revisions work within those)?
+3. The results lane: which vault, and who makes it and holds its write key (the append token goes into the harness page)? Is the existing lane at `/api/vault/append/write/` the one to use?
+4. Targets: keep the brief's (warm under 1 s, cold under 3 s on a phone), or yours?
+5. Order: D2 first as the brief says, then D4 and D7, with D5 and D6 later?
+6. Which OAuth client id the harness uses (it needs its origin registered).
