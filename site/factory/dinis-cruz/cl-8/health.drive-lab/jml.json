@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.health.drive-lab@dinis",
+  "account": "cl-8",
+  "cell": "Sovereignty Health",
+  "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+  "at": "2026-12-18T00:25Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "f29a680", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' f29a680", "out": "cl-8.health.drive-lab@dinis"}, "note": "Title: 🟣 ▶️ 🧪 cl-8.health.drive-lab@dinis (gen 1), then 🟢 🙋 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz", "path": "site/factory/dinis-cruz/cl-8/health.drive-lab/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.health.drive-lab.json", "commit": "f29a680"}, "note": "signing sha256:8fbc585ff9232a4e"},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Health", "commit": "f29a680"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace", "status": "open", "proof": "public", "note": "To be agreed with Dinis."},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/health.drive-lab/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

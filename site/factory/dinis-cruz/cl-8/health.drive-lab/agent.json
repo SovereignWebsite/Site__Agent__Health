@@ -1,0 +1,35 @@
+{
+  "agent": "cl-8.health.drive-lab@dinis",
+  "name": "cl-8.health.drive-lab",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Drive lab: storage speed experiments on Google Drive for the Sovereignty Health family (brief: newsroom.sgit.ai a-brief-for-storage-speed-experiments-on-google-drive)",
+  "role": "Runs the Drive storage experiments for the health family; role.md",
+  "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+  "started": "2026-12-18T00:05Z",
+  "started_by": {
+    "agent": "cl-8.health.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+    "basis": "Dinis in cl-8.maestro's session, 18 Dec 2026 ~00:0xZ, relayed; start prompt Site__Agent__Conductor bdf9604"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.health.drive-lab.json",
+    "commit": "f29a680",
+    "signing_fingerprint": "sha256:8fbc585ff9232a4e",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Service__Health",
+    "work": [],
+    "read_only": ["SovereignWebsite/Site__Tool__Google__Drive", "SovereignWebsite/Site__Tool__Google__Appdata", "SovereignWebsite/AgileCell__Platform__Google"]
+  },
+  "state": "set up and read; building nothing until Dinis's conversation in this session",
+  "waiting_on": [
+    {"what": "Dinis's conversation in this session: workplace, harness shape, vault lane, the live test Drive he connects", "who": "Dinis", "since": "2026-12-18T00:25Z"}
+  ],
+  "updated": "2026-12-18T00:25Z"
+}
