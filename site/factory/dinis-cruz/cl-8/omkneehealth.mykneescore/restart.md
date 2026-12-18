@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-18T16:40Z, gen 2 (session_015gaHdbXacqs4ofNBK7oEiA) took over. Key signing sha256:74b2d431b4130aff, swap with gen 1 pending. Branch profile-comment local (nit + HANDOVER gen 2), to ship with the synthetic guide as v0.1.45. Cache choice still waits on Dinis.
 - 2026-12-16T02:16Z: reviewers agreed (Dinis 02:12:43Z, event 6bd4a846): cl-8.programme.dev (gen 3, session_015gaHdargXrjD9amgzZ3nkr from ~19:54Z 16 Dec; earlier gen 2 session_015gaHddHUbfHu4KVvq89kfC, gen 1 session_015gaHddYgPjLynyU1ku7kua) code review, cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM) scan and attestation. Merge to dev only once both pass the exact range: signed --no-ff naming both; report each merge to my parent.
 - 02:31Z: move-to-cl-8-v2 merged (f967b22), live v0.1.40.
 - Lesson (02:33Z): a question to my parent that gates a merge: read notifications and have the answer before merging. Old branch move-to-cl-8 superseded, never merge it.

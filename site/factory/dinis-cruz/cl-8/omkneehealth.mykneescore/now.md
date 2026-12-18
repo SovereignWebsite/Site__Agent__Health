@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T16:40Z (gen 2)
+- Gen 2 started (session_015gaHdbXacqs4ofNBK7oEiA, start prompt Site__Agent__Conductor 8b6806c). Read restart.md, now.md, role.md, setup.json, Maestro CLAUDE.md, the site's HANDOVER.md and CLAUDE.md. Workplace attached with push. Key made (signing sha256:74b2d431b4130aff, same in both clones), public file sent to gen 1 for the swap. Area updated for gen 2.
+- Branch cl-8.omkneehealth.mykneescore/profile-comment (local, not pushed until the key is live): the profile.mjs comment moved above writeProfile (programme.dev nit), HANDOVER names gen 2. To ship with cl-8.omkneehealth.synthetic's guide as v0.1.45, one article. No synthetic branch on the remote yet.
+
 ## 2026-12-18T16:21Z
 - Context 572k of the 600k mark: hand-over written in restart.md (gen 1 to gen 2); conductor asked to start gen 2. New sibling cl-8.omkneehealth.synthetic told where the guide goes (site/guide/).
 
