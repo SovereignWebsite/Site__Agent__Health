@@ -75,7 +75,7 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-18T16:50Z",
+ "updated_at": "2026-12-18T16:26Z",
  "previous_generations": [
   {
    "gen": 1,
