@@ -1,0 +1,38 @@
+{
+  "agent": "cl-8.health.graph@dinis",
+  "name": "cl-8.health.graph",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Semantic knowledge graphs (fractal, nested) of health questionnaires and scores for the health family, with RAND-36 as the family standard; not My Knee Score",
+  "role": "role.md",
+  "session": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+  "started": "2026-12-18T01:06Z",
+  "started_by": {
+    "agent": "cl-8.health.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+    "basis": "Dinis Cruz in that session, 18 Dec 2026 (quoted in role.md); start prompt SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.graph-gen1.md (ce7c033)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.health.conductor@dinis gen 1, session_015gaHdaLJvJANmZJqrkDf5m (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.health.graph.json",
+    "signing_fingerprint": "sha256:ce0138357f93a66d",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
+    "work": [],
+    "workplace": "to be agreed with Dinis (a vault, and a repository cl-8.infra makes if needed); until then only this area"
+  },
+  "cell": "SovereignWebsite/AgileCell__Service__Health (member, added by my conductor at 26f50e7)",
+  "state": "Phase 0 debrief pushed (debrief.md); waiting for Dinis's word before any build",
+  "waiting_on": [
+    {
+      "what": "Dinis's word on the Phase 0 debrief and its seven questions (debrief.md section 6)",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-18T01:10Z"
+    }
+  ],
+  "updated": "2026-12-18T01:10Z"
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.health.graph@dinis",
+  "account": "cl-8",
+  "cell": "Health",
+  "session": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+  "at": "2026-12-18T01:08Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "note": "Title: 🟣 ▶️ 🕸️ cl-8.health.graph@dinis (gen 1), then 🟢 once set up."
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session link",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+        "path": "site/factory/dinis-cruz/cl-8/health.graph/agent.json"
+      }
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/keys/cl-8.health.graph.json"
+      },
+      "note": "signing sha256:ce0138357f93a66d"
+    },
+    {
+      "group": "repositories",
+      "id": "home",
+      "label": "Home pushing",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "repo": "SovereignWebsite/Site__Agent__Health"
+      }
+    },
+    {
+      "group": "repositories",
+      "id": "workplace",
+      "label": "Workplace",
+      "status": "open",
+      "note": "to be agreed with Dinis"
+    },
+    {
+      "group": "area",
+      "id": "area",
+      "label": "Area written and listed in index.json",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/health.graph/"
+      }
+    },
+    {
+      "group": "rules",
+      "id": "memory",
+      "label": "No use of Claude's memory",
+      "status": "done",
+      "proof": "self",
+      "note": "role.md Never list."
+    }
+  ]
+}

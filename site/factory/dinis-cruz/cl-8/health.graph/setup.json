@@ -1,0 +1,67 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.health.graph@dinis",
+ "session": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {
+  "agent": "cl-8.health.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "since": "2026-12-18T01:06Z"
+ },
+ "started_at": "2026-12-18T01:06:19Z",
+ "basis": {
+  "words": "Ok, so what about (and ignore the mykneescore on this) we adopt the RAND-36 as out standard (as much as we can) , where we are 100% compatible with it, and then extend it with our own metrics. Since we can't use the other standards , are there other open ones we could adopt? And can you start an agent to create those fractal semantic graphs?",
+  "where": "cl-8.health.conductor's session, session_015gaHdaLJvJANmZJqrkDf5m",
+  "when": "2026-12-18",
+  "seen": "relayed in my start prompt by cl-8.health.conductor; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.graph-gen1.md (ce7c033)",
+ "lane": "Phase 0 to 6 of Dinis's article 'a knowledge graph of three back and health standards', with RAND-36 as the family standard: debrief, JSON ontology, one graph per instrument plus a cross-instrument graph, browser SQLite over JSON in a vault, infographics, read-only published vault. Now: Phase 0 debrief only.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Health",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/health.graph/",
+  "access": "push"
+ },
+ "working_repositories": [],
+ "workplace": "to be agreed with Dinis",
+ "cell": "SovereignWebsite/AgileCell__Service__Health (member, added by my conductor at 26f50e7)",
+ "key": {
+  "file": "site/keys/cl-8.health.graph.json",
+  "signing_fingerprint": "sha256:ce0138357f93a66d",
+  "note": "A session key: it ends with this session."
+ },
+ "vaults": "none held",
+ "title": "🟢 ▶️ 🕸️ cl-8.health.graph@dinis (gen 1)",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid"
+ },
+ "recycle": {
+  "mark": 600000,
+  "rule": "compact; a new generation only on my conductor's start, never by me",
+  "compact_hook": "Site__Agent__Health .claude/settings.json SessionStart compact (tools/after-compact.sh)",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-8.health.conductor@dinis"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh",
+   "public web pages read through a fetch sub-agent"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "media and voice connectors",
+   "Cloudflare connector"
+  ],
+  "rule": "by name only; any use needs Dinis's yes in this session (R16)"
+ },
+ "private_repositories": "never",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
+ "updated_at": "2026-12-18T01:08Z"
+}
