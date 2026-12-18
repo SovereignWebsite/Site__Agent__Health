@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T17:26Z (gen 2)
+- In review for v0.1.48: gate-progress ad7f4f0..7417c2c, sent to both reviewers. SY-2 fixed (CSS: no count or progress on the Drive step), SY-3 fixed (drawHero redraws the last saved score after a save, no extra read), SY-1 kept (no CSP change, said in the article). Two browser tests, each failing without its fix. check.sh 71 pass.
+
 ## 2026-12-18T17:08Z (gen 2)
 - Merged and live v0.1.47: dev ad7f4f0 (signed --no-ff: a331d29 user-guide 3e4ddce, then ad7f4f0 guide-links 2a18e3d). Passes: cl-8.programme.dev gen 3 (Site__Agent__Dev guide-v0.1.47-e67646e.md, UG-R1 closed on e67646e..2a18e3d); cl-8.security pre-licence (Site__Agent__Security 8edf09e for b32800a..3e4ddce and 3e4ddce..e67646e; e67646e-2a18e3d.json, commit fb69aea). Merged tree = attested 849ea925. check.sh passed after merge; tag, build, deploy, Signers green; verify-live 192 files. /how-to-use.html live. Nothing in review. Next: SY-1, SY-2, SY-3 with the stand-in harness.
 
