@@ -9,7 +9,7 @@ All fork-only: built in site/fork/ (pages) and fork/ (build), upstream pages unt
 | F3 | "all the questions in one go... operate on a delta": every question on one page, preset to the last answers, change only what moved; calibration and consistency with yourself; "show a story of my changes" | live 17da1ac: site/fork/check-in.html |
 | F4 | "I don't need to enter my age every time": profile kept and shown, not asked again | live 17da1ac: details shown, link to change |
 | F5 | new data points: "that scale from 0 to 10" from the main health site (Site__Health B18: 0 to 2 weakness, 3 to 6 stiffness, 7 to 10 pain; Dinis recalled the first band as discomfort) | live 17da1ac: Dinis chose discomfort/stiffness/pain, both knees; sheet 'kneescale' |
-| F6 | personas: "test multiple users" | next: within one Google account (Dinis), own spreadsheets per persona |
+| F6 | personas: "test multiple users" | built b4abee6 (in review): site/fork/personas.html; prefix mykneescore-<id>; off = main data |
 | F7 | "remove from the top navigation the stuff that's not relevant to me" | live 17da1ac: Female Knee Score, Paediatrics, Advanced scores left out (fork.json menu_hide) |
 | F8 | "all those sort of debug modes on here" | partly: Debug link in the bar; more once he says which |
 
