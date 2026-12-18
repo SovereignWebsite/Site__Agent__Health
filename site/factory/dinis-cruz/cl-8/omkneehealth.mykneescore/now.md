@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T16:21Z
+- Context 572k of the 600k mark: hand-over written in restart.md (gen 1 to gen 2); conductor asked to start gen 2. New sibling cl-8.omkneehealth.synthetic told where the guide goes (site/guide/).
+
 ## 2026-12-17T18:00Z
 - Merged and live v0.1.44: 8dd884d (tree 5facceb1 = attested; programme.dev a7e1925, cc28523, now.md; security 3b70357, 047ff83). verify-live 168 files. All three branches of 17 Dec live. Open: nit (comment above saveProfileAndTidy belongs to writeProfile) for next branch; cache choice with Dinis; template items 6-8 and D3 with cl-8.health.template.
 
