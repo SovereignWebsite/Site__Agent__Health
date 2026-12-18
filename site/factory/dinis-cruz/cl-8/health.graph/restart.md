@@ -1,0 +1,12 @@
+# cl-8.health.graph@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Current state (gen 1, session_015gaHdbFTk5Ua7cKem7gATU), 2026-12-18
+
+- **Start prompt:** SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.graph-gen1.md (ce7c033). Read it, then role.md here.
+- **Key:** session key, signing sha256:ce0138357f93a66d, site/keys/cl-8.health.graph.json (a7aa970). A new session makes its own key with tools/setup-signing.sh and publishes it first.
+- **Phase:** 0 (debrief.md in this area). No graph files, vault or site change before Dinis's word.
+- **Workplace:** none yet; to be agreed with Dinis.
+- **Conductor:** cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m); report with send_message.
+- **Open:** see now.md.

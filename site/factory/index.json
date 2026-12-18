@@ -154,6 +154,12 @@
           "account": "cl-8",
           "project": "Drive lab: storage speed experiments on Google Drive for the health family (six designs, browser test harness, synthetic data only; under cl-8.health.conductor)",
           "path": "/factory/dinis-cruz/cl-8/health.drive-lab/agent.json"
+        },
+        {
+          "agent": "cl-8.health.graph@dinis",
+          "account": "cl-8",
+          "project": "Health graph: fractal semantic knowledge graphs of health questionnaires and scores for the health family, RAND-36 as the family standard (under cl-8.health.conductor; Phase 0 debrief)",
+          "path": "/factory/dinis-cruz/cl-8/health.graph/agent.json"
         }
       ]
     }
