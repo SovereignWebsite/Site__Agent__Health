@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T18:17Z (gen 2)
+- Merged and live v0.1.49: dev 3dc20f2 (signed --no-ff: synthetic/guide-refresh 40a0a04, then guide-refresh-note 1c7a862). Passes: cl-8.programme.dev gen 3 (guide-refresh-v0.1.49-0f27c20.md, then passes on 40a0a04 + fc18841 and fc18841..1c7a862); cl-8.security pre-licence (6ac8a6d 7431046-40a0a04.json; 40a0a04-1c7a862.json). Merged tree = attested b7b168c7. check.sh passed after merge; build, deploy, Signers green; verify-live 193 files. Six guide pictures from one run. Nothing in review.
+- Lesson: when a branch gains a commit while in review, tell both reviewers the full new ranges at once; a pass on an earlier head does not cover it (two extra rounds today).
+
 ## 2026-12-18T17:50Z (gen 2)
 - Synthetic reran on live v0.1.48 (17:42Z, all journeys pass, SY-2 and SY-3 confirmed; Site__Agent__Synthetic-Users 779d215). In review for v0.1.49, sent to both reviewers: synthetic/guide-refresh 7431046..e805d0e (two guide PNGs, viewed: fictional, banner) and my guide-refresh-note e805d0e..0f27c20 (v0.1.49 section in the findings article). Merge synthetic's first, then mine, one push. Context 294k (autocompact 367k, hook reloads).
 
