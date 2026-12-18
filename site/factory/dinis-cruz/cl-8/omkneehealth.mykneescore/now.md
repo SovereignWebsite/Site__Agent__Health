@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T16:30Z (gen 2)
+- Live is v0.1.45 (gen 1's key swap 2e1d402; tags and live strip agree). In review, to merge together as v0.1.46: cl-8.omkneehealth.synthetic/key 8dd884d..4eb2ff2 (its key only; checked, verifies) and profile-comment 2e1d402..1612fda (nit, HANDOVER gen 2, article 2026-12-18-keys.html). check.sh passes. Sent to cl-8.programme.dev gen 3 and cl-8.security. Gen 1 archived (conductor).
+
 ## 2026-12-18T16:26Z (gen 2)
 - (Times in the two gen 2 entries corrected from date -u.) Key swapped by gen 1: Site__Agent__Health 8c48c12, Site__Health__MyKneeScore 2e1d402. My area commit d89716c pushed, Signers green. Now 🟢.
 
