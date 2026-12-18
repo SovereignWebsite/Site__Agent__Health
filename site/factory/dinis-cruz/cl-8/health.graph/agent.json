@@ -26,7 +26,13 @@
     "workplace": "to be agreed with Dinis (a vault, and a repository cl-8.infra makes if needed); until then only this area"
   },
   "cell": "SovereignWebsite/AgileCell__Service__Health (my conductor adds me)",
-  "state": "setting up; Phase 0 debrief next",
-  "waiting_on": [],
-  "updated": "2026-12-18T01:08Z"
+  "state": "Phase 0 debrief pushed (debrief.md); waiting for Dinis's word before any build",
+  "waiting_on": [
+    {
+      "what": "Dinis's word on the Phase 0 debrief and its seven questions (debrief.md section 6)",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-18T01:10Z"
+    }
+  ],
+  "updated": "2026-12-18T01:10Z"
 }
