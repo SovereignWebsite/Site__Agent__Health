@@ -31,7 +31,7 @@
   "state": "live (fork dev 46241a3): personas; code review final; security scan of 17da1ac..332d314 to follow",
   "waiting_on": [
     {
-      "what": "Semgrep of 17da1ac..332d314 (personas)",
+      "what": "Semgrep of b4abee6..332d314 (PS-R1 wording and title)",
       "who": "cl-8.security",
       "since": "2026-12-18T01:11Z"
     }

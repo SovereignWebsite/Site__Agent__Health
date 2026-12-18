@@ -1,6 +1,8 @@
 # cl-8.mykneescore-fork@dinis: now
 
 ## 2026-12-18T01:11Z
+- cl-8.security PASS personas 17da1ac..b4abee6 (96d4092). Notes passed to Dinis: names are free text (browser and Drive titles); personas separate data, not a security boundary in a shared browser. b4abee6..332d314 still to scan.
+## 2026-12-18T01:11Z
 - programme.dev passed personas (PS-R1 fixed 332d314); merged 46241a3, live. Live check: persona prefix mykneescore-<id> on, mykneescore off. Security to follow.
 ## 2026-12-18T01:04Z
 - Dinis: "can you add the personas? ... a link to try it out and ... a screenshot". Built personas (persona.mjs, config.js prefix per persona, personas page, bar label, privacy lines, test incl. switch); branch personas b4abee6 sent to both reviewers; screenshots sent from the local build. Live link after merge.
