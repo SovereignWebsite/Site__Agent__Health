@@ -1,5 +1,7 @@
 # cl-8.mykneescore-fork@dinis: now
 
+## 2026-12-18T01:11Z
+- programme.dev passed personas (PS-R1 fixed 332d314); merged 46241a3, live. Live check: persona prefix mykneescore-<id> on, mykneescore off. Security to follow.
 ## 2026-12-18T01:04Z
 - Dinis: "can you add the personas? ... a link to try it out and ... a screenshot". Built personas (persona.mjs, config.js prefix per persona, personas page, bar label, privacy lines, test incl. switch); branch personas b4abee6 sent to both reviewers; screenshots sent from the local build. Live link after merge.
 ## 2026-12-17T18:14Z

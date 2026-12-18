@@ -28,13 +28,13 @@
       "diniscruz-agent/Site__Health__MyKneeScore dev (Dinis's fork; attached with push 2026-12-17T15:53Z, at Dinis's word in this session: \"here is the fork https://github.com/diniscruz-agent/Site__Health__MyKneeScore can you access it (read and write)?\"); key commit 9ae5527"
     ]
   },
-  "state": "personas b4abee6 in review; live 17da1ac",
+  "state": "live (fork dev 46241a3): personas; code review final; security scan of 17da1ac..332d314 to follow",
   "waiting_on": [
     {
-      "what": "Reviews of 17da1ac..b4abee6 (personas)",
-      "who": "cl-8.programme.dev, cl-8.security",
-      "since": "2026-12-18T01:04Z"
+      "what": "Semgrep of 17da1ac..332d314 (personas)",
+      "who": "cl-8.security",
+      "since": "2026-12-18T01:11Z"
     }
   ],
-  "updated": "2026-12-18T01:04Z"
+  "updated": "2026-12-18T01:11Z"
 }
