@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-18T16:47Z (gen 2)
+- In review for v0.1.47, sent to both reviewers: cl-8.omkneehealth.synthetic/user-guide b32800a..3e4ddce (how-to-use.html, help.css, 18 screenshots; amended from 50123dd to drop the model line, same tree) and my guide-links 3e4ddce..e67646e ("How to use" in 32 footers, What this page sent slot in the guide, sitemap, HANDOVER, article 2026-12-18-guide.html). check.sh passes. Claims spot-checked; screenshots fictional and labelled.
+- SY-3 from synthetic (stand-in only): after signing in from the test and saving, home's "Your last saved score" named the earlier result (Site__Agent__Synthetic-Users c602e7e). To confirm with the stand-in harness.
+
 ## 2026-12-18T16:43Z (gen 2)
 - Merged and live v0.1.46: dev b32800a (signed --no-ff: 87c5830 synthetic/key 4eb2ff2, then b32800a profile-comment 1612fda). Passes: cl-8.programme.dev gen 3 Site__Agent__Dev reviews/Site__Health__MyKneeScore/keys-v0.1.46-1612fda.md; cl-8.security pre-licence Site__Agent__Security a6163ed. Merged tree = attested 1612fda tree plus the attested key file only. check.sh passed after merge. Build, deploy, Signers green; verify-live 171 files. Nothing in review. Next: synthetic's guide (cl-8.omkneehealth.synthetic/user-guide); triage SY-1, SY-2.
 
