@@ -2,6 +2,9 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:16Z: security PASS on the old head
+- cl-8.security: signed PASS, pre-licence, on 61d1036..81f291d (Site__Agent__Security b92a00f, attestations/Site__Template__Health-Check/61d1036-81f291d.json). The branch is now 70f95a1; asked it to attest that head (delta: backend.mjs fixes and tests). No merge until it does.
+
 ## 2026-12-19T14:07Z: code review final PASS
 - cl-8.programme.dev gen 3: 61d1036..70f95a1 PASSES, final; SC-R1 to SC-R3 closed. New low SC-R4: plainCopy drops an own "__proto__" key (out[k] = sets the prototype); fix with defineProperty or refuse it, plus a test; rides with the next v0.10 branch. Waiting on cl-8.security's scan before merging.
 
