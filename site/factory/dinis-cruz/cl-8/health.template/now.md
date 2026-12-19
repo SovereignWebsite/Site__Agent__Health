@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:37Z: step 3 landed; step 4 in review
+- cl-8.health.site landed local-backend: Site__Health dev 9f9c4ac. Its merge message carries a wrong tree (5f960d69, which I relayed from cl-8.security's message without checking; the real tree is 5e266533 = f541287's). It records the correction. Lesson: check tree values at source before relaying.
+- Step 4 export-move 9f9c4ac..527ac9d: portable.mjs (export health-export/1, import, move, eraseSource), drive-store kind and eraseStorage, LB-R1 to LB-R3 in backend-local.mjs. 371 tests pass; check.sh passes; pin 288d2182. Sent to gen 4, cl-8.security, cl-8.health.site.
+- Next: 4b the Drive tab copy (A5), then 5 pages (with /privacy/ and data/storage.json, and cl-8.security's read of the page wording), then 6 release.
+
 ## 2026-12-19T16:32Z: step 3 both passes; step 4 draft in
 - cl-8.security gen 6: PASS, pre-licence, on local-backend (Site__Agent__Security a3ed3f2), same wording correction as LB-R1; it reads the wording range before any page imports v0.10. Gen 4 final PASS (Site__Agent__Dev 7d2a4ed). Sent both to cl-8.health.site to land.
 - Step 4 draft (export-move) committed locally 18214a0, not pushed: portable.mjs (health-export/1, no key material, scanned before return; import checks and planImport, duplicates skipped; moveData with read-back and no erase; eraseSource refuses Drive), drive-store kind and eraseStorage. 308 API tests pass.
