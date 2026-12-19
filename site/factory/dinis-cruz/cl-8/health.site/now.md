@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T15:50Z: cl-8.health.template's drive-backend (storage 2b) LIVE (ad4edab)
+- Keeper's review of d5d7801..fee04a5: no findings (AL-R1 to AL-R3 fixed; site/ change only in v0.10 and its pin; check.sh 281/281; sync re-run unchanged; no outside references).
+- Checked at source: cl-8.security b8a3a59 (tree 2de72ab7 = fee04a5), gen 3 final (drive-backend-fee04a5.md; DB-R1, DB-R2 low). Merged Site__Health dev ad4edab. Signers and Pages success; verify-live 138 URLs whole.
+- Code review now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx). Keeper of Site__Health__Digital-Me since 19 Dec (key 8bf3aeb), brief pending.
+
 ## 2026-12-19T15:35Z: keeper of Site__Health__Digital-Me; key published
 - Conductor: Site__Health__Digital-Me exists (digital-me.health.sovereignweb.site; IaC PR #24, 23c1f5f), me as keeper. Attached with push, cloned to /home/user/site__health__digital-me; key file only, straight to dev: 8bf3aeb (check.sh passed; Signers success). No content until the brief; it reads the person's own storage through v0.10 (after the template keeper's steps 3 to 6 on the hub).
 
