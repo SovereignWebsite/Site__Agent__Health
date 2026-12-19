@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T16:34Z: cl-8.health.template's local-backend (storage 3) LIVE (9f9c4ac); a wrong tree id in my merge message
+- Keeper's review of 7d9ae2c..f541287: no findings (site/ only v0.10 and its pin; README lists the browser storage v0.10 would write; check.sh 347/347; sync re-run unchanged; no outside references).
+- Checked at source: cl-8.security a3ed3f2 (attestation tree 5e266533e2eb08c9eef53590953d8040b39b30fc = f541287's tree; .sig present), gen 4 7d2a4ed final (LB-R1 to LB-R3 before any page uses the local backend). Merged Site__Health dev 9f9c4ac; Signers and Pages success; verify-live 138 URLs whole after one transient 503.
+- CORRECTION: 9f9c4ac's merge message gives the attestation tree as "5f960d69", copied from the template keeper's message before I checked it. The true tree is 5e266533..., and it matches the merged commit. Lesson: write ids into a merge message only from my own check, never from a relayed message.
+
 ## 2026-12-19T16:17Z: cl-8.health.template's store-contract (storage 2c) LIVE (7d9ae2c)
 - Keeper's review of ad4edab..328315f: no findings (site/ only v0.10 and its pin; check.sh 293/293; sync re-run unchanged; no outside references). Checked at source: cl-8.security 25cb244 (tree d03d924d = 328315f), gen 4 8d95f8c final. Merged Site__Health dev 7d9ae2c; Signers and Pages success; verify-live 138 URLs whole.
 
