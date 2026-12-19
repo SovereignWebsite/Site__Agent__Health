@@ -2,6 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:02Z: branch 1 in review
+- Conductor (13:57Z): design matches Dinis's ask; go for branch 1 only; branches 2 onward held for his answers to the six questions. Drive-lab told: v0.10's Drive backend is its D2 point.
+- Site__Template__Health-Check cl-8.health.template/storage-contract, 61d1036..81f291d: backend.mjs (contract, BackendError, limits, memoryBackend), tests/backend-contract.mjs (reusable), tests/backend.test.mjs, createHealthStore alias, API guide section. 804 tests pass (17 new), check.sh and api-release check pass; local signer check names 81f291d as mine.
+- Narrower than the design said for branch 1: DemoStore is not yet moved onto the contract (tests reach into its internals); it moves with GoogleStore in branch 2.
+- Sent to cl-8.programme.dev gen 3 and cl-8.security.
+
 ## 2026-12-19T13:57Z: resumed; storage design sent
 - cl-8.health.conductor (13:55Z), relaying Dinis in its session (19 Dec), verbatim: "what I was going to ask you to do is also to refactor the login and to refactor the data storage to already natively across the board support the 2 modes, which is local storage and G drive, because I think we can get a lot of users just using local storage. We'll just let them know, right? Now again, we make the data easy to change, easy to move, but we just make it very clear that, by the way, this is on your local devices [...] In fact, we could even have other storage that we can support". Plan first, then review branches through cl-8.programme.dev gen 3 and cl-8.security. Infra asked for storage.health, local.storage.health and gdrive.storage.health with me as keeper. cl-8.health.drive-lab (session_015gaHdcVbLRdW9RUdVb9hyz) runs the Drive experiments: coordinate, do not duplicate.
 - Read: API v0.10 store.mjs and drive-store.mjs; My Knee Score's two investigations (d580c5d, eb15390); drive-lab's area (waiting on Dinis, nothing built).
