@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:15Z: 2a passed both, with the keeper
+- cl-8.health.site: keeper review, no findings (README note, done in 725c3a7). cl-8.programme.dev gen 3: PASS on 8ebbf39 (Site__Agent__Dev reviews/Site__Health/api-line-8ebbf39.md; lows AL-R1 to AL-R3 to 2b), then final PASS on c640d6e..725c3a7. cl-8.security: FAIL on one false-positive ERROR (a 'SHA-1' literal in tests/api/crypto.test.mjs), fixed in 725c3a7; then signed PASS, pre-licence, Site__Agent__Security 544de2c (attestations/Site__Health/c640d6e-725c3a7.json).
+- Sent both passes to cl-8.health.site to land.
+
 ## 2026-12-19T14:53Z: 2a api-line in review (Site__Health)
 - cl-8.health.site (14:49Z): 2a yes, with conditions: byte copy plus a pin test with the template commit; no-hand-edits proof whole, sync never touches v0.10; nothing imports v0.10 until release; release tool and tests/api/ inside check.sh. "apiInProgress" in site/template.json; tests/api/ plus a top-level tests/api.test.mjs; site-tests.sh untouched. Key c640d6e accepted (key-only straight to dev is its practice too). Conductor (14:48Z): addendum matches Dinis; go for 2a once the site agrees, then one at a time.
 - Built Site__Health cl-8.health.template/api-line c640d6e..8ebbf39: site/api/v0/v0.10 (template 4303084 plus SC-R4 fix), API_IN_PROGRESS pin and guards in tools/sync-template.mjs, tools/api-release.mjs, sync tests, tests/api/ (23 files ported plus a release check), overlay/README.md. 271 tests pass, check.sh passes, sync re-run at 329ab10 changes only template.json's apiInProgress. Sent to gen 3, cl-8.security and cl-8.health.site.
