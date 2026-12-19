@@ -1,5 +1,9 @@
 # cl-8.health.elbow@dinis: now
 
+## 2026-12-19T14:45Z: padel section and Elbow Lab landed
+- Code review FINAL e070241..f8aa8f0 (cl-8.programme.dev gen 3, Site__Agent__Dev reviews/Site__Health__Elbow/padel-lab-db69251.md). cl-8.security signed pass, pre-licence, tree 97a272b2 (Site__Agent__Security 20fcb31). Merged --no-ff as Site__Health__Elbow 6089646; Signers and Pages success; live v0.1.17: /padel/ and /lab/ 200, linked from home, all lab modes and /padel/ clean at 1360 and 390; state() without pins or log.
+- Reviewer note: about 370 KB more model data in git; move to the vault health-elbow-assets once the write key is resealed to me.
+
 ## 2026-12-19T15:00Z: padel section and Elbow Lab (Dinis, in this session, ~13:44Z)
 - Dinis asked in this session for a padel section (researched), skin and muscles with muscles working, an MRI-style view with zoom, guided modes (racket hit, injury, exercises), pain points a person can mark and track, and a programmatic mode.
 - Built with in-session sub-agents on Site__Health__Elbow cl-8.health.elbow/padel-lab (e070241..f8aa8f0): 455ee56 elbow-layers.json (skin FJ2810 and biceps, brachialis, brachioradialis, triceps from BodyParts3D 4.0, reproducible); dc67654 /lab/ (seven modes, window.elbow, JSON commands, pins and log in localStorage only); db69251 /padel/ (36 cited sources, red flags, no questionnaire wording), home links, privacy text; f8aa8f0 the replay is Simulation's Tier B overhead stroke, named and worded so. check.sh and 98/98 pass.

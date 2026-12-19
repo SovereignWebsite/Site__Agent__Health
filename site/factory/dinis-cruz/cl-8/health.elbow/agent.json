@@ -37,13 +37,8 @@
     "read_key": "public, Site__Health__Elbow docs/vault.md",
     "write_key": "not held; comes resealed to my key via cl-8.maestro"
   },
-  "state": "Building Dinis's padel section and Elbow Lab (19 Dec): branch padel-lab f8aa8f0 in code review",
+  "state": "live v0.1.17 (6089646): padel section /padel/ and Elbow Lab /lab/ (Dinis, 19 Dec). Open: PR #3 revision and v0.3 from ChatGPT; move model data to the vault once the write key is resealed.",
   "waiting_on": [
-    {
-      "what": "Code review of cl-8.health.elbow/padel-lab e070241..f8aa8f0 (Dinis's padel section and Elbow Lab); then cl-8.security marked final",
-      "who": "cl-8.programme.dev gen 3, then cl-8.security",
-      "since": "2026-12-19T15:00Z"
-    },
     {
       "what": "Revision of ChatGPT PR #3 per Note-EL-3 (8446c76)",
       "who": "cg-1 (ChatGPT)",
@@ -66,7 +61,7 @@
     }
   ],
   "title": "🟢 ▶️ 💪 cl-8.health.elbow@dinis (gen 1)",
-  "updated": "2026-12-19T15:00Z",
+  "updated": "2026-12-19T14:45Z",
   "renamed": {
     "from": "cl-8.omkneehealth.elbow@dinis",
     "at": "2026-12-16T02:30Z",
