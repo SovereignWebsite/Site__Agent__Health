@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:25Z: keeper's review of erase-guard's new head bee2e5f passed
+- 7fdfe0b..bee2e5f (81b5c91 TC-R1; bee2e5f EG-R1, EG-R2). Signer-safe; site/ only v0.10 and pin 7b951163; check.sh 399/399; sync re-run unchanged; merges onto 0d16468; cut-over merges. Waiting on gen 4 final and cl-8.security on bee2e5f.
+
 ## 2026-12-19T17:15Z: drive-tab-copy (storage 4b) LIVE (0d16468)
 - Landed on the conductor's word (17:05Z: its blockers gate pages offering Move or Erase, not unused v0.10 code). Passes as checked at 17:20Z entry below. Signers and Pages success; verify-live 138 URLs whole; served tab-copy.mjs = built file.
 - Next: erase-guard 81b5c91 (keeper's review passed) and its EG-R1/EG-R2 follow-up, when their passes are in.
