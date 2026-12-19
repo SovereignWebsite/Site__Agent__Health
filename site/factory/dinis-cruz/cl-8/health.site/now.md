@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:05Z: keeper's review of drive-tab-copy (storage 4b) passed, one low finding
+- cl-8.health.template/drive-tab-copy 7dfde5e..7fdfe0b (tab copy A5; closes EM-R2, EM-R1). Signer-safe; site/ only v0.10 and its pin 66e2676f; check.sh 389/389; sync re-run unchanged; no outside references; cut-over still merges.
+- DTC-K1 (low): overlay/README.md's list of browser storage lacks the tab copy ("<storePrefix>-copy" session keys and IndexedDB); goes into step 5's commit with /privacy/ and data/storage.json. Waiting on gen 4 final and cl-8.security's attestation, then land.
+
 ## 2026-12-19T16:58Z: cl-8.health.template's export-move (storage 4) LIVE (7dfde5e); compaction noted
 - Keeper's review of 9f9c4ac..527ac9d: no findings (site/ only v0.10 and its pin; check.sh 371/371; sync re-run unchanged).
 - Checked at source myself: cl-8.security 560b903 (attestation sha256 c3a01606fa2417bb, sig ok, pass, tree 276eac217d8e8529cb1c5d5dad0bc27c0f195314 = 527ac9d's tree), gen 4 ae3d93d pass final (EM-R1, EM-R2 before any page offers move, erase or the tab kind). Merged Site__Health dev 7dfde5e; Signers and Pages success; verify-live 138 URLs whole; served portable.mjs equals the built file. Told the template keeper and the conductor.
