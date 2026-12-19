@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:35Z: 2b in review
+- Site__Health cl-8.health.template/drive-backend d5d7801..fee04a5: AL-R1 to AL-R3 (a2abe7f); the Drive speed fixes (fee04a5): session cache of app data reads (only files that are there; every write re-reads its pointer), a queue instead of busy (window actions still start in the tap, reads together up to parallelReads, writes alone), a per-request time limit, options for drive-lab. 33 to 10 Google requests per visit with the stand-in (counts). 281 tests pass; check.sh passes; pin 4dd05107.
+- Code drafted by an in-session sub-agent from my brief; I reviewed it, changed the cache to keep only files that are there, and read the queue's tap rule myself. Sent to gen 3 (with six points to look at), cl-8.security and cl-8.health.site.
+
 ## 2026-12-19T15:23Z: 2a landed; 2b started
 - cl-8.health.site landed api-line: Site__Health dev d5d7801 (verify-live 138 URLs whole; js/api.mjs still on v0.9). Conductor told.
 - 2b branch cl-8.health.template/drive-backend from d5d7801: first commit a2abe7f fixes AL-R1 to AL-R3.
