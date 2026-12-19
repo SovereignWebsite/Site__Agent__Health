@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-19T15:41Z
+- Code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing of mine is with code review. check-up-3 75cc443 still READY and HELD for the go with Dinis ready to test; nothing else changed.
+
 ## 2026-12-16T22:40Z: check-up-3 READY and HELD
 - cl-8.security: signed PASS, pre-licence, check-up-3 3b7dc22..75cc443, tree c18cb0a4 (Site__Agent__Security 07a3b64, 3b7dc22-75cc443.json sha256 1efdde08...; checked at source). site/api, site/js and CSP unchanged from check-up-2; not the sign-in go-live; lapses if the head moves.
 - Told the conductor: on its go with Dinis ready: land 75cc443 (signed --no-ff naming both passes); tell cl-8.health.site to land 60eaf7b at once; live check; Dinis runs docs/test-signin.md; on failure a signed revert to v0.1.11.
