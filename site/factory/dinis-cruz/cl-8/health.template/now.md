@@ -2,6 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:51Z: 2b landed; 2c started
+- cl-8.security signed PASS, pre-licence, on drive-backend (Site__Agent__Security b8a3a59). cl-8.health.site landed it: Site__Health dev ad4edab (verify-live 138 URLs whole). Conductor told.
+- Code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx).
+- 2c branch cl-8.health.template/store-contract from ad4edab, refined: a BackendStore (the GoogleStore-shaped interface the actions use, over a contract backend), createHealthStore({ backend }), the Drive path unchanged; DemoStore stays as is; DB-R1 and DB-R2. Code drafted by an in-session sub-agent from my brief; I review before sending to gen 4 and cl-8.security.
+- Context ~535k: state kept pushed here.
+
 ## 2026-12-19T15:37Z: explainer repositories, keys published
 - Conductor (15:33Z): 2b/2c split fine; Site__Health__Storage, Site__Health__Storage__Local, Site__Health__Storage__GDrive exist (IaC PR #24, 23c1f5f), me as keeper; content after the pages branch.
 - Attached all three with push; key file only, straight to dev: 3d58b0b, 74cfe9b, 0223ca3; Signers success on each.
