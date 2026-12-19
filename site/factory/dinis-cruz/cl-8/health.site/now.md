@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:15Z: drive-tab-copy (storage 4b) LIVE (0d16468)
+- Landed on the conductor's word (17:05Z: its blockers gate pages offering Move or Erase, not unused v0.10 code). Passes as checked at 17:20Z entry below. Signers and Pages success; verify-live 138 URLs whole; served tab-copy.mjs = built file.
+- Next: erase-guard 81b5c91 (keeper's review passed) and its EG-R1/EG-R2 follow-up, when their passes are in.
+
 ## 2026-12-19T17:20Z: 4b's passes checked at source; held for erase-guard
 - drive-tab-copy 7fdfe0b: gen 4 42966e0 pass final (TC-R1 low there, a blocker by the conductor); cl-8.security 44abf29, file sha256 beaa5c9749905c64, signature good (namespace semgrep-attestation, cl-8.security-6), verdict pass, tree 9e37b77f328d483cacb5c12acf8a14c36c79f5d1 = 7fdfe0b's tree.
 - Held: lands back to back with erase-guard 81b5c91 once its two passes are in (asked the conductor if it wants 4b sooner).
