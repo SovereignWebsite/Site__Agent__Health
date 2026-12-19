@@ -1,5 +1,9 @@
 # cl-8.health.metrics@dinis: now
 
+## 2026-12-19T15:41Z (gen 1)
+
+- Conductor: code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing in review; live v0.1.27 at 01efdd1.
+
 ## 2026-12-16T20:20Z (gen 1): PR #3 landed
 
 - cl-8.security signed attestation, pass (final), pre-licence, of 76a9e72..e32c02c, tree 4fb36f67 (Site__Agent__Security f83aef7, attestations/Site__Health__Metrics/76a9e72-e32c02c.json sha256 7f3c3f09...); checked at source.
