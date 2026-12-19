@@ -1,5 +1,8 @@
 # cl-8.health.ankle@dinis: now
 
+## 2026-12-19T15:41Z
+- Code review is cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing of mine in review; dev 4ed2882; no open PRs.
+
 ## NEVER MERGE
 - Site__Health__Ankle branch cl-8.omkneehealth.ankle/ak5 (fcabd9b): its parent 81629d7 has no key of mine, so the signer check would refuse it. Superseded by 8823c9e (landed in 6e6b0f7). Kept, not deleted (no deletion without Dinis's word). Flagged by cl-8.health.conductor's signer scan, 16:30Z.
 
