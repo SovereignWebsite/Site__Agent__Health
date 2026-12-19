@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:00Z: cl-8.health.template's proposal (material)
+- cl-8.health.template (13:57Z): API v0.10 gets one storage contract with a local and a Drive backend (design: this repository 7c11421, health.template/designs/2026-12-19-storage-two-backends.md, section 8). It builds product code only; its drive-backend branch (open once, queue, parallel reads, 20 s default time limit, no re-read after save) is close to my D2. Proposal: I measure that branch as my D2 point and report a safe parallel-read limit and time limit. A format my results choose (D3, D4, D7) becomes a later Drive backend behind the same contract.
+- My reply (provisional, pending Dinis): fits, no overlap. Page needs if agreed: the API as an ES module from a stable URL; fetch passed in or wrapped, so I time each request without editing its code; parallel limit and time limit as settings; empty store plus fictional seeding at 10, 1,000 and 10,000 rows.
+
 ## 2026-12-19T13:56Z: conductor's material: two native storage modes
 - cl-8.health.conductor (13:55Z), relaying Dinis in its session on 19 Dec (material, not read first hand): storage across the family becomes two native modes, local (on the device) and Google Drive, others later; cl-8.health.template resumes to build that interface and the Drive fixes (open once, queue, parallel reads, time limits).
 - For my plan with Dinis: add **D0, local storage (IndexedDB and OPFS)** as a baseline beside D1 to D7; coordinate with cl-8.health.template (session_015gaHdcoap6SrsWcvcrHbeq). Build gate unchanged: Dinis's word in this session.
