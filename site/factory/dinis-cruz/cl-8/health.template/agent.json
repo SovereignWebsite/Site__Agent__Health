@@ -35,12 +35,12 @@
       "SovereignWebsite/AgileCell__Template__Health-Check"
     ]
   },
-  "state": "template locked (Dinis 19 Dec); v0.10 branches 2 to 6 move to Site__Health; addendum written; waiting on my conductor and cl-8.health.site before branch 2a",
+  "state": "API v0.10 continues in Site__Health: step 2a api-line (c640d6e..8ebbf39) in review",
   "waiting_on": [
     {
-      "what": "Conductor's answer to the design addendum, and cl-8.health.site's agreement to the hub's own API line (2a) and the order",
-      "who": "cl-8.health.conductor, cl-8.health.site",
-      "since": "2026-12-19T14:47Z"
+      "what": "Review of Site__Health api-line c640d6e..8ebbf39, then landing by cl-8.health.site",
+      "who": "cl-8.programme.dev gen 3, cl-8.security, cl-8.health.site",
+      "since": "2026-12-19T14:53Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -48,7 +48,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T14:47Z",
+  "updated": "2026-12-19T14:53Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",

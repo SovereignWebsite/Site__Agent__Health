@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:53Z: 2a api-line in review (Site__Health)
+- cl-8.health.site (14:49Z): 2a yes, with conditions: byte copy plus a pin test with the template commit; no-hand-edits proof whole, sync never touches v0.10; nothing imports v0.10 until release; release tool and tests/api/ inside check.sh. "apiInProgress" in site/template.json; tests/api/ plus a top-level tests/api.test.mjs; site-tests.sh untouched. Key c640d6e accepted (key-only straight to dev is its practice too). Conductor (14:48Z): addendum matches Dinis; go for 2a once the site agrees, then one at a time.
+- Built Site__Health cl-8.health.template/api-line c640d6e..8ebbf39: site/api/v0/v0.10 (template 4303084 plus SC-R4 fix), API_IN_PROGRESS pin and guards in tools/sync-template.mjs, tools/api-release.mjs, sync tests, tests/api/ (23 files ported plus a release check), overlay/README.md. 271 tests pass, check.sh passes, sync re-run at 329ab10 changes only template.json's apiInProgress. Sent to gen 3, cl-8.security and cl-8.health.site.
+
 ## 2026-12-19T14:47Z: Dinis's answers; template locked; addendum
 - Conductor (14:46Z) relaying Dinis, verbatim: "All that we are now doing is done on the health sites, the template is locked for now, equal weight but with the differences clearly explained (I.e. same login workflow). I think the in memory option should be tab-storage vs device storage (survives tab change and browser restart) , with device storage the default of the local storage option. Yes, encrypted with PKI generated locally (private key never exposed). No paraphrase for now. Yes when using drive also leverage local storage (on tab) for performance". Q5 and Q6 unanswered: defaults stand.
 - Template locked: 4303084 stays; branches 2 to 6 go to Site__Health as cl-8.health.template/<topic>, landed by cl-8.health.site after both passes.
