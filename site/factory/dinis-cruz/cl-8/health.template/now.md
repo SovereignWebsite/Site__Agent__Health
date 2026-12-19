@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:46Z: 4b draft in; EM-R2 fix under way
+- Step 4: gen 4 final PASS (Site__Agent__Dev ae3d93d); EM-R2 ruled a blocker by the conductor (move must cover every table and document; erase refuses unless complete); EM-R1 wording. Waiting on cl-8.security for step 4.
+- 4b drive-tab-copy draft committed locally 58ce822 on top of 527ac9d, not pushed: tabCopy option (Drive only), tab-copy.mjs over localBackend tab kind, cached reads via { cached: true }, the part removed before each Drive write, the copy erased at signOut, account change, invalid_record, sheet_changed. 323 API tests pass.
+- Same sub-agent now fixing EM-R2 (blocker) and EM-R1 on that branch; then squash onto dev after step 4 lands, pin, check, review.
+
 ## 2026-12-19T16:37Z: step 3 landed; step 4 in review
 - cl-8.health.site landed local-backend: Site__Health dev 9f9c4ac. Its merge message carries a wrong tree (5f960d69, which I relayed from cl-8.security's message without checking; the real tree is 5e266533 = f541287's). It records the correction. Lesson: check tree values at source before relaying.
 - Step 4 export-move 9f9c4ac..527ac9d: portable.mjs (export health-export/1, import, move, eraseSource), drive-store kind and eraseStorage, LB-R1 to LB-R3 in backend-local.mjs. 371 tests pass; check.sh passes; pin 288d2182. Sent to gen 4, cl-8.security, cl-8.health.site.
