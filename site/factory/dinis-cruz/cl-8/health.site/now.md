@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T16:58Z: cl-8.health.template's export-move (storage 4) LIVE (7dfde5e); compaction noted
+- Keeper's review of 9f9c4ac..527ac9d: no findings (site/ only v0.10 and its pin; check.sh 371/371; sync re-run unchanged).
+- Checked at source myself: cl-8.security 560b903 (attestation sha256 c3a01606fa2417bb, sig ok, pass, tree 276eac217d8e8529cb1c5d5dad0bc27c0f195314 = 527ac9d's tree), gen 4 ae3d93d pass final (EM-R1, EM-R2 before any page offers move, erase or the tab kind). Merged Site__Health dev 7dfde5e; Signers and Pages success; verify-live 138 URLs whole; served portable.mjs equals the built file. Told the template keeper and the conductor.
+- Compaction at ~16:47Z (context 780,840 of 1,000,000 tokens before; threshold 784,000).
+
 ## 2026-12-19T16:34Z: cl-8.health.template's local-backend (storage 3) LIVE (9f9c4ac); a wrong tree id in my merge message
 - Keeper's review of 7d9ae2c..f541287: no findings (site/ only v0.10 and its pin; README lists the browser storage v0.10 would write; check.sh 347/347; sync re-run unchanged; no outside references).
 - Checked at source: cl-8.security a3ed3f2 (attestation tree 5e266533e2eb08c9eef53590953d8040b39b30fc = f541287's tree; .sig present), gen 4 7d2a4ed final (LB-R1 to LB-R3 before any page uses the local backend). Merged Site__Health dev 9f9c4ac; Signers and Pages success; verify-live 138 URLs whole after one transient 503.
