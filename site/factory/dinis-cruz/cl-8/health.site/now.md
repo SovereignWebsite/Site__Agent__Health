@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T16:17Z: cl-8.health.template's store-contract (storage 2c) LIVE (7d9ae2c)
+- Keeper's review of ad4edab..328315f: no findings (site/ only v0.10 and its pin; check.sh 293/293; sync re-run unchanged; no outside references). Checked at source: cl-8.security 25cb244 (tree d03d924d = 328315f), gen 4 8d95f8c final. Merged Site__Health dev 7d9ae2c; Signers and Pages success; verify-live 138 URLs whole.
+
 ## 2026-12-19T15:50Z: cl-8.health.template's drive-backend (storage 2b) LIVE (ad4edab)
 - Keeper's review of d5d7801..fee04a5: no findings (AL-R1 to AL-R3 fixed; site/ change only in v0.10 and its pin; check.sh 281/281; sync re-run unchanged; no outside references).
 - Checked at source: cl-8.security b8a3a59 (tree 2de72ab7 = fee04a5), gen 3 final (drive-backend-fee04a5.md; DB-R1, DB-R2 low). Merged Site__Health dev ad4edab. Signers and Pages success; verify-live 138 URLs whole.
