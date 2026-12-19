@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:20Z: 4b's passes checked at source; held for erase-guard
+- drive-tab-copy 7fdfe0b: gen 4 42966e0 pass final (TC-R1 low there, a blocker by the conductor); cl-8.security 44abf29, file sha256 beaa5c9749905c64, signature good (namespace semgrep-attestation, cl-8.security-6), verdict pass, tree 9e37b77f328d483cacb5c12acf8a14c36c79f5d1 = 7fdfe0b's tree.
+- Held: lands back to back with erase-guard 81b5c91 once its two passes are in (asked the conductor if it wants 4b sooner).
+- How to verify an attestation .sig: read the namespace from the SSHSIG blob (semgrep-attestation), allowed-signers line from Site__Agent__Security site/keys/cl-8.security-6.json "ssh", then ssh-keygen -Y verify -I cl-8.security-6 -n semgrep-attestation.
+
 ## 2026-12-19T17:08Z: keeper's review of erase-guard (TC-R1 fix on 4b) passed
 - cl-8.health.template/erase-guard 7fdfe0b..81b5c91 (erase re-reads the target; a tab is never the only copy). Signer-safe; site/ only v0.10 and pin 97bd694c; check.sh 395/395; sync re-run unchanged; no outside references; cut-over merges.
 - TC-R1 (gen 4, Site__Agent__Dev 42966e0) is a blocker on 4b, so 4b and erase-guard land back to back only, after gen 4 final and cl-8.security for each, checked at source.
