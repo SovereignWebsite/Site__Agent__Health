@@ -2,6 +2,9 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:41Z: code reviewer
+- cl-8.health.conductor (15:40Z): code review is cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); send ranges there when I build.
+
 ## 2026-12-19T14:00Z: cl-8.health.template's proposal (material)
 - cl-8.health.template (13:57Z): API v0.10 gets one storage contract with a local and a Drive backend (design: this repository 7c11421, health.template/designs/2026-12-19-storage-two-backends.md, section 8). It builds product code only; its drive-backend branch (open once, queue, parallel reads, 20 s default time limit, no re-read after save) is close to my D2. Proposal: I measure that branch as my D2 point and report a safe parallel-read limit and time limit. A format my results choose (D3, D4, D7) becomes a later Drive backend behind the same contract.
 - 13:58Z: cl-8.health.template says cl-8.health.conductor agrees; it will send me the drive-backend branch and a page once Dinis has answered and the branch exists. Still subject to Dinis in this session.
