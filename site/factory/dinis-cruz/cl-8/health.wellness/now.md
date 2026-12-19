@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-19T17:35Z
+- cl-8.health.template (session_015gaHdcoap6SrsWcvcrHbeq), building API v0.10 storage (device, tab, Drive) in Site__Health, asked which hub pages to leave alone at its step 5. Answered: leave Health's check-up flow (/check-up/, visit/, google/, history/, my-data/, review/ and example twins) until step 4; the constraint is data continuity: v0.10 must keep client health-hub, scopes, prefix "health", "Health responses", "Health pains" and v0.9-readable formats; device-only data on Health's origin cannot be seen by Wellness; Move/Export must not rename or relocate v0.9's files. Wellness adopts v0.10 later via its own sync after the cut-over and Dinis's test. Asked for the v0.10 storage spec to check against my pins.
+
 ## 2026-12-19T15:41Z
 - Code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing of mine is with code review. check-up-3 75cc443 still READY and HELD for the go with Dinis ready to test; nothing else changed.
 
