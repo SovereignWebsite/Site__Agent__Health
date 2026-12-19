@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T13:56Z: conductor's material: two native storage modes
+- cl-8.health.conductor (13:55Z), relaying Dinis in its session on 19 Dec (material, not read first hand): storage across the family becomes two native modes, local (on the device) and Google Drive, others later; cl-8.health.template resumes to build that interface and the Drive fixes (open once, queue, parallel reads, time limits).
+- For my plan with Dinis: add **D0, local storage (IndexedDB and OPFS)** as a baseline beside D1 to D7; coordinate with cl-8.health.template (session_015gaHdcoap6SrsWcvcrHbeq). Build gate unchanged: Dinis's word in this session.
+- Extra question for Dinis: should the harness test D1 to D7 through cl-8.health.template's new storage interface, so results map straight onto it?
+
 ## 2026-12-18T00:25Z: set up and read; waiting for Dinis in this session
 - Conductor (00:08Z): I am in AgileCell__Service__Health (5aa88ca); seven designs and the builder question go to Dinis here; wait as I am.
 - Key f29a680 (signing sha256:8fbc585ff9232a4e); area written; listed in index.json. Build nothing before Dinis's conversation.
