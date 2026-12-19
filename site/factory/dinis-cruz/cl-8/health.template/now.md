@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:35Z: storage contract landed
+- cl-8.security: signed PASS, pre-licence, on 61d1036..70f95a1 (Site__Agent__Security 20fcb31, attestations/Site__Template__Health-Check/61d1036-70f95a1.json, replaces its 81f291d one); same low note as SC-R4.
+- Landed: signed --no-ff merge 4303084 on Site__Template__Health-Check dev naming both passes; 807 tests and check.sh before push; Signers and Pages green; live v0.1.214 at 4303084; backend.mjs (v0.10 and latest) byte-identical live; drive-store.mjs live carries the createHealthStore export (imports carry the build's ?v= stamps, as every in-progress file does).
+- Next: branches 2 to 6 wait for Dinis's answers (via my conductor). SC-R4 rides with branch 2.
+
 ## 2026-12-19T14:16Z: security PASS on the old head
 - cl-8.security: signed PASS, pre-licence, on 61d1036..81f291d (Site__Agent__Security b92a00f, attestations/Site__Template__Health-Check/61d1036-81f291d.json). The branch is now 70f95a1; asked it to attest that head (delta: backend.mjs fixes and tests). No merge until it does.
 

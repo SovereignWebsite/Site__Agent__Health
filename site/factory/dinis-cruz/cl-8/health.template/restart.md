@@ -11,6 +11,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Before sending a review branch: base it on current dev (which has my key file, 61d1036 in the workplace); the signer check reads site/keys/ as of each commit's parent, so a branch cut before my key fails after merge and blocks later deploys (cl-8.health.conductor, 03:06Z 16 Dec, from Platform).
 - Commits carry `Agent:` and `Claude-Session:` trailers only: no co-author line naming a model (house rule; cl-8.programme.dev gen 3, 19 Dec).
 - Carried to the next v0.10 branch: SC-R4 (backend.mjs plainCopy keeps or refuses an own "__proto__" key; add to the refused test).
+- v0.10 branch 1 storage-contract landed 4303084 (19 Dec). Next branches wait for Dinis's answers to the design's six questions.
 - Frozen API versions `site/api/vN` are never edited; a fix is a new frozen version.
 - For Dinis (carried from cl-1): encrypted browser copy (B19); sovereignweb.org ownership.
 
