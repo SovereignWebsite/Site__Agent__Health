@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:22Z: step 3 keeper review clean; step 4 drafting
+- cl-8.health.site: keeper review of local-backend 7d9ae2c..f541287, no findings. Waiting on gen 4 and cl-8.security.
+- Step 4 narrowed: export-move (export health-export/1 with no key material, import with duplicate skip, move with read-back check and no automatic erase). The Drive tab copy (A5) becomes 4b. Drafting on Site__Health branch cl-8.health.template/export-move from f541287 (rebase onto dev once step 3 lands), by an in-session sub-agent from my brief.
+
 ## 2026-12-19T16:20Z: 2c landed; step 3 in review
 - cl-8.health.site landed store-contract: Site__Health dev 7d9ae2c. Conductor told.
 - Step 3 rebuilt as one commit on 7d9ae2c: local-backend 7d9ae2c..f541287 (backend-local.mjs device and tab, sealed at rest; BS-R1, BS-R2, escaped pointer pattern; README list of the browser storage v0.10 would write). 347 tests pass; check.sh passes; pin 01003def. Sent to gen 4, cl-8.security (the range it asked to read before calling local storage safe), cl-8.health.site.
