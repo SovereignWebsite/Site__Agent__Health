@@ -41,12 +41,12 @@
       "made by infra (IaC PR #24, 23c1f5f); content after the pages branch"
     ]
   },
-  "state": "Site__Health: 2a to 4b landed (4b 0d16468); erase-guard with the keeper; then step 5 pages",
+  "state": "Site__Health: API v0.10 steps 1 to 4b and erase-guard live (8f9a73e), unused by pages; step 5 pages next",
   "waiting_on": [
     {
-      "what": "cl-8.health.site to land Site__Health erase-guard 7fdfe0b..bee2e5f (all passes in)",
-      "who": "cl-8.health.site",
-      "since": "2026-12-19T17:23Z"
+      "what": "Which check-up pages stay on the hub for step 5 (pages)",
+      "who": "cl-8.health.site, cl-8.health.wellness",
+      "since": "2026-12-19T17:27Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -54,7 +54,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T17:23Z",
+  "updated": "2026-12-19T17:27Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx, from 19 Dec ~15:40Z; gen 3 session_015gaHdargXrjD9amgzZ3nkr handed over)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
