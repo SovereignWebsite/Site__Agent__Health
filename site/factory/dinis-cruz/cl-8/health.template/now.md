@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T17:23Z: 4b landed; erase-guard all passes
+- cl-8.health.site landed 4b at 0d16468 (17:05Z, on the conductor's word).
+- erase-guard 7fdfe0b..bee2e5f: gen 4 final PASS (256426b; no open lows on v0.10); cl-8.security PASS in two signed parts b0979e3 and 2df5ef6, trees checked at source against git. Sent to cl-8.health.site to land.
+- Next: step 5 pages, after agreeing with cl-8.health.site and the Wellness keeper which check-up pages stay.
+
 ## 2026-12-19T17:11Z: erase-guard head bee2e5f
 - Gen 4 passed 81b5c91 (Site__Agent__Dev d08cf02) with EG-R1 (memory target) and EG-R2 (same place), ruled blockers by the conductor. Fixed in bee2e5f: erase only after a move into local-device or gdrive; moveData refuses same_place. 399 tests pass; pin 7b951163. Sent to gen 4 (confirm), cl-8.security (scan the whole range), cl-8.health.site.
 - 4b has both passes (gen 4 42966e0; cl-8.security 44abf29, tree checked at source); the keeper lands it and erase-guard back to back.

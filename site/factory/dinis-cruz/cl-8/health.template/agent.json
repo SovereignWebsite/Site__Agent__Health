@@ -41,17 +41,12 @@
       "made by infra (IaC PR #24, 23c1f5f); content after the pages branch"
     ]
   },
-  "state": "Site__Health: steps 2a to 4 landed (7dfde5e); 4b drive-tab-copy in review; then step 5 pages",
+  "state": "Site__Health: 2a to 4b landed (4b 0d16468); erase-guard with the keeper; then step 5 pages",
   "waiting_on": [
     {
-      "what": "Review of Site__Health drive-tab-copy 7dfde5e..7fdfe0b (4b plus EM-R2 blocker fix), then landing by cl-8.health.site",
-      "who": "cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site",
-      "since": "2026-12-19T16:54Z"
-    },
-    {
-      "what": "Review of Site__Health erase-guard 7fdfe0b..bee2e5f (TC-R1, EG-R1, EG-R2 blockers), then 4b and erase-guard landed back to back",
-      "who": "cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site",
-      "since": "2026-12-19T17:11Z"
+      "what": "cl-8.health.site to land Site__Health erase-guard 7fdfe0b..bee2e5f (all passes in)",
+      "who": "cl-8.health.site",
+      "since": "2026-12-19T17:23Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -59,7 +54,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T17:11Z",
+  "updated": "2026-12-19T17:23Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx, from 19 Dec ~15:40Z; gen 3 session_015gaHdargXrjD9amgzZ3nkr handed over)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
