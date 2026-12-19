@@ -35,20 +35,15 @@
       "SovereignWebsite/AgileCell__Template__Health-Check"
     ]
   },
-  "state": "API v0.10 in Site__Health: 2a api-line passed both reviews at 725c3a7, with the keeper to land",
+  "state": "Site__Health: 2a landed d5d7801; building 2b drive-backend (speed fixes) on it",
   "waiting_on": [
-    {
-      "what": "cl-8.health.site to land Site__Health api-line c640d6e..725c3a7 (both passes in)",
-      "who": "cl-8.health.site",
-      "since": "2026-12-19T15:15Z"
-    },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
       "who": "Dinis",
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T15:15Z",
+  "updated": "2026-12-19T15:23Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",

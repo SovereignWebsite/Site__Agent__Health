@@ -2,6 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:23Z: 2a landed; 2b started
+- cl-8.health.site landed api-line: Site__Health dev d5d7801 (verify-live 138 URLs whole; js/api.mjs still on v0.9). Conductor told.
+- 2b branch cl-8.health.template/drive-backend from d5d7801: first commit a2abe7f fixes AL-R1 to AL-R3.
+- Baseline with the test stand-in (counts, not timings), v0.10 as landed: one visit (sign-in, history, two further sheets) = 33 Google requests: config pointer looked up 8 and read 8 times, key file looked up 4, data key looked up 3 and read 3, rows read 4. Script tests/api/count-calls.mjs on the branch.
+- 2b scope, narrowed: the Drive speed fixes (open once per session with a write re-check, queue instead of busy with parallel reads, per-request time limit, settings for drive-lab). Moving GoogleStore and DemoStore onto the contract becomes its own branch, 2c. Code written by an in-session sub-agent from my brief; I review the full diff before review.
+
 ## 2026-12-19T15:15Z: 2a passed both, with the keeper
 - cl-8.health.site: keeper review, no findings (README note, done in 725c3a7). cl-8.programme.dev gen 3: PASS on 8ebbf39 (Site__Agent__Dev reviews/Site__Health/api-line-8ebbf39.md; lows AL-R1 to AL-R3 to 2b), then final PASS on c640d6e..725c3a7. cl-8.security: FAIL on one false-positive ERROR (a 'SHA-1' literal in tests/api/crypto.test.mjs), fixed in 725c3a7; then signed PASS, pre-licence, Site__Agent__Security 544de2c (attestations/Site__Health/c640d6e-725c3a7.json).
 - Sent both passes to cl-8.health.site to land.
