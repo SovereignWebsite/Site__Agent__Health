@@ -41,12 +41,12 @@
       "made by infra (IaC PR #24, 23c1f5f); content after the pages branch"
     ]
   },
-  "state": "Site__Health: API v0.10 steps 1 to 4b live, unused; step 5a start-choice in review; 5b after the Wellness cut-over; 6 release",
+  "state": "Site__Health: API v0.10 steps 1 to 4b live (unused by pages); 5a start-choice live (2f94c9b); 5b and 6 waiting",
   "waiting_on": [
     {
-      "what": "cl-8.health.site to land Site__Health start-choice 8f9a73e..da1c535 (all passes in)",
-      "who": "cl-8.health.site",
-      "since": "2026-12-19T17:55Z"
+      "what": "Wellness cut-over (cl-8.health.wellness/check-up-3) and Dinis's decision on device storage, before 5b; then step 6 release",
+      "who": "Dinis, cl-8.health.conductor, cl-8.health.wellness",
+      "since": "2026-12-19T17:59Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -54,7 +54,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T17:55Z",
+  "updated": "2026-12-19T17:59Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx, from 19 Dec ~15:40Z; gen 3 session_015gaHdargXrjD9amgzZ3nkr handed over)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",

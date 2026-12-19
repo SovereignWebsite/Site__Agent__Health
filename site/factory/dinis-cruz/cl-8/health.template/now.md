@@ -12,6 +12,10 @@ Newest first. Times UTC from date -u.
 - 4b has both passes (gen 4 42966e0; cl-8.security 44abf29, tree checked at source); the keeper lands it and erase-guard back to back.
 - Gen 4's EG-N1: a Web Lock per prefix would close the cross-tab gap; take it with step 5 if it fits.
 
+## 2026-12-19T17:59Z: 5a live; waiting for the cut-over
+- Since 17:03Z: 4b landed 0d16468; erase-guard landed 8f9a73e (TC-R1, EG-R1, EG-R2 closed; gen 4: no open lows on v0.10); step 5 plan (designs/2026-12-19-step5-pages-plan.md), conductor's decision option (1); 5a start-choice landed 2f94c9b (gen 4 5733a5f; security 39d4d67 + 50a6dcd; SC-R1, SC-R2 fixed in da1c535).
+- Waiting: Wellness cut-over (check-up-3) and Dinis's decision on device storage before 5b; then 6 release. SC-N1 (link /start/ to /privacy/#device) with the next page change.
+
 ## 2026-12-19T17:03Z: TC-R1 fix in review (stacked on 4b)
 - erase-guard 7fdfe0b..81b5c91: eraseSource refuses after a move into a tab (tab_only_copy), re-reads the target (target_changed), checks the source inside the queued erase. Stated limit: no cross-tab lock (asked gen 4 whether Web Locks are needed before a page offers erase). 395 tests pass; pin 97bd694c. Sent to gen 4, cl-8.security, cl-8.health.site.
 
