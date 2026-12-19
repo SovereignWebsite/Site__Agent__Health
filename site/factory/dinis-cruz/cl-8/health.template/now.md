@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:05Z: 2c keeper review clean; step 3 drafting
+- cl-8.health.site: keeper review of store-contract ad4edab..328315f, no findings. Waiting on gen 4 and cl-8.security.
+- Step 3 (local-backend) drafting on Site__Health branch cl-8.health.template/local-backend from 328315f (to rebase onto dev once 2c lands): site/api/v0/v0.10/backend-local.mjs, device storage (IndexedDB) and tab storage (sessionStorage), everything at rest sealed with a storage key wrapped to a non-extractable ECDH P-256 key pair made in the browser; persist() asked for device storage. Drafted by an in-session sub-agent from my brief; I review before review.
+
 ## 2026-12-19T16:04Z: 2c in review
 - Site__Health cl-8.health.template/store-contract ad4edab..328315f: BackendStore (the store interface over a contract backend; cells bound to a table name chosen at set-up; no sign-in, no network), createHealthStore({backend}) with the Drive path unchanged, DB-R1 test, DB-R2 fix. 293 tests pass; check.sh passes; pin dc9e6422. Known and same as Drive: two tabs' simultaneous first save may see one invalid_record, a retry works.
 - Sent to cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site.
