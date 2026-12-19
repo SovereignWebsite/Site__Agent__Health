@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:04Z: 2c in review
+- Site__Health cl-8.health.template/store-contract ad4edab..328315f: BackendStore (the store interface over a contract backend; cells bound to a table name chosen at set-up; no sign-in, no network), createHealthStore({backend}) with the Drive path unchanged, DB-R1 test, DB-R2 fix. 293 tests pass; check.sh passes; pin dc9e6422. Known and same as Drive: two tabs' simultaneous first save may see one invalid_record, a retry works.
+- Sent to cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site.
+- Next after it lands: step 3 local-backend (device storage, IndexedDB, default; tab storage; key pair made in the browser, private key non-extractable).
+
 ## 2026-12-19T15:51Z: 2b landed; 2c started
 - cl-8.security signed PASS, pre-licence, on drive-backend (Site__Agent__Security b8a3a59). cl-8.health.site landed it: Site__Health dev ad4edab (verify-live 138 URLs whole). Conductor told.
 - Code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx).
