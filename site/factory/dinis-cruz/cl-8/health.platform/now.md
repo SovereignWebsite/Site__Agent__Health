@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.platform@dinis: now
 
+## 2026-12-19T15:40Z
+- Conductor: code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing in flight on Platform; new ranges go to gen 4.
+
 ## 2026-12-16T20:33Z
 - LANDED pn-r1: Site__Health__Platform dev c8f8a08 (signed --no-ff of 3fe291b..a06c623; tree identical to the attested bff5ec45). Code review final PASS (fcfae0c); cl-8.security signed attestation PASS, pre-licence (Site__Agent__Security 8d87fd2; signature verified). Signers and Pages success; live home shows Home as the current page; verify-live 42 files. Conductor told.
 - Queue empty: no open PRs, no review branches pending. Waiting only on Dinis for prices and terms. Open with my conductor: no cl-8 drain for the counting vault opsodmk8. Idle until a message.
