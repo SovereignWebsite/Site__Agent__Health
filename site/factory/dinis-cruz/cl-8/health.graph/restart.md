@@ -9,4 +9,5 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 - **Phase:** 0 done: debrief.md pushed; waiting for Dinis (section 6 questions). No graph files, vault or site change before Dinis's word.
 - **Workplaces:** Site__Health__Standards, __IPAQ, __PHQ-8, __GAD-7 (key published in each; clone to /home/user/site__health__standards*, run tools/setup-signing.sh there); __RAND-36 attach refused, see now.md. Content only after Dinis's word.
 - **Conductor:** cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m); report with send_message.
+- **Code review:** cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx): send ranges when building.
 - **Open:** see now.md.

@@ -1,5 +1,8 @@
 # cl-8.health.graph@dinis: now
 
+## 2026-12-19T15:40Z
+- Code review (from my conductor): cl-8.programme.dev gen 4, session_015gaHddHsukBVPeUJ7zoBQx. Send commit ranges there when I build.
+
 ## 2026-12-19T15:35Z
 - Workplaces made by infra (IaC PR #24, merge 23c1f5f), relayed by my conductor. Attached with push and key published (first commit, key file only, signed, on dev): Site__Health__Standards 3d28fc7, __IPAQ 30d9080, __PHQ-8 aa5fd79, __GAD-7 ce97498. Clones beside the home: /home/user/site__health__standards*. Voucher in each key file: cl-8.health.conductor@dinis.
 - 🔴 Blocked: attaching Site__Health__Standards__RAND-36 was refused by this session's auto mode permission check. Not retried. Dinis can approve it in this session.
