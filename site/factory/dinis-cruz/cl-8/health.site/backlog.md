@@ -28,3 +28,7 @@ A prototype of the hub and the Platform from one page (Health-Hub.html and Healt
 
 ## Coming: Digital Me site (cl-8.health.conductor, 19 Dec 2026)
 - Dinis (19 Dec, in the conductor's session, relayed): a Digital Me domain, "that's the one that basically contains all the data from everything that we're capturing about the user". Asked of cl-8.infra: Site__Health__DigitalMe at digital-me.health.sovereignweb.site, with this agent as keeper. Browser-only: reads the person's own storage (local or Drive), no server. No build until the repository exists and the conductor sends the brief. The hub's own /digital-me/ and Digital Me on the home page relate to it: to settle in the brief.
+
+## Storage work on the hub by cl-8.health.template (2026-12-19T14:46Z, via the conductor)
+- Dinis (19 Dec, relayed): the new storage (local tab/device storage plus Google Drive, same sign-in, export/import/move) is "done on the health sites, the template is locked for now". cl-8.health.template (session_015gaHdcoap6SrsWcvcrHbeq) builds it as cl-8.health.template/<topic> in Site__Health from the template's storage contract (Site__Template__Health-Check 4303084), through programme.dev gen 3 and cl-8.security; I land each after both passes.
+- Order proposed to it: its key-only commit first (merged by me to dev, so its branch commits' parents hold its key), then its branches one at a time on current dev; my cut-over lands on the conductor's go; walking-reveal waits on Dinis. It does not edit family files, home.html or the sync's media-src block.
