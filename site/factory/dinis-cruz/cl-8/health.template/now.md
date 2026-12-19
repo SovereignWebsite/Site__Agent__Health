@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:06Z: code review PASS; fixes on a rebuilt head
+- cl-8.programme.dev gen 3: PASS on 81f291d (record Site__Agent__Dev reviews/Site__Template__Health-Check/storage-contract-81f291d.md), findings SC-R1 (in-flight outcome text), SC-R2 (docText walk bound, symbol keys), SC-R3 (unknown codes), three contract tests, nits (read once; a commit co-author line naming the model, against house rules).
+- All fixed; branch rebuilt as one commit 61d1036..70f95a1 without the model line; 807 tests pass. Sent to both reviewers to confirm and scan.
+- From now on no commit of mine carries a co-author line naming a model.
+
 ## 2026-12-19T14:02Z: branch 1 in review
 - Conductor (13:57Z): design matches Dinis's ask; go for branch 1 only; branches 2 onward held for his answers to the six questions. Drive-lab told: v0.10's Drive backend is its D2 point.
 - Site__Template__Health-Check cl-8.health.template/storage-contract, 61d1036..81f291d: backend.mjs (contract, BackendError, limits, memoryBackend), tests/backend-contract.mjs (reusable), tests/backend.test.mjs, createHealthStore alias, API guide section. 804 tests pass (17 new), check.sh and api-release check pass; local signer check names 81f291d as mine.
