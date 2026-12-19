@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:08Z: keeper's review of erase-guard (TC-R1 fix on 4b) passed
+- cl-8.health.template/erase-guard 7fdfe0b..81b5c91 (erase re-reads the target; a tab is never the only copy). Signer-safe; site/ only v0.10 and pin 97bd694c; check.sh 395/395; sync re-run unchanged; no outside references; cut-over merges.
+- TC-R1 (gen 4, Site__Agent__Dev 42966e0) is a blocker on 4b, so 4b and erase-guard land back to back only, after gen 4 final and cl-8.security for each, checked at source.
+
 ## 2026-12-19T17:05Z: keeper's review of drive-tab-copy (storage 4b) passed, one low finding
 - cl-8.health.template/drive-tab-copy 7dfde5e..7fdfe0b (tab copy A5; closes EM-R2, EM-R1). Signer-safe; site/ only v0.10 and its pin 66e2676f; check.sh 389/389; sync re-run unchanged; no outside references; cut-over still merges.
 - DTC-K1 (low): overlay/README.md's list of browser storage lacks the tab copy ("<storePrefix>-copy" session keys and IndexedDB); goes into step 5's commit with /privacy/ and data/storage.json. Waiting on gen 4 final and cl-8.security's attestation, then land.
