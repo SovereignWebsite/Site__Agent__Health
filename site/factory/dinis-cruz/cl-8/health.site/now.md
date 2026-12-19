@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:50Z: step 5 plan reviewed; 5b scope sent back to the conductor
+- Plan: Site__Agent__Health 7a4a47b (health.template designs/2026-12-19-step5-pages-plan.md): 5a start-choice, 5b digital-me-storage.
+- Found: /digital-me/ is the visit.mjs app (same as the check-up flow); its ratings are entry-log rows ("entries" sheet) and pains in the same Drive store (liveDrive, visit.mjs:1179), read together by History, My data, Review. Device storage for Digital Me alone would split a person's record and need an overlay fork of a copied file the frozen check-up flow runs.
+- Recommended to the conductor: (1) 5a now, the choice applied to the whole visit app after the Wellness cut-over; or (2) a separate Digital Me data line decided knowingly.
+
 ## 2026-12-19T17:35Z: erase-guard LIVE (8f9a73e)
 - 7fdfe0b..bee2e5f. Checked at source: gen 4 256426b pass final, no open findings; cl-8.security b0979e3 (sha256 03cb52bff6af8129, tree 029ab590 = 81b5c91) and 2df5ef6 (sha256 63ba541a068a4730, tree 83a444c3 = bee2e5f), both pass, signatures good (cl-8.security-6). Signers and Pages success; verify-live 138 URLs whole; served portable.mjs = built.
 - v0.10 steps 1 to 4b live, unused. Next: step 5 pages (template keeper to me and Wellness first; DTC-K1 in that commit).
