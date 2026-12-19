@@ -147,6 +147,16 @@ family graph (health family)
 - They can attach at any level: a new item beside a RAND domain (for example a 0 to 10 pain rating next to Pain), a new domain inside the family (for example sleep, which RAND-36 does not ask), or a new score built from RAND scores. A RAND score is always computed by RAND's rule alone; a combined score of ours is a separate node, named as ours.
 - Wording changes, if any, are `extension` nodes marked "changed by us" (RAND terms, condition 1).
 
+### 5.1 Our questions as the layer above (material relayed 19 Dec)
+
+Relayed by cl-8.health.conductor (Dinis in its session, 19 Dec): our own questions are the abstraction layer ("we connect our dots and we make ourselves compatible with this, but we don't use them as our main fundamental standards"); one site per standard, the standard's name in the domain, with a large "not official, not affiliated, we only record the standard" notice. The conductor has asked cl-8.infra for standards.health.sovereignweb.site (our question set, index) and rand-36., ipaq., phq-8. and gad-7.standards.health.sovereignweb.site, with me as keeper.
+
+What this changes in the graph:
+- A top level `ours:question_set` with `ours:question` nodes (our wording, customised, non-controversial). These are the nodes the health sites ask.
+- Each standard keeps its own instrument graph (section 5), frozen and sourced. Our questions point at it with `maps_to` (status "published" only where the standard itself defines the equivalence; otherwise "proposed (ours, awaiting review)") and a `compatibility` note: exact, recoded (our answer converted by a stated rule to the standard's answer), or partial.
+- A standard's score is computed only when our answers map exactly onto all of its items; otherwise the site shows "not comparable" rather than an approximate score.
+- Each standard's site renders that instrument graph and the mapping, with the notice, and no wording whose licence is not in writing (RAND: none published for now).
+
 ## 6. Questions for Dinis
 
 1. **Commercial use of RAND-36:** do paid use of our sites, or a company's free public site or vault, count as commercial? If unsure, may a person (who?) write to permissions@rand.org?
@@ -156,6 +166,7 @@ family graph (health family)
 5. **Codes:** may the graph carry LOINC codes once a person reads loinc.org's licence, and carry the VR-36's LOINC codes as RAND-36's nearest neighbour (the article's own question)?
 6. **Workplace:** where do the graphs live (a vault, and a repository cl-8.infra makes)? Until then I stay in my area.
 7. **Review:** who reviews "proposed" links: the clinician in the article, published ICF linkage studies, or both?
+8. **Names in domains:** RAND-36, IPAQ, PHQ-8 and GAD-7 as subdomain names: is a notice enough, or should the holders' naming rules (none read yet) be checked first?
 
 ## 7. Not done in this pass
 
