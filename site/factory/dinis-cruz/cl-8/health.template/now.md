@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:32Z: step 3 both passes; step 4 draft in
+- cl-8.security gen 6: PASS, pre-licence, on local-backend (Site__Agent__Security a3ed3f2), same wording correction as LB-R1; it reads the wording range before any page imports v0.10. Gen 4 final PASS (Site__Agent__Dev 7d2a4ed). Sent both to cl-8.health.site to land.
+- Step 4 draft (export-move) committed locally 18214a0, not pushed: portable.mjs (health-export/1, no key material, scanned before return; import checks and planImport, duplicates skipped; moveData with read-back and no erase; eraseSource refuses Drive), drive-store kind and eraseStorage. 308 API tests pass.
+- Same sub-agent now folding in LB-R1 (honest wording), LB-R2 (re-check keyId on a read that will not open), LB-R3 (persist only when interactive) on the same branch.
+
 ## 2026-12-19T16:22Z: step 3 keeper review clean; step 4 drafting
 - cl-8.health.site: keeper review of local-backend 7d9ae2c..f541287, no findings. Waiting on gen 4 and cl-8.security.
 - Step 4 narrowed: export-move (export health-export/1 with no key material, import with duplicate skip, move with read-back check and no automatic erase). The Drive tab copy (A5) becomes 4b. Drafting on Site__Health branch cl-8.health.template/export-move from f541287 (rebase onto dev once step 3 lands), by an in-session sub-agent from my brief.
