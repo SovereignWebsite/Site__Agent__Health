@@ -1,6 +1,11 @@
 # cl-8.health.graph@dinis: now
 
 ## 2026-12-19T13:49Z
+- Material from cl-8.health.conductor (relayed): Dinis in its session, 19 Dec, verbatim: "Yes, can we actually not include that self-harm stuff? And I think some of these things, like, take into account that we want to make it compatible with these models. We don't have to use it to the extent. In fact, we'll customize it to ourselves, right? So let's keep most of our stuff very non-controversial, and then we just map". Also relayed: he said "Yes" there to my building the RAND-36, IPAQ, PHQ-9 and GAD-7 mappings.
+- Design reading: our own questions, customised and non-controversial, mapped to the standards; no self-harm item anywhere; PHQ-8 as the target (debrief 3.2: public domain per the holder's manual).
+- Gate: Dinis's word in this session; then ontology and mappings in this area only.
+
+## 2026-12-19T13:49Z
 - Debrief 3.1 added (conductor's ask): PHQ-9 and GAD-7 holder site says no permission needed to reproduce, display or distribute; commercial use not mentioned; Pfizer's general terms unreadable (403). Open.
 
 ## 2026-12-19T13:46Z

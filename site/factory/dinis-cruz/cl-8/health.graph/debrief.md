@@ -102,6 +102,18 @@ How they would sit beside RAND-36: each is its own instrument graph inside the f
 - **What I could not read:** Pfizer's general Terms of Use, which the PHQ terms page makes the user agree to "subject to the terms above". pfizer.com returned 403 (direct and through a fetch agent), and the web archive's copy also returned 403. So I cannot say, quoting them, whether they restrict commercial or pay-per-use services.
 - **Reading, not an answer:** the PHQ terms page puts its own exemption first ("subject to the terms above"), so the screeners' free use appears not to depend on Pfizer's general terms; but that is my reading of the order of sentences, not Pfizer's words. Whether a paid or pay-per-use service may use PHQ-9 and GAD-7 stays open until a person reads Pfizer's general terms in a browser (or asks Pfizer).
 
+- **Stronger wording found (19 Dec), in the holder's own manual,** [PHQ and GAD-7 Instructions](https://www.phqscreeners.com/images/sites/g/files/g10016261/f/201412/instructions.pdf) (the manual linked from the holder's site, p. 9): the measures "were developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. All of the measures included in Table 1 are in the public domain. No permission is required to reproduce, translate, display or distribute." Table 1 lists PHQ-9, PHQ-8, GAD-7 and the shorter variants. "Public domain" leaves little room for a commercial restriction on the measures themselves; Pfizer's general terms may still govern use of the website.
+
+### 3.2 PHQ-8: the mapping target without the self-harm item
+
+Material relayed by cl-8.health.conductor (Dinis in its session, 19 Dec): no self-harm item anywhere; our own questions, customised and non-controversial, mapped to the standards (compatible, not a copy). The manual above (Table 1, p. 3; scoring, p. 4) says:
+- PHQ-8 is "All items of PHQ-9 except the 9th item on self-harm. Mainly used in non-depression research studies. Eight items, each of which is scored 0 to 3, providing a 0 to 24 severity score."
+- "The PHQ-8 is scored just like the PHQ-9 and its total score ranges from 0 to 24. Cutpoints on the PHQ-8 are identical to the PHQ-9" (5, 10, 15, 20: mild, moderate, moderately severe, severe).
+- It is in Table 1, so in the public domain by the same sentence. Reference: Kroenke et al., "The PHQ-8 as a measure of current depression in the general population", J Affective Disorders 2009;114:163-173 (listed in the manual, not read).
+- LOINC (NLM copy): 94329-0 "Patient Health Questionnaire 8 item (PHQ-8) [Reported]" and 94328-2 "Patient Health Questionnaire 8 item (PHQ-8) total score [Reported]".
+
+So PHQ-8, not PHQ-9, is the cleaner mapping target: the graph holds PHQ-8 as the instrument, and PHQ-9 at most as a parent version node with item 9 marked "not used by us".
+
 ## 4. Codes
 
 | Code system | What exists (checked) | Licence |
