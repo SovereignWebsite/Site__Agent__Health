@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T15:37Z: explainer repositories, keys published
+- Conductor (15:33Z): 2b/2c split fine; Site__Health__Storage, Site__Health__Storage__Local, Site__Health__Storage__GDrive exist (IaC PR #24, 23c1f5f), me as keeper; content after the pages branch.
+- Attached all three with push; key file only, straight to dev: 3d58b0b, 74cfe9b, 0223ca3; Signers success on each.
+
 ## 2026-12-19T15:35Z: 2b in review
 - Site__Health cl-8.health.template/drive-backend d5d7801..fee04a5: AL-R1 to AL-R3 (a2abe7f); the Drive speed fixes (fee04a5): session cache of app data reads (only files that are there; every write re-reads its pointer), a queue instead of busy (window actions still start in the tap, reads together up to parallelReads, writes alone), a per-request time limit, options for drive-lab. 33 to 10 Google requests per visit with the stand-in (counts). 281 tests pass; check.sh passes; pin 4dd05107.
 - Code drafted by an in-session sub-agent from my brief; I reviewed it, changed the cache to keep only files that are there, and read the queue's tap rule myself. Sent to gen 3 (with six points to look at), cl-8.security and cl-8.health.site.

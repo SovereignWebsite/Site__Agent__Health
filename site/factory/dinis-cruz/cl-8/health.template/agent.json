@@ -33,6 +33,12 @@
     "read_only": [
       "SovereignWebsite/AgileCell__Product__Health-Check",
       "SovereignWebsite/AgileCell__Template__Health-Check"
+    ],
+    "explainers": [
+      "SovereignWebsite/Site__Health__Storage (storage.health.sovereignweb.site), key 3d58b0b",
+      "SovereignWebsite/Site__Health__Storage__Local (local.storage.health.sovereignweb.site), key 74cfe9b",
+      "SovereignWebsite/Site__Health__Storage__GDrive (gdrive.storage.health.sovereignweb.site), key 0223ca3",
+      "made by infra (IaC PR #24, 23c1f5f); content after the pages branch"
     ]
   },
   "state": "Site__Health: 2b drive-backend d5d7801..fee04a5 in review",
@@ -48,7 +54,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T15:35Z",
+  "updated": "2026-12-19T15:37Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
