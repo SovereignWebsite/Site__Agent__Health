@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- Code review from 19 Dec: cl-8.programme.dev gen 4, session_015gaHddHsukBVPeUJ7zoBQx (gen 3 retiring). Security: cl-8.security, session_015gaHdcmssPiGHn7Ky1YQHM.
 - 20:25Z: cg-1 PR #3 LANDED as dev 164d0c5 (review 8e904eb, attestation f83aef7); live; PR #3 closed.
 - 18:58Z: family-bar-focus LANDED as dev 9ae60c8 (review 17f331b, attestation e7c3663); live. No open branch.
 - 17:42Z: cg-1 PR #2 LANDED as dev fa87e3a (merge of 8149847 squash + 5ed8924 fixes; review f7ff352, attestation 273a5bb); live, verify-live 85 URLs; PR #2 closed with a pointer.
