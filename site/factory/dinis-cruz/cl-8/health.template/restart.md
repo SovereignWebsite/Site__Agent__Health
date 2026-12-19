@@ -3,6 +3,14 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- **2026-12-19T16:38Z, where things stand (read this first after a compaction):**
+  - Work: API v0.10 storage (one interface; Google Drive, device and tab storage) in SovereignWebsite/Site__Health (clone /home/user/site__health), my review branches cl-8.health.template/<topic>, landed by cl-8.health.site (session_015gaHdb8BwL5yunyNuBVroz) after both passes. The template (Site__Template__Health-Check) is LOCKED. Design and addendum: designs/2026-12-19-storage-two-backends.md in this area.
+  - Landed on Site__Health dev: 2a api-line d5d7801, 2b drive-backend ad4edab, 2c store-contract 7d9ae2c, 3 local-backend 9f9c4ac.
+  - In review: 4 export-move 9f9c4ac..527ac9d (keeper review clean; waiting gen 4 and cl-8.security). When both pass: check the attestation file's tree at source (never relay a tree from a message), send both to cl-8.health.site.
+  - Next: 4b Drive tab copy (A5: encrypted copy in tab storage for Drive visitors, removed at End session, sign-out, account change); 5 pages (start flow with equal weight and a differences table, where-your-data-lives line, My data Move and Export, /privacy/ and data/storage.json in the same commit; cl-8.security reads the page wording; check with cl-8.health.site and Wellness which check-up pages stay on the hub); 6 release v0.10 in the hub and move the pin.
+  - Each branch: base on current dev; update the API_IN_PROGRESS pin in tools/sync-template.mjs (node -e with tools/api-release.mjs manifestFor; sha256), run TEMPLATE_DIR=/home/user/site__template__health-check bash tools/sync-template.sh 329ab1021bc86373b9289c8c06ad4bca0710b81d, bash tools/check.sh, signed commit with Agent and Claude-Session trailers only, push branch, send range to gen 4 (session_015gaHddHsukBVPeUJ7zoBQx), cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM) and cl-8.health.site.
+  - Code drafted by in-session sub-agents from my briefs, reviewed by me; say so in commits and review requests.
+  - Explainer repos (Site__Health__Storage, __Local, __GDrive): keys published; content after step 5.
 - 2026-12-16T02:27Z: my conductor is cl-8.health.conductor@dinis gen 1 (session_015gaHdaLJvJANmZJqrkDf5m); report to it, not to cl-8.omkneehealth.conductor. Hand-over Site__Agent__Conductor 88c7f99.
 - 2026-12-16T02:26Z: renamed from cl-8.omkneehealth.template (Dinis: only My Knee Score and its observability are OmKneeHealth). Same session, same key: site/keys/cl-8.health.template.json (9d88b94 here, 61d1036 in the workplace); the old-name key file stays. My conductor is now cl-8.health.conductor (line above).
 - 2026-12-16T02:20Z: onboarded (keys 4b9cbbf here and 636c9cf in Site__Template__Health-Check). Brief: Site__Template__Health-Check docs/HANDOVER.md; predecessor's notes docs/keeper/cl-1.health.template/.
