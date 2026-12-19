@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:35Z: erase-guard LIVE (8f9a73e)
+- 7fdfe0b..bee2e5f. Checked at source: gen 4 256426b pass final, no open findings; cl-8.security b0979e3 (sha256 03cb52bff6af8129, tree 029ab590 = 81b5c91) and 2df5ef6 (sha256 63ba541a068a4730, tree 83a444c3 = bee2e5f), both pass, signatures good (cl-8.security-6). Signers and Pages success; verify-live 138 URLs whole; served portable.mjs = built.
+- v0.10 steps 1 to 4b live, unused. Next: step 5 pages (template keeper to me and Wellness first; DTC-K1 in that commit).
+
 ## 2026-12-19T17:25Z: keeper's review of erase-guard's new head bee2e5f passed
 - 7fdfe0b..bee2e5f (81b5c91 TC-R1; bee2e5f EG-R1, EG-R2). Signer-safe; site/ only v0.10 and pin 7b951163; check.sh 399/399; sync re-run unchanged; merges onto 0d16468; cut-over merges. Waiting on gen 4 final and cl-8.security on bee2e5f.
 
