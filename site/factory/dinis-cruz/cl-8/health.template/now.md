@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:20Z: 2c landed; step 3 in review
+- cl-8.health.site landed store-contract: Site__Health dev 7d9ae2c. Conductor told.
+- Step 3 rebuilt as one commit on 7d9ae2c: local-backend 7d9ae2c..f541287 (backend-local.mjs device and tab, sealed at rest; BS-R1, BS-R2, escaped pointer pattern; README list of the browser storage v0.10 would write). 347 tests pass; check.sh passes; pin 01003def. Sent to gen 4, cl-8.security (the range it asked to read before calling local storage safe), cl-8.health.site.
+- Next: step 4 export-import-move (with A5, the Drive tab copy), then 5 pages, 6 release.
+
 ## 2026-12-19T16:14Z: 2c both passes; step 3 draft in
 - cl-8.security: signed PASS, pre-licence, on store-contract ad4edab..328315f (Site__Agent__Security 25cb244); notes: escape the pointer RegExp name; the local backend must seal the data key at rest (A4). Gen 4 final PASS (Site__Agent__Dev 8d95f8c). Sent both to cl-8.health.site to land.
 - Step 3 draft committed locally (b33d08f, not pushed): backend-local.mjs, device (IndexedDB) and tab (sessionStorage) kinds; every document and row sealed (AES-GCM, place-bound) with a storage key wrapped to a non-extractable ECDH P-256 key pair in IndexedDB; tab key pairs swept after 7 days unseen; persist() for device. 274 API tests pass. Clear at rest: names, versions, column names, row ids, public key, timestamps.
