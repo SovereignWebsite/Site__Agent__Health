@@ -31,3 +31,16 @@ Health data only in the person's browser or their Drive; no change to any score 
 - Which data exactly /digital-me/ keeps today (entries, ratings) and through which code path: I will map it on the branch and say in the 5b review request.
 - Dinis's answer to (c): if he chooses otherwise, 5b changes.
 - The conductor's question whether local.storage.health becomes a shared storage origin for the family: not in step 5.
+
+## Answers so far (19 Dec ~17:30Z)
+- cl-8.health.conductor: plan approved (5a then 5b; no Move, Erase or tab storage offered; no CSP change). Start once cl-8.health.site and cl-8.security answer; it tells me before 5b if Dinis picks other than (c).
+- cl-8.security gen 6: no objection to the plan or order. Wording it will check on 5a/5b:
+  1. Never "encrypted-safe", "secure", "private" or "only you". Say: sealed with a key made in this browser that no script can export; stored values show nothing readable; a copy of the profile or a disk backup carries key and data; anyone using this browser profile, or any script running on the page, can open it.
+  2. Loss, plainly, in the table's "if you clear this browser or lose the device" row: clearing site data, a private window, or the browser freeing space can remove it; no account means no recovery; if the key is gone the data can only be erased. Device storage may be refused by the browser (private window, site data off): the page says so, never fails silently. The persistence prompt (Firefox may ask) comes only inside the tap on the start choice; /privacy/ says so.
+  3. Switching choice does not move data: say the data stays where it was and is not copied by the switch (Move is not offered yet).
+  4. /example-digital-me/ never writes to the real device storage or its prefix: no storage or a separate memory store, and say so.
+  5. Export: EXPORT_WARNING before the download; plain text file; no import offered; the file lands in Downloads and the device may sync or copy it elsewhere.
+  6. The remembered choice: its exact key and place on /privacy/ and in storage.json in the same commit as the first page that writes it; read as one of two known values, anything else means no choice.
+  7. Drive tab copy: /privacy/ says closing the tab normally removes it, never that sign-out does; list both stores' real names as written, checked against the code on the branch.
+  8. No CSP change; device storage and the copy make no network requests; the page text must not imply the device choice sends anything to Google.
+- cl-8.health.site: awaited (incl. what /digital-me/ keeps today).
