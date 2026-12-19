@@ -26,8 +26,43 @@
   "area": "site/factory/dinis-cruz/cl-8/health.graph/",
   "access": "push"
  },
- "working_repositories": [],
- "workplace": "to be agreed with Dinis",
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Health__Standards",
+   "branch": "dev",
+   "role": "standards.health.sovereignweb.site (our question set, index); I keep it",
+   "access": "push",
+   "key_commit": "3d28fc7"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Standards__IPAQ",
+   "branch": "dev",
+   "role": "ipaq.standards.health.sovereignweb.site; I keep it",
+   "access": "push",
+   "key_commit": "30d9080"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Standards__PHQ-8",
+   "branch": "dev",
+   "role": "phq-8.standards.health.sovereignweb.site; I keep it",
+   "access": "push",
+   "key_commit": "aa5fd79"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Standards__GAD-7",
+   "branch": "dev",
+   "role": "gad-7.standards.health.sovereignweb.site; I keep it",
+   "access": "push",
+   "key_commit": "ce97498"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Standards__RAND-36",
+   "branch": "dev",
+   "role": "rand-36.standards.health.sovereignweb.site; I keep it",
+   "access": "none yet: attach refused by auto mode, 2026-12-19T15:35Z"
+  }
+ ],
+ "workplace": "the five standards repositories (IaC PR #24, merge 23c1f5f)",
  "cell": "SovereignWebsite/AgileCell__Service__Health (member, added by my conductor at 26f50e7)",
  "key": {
   "file": "site/keys/cl-8.health.graph.json",
@@ -63,5 +98,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available.",
- "updated_at": "2026-12-18T01:08Z"
+ "updated_at": "2026-12-19T15:35Z"
 }

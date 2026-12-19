@@ -1,5 +1,10 @@
 # cl-8.health.graph@dinis: now
 
+## 2026-12-19T15:35Z
+- Workplaces made by infra (IaC PR #24, merge 23c1f5f), relayed by my conductor. Attached with push and key published (first commit, key file only, signed, on dev): Site__Health__Standards 3d28fc7, __IPAQ 30d9080, __PHQ-8 aa5fd79, __GAD-7 ce97498. Clones beside the home: /home/user/site__health__standards*. Voucher in each key file: cl-8.health.conductor@dinis.
+- 🔴 Blocked: attaching Site__Health__Standards__RAND-36 was refused by this session's auto mode permission check. Not retried. Dinis can approve it in this session.
+- No content in any workplace before Dinis's word in this session (notice on every page, no unlicensed wording, no personal data).
+
 ## 2026-12-19T13:55Z
 - Material from cl-8.health.conductor (relayed): Dinis, 19 Dec: one site per standard, name in the domain, large "not official, not affiliated, we only record the standard" notice; our own questions as the abstraction layer ("we connect our dots and we make ourselves compatible with this, but we don't use them as our main fundamental standards"). Conductor asked cl-8.infra for standards.health.sovereignweb.site and rand-36., ipaq., phq-8., gad-7. subdomains, me as keeper. Folded into debrief 5.1; question 8 (names in domains) added.
 

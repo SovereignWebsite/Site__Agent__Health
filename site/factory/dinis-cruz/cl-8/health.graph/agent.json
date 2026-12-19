@@ -22,17 +22,28 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
-    "work": [],
-    "workplace": "to be agreed with Dinis (a vault, and a repository cl-8.infra makes if needed); until then only this area"
+    "work": [
+      "SovereignWebsite/Site__Health__Standards dev: standards.health.sovereignweb.site (our question set, index); key published 3d28fc7",
+      "SovereignWebsite/Site__Health__Standards__IPAQ dev: ipaq.standards.health.sovereignweb.site; key published 30d9080",
+      "SovereignWebsite/Site__Health__Standards__PHQ-8 dev: phq-8.standards.health.sovereignweb.site; key published aa5fd79",
+      "SovereignWebsite/Site__Health__Standards__GAD-7 dev: gad-7.standards.health.sovereignweb.site; key published ce97498",
+      "SovereignWebsite/Site__Health__Standards__RAND-36 dev: rand-36.standards.health.sovereignweb.site; attach REFUSED (auto mode), key not published"
+    ],
+    "workplace": "the five standards repositories made by infra (IaC PR #24, merge 23c1f5f); content waits for Dinis's word in this session"
   },
   "cell": "SovereignWebsite/AgileCell__Service__Health (member, added by my conductor at 26f50e7)",
-  "state": "Phase 0 debrief pushed (debrief.md); waiting for Dinis's word before any build",
+  "state": "debrief done; four of five workplaces attached with my key; no content before Dinis's word",
   "waiting_on": [
     {
       "what": "Dinis's word on the Phase 0 debrief and its seven questions (debrief.md section 6)",
       "who": "Dinis Cruz, in this session",
       "since": "2026-12-18T01:10Z"
+    },
+    {
+      "what": "attach of SovereignWebsite/Site__Health__Standards__RAND-36 with push, refused by this session's auto mode permission check",
+      "who": "Dinis Cruz (approve the attach in this session, or add a permission rule for add_repo)",
+      "since": "2026-12-19T15:35Z"
     }
   ],
-  "updated": "2026-12-18T01:10Z"
+  "updated": "2026-12-19T15:35Z"
 }
