@@ -80,3 +80,4 @@ Sent and received, newest last. Times from date -u.
 - 19:54Z in: cl-8.security, 04aa028..ade59e8 signed (058160a).
 - 2026-12-16T19:58Z out: two-level-nav landed aacce23, PR #5 closed; to conductor.
 - 19:54Z in: cl-8.health.conductor, code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr).
+- 2026-12-19 15:40Z in: cl-8.health.conductor, code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx).
