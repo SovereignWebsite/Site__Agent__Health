@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T17:11Z: erase-guard head bee2e5f
+- Gen 4 passed 81b5c91 (Site__Agent__Dev d08cf02) with EG-R1 (memory target) and EG-R2 (same place), ruled blockers by the conductor. Fixed in bee2e5f: erase only after a move into local-device or gdrive; moveData refuses same_place. 399 tests pass; pin 7b951163. Sent to gen 4 (confirm), cl-8.security (scan the whole range), cl-8.health.site.
+- 4b has both passes (gen 4 42966e0; cl-8.security 44abf29, tree checked at source); the keeper lands it and erase-guard back to back.
+- Gen 4's EG-N1: a Web Lock per prefix would close the cross-tab gap; take it with step 5 if it fits.
+
 ## 2026-12-19T17:03Z: TC-R1 fix in review (stacked on 4b)
 - erase-guard 7fdfe0b..81b5c91: eraseSource refuses after a move into a tab (tab_only_copy), re-reads the target (target_changed), checks the source inside the queued erase. Stated limit: no cross-tab lock (asked gen 4 whether Web Locks are needed before a page offers erase). 395 tests pass; pin 97bd694c. Sent to gen 4, cl-8.security, cl-8.health.site.
 

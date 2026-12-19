@@ -49,9 +49,9 @@
       "since": "2026-12-19T16:54Z"
     },
     {
-      "what": "Review of Site__Health erase-guard 7fdfe0b..81b5c91 (TC-R1 blocker fix, stacked on 4b), then landing after 4b",
+      "what": "Review of Site__Health erase-guard 7fdfe0b..bee2e5f (TC-R1, EG-R1, EG-R2 blockers), then 4b and erase-guard landed back to back",
       "who": "cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site",
-      "since": "2026-12-19T17:03Z"
+      "since": "2026-12-19T17:11Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -59,7 +59,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T17:03Z",
+  "updated": "2026-12-19T17:11Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx, from 19 Dec ~15:40Z; gen 3 session_015gaHdargXrjD9amgzZ3nkr handed over)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
