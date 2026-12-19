@@ -1,5 +1,9 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T18:05Z: keeper's review of 5a start-choice passed; cut-over branch to rebuild after it
+- cl-8.health.template/start-choice 8f9a73e..d9ed626: /start/ (hub seed, excluded from sync) gains "Where your data is kept" (Drive now; "On this device" coming next, no control); home line and privacy #device-choice through the overlay. check.sh 407/407; sync unchanged; no storage.json, CSP or api.mjs change; Drive wording matches /privacy/. Waiting on gen 4 and cl-8.security.
+- wellness-cutover-family 60eaf7b conflicts with 5a in site/template.json (site/index.html "written" hash). After 5a lands: rebuild the cut-over branch on dev (merge, re-sync), fresh review and attestation; family.json and health-family.css bytes unchanged.
+
 ## 2026-12-19T17:55Z: conductor chose (1) for step 5
 - Conductor (17:30Z): 5a lands now (choice page, home line, privacy), worded to promise nothing the hub does not do yet: "On this device" shown as coming with the next step, not selectable, until the whole visit app takes the choice after the Wellness cut-over. 5b waits for the cut-over. Review 5a against that.
 
