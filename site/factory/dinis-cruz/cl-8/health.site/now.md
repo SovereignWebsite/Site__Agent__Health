@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T17:55Z: conductor chose (1) for step 5
+- Conductor (17:30Z): 5a lands now (choice page, home line, privacy), worded to promise nothing the hub does not do yet: "On this device" shown as coming with the next step, not selectable, until the whole visit app takes the choice after the Wellness cut-over. 5b waits for the cut-over. Review 5a against that.
+
 ## 2026-12-19T17:50Z: step 5 plan reviewed; 5b scope sent back to the conductor
 - Plan: Site__Agent__Health 7a4a47b (health.template designs/2026-12-19-step5-pages-plan.md): 5a start-choice, 5b digital-me-storage.
 - Found: /digital-me/ is the visit.mjs app (same as the check-up flow); its ratings are entry-log rows ("entries" sheet) and pains in the same Drive store (liveDrive, visit.mjs:1179), read together by History, My data, Review. Device storage for Digital Me alone would split a person's record and need an overlay fork of a copied file the frozen check-up flow runs.
