@@ -2,6 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:47Z: Dinis's answers; template locked; addendum
+- Conductor (14:46Z) relaying Dinis, verbatim: "All that we are now doing is done on the health sites, the template is locked for now, equal weight but with the differences clearly explained (I.e. same login workflow). I think the in memory option should be tab-storage vs device storage (survives tab change and browser restart) , with device storage the default of the local storage option. Yes, encrypted with PKI generated locally (private key never exposed). No paraphrase for now. Yes when using drive also leverage local storage (on tab) for performance". Q5 and Q6 unanswered: defaults stand.
+- Template locked: 4303084 stays; branches 2 to 6 go to Site__Health as cl-8.health.template/<topic>, landed by cl-8.health.site after both passes.
+- Attached Site__Health with push (dev 0d8fee6). Found: the hub never edits API code; its sync copies only the template's pinned, released v0.9. So v0.10 needs a hub-owned API line first (proposed 2a, for cl-8.health.site to agree).
+- Addendum A1 to A6 appended to the design: hub API line; equal-weight start with a differences table; device storage (default) and tab storage; key pair made in the browser, private key non-extractable, data key wrapped to it; Drive mode tab copy; move between all three; revised order 2a, 2b, 3, 4, 5, 6.
+
 ## 2026-12-19T14:35Z: storage contract landed
 - cl-8.security: signed PASS, pre-licence, on 61d1036..70f95a1 (Site__Agent__Security 20fcb31, attestations/Site__Template__Health-Check/61d1036-70f95a1.json, replaces its 81f291d one); same low note as SC-R4.
 - Landed: signed --no-ff merge 4303084 on Site__Template__Health-Check dev naming both passes; 807 tests and check.sh before push; Signers and Pages green; live v0.1.214 at 4303084; backend.mjs (v0.10 and latest) byte-identical live; drive-store.mjs live carries the createHealthStore export (imports carry the build's ?v= stamps, as every in-progress file does).

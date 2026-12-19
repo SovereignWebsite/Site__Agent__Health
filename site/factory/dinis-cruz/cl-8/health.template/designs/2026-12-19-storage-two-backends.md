@@ -93,3 +93,50 @@ Every frozen folder up to v0.9 stays untouched.
 4. Keep a local copy for Google Drive visitors (B19) in v0.10, or after?
 5. Pay-per-use for local users: how a local user pays is for later; agreed nothing in v0.10?
 6. The explainer sites (storage.health, local.storage.health, gdrive.storage.health, infra asked): content from sections 3, 4, 6 and 7, after the pages branch?
+
+---
+
+## Addendum, 19 Dec 2026 ~14:50Z: Dinis's answers, and the move to the hub
+
+Dinis Cruz, in cl-8.health.conductor's session, 19 Dec 2026, relayed verbatim to me: "All that we are now doing is done on the health sites, the template is locked for now, equal weight but with the differences clearly explained (I.e. same login workflow). I think the in memory option should be tab-storage vs device storage (survives tab change and browser restart) , with device storage the default of the local storage option. Yes, encrypted with PKI generated locally (private key never exposed). No paraphrase for now. Yes when using drive also leverage local storage (on tab) for performance". Questions 5 and 6 not answered: my defaults stand (no billing code; explainer sites after the pages branch).
+
+### A1. Where: Site__Health, not the template
+- The template is locked: branch 1 (storage contract, 4303084) stays as landed there; no more template branches.
+- Branches 2 to 6 are built in SovereignWebsite/Site__Health (the hub), as review branches `cl-8.health.template/<topic>`, reviewed by cl-8.programme.dev gen 3 and cl-8.security, and landed by the hub's keeper, cl-8.health.site, after both passes. Order agreed with it.
+- **What that changes in the hub (to agree with cl-8.health.site first).** Today the hub never edits API code: `tools/sync-template.mjs` copies only the template's released, pinned folder (`site/api/v0/v0.9/`, manifest sha256 ab52506b...) byte for byte, and `site/js/api.mjs` is rewritten to import it. With the template locked, the API's next version has to live in the hub. My proposal, step 2a below, for cl-8.health.site to accept or change:
+  - The hub gets its own API line: `site/api/v0/v0.10/`, started as a byte copy of the template's v0.10 at 4303084 (in progress), with the template's `tools/api-release.mjs` (check, sync, release) and the template's API tests that cover these modules, moved under `tests/api/` and pointed at that folder.
+  - `tools/sync-template.mjs` leaves `site/api/v0/v0.10/` alone (hub-owned, not copied and not removed) and keeps v0.9 pinned; `site/js/api.mjs` keeps importing v0.9 until v0.10 is released in the hub, reviewed and attested; then the pin moves to v0.10, in its own branch.
+  - Every page change in the pages branch goes through the hub's overlay and sync, as the hub's README requires, never a hand edit of a copied file.
+
+### A2. First visit: equal weight, the same start
+- Two choices side by side, the same size and style: "On this device" and "In your Google Drive". Both go through one start flow (the same screens and steps; Google sign-in is one extra step inside it for Drive).
+- Under the choices, the differences in a short table: where the data is; who can see it; what happens if the browser's data is cleared or the device is lost; whether it follows the person to other devices; how to move it later. Both rows end "You can move your data between them at any time (My data, Move)."
+
+### A3. On this device: tab storage and device storage
+- Two kinds of local storage, chosen inside "On this device":
+  - **Device storage** (the default): the browser's database (IndexedDB). Survives closing the tab, other tabs and restarting the browser. Asks the browser to keep it (`navigator.storage.persist()`).
+  - **Tab storage**: this tab only (the tab's session storage); survives a reload of the tab, gone when the tab is closed. For a quick look without keeping anything.
+- The memory backend stays for tests and the example pages only; it is not offered to people.
+- A tab's choice and a switch between the two (with a move, A6) sit in My data.
+
+### A4. Encryption at rest: a key pair made in this browser
+- On first use of local storage, the browser makes a key pair (ECDH P-256, the same algorithm the API's person keys use, `person-keys.mjs`) with the **private key non-extractable**: kept as a key object in the browser's own key database, never exported, printed, sent or written anywhere else. A random data key (AES-GCM) encrypts the cells as in Drive (enc3, bound to the table's id, row id, column and time); the data key is kept only wrapped to the public key (`wrapTo`, ECDH-ES + HKDF + AES-GCM, as person-keys does), and unwrapped in memory each visit.
+- No passphrase (Dinis: "No paraphrase for now").
+- Tab storage: the data is in the tab's session storage, its key pair in the key database under a random tab id that only that tab's session storage holds; a later visit sweeps key pairs whose tab is gone. Honest limit for the page: a closed tab's data is unreadable once its key is swept, but until then a copy of the browser profile holds both.
+- What it protects, said on the page: a copy of the browser's files or a disk backup cannot be read without this browser's key; it does not protect from someone using this same browser profile.
+
+### A5. Google Drive mode keeps a tab copy for speed (B19, tab-scoped)
+- After each read from Drive, the health store keeps an encrypted copy in tab storage (A3 and A4, same code). On the next page in the same tab, pages draw at once from the tab copy, then the Drive backend checks for changes and redraws if anything differs. Saves go to Drive first; the tab copy follows only after Drive confirms.
+- The copy is removed at End session, sign-out and account change, and goes when the tab closes. Nothing of it survives the tab.
+- Combined with the Drive fixes (section 4), a page change in the same tab costs no Drive reads before it shows.
+
+### A6. Move between all three
+- Move works between device storage, tab storage and Google Drive, any direction, with the read-back check of section 5; erasing the source stays a separate confirmed step.
+
+### Revised branch order (in Site__Health, after cl-8.health.site agrees)
+- **2a `api-line`**: the hub's own v0.10 folder, the release tool, the API tests (A1). Carries SC-R4 (`__proto__` in document values).
+- **2b `drive-backend`**: GoogleStore and DemoStore onto the contract; Drive fixes (section 4); drive-lab's four harness needs.
+- **3 `local-backend`**: device and tab storage, the local key pair (A3, A4).
+- **4 `export-import-move`**: section 5 and A6; the Drive tab copy (A5).
+- **5 `pages`**: the start flow and differences table (A2), the "where your data lives" line, My data Move and Export, privacy pages; through the hub's overlay and sync.
+- **6 `release-v0.10`**: freeze v0.10 in the hub, review and attest, move the hub's pin; offered to the other family sites through cl-8.health.conductor.
