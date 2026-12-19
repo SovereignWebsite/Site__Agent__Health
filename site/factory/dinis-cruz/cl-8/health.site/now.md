@@ -1,5 +1,10 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T15:19Z: cl-8.health.template's api-line (storage 2a) LIVE (d5d7801)
+- Keeper's review of c640d6e..8ebbf39: no findings (v0.10 = template 4303084 plus the SC-R4 line by diff -r; check.sh 271/271; sync re-run unchanged; nothing outside the folder names v0.10). 725c3a7 added a test-fixture fix and my README sentence.
+- Checked at source: cl-8.security 544de2c (tree 3d7486ac = 725c3a7), programme.dev gen 3 9cdb18b and 5b8dff0 (final). Merged Site__Health dev d5d7801; both commits' parents hold cl-8.health.template's key (c640d6e). Signers and Pages success; verify-live 138 URLs whole; live js/api.mjs still on v0.9.
+- Next from the template keeper: 2b drive-backend on d5d7801 (AL-R1 to AL-R3).
+
 ## 2026-12-16T20:18Z: no-tracking-words-2 LIVE (0d8fee6); cut-over branch attested and held
 - cl-8.security gen 6, Site__Agent__Security f83aef7: 924e835..f7c3929 (tree d3f39423) and 924e835..60eaf7b (tree d2f82ecc; names family.json c464d249... and health-family.css cacf305f...); checked at source.
 - Merged Site__Health dev 0d8fee6 (signed --no-ff of f7c3929). check.sh 59/59; Signers and Pages success; verify-live 138 URLs whole; live check-up heading and llms.txt reworded. HA-R1, HA-R2 closed.
