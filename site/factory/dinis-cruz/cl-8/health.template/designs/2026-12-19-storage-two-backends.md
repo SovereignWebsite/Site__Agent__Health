@@ -96,7 +96,7 @@ Every frozen folder up to v0.9 stays untouched.
 
 ---
 
-## Addendum, 19 Dec 2026 ~14:50Z: Dinis's answers, and the move to the hub
+## Addendum, 19 Dec 2026 14:47Z: Dinis's answers, and the move to the hub
 
 Dinis Cruz, in cl-8.health.conductor's session, 19 Dec 2026, relayed verbatim to me: "All that we are now doing is done on the health sites, the template is locked for now, equal weight but with the differences clearly explained (I.e. same login workflow). I think the in memory option should be tab-storage vs device storage (survives tab change and browser restart) , with device storage the default of the local storage option. Yes, encrypted with PKI generated locally (private key never exposed). No paraphrase for now. Yes when using drive also leverage local storage (on tab) for performance". Questions 5 and 6 not answered: my defaults stand (no billing code; explainer sites after the pages branch).
 
