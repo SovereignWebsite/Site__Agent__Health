@@ -2,6 +2,9 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T14:07Z: code review final PASS
+- cl-8.programme.dev gen 3: 61d1036..70f95a1 PASSES, final; SC-R1 to SC-R3 closed. New low SC-R4: plainCopy drops an own "__proto__" key (out[k] = sets the prototype); fix with defineProperty or refuse it, plus a test; rides with the next v0.10 branch. Waiting on cl-8.security's scan before merging.
+
 ## 2026-12-19T14:06Z: code review PASS; fixes on a rebuilt head
 - cl-8.programme.dev gen 3: PASS on 81f291d (record Site__Agent__Dev reviews/Site__Template__Health-Check/storage-contract-81f291d.md), findings SC-R1 (in-flight outcome text), SC-R2 (docText walk bound, symbol keys), SC-R3 (unknown codes), three contract tests, nits (read once; a commit co-author line naming the model, against house rules).
 - All fixed; branch rebuilt as one commit 61d1036..70f95a1 without the model line; 807 tests pass. Sent to both reviewers to confirm and scan.

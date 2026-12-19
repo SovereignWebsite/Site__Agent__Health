@@ -37,8 +37,8 @@
   "state": "building API v0.10: branch 1 storage-contract (70f95a1) in review; branches 2 to 6 held for Dinis's answers",
   "waiting_on": [
     {
-      "what": "Review of storage-contract 61d1036..70f95a1 (code review PASS on 81f291d; fixes to confirm; scan)",
-      "who": "cl-8.programme.dev gen 3, cl-8.security",
+      "what": "cl-8.security scan of storage-contract 61d1036..70f95a1 (code review final PASS 14:07Z)",
+      "who": "cl-8.security",
       "since": "2026-12-19T14:06Z"
     },
     {
@@ -52,7 +52,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T14:06Z",
+  "updated": "2026-12-19T14:07Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",
