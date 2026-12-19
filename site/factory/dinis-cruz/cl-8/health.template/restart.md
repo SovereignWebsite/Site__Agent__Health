@@ -10,7 +10,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Reviewer cover confirmed (Dinis 02:46:00Z 16 Dec, relayed): cl-8.programme.dev code review (gen 3, session_015gaHdargXrjD9amgzZ3nkr), cl-8.security scan and attestation (pre-licence). I send each branch to both; land only after both pass, signed squash (cg-1) or signed --no-ff merge naming both; one at a time; tell cl-8.health.conductor the landed commit. But the template is paused: nothing to build without Dinis's word.
 - Before sending a review branch: base it on current dev (which has my key file, 61d1036 in the workplace); the signer check reads site/keys/ as of each commit's parent, so a branch cut before my key fails after merge and blocks later deploys (cl-8.health.conductor, 03:06Z 16 Dec, from Platform).
 - Commits carry `Agent:` and `Claude-Session:` trailers only: no co-author line naming a model (house rule; cl-8.programme.dev gen 3, 19 Dec).
-- Carried to the next v0.10 branch: SC-R4 (backend.mjs plainCopy keeps or refuses an own "__proto__" key; add to the refused test).
+- Carried to Site__Health 2b (drive-backend): overlay/README.md line that site/api/v0/v0.10 carries the SC-R4 fix on top of the template's 4303084 (cl-8.health.site's note on 2a). SC-R4 itself is fixed in 2a.
 - v0.10 branch 1 storage-contract landed 4303084 on the template (19 Dec). The template is now LOCKED (Dinis, 19 Dec): no more branches there. Branches 2 to 6 go to Site__Health (clone /home/user/site__health), landed by cl-8.health.site; see the design's addendum.
 - Frozen API versions `site/api/vN` are never edited; a fix is a new frozen version.
 - For Dinis (carried from cl-1): encrypted browser copy (B19); sovereignweb.org ownership.
