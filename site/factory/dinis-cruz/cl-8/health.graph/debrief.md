@@ -86,8 +86,8 @@ Overview page ([Permissions](https://www.rand.org/health-care/surveys_tools/mos/
 |---|---|---|---|
 | 0 to 10 pain rating (NRS) | pain intensity | No holder statement found. The standard scores brief says the visual analogue scale is in the public domain (its own research, not a holder page). | **Likely open; holder statement not found.** Already step 1 of the standard scores brief. |
 | PEG (pain, enjoyment of life, general activity; 3 items) | pain intensity and interference | Krebs et al. 2009, [PMC2686775](https://pmc.ncbi.nlm.nih.gov/articles/PMC2686775/); no use or licence statement found on that page. | **Not found.** Ask the authors or confirm the article's licence. |
-| PHQ-9 | depression | Pfizer, [phqscreeners.com/terms](https://www.phqscreeners.com/terms): "expressly exempted from Pfizer's general copyright restrictions" and "free for download and use as stated within the PHQ Screeners site", subject to Pfizer's general terms of use (not read). Commercial use not addressed. | **Adoptable with a check** of Pfizer's general terms. |
-| GAD-7 | anxiety | Same terms page as PHQ-9 ("the PHQ and GAD-7 screeners"). CDISC lists GAD-7 V1 as "Public Domain". | **Adoptable with the same check.** |
+| PHQ-9 | depression | Pfizer. [phqscreeners.com/select-screener](https://www.phqscreeners.com/select-screener): "All PHQ, GAD-7 screeners and translations are downloadable from this website and no permission is required to reproduce, translate, display or distribute them." [phqscreeners.com/terms](https://www.phqscreeners.com/terms): content is "expressly exempted from Pfizer's general copyright restrictions" and "free for download and use as stated within the PHQ Screeners site", and "Subject to the terms above, you agree to Pfizer's Terms of Use found at http://www.pfizer.com/general/terms.jsp". Neither page mentions commercial or paid use. Pfizer's general terms: **not read** (403 from pfizer.com and from the web archive, 19 Dec). | **Adoptable on the holder's site wording; commercial use not addressed** (see 3.1). |
+| GAD-7 | anxiety | Same pages and wording as PHQ-9 ("the PHQ and GAD-7 screeners"). CDISC lists GAD-7 V1 as "Public Domain". | **Same as PHQ-9.** |
 | WHO-5 | wellbeing | Holder (Psychiatric Research Unit, Mental Health Centre North Zealand) page not readable (redirected to a security check). A third party, [CORC](https://www.corc.uk.net/outcome-measures-guidance/directory-of-outcome-measures/the-world-health-organisation-five-well-being-index-who-5/), says: "The WHO-5 is free of charge and does not require permission to use." | **Not confirmed at the holder.** Promising for Wellness. |
 | PROMIS short forms (e.g. PROMIS-29, Global Health) | physical, mental and social health, T-scores | HealthMeasures, [steps to license](https://healthmeasures.net/implement/steps-to-license/): "All HealthMeasures are copyrighted and governed by the Terms of Use." "English HealthMeasures are free, including for paper administration." "Administering the measures in a digital platform, or using translated measures, may require permissions or fees." | **Gated (not adoptable yet)** for web use until the Terms of Use PDF and fee page are read and, if needed, permission given. RAND itself points to PROMIS as the newer alternative. |
 | IPAQ short form | physical activity, last 7 days, MET-minutes a week | [IPAQ FAQ](https://sites.google.com/view/ipaq/faq): "available under the Creative Commons license "CC BY 4.0"", "for any purpose, even commercially"; [home](https://sites.google.com/view/ipaq/home): "no permissions are required to use it." | **Adoptable** (credit, link to licence, mark changes). |
@@ -95,6 +95,12 @@ Overview page ([Permissions](https://www.rand.org/health-care/surveys_tools/mos/
 | Patient-Specific Functional Scale | function on activities the person names | Stratford et al. 1995; no holder statement found. | **Not found.** |
 
 How they would sit beside RAND-36: each is its own instrument graph inside the family graph, never merged into RAND's nodes. They meet RAND-36 only through cross-instrument links (section 5), for example: pain NRS and PEG beside RAND's Pain scale (items 21, 22); PHQ-9, GAD-7 and WHO-5 beside Emotional well-being and Energy/fatigue; IPAQ beside Physical functioning (items 3 to 12). Each such link is "proposed (ours, awaiting review)" unless a published study makes it.
+
+### 3.1 PHQ-9 and GAD-7: commercial or paid services (check of 19 Dec 2026, asked by cl-8.health.conductor)
+
+- **What the holder's site says:** no permission is needed "to reproduce, translate, display or distribute them" (select-screener page), and the content is "exempted from Pfizer's general copyright restrictions" and "free for download and use as stated within the PHQ Screeners site" (terms page). Neither page uses the words commercial, fee, charge or paid.
+- **What I could not read:** Pfizer's general Terms of Use, which the PHQ terms page makes the user agree to "subject to the terms above". pfizer.com returned 403 (direct and through a fetch agent), and the web archive's copy also returned 403. So I cannot say, quoting them, whether they restrict commercial or pay-per-use services.
+- **Reading, not an answer:** the PHQ terms page puts its own exemption first ("subject to the terms above"), so the screeners' free use appears not to depend on Pfizer's general terms; but that is my reading of the order of sentences, not Pfizer's words. Whether a paid or pay-per-use service may use PHQ-9 and GAD-7 stays open until a person reads Pfizer's general terms in a browser (or asks Pfizer).
 
 ## 4. Codes
 
@@ -141,7 +147,7 @@ family graph (health family)
 
 ## 7. Not done in this pass
 
-- loinc.org licence, CDISC terms of use, Pfizer's general terms, HealthMeasures' Terms of Use PDF and fee page, the AUDIT PDF, and the WHO-5 holder page were not readable or not read.
+- loinc.org licence, CDISC terms of use, Pfizer's general terms (403 again on 19 Dec, also archived copy), HealthMeasures' Terms of Use PDF and fee page, the AUDIT PDF, and the WHO-5 holder page were not readable or not read.
 - ICF linkage studies per instrument: not yet read.
 - SNOMED CT: not checked.
 - No licence holder has been contacted.
