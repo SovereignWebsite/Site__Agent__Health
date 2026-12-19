@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:54Z: step 4 landed; 4b in review
+- cl-8.health.site landed export-move: Site__Health dev 7dfde5e (security 560b903, tree checked at source by both). Conductor told.
+- 4b drive-tab-copy 7dfde5e..7fdfe0b: tab copy for Drive visitors (tabCopy option), EM-R2 blocker fix (contents(), move accounts for everything, erase only with the very complete move result and an unchanged source), EM-R1 wording, EM-N1, EM-N2. 389 tests pass; check.sh passes; pin 66e2676f. Sent to gen 4, cl-8.security, cl-8.health.site.
+- For step 5 (from cl-8.security): show EXPORT_WARNING before download; ask before eraseSource; privacy text says exports are plain text; word kindly an export refused for a sealed-looking value; cl-8.security reads the page wording before any page imports v0.10. Check with cl-8.health.site and Wellness which check-up pages stay.
+
 ## 2026-12-19T16:46Z: 4b draft in; EM-R2 fix under way
 - Step 4: gen 4 final PASS (Site__Agent__Dev ae3d93d); EM-R2 ruled a blocker by the conductor (move must cover every table and document; erase refuses unless complete); EM-R1 wording. Waiting on cl-8.security for step 4.
 - 4b drive-tab-copy draft committed locally 58ce822 on top of 527ac9d, not pushed: tabCopy option (Drive only), tab-copy.mjs over localBackend tab kind, cached reads via { cached: true }, the part removed before each Drive write, the copy erased at signOut, account change, invalid_record, sheet_changed. 323 API tests pass.
