@@ -1,5 +1,8 @@
 # cl-8.health.skeleton@dinis: now
 
+## 2026-12-19T15:40Z
+- Conductor: code review is now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); gen 3 retiring. Nothing in review; dev 5d1cbf9 live.
+
 ## 2026-12-16T20:42Z
 - LANDED menu-everywhere: Site__Health__Skeleton dev 5d1cbf9 (signed --no-ff of 9940c7d..a88e712; programme.dev gen 3 final, 43d3706; cl-8.security signed pre-licence, 07610b5). Tree equals reviewed; signer check; Signers and Pages green; live strip on the five pages checked. No review branch open.
 
