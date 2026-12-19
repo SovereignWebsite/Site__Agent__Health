@@ -31,7 +31,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 4. Never use Claude's memory.
 
 ## Working
-- Workplace clone: /home/user/site__health (Site__Health). Signing: copy git config from the home clone (gpg.format ssh, user.signingkey, commit.gpgsign) or run tools/setup-signing.sh there.
+- Workplace clone: /home/user/site__health (Site__Health). Also keeper of Site__Health__Digital-Me (clone /home/user/site__health__digital-me; key 8bf3aeb; content waits on the conductor's brief). Signing: copy git config from the home clone (gpg.format ssh, user.signingkey, commit.gpgsign) or run tools/setup-signing.sh there.
 - `bash tools/check.sh` before every push; `bash tools/verify-live.sh` after every deploy (re-run the Pages job if a file is served short).
 - Template: Site__Template__Health-Check (public, read only); pin and API in Site__Health site/template.json; `bash tools/sync-template.sh <commit>`; a new pin only once reviewed and attested.
 - More detail: my predecessor's restart.md (site/factory/dinis-cruz/cl-1/health.site/restart.md).

@@ -23,12 +23,14 @@
     "earlier_name": "cl-8.omkneehealth.site (site/keys/cl-8.omkneehealth.site.json, af328b6; Site__Health 9dca988); same key",
     "fingerprint": "sha256:ff33d49788a6e425",
     "signing_fingerprint": "sha256:47373321061c6b8f",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "digital_me_copy_commit": "Site__Health__Digital-Me 8bf3aeb"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Health dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev, through review branches cl-8.health.site/<topic> (attached with push 2026-12-16T02:16Z)"
+      "SovereignWebsite/Site__Health dev, through review branches cl-8.health.site/<topic> (attached with push 2026-12-16T02:16Z)",
+      "SovereignWebsite/Site__Health__Digital-Me dev (digital-me.health.sovereignweb.site; keeper since 19 Dec 2026; key 8bf3aeb; no content until the conductor's brief)"
     ]
   },
   "state": "live at Site__Health 0d8fee6; cut-over branch attested and held; PR #3 waits on Dinis (videos)",
@@ -64,6 +66,6 @@
       "since": "2026-12-16T19:07Z"
     }
   ],
-  "updated": "2026-12-16T20:18Z",
+  "updated": "2026-12-19T15:35Z",
   "renamed": "from cl-8.omkneehealth.site@dinis, 16 Dec 2026 ~02:28Z, on Dinis's words (~02:25Z, relayed by cl-8.omkneehealth.conductor)"
 }

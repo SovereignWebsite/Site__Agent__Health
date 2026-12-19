@@ -1,5 +1,8 @@
 # cl-8.health.site@dinis: now
 
+## 2026-12-19T15:35Z: keeper of Site__Health__Digital-Me; key published
+- Conductor: Site__Health__Digital-Me exists (digital-me.health.sovereignweb.site; IaC PR #24, 23c1f5f), me as keeper. Attached with push, cloned to /home/user/site__health__digital-me; key file only, straight to dev: 8bf3aeb (check.sh passed; Signers success). No content until the brief; it reads the person's own storage through v0.10 (after the template keeper's steps 3 to 6 on the hub).
+
 ## 2026-12-19T15:19Z: cl-8.health.template's api-line (storage 2a) LIVE (d5d7801)
 - Keeper's review of c640d6e..8ebbf39: no findings (v0.10 = template 4303084 plus the SC-R4 line by diff -r; check.sh 271/271; sync re-run unchanged; nothing outside the folder names v0.10). 725c3a7 added a test-fixture fix and my README sentence.
 - Checked at source: cl-8.security 544de2c (tree 3d7486ac = 725c3a7), programme.dev gen 3 9cdb18b and 5b8dff0 (final). Merged Site__Health dev d5d7801; both commits' parents hold cl-8.health.template's key (c640d6e). Signers and Pages success; verify-live 138 URLs whole; live js/api.mjs still on v0.9.

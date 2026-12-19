@@ -51,6 +51,14 @@
    "access": "push",
    "push_needed": true,
    "checked": "9dca988"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Digital-Me",
+   "branch": "dev",
+   "role": "Digital Me (digital-me.health.sovereignweb.site), keeper since 19 Dec 2026; review branches cl-8.health.site/*",
+   "access": "push",
+   "push_needed": true,
+   "checked": "8bf3aeb"
   }
  ],
  "key": {
@@ -91,5 +99,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory, even if available.",
- "updated_at": "2026-12-16T15:48Z"
+ "updated_at": "2026-12-19T15:35Z"
 }
