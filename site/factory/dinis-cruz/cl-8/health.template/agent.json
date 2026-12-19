@@ -44,9 +44,9 @@
   "state": "Site__Health: 2c store-contract ad4edab..328315f in review",
   "waiting_on": [
     {
-      "what": "Review of Site__Health store-contract ad4edab..328315f, then landing by cl-8.health.site",
-      "who": "cl-8.programme.dev gen 4, cl-8.security, cl-8.health.site",
-      "since": "2026-12-19T16:04Z"
+      "what": "cl-8.health.site to land Site__Health store-contract ad4edab..328315f (both passes in)",
+      "who": "cl-8.health.site",
+      "since": "2026-12-19T16:14Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -54,7 +54,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-19T16:04Z",
+  "updated": "2026-12-19T16:14Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx, from 19 Dec ~15:40Z; gen 3 session_015gaHdargXrjD9amgzZ3nkr handed over)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",

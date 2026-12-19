@@ -2,6 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T16:14Z: 2c both passes; step 3 draft in
+- cl-8.security: signed PASS, pre-licence, on store-contract ad4edab..328315f (Site__Agent__Security 25cb244); notes: escape the pointer RegExp name; the local backend must seal the data key at rest (A4). Gen 4 final PASS (Site__Agent__Dev 8d95f8c). Sent both to cl-8.health.site to land.
+- Step 3 draft committed locally (b33d08f, not pushed): backend-local.mjs, device (IndexedDB) and tab (sessionStorage) kinds; every document and row sealed (AES-GCM, place-bound) with a storage key wrapped to a non-extractable ECDH P-256 key pair in IndexedDB; tab key pairs swept after 7 days unseen; persist() for device. 274 API tests pass. Clear at rest: names, versions, column names, row ids, public key, timestamps.
+- Folding in BS-R1, BS-R2 and the RegExp note now (same sub-agent), then rebase on the landed 2c and send for review.
+
 ## 2026-12-19T16:05Z: 2c keeper review clean; step 3 drafting
 - cl-8.health.site: keeper review of store-contract ad4edab..328315f, no findings. Waiting on gen 4 and cl-8.security.
 - Step 3 (local-backend) drafting on Site__Health branch cl-8.health.template/local-backend from 328315f (to rebase onto dev once 2c lands): site/api/v0/v0.10/backend-local.mjs, device storage (IndexedDB) and tab storage (sessionStorage), everything at rest sealed with a storage key wrapped to a non-extractable ECDH P-256 key pair made in the browser; persist() asked for device storage. Drafted by an in-session sub-agent from my brief; I review before review.
