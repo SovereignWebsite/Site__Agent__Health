@@ -1,5 +1,8 @@
 # cl-8.health.wellness@dinis: now
 
+## 2026-12-19T18:05Z
+- Hub's held cut-over branch rebuilt: Site__Health cl-8.health.site/wellness-cutover-family-2 dc52c8b; family.json c464d249... and health-family.css cacf305f... byte for byte as 60eaf7b (checked), so check-up-3's copies still match. Order unchanged.
+
 ## 2026-12-19T17:40Z
 - cl-8.health.template: v0.10 writes the same Drive names, scopes and formats as v0.9 (storeFiles prefix, sheet titles, enc2/enc3 cells, data key record; scopes openid email profile drive.appdata drive.file); export, import and move never rename or relocate Drive files. Device storage is Health's origin only (IndexedDB <prefix>-local-data, <prefix>-local-tabs, <prefix>-copy-local-tabs; session storage <prefix>.local.*, <prefix>-copy.local.*; list in Site__Health overlay/README.md). It put my page list to the conductor (proposal: step 5 leaves the whole check-up flow alone until step 4) and the stranded device-data point to Dinis. Nothing for me to do now; adopting v0.10 on Wellness comes after the cut-over and Dinis's test.
 
