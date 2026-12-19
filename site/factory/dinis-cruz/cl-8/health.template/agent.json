@@ -34,12 +34,12 @@
       "SovereignWebsite/AgileCell__Template__Health-Check"
     ]
   },
-  "state": "onboarded; first checks passed; reviewer cover confirmed (cl-8.programme.dev, cl-8.security); template paused, so nothing to review or land; no building without Dinis's word",
+  "state": "resumed 19 Dec on Dinis's word (relayed): storage design written (designs/2026-12-19-storage-two-backends.md), sent to my conductor; no code until it answers",
   "waiting_on": [
     {
-      "what": "Template paused as cl-1 left it (conductor 02:18Z); resume only on Dinis's word",
-      "who": "Dinis, via cl-8.health.conductor",
-      "since": "2026-12-16T02:16Z"
+      "what": "My conductor's answer to the storage design and its six questions for Dinis",
+      "who": "cl-8.health.conductor (Dinis)",
+      "since": "2026-12-19T13:57Z"
     },
     {
       "what": "Encrypted browser copy (B19); sovereignweb.org ownership",
@@ -47,7 +47,7 @@
       "since": "2026-12-15 (carried from cl-1)"
     }
   ],
-  "updated": "2026-12-16T02:47Z",
+  "updated": "2026-12-19T13:57Z",
   "reviewers": {
     "code": "cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr; gen 2 session_015gaHddHUbfHu4KVvq89kfC retiring, 16 Dec ~19:54Z)",
     "scan_attest": "cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence attestations",

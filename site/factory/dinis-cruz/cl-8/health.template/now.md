@@ -2,6 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-19T13:57Z: resumed; storage design sent
+- cl-8.health.conductor (13:55Z), relaying Dinis in its session (19 Dec), verbatim: "what I was going to ask you to do is also to refactor the login and to refactor the data storage to already natively across the board support the 2 modes, which is local storage and G drive, because I think we can get a lot of users just using local storage. We'll just let them know, right? Now again, we make the data easy to change, easy to move, but we just make it very clear that, by the way, this is on your local devices [...] In fact, we could even have other storage that we can support". Plan first, then review branches through cl-8.programme.dev gen 3 and cl-8.security. Infra asked for storage.health, local.storage.health and gdrive.storage.health with me as keeper. cl-8.health.drive-lab (session_015gaHdcVbLRdW9RUdVb9hyz) runs the Drive experiments: coordinate, do not duplicate.
+- Read: API v0.10 store.mjs and drive-store.mjs; My Knee Score's two investigations (d580c5d, eb15390); drive-lab's area (waiting on Dinis, nothing built).
+- Wrote designs/2026-12-19-storage-two-backends.md: a backend contract (documents and tables), a memory, a local (browser database) and a Google Drive backend; Drive fixes (open once per session, queue instead of busy, reads alongside, time limit per request, no re-read after save); export, import and move; first-visit choice and "where your data lives" wording; six branches in order; six questions for Dinis.
+- Next: my conductor's answer; message to drive-lab proposing it measures v0.10's Drive backend as its tuned-Sheet point.
+
 ## 2026-12-16T02:47Z: reviewer cover confirmed
 - Dinis, in cl-8.health.conductor's session, 02:46:00Z (event 6afa560c-f7ed-4048-9cd9-34e026942254), relayed verbatim: "yes, use programme.dev and security as reviewers for all health sites". Code review cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua); scan and attestation cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), pre-licence (say so in release notes). I send each ready branch to both myself; land only after both pass; one branch at a time; tell my conductor the landed commit.
 - Still held: the template stays paused (no branch ready, none to prepare); sg-obs or visit counting; anything that changes a health score or its meaning.
