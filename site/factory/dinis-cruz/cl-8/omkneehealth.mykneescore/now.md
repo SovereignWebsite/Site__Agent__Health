@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-22T16:52Z (gen 2)
+- Dinis asked what the site needs for the fork at https://test.mykneescore.com/ (later https://mykneescore.com/), e.g. js/config.js. Checked live: the fork is v0.1.0 on GitHub Pages, CNAME and canonical/og/twitter already name test.mykneescore.com, but js/config.js and js/sg-obs-config.js are upstream's unchanged, so sign-in (Drive panel) and counting are both off there. Answered with the list (config.js origin + client origin in Google Cloud; sg-obs hosts via observability; upstream option: config allows a list of origins). Nothing built; waiting on Dinis.
+
 ## 2026-12-19T15:39Z (gen 2)
 - Code review moved to cl-8.programme.dev gen 4, session_015gaHddHsukBVPeUJ7zoBQx, from 15:39Z 19 Dec (via my conductor). New ranges go there; HANDOVER.md sections 3 and 7 to name it on my next branch. Live v0.1.49, nothing in review.
 

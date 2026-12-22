@@ -1,0 +1,15 @@
+{
+  "schema": "agent.status/0.1",
+  "agent": "cl-8.omkneehealth.mykneescore@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_015gaHdbXacqs4ofNBK7oEiA",
+  "updated_at": "2026-12-22T16:52Z",
+  "cell": null,
+  "hook_run": {
+    "event": "compact",
+    "at": "2026-12-22T16:52Z"
+  },
+  "licence": {
+    "ledger_entry": null
+  }
+}
