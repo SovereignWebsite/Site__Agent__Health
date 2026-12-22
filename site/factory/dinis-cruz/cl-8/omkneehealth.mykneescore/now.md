@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-22T16:57Z (gen 2)
+- Dinis added https://test.mykneescore.com and https://mykneescore.com to the health-mykneescore client's JavaScript origins (screenshot; four origins with ours and diniscruz-agent.github.io). He wants several hosts supported, keeping ours as a dev site. Read the fork's repository (public, git read only): upstream v0.1.49 (3dc20f2) plus one commit replacing the host in 55 files, CNAME, sitemap and robots (Disallow); config.js and sg-obs-config.js unchanged. Proposed: config.js origins list (small release), then page addresses made from CNAME at build so a fork differs only by CNAME. Waiting on Dinis's yes.
+
 ## 2026-12-22T16:52Z (gen 2)
 - Dinis asked what the site needs for the fork at https://test.mykneescore.com/ (later https://mykneescore.com/), e.g. js/config.js. Checked live: the fork is v0.1.0 on GitHub Pages, CNAME and canonical/og/twitter already name test.mykneescore.com, but js/config.js and js/sg-obs-config.js are upstream's unchanged, so sign-in (Drive panel) and counting are both off there. Answered with the list (config.js origin + client origin in Google Cloud; sg-obs hosts via observability; upstream option: config allows a list of origins). Nothing built; waiting on Dinis.
 
