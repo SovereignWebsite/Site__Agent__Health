@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-22T17:09Z (gen 2)
+- Dinis: "Build steps 1 and 2"; "make this process of keeping separate forks (with separate domains) more in sync"; after release to our dev and a double check, "open a PR on that test.* repo". v0.1.50 in review: several-hosts 3dc20f2..e3f2adc sent to programme.dev gen 4 and security gen 6 (config.js origins; tools/site-address.mjs from build.mjs; robots sitemap fix; HANDOVER sections 9, 10 and gen 4). check.sh passed, also built as the fork (249 addresses, 55 files). The fork repo cannot be attached here (same name as ours); the PR goes through a new session with it as source, after verify-live.
+
 ## 2026-12-22T16:57Z (gen 2)
 - Dinis added https://test.mykneescore.com and https://mykneescore.com to the health-mykneescore client's JavaScript origins (screenshot; four origins with ours and diniscruz-agent.github.io). He wants several hosts supported, keeping ours as a dev site. Read the fork's repository (public, git read only): upstream v0.1.49 (3dc20f2) plus one commit replacing the host in 55 files, CNAME, sitemap and robots (Disallow); config.js and sg-obs-config.js unchanged. Proposed: config.js origins list (small release), then page addresses made from CNAME at build so a fork differs only by CNAME. Waiting on Dinis's yes.
 
