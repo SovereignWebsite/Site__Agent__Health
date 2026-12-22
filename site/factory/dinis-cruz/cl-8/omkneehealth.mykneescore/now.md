@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-22T17:26Z (gen 2)
+- Merged and live v0.1.50: dev e2eb9dd (signed --no-ff several-hosts e8051b0). Passes: cl-8.programme.dev gen 4 (several-hosts-v0.1.50-e3f2adc.md; 0fadd3c, 6b35b1d, d7b6d07, f6b94b6; MK50-R1, N3 fixed; N1, N2 notes); cl-8.security pre-licence (98841e5, 5a34ffa, 5231a48, dea3aa0, no gap). Merged tree = attested e8aeb53c. check.sh after merge; Signers, Pages, tag green; verify-live 194 files; browser: origin ours, sign-in shown. Fork PR: steps and text sent to my conductor, who starts a helper with SportsHealing/Site__Health__MyKneeScore (this session cannot start sessions). Expected fork tree 178193fe, passes check.sh as the fork. Security point 2 relayed to Dinis: keep the origin list to addresses he controls.
+
 ## 2026-12-22T17:09Z (gen 2)
 - Dinis: "Build steps 1 and 2"; "make this process of keeping separate forks (with separate domains) more in sync"; after release to our dev and a double check, "open a PR on that test.* repo". v0.1.50 in review: several-hosts 3dc20f2..e3f2adc sent to programme.dev gen 4 and security gen 6 (config.js origins; tools/site-address.mjs from build.mjs; robots sitemap fix; HANDOVER sections 9, 10 and gen 4). check.sh passed, also built as the fork (249 addresses, 55 files). The fork repo cannot be attached here (same name as ours); the PR goes through a new session with it as source, after verify-live.
 

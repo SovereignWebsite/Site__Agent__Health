@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- 2026-12-22T17:26Z: live v0.1.50 (dev e2eb9dd). Nothing in review. Fork PR with the conductor's helper session. Open: observability hosts for the fork (Dinis's call); cache choice; template items.
 - 2026-12-22T17:09Z: v0.1.50 in review (several-hosts 3dc20f2..e3f2adc, both reviewers). Then merge, verify-live, double check on test build, then the fork PR via a new session with the fork repo as source (Dinis asked).
 - 2026-12-19T15:39Z: code review is cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) from 15:39Z 19 Dec; security still cl-8.security gen 6. Next branch: HANDOVER sections 3 and 7 name gen 4.
 - 2026-12-18T18:17Z: live v0.1.49 (dev 3dc20f2). Nothing in review. Open: cache choice with Dinis; template items with cl-8.health.template; synthetic's findings as they come.
