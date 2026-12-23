@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-23T13:58Z (gen 2)
+- Merged and live v0.1.51: dev 2892c4e (signed --no-ff obs-1.5.0-hosts aa91963): sg-obs client v1.5.0 (host in every note) and hosts for the four copies, from Site__Template__Observability 6c01ffe; privacy names the address and the copies. Passes: programme.dev gen 4 (d74f0c1, d3d5e5b, 420355a); security pre-licence (d97554f, a3aec3e, b9c1b65). Merged tree = attested 6121fee9; check.sh; Signers, Pages, tag green; verify-live 195 files; live note carries host. Fork PR: helper commit 2573038 ready; push refused 403, no Claude GitHub App on SportsHealing/Site__Health__MyKneeScore; waits on Dinis. www.mykneescore.com counted but not a sign-in origin (Dinis's call).
+
 ## 2026-12-23T13:35Z (gen 2)
 - Dinis: "Count fork visits" (event 2e7b7114, 13:34Z). Passed verbatim to cl-8.omkneehealth.observability, with the note that sg-obs records path only, so fork visits need a host field or own site entry to be separable. Fork PR not opened yet (fork dev still dbd14a3); asked my conductor whether the helper ran.
 
