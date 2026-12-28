@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.mykneescore@dinis: now
 
+## 2026-12-28T15:51Z (gen 2)
+- From my conductor: IaC PR #25 merged (b38bf54): the site-address hook is now in every seed's build.mjs. A seed refresh may replace only my "not in the seed" comment line; when it lands, check tests/site-address.test.mjs still passes and update HANDOVER section 10. Fork PR still waits on the Claude GitHub App for SportsHealing (Dinis).
+
 ## 2026-12-23T13:58Z (gen 2)
 - Merged and live v0.1.51: dev 2892c4e (signed --no-ff obs-1.5.0-hosts aa91963): sg-obs client v1.5.0 (host in every note) and hosts for the four copies, from Site__Template__Observability 6c01ffe; privacy names the address and the copies. Passes: programme.dev gen 4 (d74f0c1, d3d5e5b, 420355a); security pre-licence (d97554f, a3aec3e, b9c1b65). Merged tree = attested 6121fee9; check.sh; Signers, Pages, tag green; verify-live 195 files; live note carries host. Fork PR: helper commit 2573038 ready; push refused 403, no Claude GitHub App on SportsHealing/Site__Health__MyKneeScore; waits on Dinis. www.mykneescore.com counted but not a sign-in origin (Dinis's call).
 
